@@ -1,0 +1,9 @@
+Name | Value
+---- | -----
+All | 0
+Friends | 1
+Following | 2
+Groups | 3
+Mine | 4
+Tags | 5
+Clans | 6
