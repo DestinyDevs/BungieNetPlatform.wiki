@@ -1,9 +1,9 @@
 ## Info
 Returns the current version of the manifest as a json object.
 * **URI:** [[/Destiny/Manifest/|https://www.bungie.net/Platform/Destiny/Manifest/]]
-* **Method:** POST
+* **Method:** GET
 * **Accessibility:** Public
-* **Service:** [[DestinyService]]
+* **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
 ### Path Parameters
