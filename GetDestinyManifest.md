@@ -16,7 +16,7 @@ None
 None
 
 ## Example
-`GET https://www.bungie.net/Platform/Destiny/Manifest/`
+GET [[https://www.bungie.net/Platform/Destiny/Manifest/]]
 
 ```javascript
 {
