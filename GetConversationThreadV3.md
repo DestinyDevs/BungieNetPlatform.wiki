@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/GetConversationThreadV3/{e}/{i}/|https://www.bungie.net/Platform/Message/GetConversationThreadV3/{e}/{i}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ format |
 None
 
 ## Example
+
 
 ## References

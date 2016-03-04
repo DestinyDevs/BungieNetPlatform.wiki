@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/DeletePost/{f}/|https://www.bungie.net/Platform/Forum/DeletePost/{f}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

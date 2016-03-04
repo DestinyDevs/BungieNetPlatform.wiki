@@ -1,8 +1,8 @@
 ## Info
-
+Returns a list of triumph sets for a given account.
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Triumphs/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Triumphs/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -21,5 +21,78 @@ definitions |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/2/Account/4611686018428939884/Triumphs/
+```javascript
+{
+    "Response": {
+        "data": {
+            "triumphSets": [
+                {
+                    "triumphSetHash": 1,
+                    "triumphs": [
+                        {
+                            "complete": true,
+                            "progress": 20,
+                            "actual": 20
+                        },
+                        {
+                            "complete": true,
+                            "progress": 0,
+                            "actual": 0
+                        },
+                        {
+                            "complete": true,
+                            "progress": 0,
+                            "actual": 0
+                        },
+                        {
+                            "complete": true,
+                            "progress": 0,
+                            "actual": 0
+                        },
+                        {
+                            "complete": true,
+                            "progress": 0,
+                            "actual": 0
+                        },
+                        {
+                            "complete": true,
+                            "progress": 0,
+                            "actual": 0
+                        },
+                        {
+                            "complete": true,
+                            "progress": 0,
+                            "actual": 0
+                        },
+                        {
+                            "complete": true,
+                            "progress": 50,
+                            "actual": 548
+                        },
+                        {
+                            "complete": true,
+                            "progress": 100,
+                            "actual": 5895
+                        },
+                        {
+                            "complete": true,
+                            "progress": 20,
+                            "actual": 20
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References

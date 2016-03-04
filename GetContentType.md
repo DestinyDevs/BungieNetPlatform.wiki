@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/GetContentType/{i}/|https://www.bungie.net/Platform/Content/GetContentType/{i}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/User/GetNotificationSettings/|https://www.bungie.net/Platform/User/GetNotificationSettings/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

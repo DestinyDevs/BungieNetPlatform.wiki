@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/GetContentByTagAndType/{l}/{k}/{h}/|https://www.bungie.net/Platform/Content/GetContentByTagAndType/{l}/{k}/{h}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -22,5 +22,6 @@ head |
 None
 
 ## Example
+
 
 ## References

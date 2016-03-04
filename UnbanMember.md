@@ -1,8 +1,8 @@
 ## Info
-
+Unban a member from a group that the current user is an admin for.
 * **URI:** [[/Group/{groupId}/Members/{membershipId}/Unban/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/Unban/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -19,5 +19,16 @@ None
 None
 
 ## Example
+POST https://www.bungie.net/Platform/Group/177526/Members/5197148/Unban/
+```javascript
+{
+    "Response": 0,
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {}
+}
+```
 
 ## References

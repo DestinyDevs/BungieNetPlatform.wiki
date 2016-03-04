@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/GetPopularTags/|https://www.bungie.net/Platform/Forum/GetPopularTags/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ tagsSinceDate |
 None
 
 ## Example
+
 
 ## References

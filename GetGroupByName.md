@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/Name/{groupName}/|https://www.bungie.net/Platform/Group/Name/{groupName}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ populatefriends |
 None
 
 ## Example
+
 
 ## References

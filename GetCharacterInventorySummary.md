@@ -2,7 +2,7 @@
 
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Inventory/Summary/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Inventory/Summary/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -22,5 +22,6 @@ definitions |
 None
 
 ## Example
+
 
 ## References

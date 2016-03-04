@@ -1,8 +1,8 @@
 ## Info
-
+Get a paged list of pending members for a clan in a given group that the current user is an admin for.
 * **URI:** [[/Group/{groupId}/Clan/{clanMembershipType}/Pending/{currentPage}/|https://www.bungie.net/Platform/Group/{groupId}/Clan/{clanMembershipType}/Pending/{currentPage}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -20,5 +20,30 @@ None
 None
 
 ## Example
+https://www.bungie.net/Platform/Group/177526/Clan/2/Pending/1/
+```javascript
+{
+    "Response": {
+        "users": {},
+        "groups": {},
+        "memberships": {},
+        "invitations": {
+            "results": [],
+            "totalResults": "0",
+            "hasMore": false,
+            "query": {
+                "itemsPerPage": 10,
+                "currentPage": 1
+            },
+            "useTotalResults": true
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {}
+}
+```
 
 ## References

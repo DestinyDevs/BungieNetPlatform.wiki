@@ -1,8 +1,8 @@
 ## Info
-
+Updates the current user's profile settings. Note this page is for documentation purposes, it is recommended that any profile changes be made through Bungie.net!
 * **URI:** [[/User/UpdateUser/|https://www.bungie.net/Platform/User/UpdateUser/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -16,5 +16,37 @@ None
 None
 
 ## Example
+POST https://www.bungie.net/Platform/User/UpdateUser/
+```javascript
+{
+    "about": "",
+    "adultMode": false,
+    "displayName": "{displayName}",
+    "emailAddress": "{emailAddress}",
+    "emailUsage": 31,
+    "locale": "en",
+    "localeInheritDefault": true,
+    "profilePicture": "70525",
+    "profileTheme": "84",
+    "showActivity": true,
+    "showFacebookPublic": false,
+    "showGamertagPublic": true,
+    "showGroupMessaging": true,
+    "showPsnPublic": true,
+    "uniqueName": "{membershipId}"
+}
+```
+```javascript
+{
+  "Response": 0,
+  "ErrorCode": 1,
+  "ThrottleSeconds": 0,
+  "ErrorStatus": "Success",
+  "Message": "Ok",
+  "MessageData": {
+ 
+  }
+}
+```
 
 ## References

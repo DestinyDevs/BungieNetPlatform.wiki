@@ -2,7 +2,7 @@
 
 * **URI:** [[/Game/GetPlayerGamesById/{e}/|https://www.bungie.net/Platform/Game/GetPlayerGamesById/{e}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GameService|Endpoints#GameService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/Ignore/MyLastReport/|https://www.bungie.net/Platform/Ignore/MyLastReport/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[IgnoreService|Endpoints#IgnoreService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

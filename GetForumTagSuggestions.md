@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/GetForumTagSuggestions/|https://www.bungie.net/Platform/Forum/GetForumTagSuggestions/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ partialtag |
 None
 
 ## Example
+
 
 ## References

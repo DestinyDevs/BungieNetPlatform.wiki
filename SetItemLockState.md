@@ -1,8 +1,8 @@
 ## Info
-
+Changes the lock state on an equipable item.
 * **URI:** [[/Destiny/SetLockState/|https://www.bungie.net/Platform/Destiny/SetLockState/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -21,5 +21,26 @@ characterId |
 state | 
 
 ## Example
+POST https://www.bungie.net/platform/Destiny/SetLockState/
+```javascript
+{
+    "membershipType": "2",
+    "characterId": "2305843009292996472",
+    "itemId": "6917529046752863891",
+    "state": true
+}
+```
+```javascript
+{
+  "Response": 0,
+  "ErrorCode": 1,
+  "ThrottleSeconds": 0,
+  "ErrorStatus": "Success",
+  "Message": "Ok",
+  "MessageData": {
+
+  }
+}
+```
 
 ## References

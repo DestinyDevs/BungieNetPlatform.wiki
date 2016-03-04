@@ -1,8 +1,8 @@
 ## Info
-
+Create a group with minimal settings. Used for creating an alliance.
 * **URI:** [[/Group/Create/Minimal/|https://www.bungie.net/Platform/Group/Create/Minimal/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -19,5 +19,15 @@ groupName |
 groupAbout | 
 
 ## Example
+POST https://www.bungie.net/Platform/Group/Create/Minimal/
+```javascript
+{
+    "groupName": "TestAllianceGroup",
+    "groupAbout": "This is test group of the CreateMinimalGroup endpoint."
+}
+```
+```javascript
+
+```
 
 ## References

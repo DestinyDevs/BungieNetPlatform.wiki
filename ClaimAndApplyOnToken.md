@@ -2,7 +2,7 @@
 
 * **URI:** [[/Tokens/ClaimAndApplyToken/{e}/|https://www.bungie.net/Platform/Tokens/ClaimAndApplyToken/{e}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ Name | Description
 redeemCode | 
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/Careers/Search/|https://www.bungie.net/Platform/Content/Careers/Search/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ searchtext |
 None
 
 ## Example
+
 
 ## References

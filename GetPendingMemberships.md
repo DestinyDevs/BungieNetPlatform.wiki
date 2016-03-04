@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/Members/Pending/|https://www.bungie.net/Platform/Group/{groupId}/Members/Pending/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ currentPage |
 None
 
 ## Example
+
 
 ## References

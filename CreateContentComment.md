@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/CreateContentComment/|https://www.bungie.net/Platform/Forum/CreateContentComment/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

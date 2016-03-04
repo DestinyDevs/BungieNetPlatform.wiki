@@ -1,8 +1,8 @@
 ## Info
-
+Returns a summary of Vendors for a given Destiny character.
 * **URI:** [[/Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/Summaries/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/Summaries/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -21,5 +21,33 @@ definitions |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendors/Summaries/<br/>
+Retired Endpoint: https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendors/
+```javascript
+{
+    "Response": {
+        "data": {
+            "vendors": [
+                {
+                    "vendorHash": 134701236,
+                    "ackState": {
+                        "needsAck": false,
+                        "ackId": ""
+                    },
+                    "nextRefreshDate": "2015-05-26T08:00:00Z",
+                    "enabled": true
+                }
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References

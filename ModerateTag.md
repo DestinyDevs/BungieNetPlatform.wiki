@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/Tags/{f}/Moderate/|https://www.bungie.net/Platform/Forum/Tags/{f}/Moderate/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

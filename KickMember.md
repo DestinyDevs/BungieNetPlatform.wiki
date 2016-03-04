@@ -1,8 +1,8 @@
 ## Info
-
+Kick a member from a group/clan that the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Members/{membershipId}/Kick/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/Kick/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -21,5 +21,17 @@ clanPlatformType |
 None
 
 ## Example
+POST https://www.bungie.net/Platform/Group/177526/Members/5197148/Kick/
+```javascript
+{
+    "Response": 0,
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {}
+}
+```
 
 ## References
+1. https://www.bungie.net/Scripts/bungienet/clans/clans.min.js

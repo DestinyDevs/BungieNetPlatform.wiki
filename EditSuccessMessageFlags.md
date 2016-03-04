@@ -2,7 +2,7 @@
 
 * **URI:** [[/User/MessageFlags/Success/Update/{g}/|https://www.bungie.net/Platform/User/MessageFlags/Success/Update/{g}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

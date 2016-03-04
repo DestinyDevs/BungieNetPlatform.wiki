@@ -1,8 +1,8 @@
 ## Info
-
+Returns the numerical id of a player based on their display name, zero if not found.
 * **URI:** [[/Destiny/{membershipType}/Stats/GetMembershipIdByDisplayName/{displayName}/|https://www.bungie.net/Platform/Destiny/{membershipType}/Stats/GetMembershipIdByDisplayName/{displayName}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -21,5 +21,19 @@ ignorecase |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/2/Stats/GetMembershipIdByDisplayName/lowlines/
+```javascript
+{
+    "Response": "4611686018428939884",
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References
+1. http://www.bungie.net/platform/Destiny/Help/HelpDetail/GET?uri=%7bmembershipType%7d%2fStats%2fGetMembershipIdByDisplayName%2f%7bdisplayName%7d%2f

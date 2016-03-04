@@ -2,7 +2,7 @@
 
 * **URI:** [[/CommunityContent/Queue/{i}/{e}/{h}/|https://www.bungie.net/Platform/CommunityContent/Queue/{i}/{e}/{h}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ None
 None
 
 ## Example
+
 
 ## References

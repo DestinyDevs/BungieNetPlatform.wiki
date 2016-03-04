@@ -2,7 +2,7 @@
 
 * **URI:** [[/Tokens/VerifyAge/|https://www.bungie.net/Platform/Tokens/VerifyAge/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

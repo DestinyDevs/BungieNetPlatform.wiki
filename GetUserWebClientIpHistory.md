@@ -2,7 +2,7 @@
 
 * **URI:** [[/Admin/Member/{e}/GetWebClientIpHistory/|https://www.bungie.net/Platform/Admin/Member/{e}/GetWebClientIpHistory/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

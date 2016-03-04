@@ -2,7 +2,7 @@
 
 * **URI:** [[/Destiny/{membershipType}/MyAccount/Vault/Summary/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Vault/Summary/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ accountId |
 None
 
 ## Example
+
 
 ## References

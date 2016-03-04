@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/GetTopicForContent/{contentId}/|https://www.bungie.net/Platform/Forum/GetTopicForContent/{contentId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

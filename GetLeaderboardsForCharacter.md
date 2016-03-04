@@ -1,8 +1,8 @@
 ## Info
-
+Returns leaderboard stats for a given character compared against friends. Note you may need to re-authenticate with PSN/Xbox in order to see full rankings.
 * **URI:** [[/Destiny/Stats/Leaderboards/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/{membershipType}/{membershipId}/{characterId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -22,5 +22,64 @@ modes |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/2/4611686018428939884/2305843009214854213/
+This response has been truncated to make it easier to see the full structure.```javascript
+{
+    "Response": {
+        "focusMembershipId": "4611686018428939884",
+        "focusCharacterId": "2305843009214854213",
+        "story": { // Note this is an associative array
+            "lbSingleGameKills": {
+                "statId": "lbSingleGameKills",
+                "entries": [
+                    {
+                        "rank": 1,
+                        "player": {
+                            "destinyUserInfo": {
+                                "iconPath": "\/common\/destiny_content\/icons\/a9ac444de02308d1410af8a0c201d177.jpg",
+                                "membershipType": 2,
+                                "membershipId": "4611686018428939884",
+                                "displayName": "lowlines"
+                            },
+                            "characterClass": "Titan",
+                            "characterLevel": 34,
+                            "bungieNetUserInfo": {
+                                "iconPath": "\/img\/profile\/avatars\/bungieday_03.jpg",
+                                "membershipType": 254,
+                                "membershipId": "5197148",
+                                "displayName": "lowlines"
+                            },
+                            "clanName": "Darwinites",
+                            "clanTag": "DRWI"
+                        },
+                        "characterId": "2305843009214854213",
+                        "value": {
+                            "basic": {
+                                "value": 936,
+                                "displayValue": "936"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "raid": {
+        },
+        "patrol": {
+        },
+        "allPvP": {
+        },
+        "allStrikes": {
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References

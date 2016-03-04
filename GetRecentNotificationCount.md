@@ -2,7 +2,7 @@
 
 * **URI:** [[/Notification/GetCount/|https://www.bungie.net/Platform/Notification/GetCount/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[NotificationService|Endpoints#NotificationService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

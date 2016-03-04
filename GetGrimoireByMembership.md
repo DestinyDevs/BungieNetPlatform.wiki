@@ -1,8 +1,8 @@
 ## Info
-
+Returns the Grimoire for a given account.
 * **URI:** [[/Destiny/Vanguard/Grimoire/{membershipType}/{membershipId}/|https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/{membershipType}/{membershipId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -23,5 +23,91 @@ single |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/2/4611686018428939884/?single=101010
+```javascript
+{
+    "Response": {
+        "data": {
+            "score": 3475,
+            "cardCollection": [
+                {
+                    "cardId": 101010,
+                    "score": 40,
+                    "points": 0,
+                    "statisticCollection": [
+                        {
+                            "statNumber": 1,
+                            "value": 100041,
+                            "displayValue": "100041",
+                            "rankCollection": [
+                                {
+                                    "rank": 1,
+                                    "points": 5
+                                },
+                                {
+                                    "rank": 2,
+                                    "points": 5
+                                },
+                                {
+                                    "rank": 3,
+                                    "points": 5
+                                }
+                            ]
+                        },
+                        {
+                            "statNumber": 2,
+                            "value": 4196,
+                            "displayValue": "4196",
+                            "rankCollection": [
+                                {
+                                    "rank": 1,
+                                    "points": 5
+                                },
+                                {
+                                    "rank": 2,
+                                    "points": 5
+                                }
+                            ]
+                        },
+                        {
+                            "statNumber": 3,
+                            "value": 5904,
+                            "displayValue": "5904",
+                            "rankCollection": [
+                                {
+                                    "rank": 1,
+                                    "points": 5
+                                },
+                                {
+                                    "rank": 2,
+                                    "points": 5
+                                },
+                                {
+                                    "rank": 3,
+                                    "points": 5
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "cardsToHide": [
+
+            ],
+            "bonuses": [
+
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References
+1. http://www.bungie.net/platform/Destiny/Help/HelpDetail/GET?uri=Vanguard%2fGrimoire%2f%7bmembershipType%7d%2f%7bmembershipId%7d%2f

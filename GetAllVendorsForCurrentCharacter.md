@@ -2,7 +2,7 @@
 
 * **URI:** [[/Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ definitions |
 None
 
 ## Example
+
 
 ## References

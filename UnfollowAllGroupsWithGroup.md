@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/UnfollowAll/|https://www.bungie.net/Platform/Group/{groupId}/UnfollowAll/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

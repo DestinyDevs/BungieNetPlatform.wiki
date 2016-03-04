@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/SearchContentByTagAndType/{n}/{m}/{j}/|https://www.bungie.net/Platform/Content/SearchContentByTagAndType/{n}/{m}/{j}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -24,5 +24,6 @@ itemsperpage |
 None
 
 ## Example
+
 
 ## References

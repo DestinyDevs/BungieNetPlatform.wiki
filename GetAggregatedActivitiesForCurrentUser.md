@@ -2,7 +2,7 @@
 
 * **URI:** [[/Activity/Aggregation/|https://www.bungie.net/Platform/Activity/Aggregation/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ format |
 None
 
 ## Example
+
 
 ## References

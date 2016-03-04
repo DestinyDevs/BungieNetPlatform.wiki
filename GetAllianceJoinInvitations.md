@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/AllianceInvitations/RequestsToJoinYourGroup/{e}/{h}/|https://www.bungie.net/Platform/Message/AllianceInvitations/RequestsToJoinYourGroup/{e}/{h}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

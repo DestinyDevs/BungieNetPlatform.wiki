@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/GetCoreTopicsPaged/{i}/{j}/{f}/{e}/|https://www.bungie.net/Platform/Forum/GetCoreTopicsPaged/{i}/{j}/{f}/{e}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ None
 None
 
 ## Example
+
 
 ## References

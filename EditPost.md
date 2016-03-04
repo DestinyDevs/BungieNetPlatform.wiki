@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/EditPost/{f}/|https://www.bungie.net/Platform/Forum/EditPost/{f}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

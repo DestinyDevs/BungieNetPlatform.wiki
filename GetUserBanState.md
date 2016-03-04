@@ -2,7 +2,7 @@
 
 * **URI:** [[/Admin/Member/{e}/GetBanState/|https://www.bungie.net/Platform/Admin/Member/{e}/GetBanState/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

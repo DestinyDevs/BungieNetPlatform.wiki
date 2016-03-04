@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/Site/News/{j}/{k}/|https://www.bungie.net/Platform/Content/Site/News/{j}/{k}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -22,5 +22,6 @@ currentpage |
 None
 
 ## Example
+
 
 ## References

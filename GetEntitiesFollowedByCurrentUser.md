@@ -2,7 +2,7 @@
 
 * **URI:** [[/Activity/Following/|https://www.bungie.net/Platform/Activity/Following/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

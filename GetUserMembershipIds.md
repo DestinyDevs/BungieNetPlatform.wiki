@@ -2,7 +2,7 @@
 
 * **URI:** [[/User/GetMembershipIds/|https://www.bungie.net/Platform/User/GetMembershipIds/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ excludebungienet |
 None
 
 ## Example
+
 
 ## References

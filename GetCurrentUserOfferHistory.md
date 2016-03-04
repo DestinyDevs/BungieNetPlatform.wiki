@@ -2,7 +2,7 @@
 
 * **URI:** [[/Tokens/OfferHistory/|https://www.bungie.net/Platform/Tokens/OfferHistory/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

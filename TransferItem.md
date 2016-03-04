@@ -1,8 +1,8 @@
 ## Info
-
+Moves items to and from a character and the vault.
 * **URI:** [[/Destiny/TransferItem/|https://www.bungie.net/Platform/Destiny/TransferItem/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -23,5 +23,28 @@ characterId |
 transferToVault | 
 
 ## Example
+POST https://www.bungie.net/Platform/Destiny/TransferItem
+```javascript
+{
+    "membershipType": 2,
+    "itemReferenceHash": "2166567782",
+    "itemId": "6917529050196876642",
+    "stackSize": 1,
+    "characterId": "2305843009234425075",
+    "transferToVault": true
+}
+```
+```javascript
+{
+    "Response": 0,
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References

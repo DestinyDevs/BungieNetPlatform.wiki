@@ -1,8 +1,8 @@
 ## Info
-
+Gets details about unique weapon usage, including all exotic weapons.
 * **URI:** [[/Destiny/Stats/UniqueWeapons/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/UniqueWeapons/{membershipType}/{membershipId}/{characterId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -22,5 +22,50 @@ definitions |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/Stats/UniqueWeapons/2/4611686018428939884/2305843009214854213/
+```javascript
+{
+    "Response": {
+        "data": {
+            "weapons": [
+                {
+                    "referenceId": 2344494718,
+                    "values": {
+                        "uniqueWeaponKills": {
+                            "statId": "uniqueWeaponKills",
+                            "basic": {
+                                "value": 422,
+                                "displayValue": "422"
+                            }
+                        },
+                        "uniqueWeaponPrecisionKills": {
+                            "statId": "uniqueWeaponPrecisionKills",
+                            "basic": {
+                                "value": 20,
+                                "displayValue": "20"
+                            }
+                        },
+                        "uniqueWeaponKillsPrecisionKills": {
+                            "statId": "uniqueWeaponKillsPrecisionKills",
+                            "basic": {
+                                "value": 0.0473933649289,
+                                "displayValue": "5%"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References
+1. http://www.bungie.net/platform/Destiny/Help/HelpDetail/GET?uri=Stats%2fUniqueWeapons%2f%7bmembershipType%7d%2f%7bdestinyMembershipId%7d%2f%7bcharacterId%7d%2f

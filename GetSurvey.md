@@ -2,7 +2,7 @@
 
 * **URI:** [[/Survey/GetSurvey/|https://www.bungie.net/Platform/Survey/GetSurvey/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[SurveyService|Endpoints#SurveyService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

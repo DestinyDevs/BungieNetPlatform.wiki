@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/GetAvailableAvatars/|https://www.bungie.net/Platform/Group/GetAvailableAvatars/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

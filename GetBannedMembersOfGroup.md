@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/Banned/|https://www.bungie.net/Platform/Group/{groupId}/Banned/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ currentPage |
 None
 
 ## Example
+
 
 ## References

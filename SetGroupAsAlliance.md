@@ -1,8 +1,8 @@
 ## Info
-
+Create an alliance for a group that the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/SetAsAlliance/|https://www.bungie.net/Platform/Group/{groupId}/SetAsAlliance/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -18,5 +18,10 @@ None
 None
 
 ## Example
+POST https://www.bungie.net/Platform/Group/177526/SetAsAlliance/
+```javascript
+
+```
 
 ## References
+1. https://www.bungie.net/Scripts/bungienet/clans/clans.min.js

@@ -1,8 +1,8 @@
 ## Info
-
+Equips an item from a character's inventory. The endpoint will fail if the character is logged in and doing an activity.
 * **URI:** [[/Destiny/EquipItem/|https://www.bungie.net/Platform/Destiny/EquipItem/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -20,5 +20,25 @@ itemId |
 characterId | 
 
 ## Example
+POST https://www.bungie.net/Platform/Destiny/EquipItem
+```javascript
+{
+    "membershipType": 2,
+    "itemId": "6917529044280138738",
+    "characterId": "2305843009234425075"
+}
+```
+```javascript
+{
+    "Response": 0,
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References

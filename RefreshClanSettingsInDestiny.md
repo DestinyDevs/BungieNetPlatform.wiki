@@ -1,8 +1,8 @@
 ## Info
-
+Refreshes settings for user's clan in Destiny.
 * **URI:** [[/Group/MyClans/Refresh/{clanMembershipType}/|https://www.bungie.net/Platform/Group/MyClans/Refresh/{clanMembershipType}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -18,5 +18,16 @@ None
 None
 
 ## Example
+POST https://www.bungie.net/Platform/Group/MyClans/Refresh/2/
+```javascript
+{
+    "Response": 0,
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {}
+}
+```
 
 ## References

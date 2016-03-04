@@ -2,7 +2,7 @@
 
 * **URI:** [[//HelloWorld/|https://www.bungie.net/Platform//HelloWorld/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[CoreService|Endpoints#CoreService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

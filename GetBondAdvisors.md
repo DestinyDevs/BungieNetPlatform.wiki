@@ -2,7 +2,7 @@
 
 * **URI:** [[/Destiny/{membershipType}/MyAccount/Advisors/Bonds/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Advisors/Bonds/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ definitions |
 None
 
 ## Example
+
 
 ## References

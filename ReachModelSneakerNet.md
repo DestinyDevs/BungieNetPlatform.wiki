@@ -2,7 +2,7 @@
 
 * **URI:** [[/Game/ReachModelSneakerNet/{g}/|https://www.bungie.net/Platform/Game/ReachModelSneakerNet/{g}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GameService|Endpoints#GameService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

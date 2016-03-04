@@ -2,7 +2,7 @@
 
 * **URI:** [[/Activity/Group/{h}/Activities/|https://www.bungie.net/Platform/Activity/Group/{h}/Activities/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ format |
 None
 
 ## Example
+
 
 ## References

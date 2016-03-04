@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/GetConversationWithMember/{memberId}/|https://www.bungie.net/Platform/Message/GetConversationWithMember/{memberId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

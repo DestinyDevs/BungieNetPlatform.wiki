@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/GetPostAndParentAwaitingApproval/{childPostId}/|https://www.bungie.net/Platform/Forum/GetPostAndParentAwaitingApproval/{childPostId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ showbanned |
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/Admin/Member/{f}/RecentIncludingFlags/{e}|https://www.bungie.net/Platform/Admin/Member/{f}/RecentIncludingFlags/{e}]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

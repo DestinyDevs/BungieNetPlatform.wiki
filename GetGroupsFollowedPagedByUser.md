@@ -2,7 +2,7 @@
 
 * **URI:** [[/Activity/User/{e}/Following/Groups/Paged/{f}/|https://www.bungie.net/Platform/Activity/User/{e}/Following/Groups/Paged/{f}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

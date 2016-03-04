@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/Search/{j}/|https://www.bungie.net/Platform/Content/Search/{j}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -24,5 +24,6 @@ searchtext |
 None
 
 ## Example
+
 
 ## References

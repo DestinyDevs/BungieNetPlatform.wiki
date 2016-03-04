@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/RatePost/{f}/{g}/|https://www.bungie.net/Platform/Forum/RatePost/{f}/{g}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

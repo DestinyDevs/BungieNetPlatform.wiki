@@ -1,8 +1,8 @@
 ## Info
-
+Returns a paged list of groups allied with a given group.
 * **URI:** [[/Group/{groupId}/Allies/|https://www.bungie.net/Platform/Group/{groupId}/Allies/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -21,5 +21,27 @@ populatefriends |
 None
 
 ## Example
+https://www.bungie.net/Platform/Group/177526/Allies/
+```javascript
+{
+    "Response": {
+        "founders": [],
+        "relatedGroups": [],
+        "results": [],
+        "totalResults": "0",
+        "hasMore": false,
+        "query": {
+            "itemsPerPage": 10,
+            "currentPage": 1
+        },
+        "useTotalResults": false
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {}
+}
+```
 
 ## References

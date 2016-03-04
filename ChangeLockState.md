@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/ChangeLockState/{g}/{e}/|https://www.bungie.net/Platform/Forum/ChangeLockState/{g}/{e}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

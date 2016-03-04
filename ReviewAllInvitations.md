@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/Invitations/ReviewAllDirect/{e}/{f}/|https://www.bungie.net/Platform/Message/Invitations/ReviewAllDirect/{e}/{f}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

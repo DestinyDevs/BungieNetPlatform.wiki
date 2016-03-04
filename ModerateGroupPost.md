@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/Post/{f}/GroupModerate/|https://www.bungie.net/Platform/Forum/Post/{f}/GroupModerate/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

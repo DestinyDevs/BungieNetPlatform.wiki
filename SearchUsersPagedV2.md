@@ -2,7 +2,7 @@
 
 * **URI:** [[/User/SearchUsersPaged/{searchTerm}/{page}/{h}/|https://www.bungie.net/Platform/User/SearchUsersPaged/{searchTerm}/{page}/{h}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ None
 None
 
 ## Example
+
 
 ## References

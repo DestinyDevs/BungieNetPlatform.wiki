@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/Members/Rescind/|https://www.bungie.net/Platform/Group/{groupId}/Members/Rescind/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ populatefriends |
 None
 
 ## Example
+
 
 ## References

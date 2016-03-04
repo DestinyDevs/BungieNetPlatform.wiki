@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/FollowedBy/{currentPage}/|https://www.bungie.net/Platform/Group/{groupId}/FollowedBy/{currentPage}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ populatefriends |
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/Poll/{f}/|https://www.bungie.net/Platform/Forum/Poll/{f}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/CommunityContent/Edit/{f}/|https://www.bungie.net/Platform/CommunityContent/Edit/{f}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/CommunityContent/Get/{k}/{h}/{j}/|https://www.bungie.net/Platform/CommunityContent/Get/{k}/{h}/{j}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ None
 None
 
 ## Example
+
 
 ## References

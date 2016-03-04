@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/GetTotalConversationCount/|https://www.bungie.net/Platform/Message/GetTotalConversationCount/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

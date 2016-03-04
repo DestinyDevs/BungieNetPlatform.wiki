@@ -2,7 +2,7 @@
 
 * **URI:** [[/Activity/User/{i}/Activities/LikesAndSharesV2/|https://www.bungie.net/Platform/Activity/User/{i}/Activities/LikesAndSharesV2/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ format |
 None
 
 ## Example
+
 
 ## References

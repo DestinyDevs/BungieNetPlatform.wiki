@@ -2,7 +2,7 @@
 
 * **URI:** [[/Notification/Events/{h}/{i}/|https://www.bungie.net/Platform/Notification/Events/{h}/{i}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[NotificationService|Endpoints#NotificationService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ timeout |
 None
 
 ## Example
+
 
 ## References

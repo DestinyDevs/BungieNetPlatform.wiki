@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/Members/{membershipId}/Approve/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/Approve/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

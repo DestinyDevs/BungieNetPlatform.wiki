@@ -2,7 +2,7 @@
 
 * **URI:** [[/User/CreateUser/|https://www.bungie.net/Platform/User/CreateUser/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

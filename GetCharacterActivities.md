@@ -1,8 +1,8 @@
 ## Info
-
+Returns activity progress for a given character.
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Activities/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Activities/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -22,5 +22,33 @@ definitions |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/TigerPSN/Account/4611686018428939884/Character/2305843009221011538/Activities/
+```javascript
+{
+    "Response": {
+        "data": {
+            "dateActivityStarted": "2015-05-25T15:30:30Z",
+            "available": [
+                {
+                    "activityHash": 2330516073,
+                    "isNew": false,
+                    "canLead": true,
+                    "canJoin": true,
+                    "isCompleted": false,
+                    "isVisible": true
+                }
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References
+1. http://www.bungie.net/platform/Destiny/Help/HelpDetail/GET?uri=%7bmembershipType%7d%2fAccount%2f%7bdestinyMembershipId%7d%2fCharacter%2f%7bcharacterId%7d%2fActivities%2f

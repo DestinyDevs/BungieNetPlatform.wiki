@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{groupId}/Members/|https://www.bungie.net/Platform/Group/{groupId}/Members/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -24,5 +24,6 @@ sort |
 None
 
 ## Example
+
 
 ## References

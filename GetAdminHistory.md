@@ -2,7 +2,7 @@
 
 * **URI:** [[/Admin/GlobalHistory/{f}/{k}/|https://www.bungie.net/Platform/Admin/GlobalHistory/{f}/{k}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters
@@ -23,5 +23,6 @@ enddate |
 None
 
 ## Example
+
 
 ## References

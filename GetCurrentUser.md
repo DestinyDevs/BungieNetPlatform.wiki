@@ -1,8 +1,8 @@
 ## Info
-
+Returns account information for the current user
 * **URI:** [[/User/GetBungieNetUser/|https://www.bungie.net/Platform/User/GetBungieNetUser/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/Recommended/|https://www.bungie.net/Platform/Group/Recommended/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ populatefriends |
 None
 
 ## Example
+
 
 ## References

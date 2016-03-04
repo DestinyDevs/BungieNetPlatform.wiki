@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/{g}/Admins/|https://www.bungie.net/Platform/Group/{g}/Admins/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -21,5 +21,6 @@ currentPage |
 None
 
 ## Example
+
 
 ## References

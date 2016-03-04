@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/GetUnreadGroupConversationCount/|https://www.bungie.net/Platform/Message/GetUnreadGroupConversationCount/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

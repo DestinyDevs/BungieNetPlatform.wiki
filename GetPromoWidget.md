@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/Site/Destiny/Promo/|https://www.bungie.net/Platform/Content/Site/Destiny/Promo/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

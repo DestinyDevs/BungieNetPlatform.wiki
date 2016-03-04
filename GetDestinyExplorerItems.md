@@ -1,8 +1,8 @@
 ## Info
-
+Advanced InventoryItem search.
 * **URI:** [[/Destiny/Explorer/Items/|https://www.bungie.net/Platform/Destiny/Explorer/Items/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -35,5 +35,40 @@ sourcehash |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/Explorer/Items/
+```javascript
+{
+    "Response": {
+        "data": {
+            "itemHashes": [
+                2162108613,
+                2942304051,
+                3006793116,
+                2982560407,
+                2323518127,
+                2726580011,
+                360567933,
+                1724270993,
+                1481627858,
+                1672674592
+            ],
+            "totalResults": "2311",
+            "hasMore": true,
+            "query": {
+                "itemsPerPage": 10,
+                "currentPage": 0
+            },
+            "useTotalResults": true
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References

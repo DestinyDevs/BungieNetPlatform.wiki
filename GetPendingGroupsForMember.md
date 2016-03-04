@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/User/{membershipId}/Pending/|https://www.bungie.net/Platform/Group/User/{membershipId}/Pending/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ populatefriends |
 None
 
 ## Example
+
 
 ## References

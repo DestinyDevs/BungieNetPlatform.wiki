@@ -2,7 +2,7 @@
 
 * **URI:** [[/Content/SearchEx/{f}/|https://www.bungie.net/Platform/Content/SearchEx/{f}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
 
 ## Parameters
@@ -20,5 +20,6 @@ head |
 None
 
 ## Example
+
 
 ## References

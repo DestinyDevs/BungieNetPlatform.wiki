@@ -2,7 +2,7 @@
 
 * **URI:** [[/Forum/MarkReplyAsAnswer/{e}/{f}/|https://www.bungie.net/Platform/Forum/MarkReplyAsAnswer/{e}/{f}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters
@@ -19,5 +19,6 @@ None
 None
 
 ## Example
+
 
 ## References

@@ -2,7 +2,7 @@
 
 * **URI:** [[/Group/GetGroupTagSuggestions/|https://www.bungie.net/Platform/Group/GetGroupTagSuggestions/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ partialtag |
 None
 
 ## Example
+
 
 ## References

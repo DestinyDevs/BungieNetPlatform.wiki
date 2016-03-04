@@ -2,7 +2,7 @@
 
 * **URI:** [[/Destiny/Stats/ActivityBlob/{e}/|https://www.bungie.net/Platform/Destiny/Stats/ActivityBlob/{e}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References

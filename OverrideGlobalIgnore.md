@@ -2,7 +2,7 @@
 
 * **URI:** [[/Admin/Ignores/OverrideGlobalIgnore/|https://www.bungie.net/Platform/Admin/Ignores/OverrideGlobalIgnore/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

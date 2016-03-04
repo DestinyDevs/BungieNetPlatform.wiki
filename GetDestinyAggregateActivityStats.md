@@ -1,8 +1,8 @@
 ## Info
-
+Gets all activities the character has participated in together with aggregate statistics for those activities.
 * **URI:** [[/Destiny/Stats/AggregateActivityStats/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/AggregateActivityStats/{membershipType}/{membershipId}/{characterId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -22,5 +22,36 @@ definitions |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/Stats/AggregateActivityStats/2/4611686018428939884/2305843009214854213/
+This response has been truncated to make it easier to see the full structure.```javascript
+{
+    "Response": {
+        "data": {
+            "activities": [
+                {
+                    "activityHash": 2167126461,
+                    "values": { // Note this is an associative array
+                        "activityCompletions": {
+                            "statId": "activityCompletions",
+                            "basic": {
+                                "value": 6,
+                                "displayValue": "6"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References
+1. http://www.bungie.net/platform/Destiny/Help/HelpDetail/GET?uri=Stats%2fAggregateActivityStats%2f%7bmembershipType%7d%2f%7bdestinyMembershipId%7d%2f%7bcharacterId%7d%2f

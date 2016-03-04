@@ -1,8 +1,8 @@
 ## Info
-
+Returns historical stat information about a given Destiny character.
 * **URI:** [[/Destiny/Stats/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/{membershipType}/{membershipId}/{characterId}/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
@@ -28,5 +28,51 @@ dayend |
 None
 
 ## Example
+https://www.bungie.net/Platform/Destiny/Stats/2/4611686018428939884/2305843009214854213/
+This response has been truncated to make it easier to see the full structure.```javascript
+{
+    "Response": {
+        "story": {
+            "allTime": { // Note this is an associative array
+                "weaponKillsSuper": {
+                    "statId": "weaponKillsSuper",
+                    "basic": {
+                        "value": 1609,
+                        "displayValue": "1609"
+                    },
+                    "pga": {
+                        "value": 2.59935379645,
+                        "displayValue": "2.6"
+                    }
+                }
+            }
+        },
+        "raid": {
+            "allTime": {
+            }
+        },
+        "patrol": {
+            "allTime": {
+            }
+        },
+        "allPvP": {
+            "allTime": {
+            }
+        },
+        "allStrikes": {
+            "allTime": {
+            }
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
+
+    }
+}
+```
 
 ## References
+1. http://www.bungie.net/platform/Destiny/Help/HelpDetail/GET?uri=Stats%2f%7bmembershipType%7d%2f%7bdestinyMembershipId%7d%2f%7bcharacterId%7d%2f

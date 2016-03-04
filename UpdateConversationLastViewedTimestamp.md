@@ -2,7 +2,7 @@
 
 * **URI:** [[/Message/Conversations/UpdateLastViewedTimestamp/|https://www.bungie.net/Platform/Message/Conversations/UpdateLastViewedTimestamp/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters
@@ -16,5 +16,6 @@ None
 None
 
 ## Example
+
 
 ## References

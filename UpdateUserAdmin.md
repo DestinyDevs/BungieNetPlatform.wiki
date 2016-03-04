@@ -2,7 +2,7 @@
 
 * **URI:** [[/User/UpdateUserAdmin/{e}/|https://www.bungie.net/Platform/User/UpdateUserAdmin/{e}/]]
 * **Method:** POST
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters
@@ -18,5 +18,6 @@ None
 None
 
 ## Example
+
 
 ## References
