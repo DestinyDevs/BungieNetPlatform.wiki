@@ -23,7 +23,7 @@ None
 ## Example
 https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendors/Summaries/<br/>
 Retired Endpoint: https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendors/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

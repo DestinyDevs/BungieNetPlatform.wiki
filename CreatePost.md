@@ -30,7 +30,7 @@ POST https://www.bungie.net/Platform/Forum/CreatePost/
     "metadata":""
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": {
         "postId":"126596110",

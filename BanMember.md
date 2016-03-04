@@ -29,7 +29,7 @@ POST https://www.bungie.net/Group/39966/Members/5197148/Ban/
     "length": 1
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

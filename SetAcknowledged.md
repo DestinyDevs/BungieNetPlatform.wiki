@@ -19,7 +19,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/User/Acknowledged/1_68803000/
-This will acknowledge that the "Wanted: Skoriks, Archon-Slayer" Grimoire Card has been viewed.
+ This will acknowledge that the "Wanted: Skoriks, Archon-Slayer" Grimoire Card has been viewed.
 ```javascript
 {
     "Response": true,

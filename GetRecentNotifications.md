@@ -19,7 +19,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Notification/GetRecent/
-```javascript
+ ```javascript
 {
     "Response": {
         "notifications": [

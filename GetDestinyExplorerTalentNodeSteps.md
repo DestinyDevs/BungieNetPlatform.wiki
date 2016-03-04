@@ -28,7 +28,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Explorer/TalentNodeSteps/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

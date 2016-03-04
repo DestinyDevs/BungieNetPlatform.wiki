@@ -26,7 +26,7 @@ POST https://www.bungie.net/Platform/Group/Create/Minimal/
     "groupAbout": "This is test group of the CreateMinimalGroup endpoint."
 }
 ```
-```javascript
+ ```javascript
 
 ```
 

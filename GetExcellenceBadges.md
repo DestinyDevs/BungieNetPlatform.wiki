@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Stats/GetExcellenceBadges/2/4611686018428939884/?definitions=true
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

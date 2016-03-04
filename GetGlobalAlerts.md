@@ -17,6 +17,7 @@ None
 
 ## Example
 GET https://www.bungie.net/Platform/GlobalAlerts/
+
 ```javascript
 {
    "Response":[

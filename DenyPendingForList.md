@@ -28,7 +28,7 @@ POST https://www.bungie.net/Platform/Group/177526/Members/DenyList/
     "message": "Sorry, we discovered you were a smelly hipster and denied you access to our exclusive clan."
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

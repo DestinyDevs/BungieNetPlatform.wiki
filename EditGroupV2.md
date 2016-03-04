@@ -49,7 +49,7 @@ POST https://www.bungie.net/Platform/Group/177526/EditV2/
     "tags": ""
 }
 ```
-```javascript
+ ```javascript
 {
   "Response": 0,
   "ErrorCode": 1,

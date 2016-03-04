@@ -30,7 +30,7 @@ POST https://www.bungie.net/Platform/Group/177526/Allies/InviteMany/
     "targetIds": [177526]
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

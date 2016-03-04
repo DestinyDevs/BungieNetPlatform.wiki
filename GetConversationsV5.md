@@ -21,7 +21,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Message/GetConversationsV5/1/
-```javascript
+ ```javascript
 {
     "Response": {
         "users": {

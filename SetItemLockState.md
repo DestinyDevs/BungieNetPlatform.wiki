@@ -30,7 +30,7 @@ POST https://www.bungie.net/platform/Destiny/SetLockState/
     "state": true
 }
 ```
-```javascript
+ ```javascript
 {
   "Response": 0,
   "ErrorCode": 1,

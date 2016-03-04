@@ -35,7 +35,7 @@ clanName |
 
 ## Example
 POST https://www.bungie.net/Platform/Group/Create/V2/
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

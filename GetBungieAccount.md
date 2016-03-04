@@ -20,7 +20,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/User/GetBungieAccount/8011/254/
-```javascript
+ ```javascript
 {
     "Response": {
         "destinyAccountResult": 1,

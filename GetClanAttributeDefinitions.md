@@ -17,7 +17,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Group/GetClanAttributeDefinitions/
-```javascript
+ ```javascript
 {
     "Response": [
         {

@@ -30,7 +30,7 @@ POST https://www.bungie.net/Platform/Group/177526/InviteToClan/5197148/2/
     "message": "Join our clan bro!"
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

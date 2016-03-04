@@ -23,7 +23,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Manifest/1/2167126461/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

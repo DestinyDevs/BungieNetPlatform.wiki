@@ -29,7 +29,7 @@ POST https://www.bungie.net/Platform/Group/177526/InviteGroupMember/5197148/
     "message": "Join our group bro!"
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

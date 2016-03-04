@@ -36,7 +36,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Explorer/Items/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

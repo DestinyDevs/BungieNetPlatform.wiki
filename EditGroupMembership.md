@@ -23,7 +23,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Members/6294617/SetMembershipType/0/
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

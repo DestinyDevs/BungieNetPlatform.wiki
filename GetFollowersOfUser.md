@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Activity/User/5197148/Followers/
-```javascript
+ ```javascript
 {
     "Response": {
         "results": [

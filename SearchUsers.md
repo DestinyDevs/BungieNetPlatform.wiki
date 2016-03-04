@@ -19,7 +19,7 @@ None
 
 ## Example
 http://www.bungie.net/Platform/User/SearchUsers/?q=DeeJ
-```javascript
+ ```javascript
 {
   "Response": [
     {

@@ -36,7 +36,7 @@ POST https://www.bungie.net/Platform/User/UpdateUser/
     "uniqueName": "{membershipId}"
 }
 ```
-```javascript
+ ```javascript
 {
   "Response": 0,
   "ErrorCode": 1,

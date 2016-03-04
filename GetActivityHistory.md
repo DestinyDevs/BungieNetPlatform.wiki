@@ -26,7 +26,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Stats/ActivityHistory/2/4611686018428939884/2305843009214854213/?mode=ArenaChallenge
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

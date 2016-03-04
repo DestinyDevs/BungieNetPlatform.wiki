@@ -17,7 +17,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Stats/Definition/
-```javascript
+ ```javascript
 {
     "Response": {
         "activitiesCleared": {

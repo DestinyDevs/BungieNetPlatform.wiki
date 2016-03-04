@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/2/Account/4611686018428939884/Items/
-```javascript
+ ```javascript
 {
     "url": "https:\/\/www.bungie.net\/Platform\/Destiny\/2\/Account\/4611686018428939884\/Items\/?",
     "endpoint": "\/Destiny\/{membershipType}\/Account\/{membershipId}\/Items\/",

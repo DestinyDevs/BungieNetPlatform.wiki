@@ -20,7 +20,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Activity/Friends/Paged/2/1/
-Expired PSN token.
+ Expired PSN token.
 ```javascript
 {
     "ErrorCode": 1204,

@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/2/MyAccount/Vault/?accountId=4611686018428939884
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

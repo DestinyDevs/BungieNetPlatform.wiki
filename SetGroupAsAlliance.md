@@ -19,7 +19,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/SetAsAlliance/
-```javascript
+ ```javascript
 
 ```
 

@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Advisors/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

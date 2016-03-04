@@ -24,7 +24,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendor/134701236/Item/15/Metadata/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

@@ -17,7 +17,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Manifest/
-```javascript
+ ```javascript
 {
     "Response": {
         "version": "45194.15.05.13.1136-2",

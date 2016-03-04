@@ -20,7 +20,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Relationship/39966/BreakAlliance/
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

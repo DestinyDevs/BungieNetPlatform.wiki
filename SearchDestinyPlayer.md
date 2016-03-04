@@ -20,7 +20,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/SearchDestinyPlayer/2/lowlines/
-```javascript
+ ```javascript
 {
     "Response": [
         {

@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Group/177526/Allies/
-```javascript
+ ```javascript
 {
     "Response": {
         "founders": [],

@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/2/4611686018428939884/
-This response has been truncated to make it easier to see the full structure.```javascript
+ This response has been truncated to make it easier to see the full structure.```javascript
 {
     "Response": {
         "focusMembershipId": "4611686018428939884",

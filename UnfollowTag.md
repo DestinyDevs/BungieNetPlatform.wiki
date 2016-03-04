@@ -19,7 +19,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Activity/Tag/Unfollow/?tag=%230OffTopic
-```javascript
+ ```javascript
 {
   "Response": {
       "tagText": "#Offtopic"

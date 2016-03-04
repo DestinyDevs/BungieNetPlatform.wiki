@@ -17,7 +17,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/LiveTiles
-```javascript
+ ```javascript
 {
     "Response": [
         {

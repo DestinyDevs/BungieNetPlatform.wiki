@@ -27,7 +27,7 @@ POST https://www.bungie.net/Platform/User/Notification/Update/
     }]
 }
 ```
-```javascript
+ ```javascript
 {
   "Response": 0,
   "ErrorCode": 1,

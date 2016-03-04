@@ -32,7 +32,7 @@ POST https://www.bungie.net/Platform/Destiny/SetQuestTrackedState/
     "state": "true"
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

@@ -20,7 +20,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Clans/Leave/2/
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

@@ -46,7 +46,7 @@ POST https://www.bungie.net/Platform/Group/Search/
 	"groupMemberCountFilter": 0
  }
 ```
-```javascript
+ ```javascript
 {
     "Response": {
         "founders": [{

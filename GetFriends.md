@@ -17,7 +17,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Activity/Friends/
-```javascript
+ ```javascript
 {
     "ErrorCode": 224,
     "ThrottleSeconds": 0,

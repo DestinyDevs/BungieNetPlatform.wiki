@@ -23,7 +23,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/2/?single=101005
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

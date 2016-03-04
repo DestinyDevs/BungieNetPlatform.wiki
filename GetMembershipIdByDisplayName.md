@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/2/Stats/GetMembershipIdByDisplayName/lowlines/
-```javascript
+ ```javascript
 {
     "Response": "4611686018428939884",
     "ErrorCode": 1,

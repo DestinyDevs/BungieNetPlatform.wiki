@@ -24,7 +24,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009234425075/Vendor/134701236/Item/16/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

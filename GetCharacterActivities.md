@@ -23,7 +23,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/TigerPSN/Account/4611686018428939884/Character/2305843009221011538/Activities/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

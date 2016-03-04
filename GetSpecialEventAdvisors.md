@@ -19,7 +19,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Events/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

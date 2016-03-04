@@ -19,7 +19,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/MyClans/Refresh/2/
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

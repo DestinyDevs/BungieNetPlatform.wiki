@@ -28,7 +28,7 @@ POST https://www.bungie.net/Platform/Destiny/EquipItem
     "characterId": "2305843009234425075"
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

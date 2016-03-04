@@ -34,7 +34,7 @@ POST https://www.bungie.net/Platform/Destiny/TransferItem
     "transferToVault": true
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

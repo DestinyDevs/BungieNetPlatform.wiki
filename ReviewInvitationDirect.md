@@ -20,7 +20,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Message/Invitations/ReviewDirect/9101845/1/
-```javascript
+ ```javascript
 {
     "Response": {
         "invitationId":"9101845",

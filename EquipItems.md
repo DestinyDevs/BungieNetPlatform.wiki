@@ -30,7 +30,7 @@ POST https://www.bungie.net/Platform/Destiny/EquipItems/
     ]
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": {
         "equipResults": [

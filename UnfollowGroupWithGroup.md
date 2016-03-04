@@ -20,7 +20,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/{groupId}/Unfollow/{followGroupId}/
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

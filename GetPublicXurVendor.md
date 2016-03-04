@@ -19,7 +19,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Advisors/Xur/
-When Xur isn't available.```javascript
+ When Xur isn't available.```javascript
 {
     "Response": {
 

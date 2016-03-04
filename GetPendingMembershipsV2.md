@@ -21,7 +21,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Group/39966/Members/PendingV2/
-```javascript
+ ```javascript
 {
     "Response": {
         "results": [],

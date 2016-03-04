@@ -28,7 +28,7 @@ POST https://www.bungie.net/Platform/Group/177526/Members/ApproveList/
     "message": "Congrats! You are now part of a super exclusive Destiny clan of awesomeness!!"
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

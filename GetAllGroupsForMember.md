@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Group/68974/All/
-```javascript
+ ```javascript
 {
     "Response": {
         "founders": [

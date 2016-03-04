@@ -21,7 +21,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Vendors/1527174714/Metadata/
-```javascript
+ ```javascript
 {
     "Response": {
         "data": {

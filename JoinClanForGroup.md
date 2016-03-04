@@ -27,7 +27,7 @@ POST https://www.bungie.net/Group/177526/Clans/Join/2/
     "message": "Hi I want to join your clan."
 }
 ```
-```javascript
+ ```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

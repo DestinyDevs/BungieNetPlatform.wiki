@@ -17,7 +17,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/User/GetCounts/
-```javascript
+ ```javascript
 {
    "Response":{
       "onlineFriendCount":9,

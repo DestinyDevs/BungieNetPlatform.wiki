@@ -22,7 +22,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Group/177526/BannedV2/
-```javascript
+ ```javascript
 {
     "Response": {
         "results": [],

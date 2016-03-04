@@ -26,7 +26,7 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Group/177526/MembersV3/?currentPage=1
-```javascript
+ ```javascript
 {
     "Response": {
         "results": [

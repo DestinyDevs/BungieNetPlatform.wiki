@@ -21,7 +21,7 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/DesignateClanFounderForMigration/5197148/2/
-```javascript
+ ```javascript
 
 ```
 
