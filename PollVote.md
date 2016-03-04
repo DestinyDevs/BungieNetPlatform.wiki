@@ -1,0 +1,23 @@
+## Info
+
+* **URI:** [[/Forum/Poll/Vote/{g}/{e}/|https://www.bungie.net/Platform/Forum/Poll/Vote/{g}/{e}/]]
+* **Method:** POST
+* **Accessibility:**
+* **Service:** [[ForumService|Endpoints#ForumService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+g | 
+e | 
+
+### Query String Parameters
+None
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

@@ -1,0 +1,29 @@
+## Info
+
+* **URI:** [[/Forum/GetPostsThreadedPagedFromChild/{childPostId}/{page}/{pageSize}/{replySize}/{rootThreadMode}/{sortMode}/|https://www.bungie.net/Platform/Forum/GetPostsThreadedPagedFromChild/{childPostId}/{page}/{pageSize}/{replySize}/{rootThreadMode}/{sortMode}/]]
+* **Method:** GET
+* **Accessibility:**
+* **Service:** [[ForumService|Endpoints#ForumService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+childPostId | 
+page | 
+pageSize | 
+replySize | 
+rootThreadMode | 
+sortMode | 
+
+### Query String Parameters
+Name | Description
+---- | -----------
+showbanned | 
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

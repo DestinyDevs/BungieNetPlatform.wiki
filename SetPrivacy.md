@@ -1,0 +1,23 @@
+## Info
+
+* **URI:** [[/Group/{groupId}/Privacy/{e}/|https://www.bungie.net/Platform/Group/{groupId}/Privacy/{e}/]]
+* **Method:** POST
+* **Accessibility:**
+* **Service:** [[GroupService|Endpoints#GroupService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+groupId | 
+e | 
+
+### Query String Parameters
+None
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

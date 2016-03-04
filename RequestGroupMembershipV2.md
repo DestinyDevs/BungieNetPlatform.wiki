@@ -1,0 +1,24 @@
+## Info
+
+* **URI:** [[/Group/{groupId}/Members/ApplyV2/|https://www.bungie.net/Platform/Group/{groupId}/Members/ApplyV2/]]
+* **Method:** POST
+* **Accessibility:**
+* **Service:** [[GroupService|Endpoints#GroupService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+groupId | 
+
+### Query String Parameters
+Name | Description
+---- | -----------
+populatefriends | 
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

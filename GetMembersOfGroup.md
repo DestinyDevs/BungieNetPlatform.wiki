@@ -1,0 +1,28 @@
+## Info
+
+* **URI:** [[/Group/{groupId}/Members/|https://www.bungie.net/Platform/Group/{groupId}/Members/]]
+* **Method:** GET
+* **Accessibility:**
+* **Service:** [[GroupService|Endpoints#GroupService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+groupId | 
+
+### Query String Parameters
+Name | Description
+---- | -----------
+itemsPerPage | 
+currentPage | 
+memberType | 
+platformType | 
+sort | 
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

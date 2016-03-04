@@ -1,0 +1,24 @@
+## Info
+
+* **URI:** [[/Destiny/{membershipType}/MyAccount/Advisors/Bonds/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Advisors/Bonds/]]
+* **Method:** GET
+* **Accessibility:**
+* **Service:** [[DestinyService|Endpoints#DestinyService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+membershipType | 
+
+### Query String Parameters
+Name | Description
+---- | -----------
+definitions | 
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

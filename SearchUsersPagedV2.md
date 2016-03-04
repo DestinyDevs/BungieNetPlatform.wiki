@@ -1,0 +1,24 @@
+## Info
+
+* **URI:** [[/User/SearchUsersPaged/{searchTerm}/{page}/{h}/|https://www.bungie.net/Platform/User/SearchUsersPaged/{searchTerm}/{page}/{h}/]]
+* **Method:** GET
+* **Accessibility:**
+* **Service:** [[UserService|Endpoints#UserService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+searchTerm | 
+page | 
+h | 
+
+### Query String Parameters
+None
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

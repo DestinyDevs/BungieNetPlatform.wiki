@@ -1,0 +1,20 @@
+## Info
+
+* **URI:** [[/Ignore/Flag/|https://www.bungie.net/Platform/Ignore/Flag/]]
+* **Method:** POST
+* **Accessibility:**
+* **Service:** [[IgnoreService|Endpoints#IgnoreService]]
+
+## Parameters
+### Path Parameters
+None
+
+### Query String Parameters
+None
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

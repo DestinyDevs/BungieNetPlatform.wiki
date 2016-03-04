@@ -1,0 +1,23 @@
+## Info
+
+* **URI:** [[/Group/{groupId}/Allies/Invite/{allyGroupId}/|https://www.bungie.net/Platform/Group/{groupId}/Allies/Invite/{allyGroupId}/]]
+* **Method:** POST
+* **Accessibility:**
+* **Service:** [[GroupService|Endpoints#GroupService]]
+
+## Parameters
+### Path Parameters
+Name | Description
+---- | -----------
+groupId | 
+allyGroupId | 
+
+### Query String Parameters
+None
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

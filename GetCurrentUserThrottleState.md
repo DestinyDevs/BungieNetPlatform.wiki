@@ -1,0 +1,20 @@
+## Info
+
+* **URI:** [[/Tokens/ThrottleState/|https://www.bungie.net/Platform/Tokens/ThrottleState/]]
+* **Method:** GET
+* **Accessibility:**
+* **Service:** [[TokensService|Endpoints#TokensService]]
+
+## Parameters
+### Path Parameters
+None
+
+### Query String Parameters
+None
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References

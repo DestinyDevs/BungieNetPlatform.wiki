@@ -1,0 +1,24 @@
+## Info
+
+* **URI:** [[/Activity/Tag/Followers/|https://www.bungie.net/Platform/Activity/Tag/Followers/]]
+* **Method:** GET
+* **Accessibility:**
+* **Service:** [[ActivityService|Endpoints#ActivityService]]
+
+## Parameters
+### Path Parameters
+None
+
+### Query String Parameters
+Name | Description
+---- | -----------
+tag | 
+itemsperpage | 
+currentpage | 
+
+### JSON POST Parameters
+None
+
+## Example
+
+## References
