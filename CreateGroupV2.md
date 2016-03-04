@@ -15,18 +15,18 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-name | 
-clanCallSign | 
-motto | 
-about | 
+name | The name of the group.
+clanCallSign | The 4 letter A-Z0-9 Clan ID.
+motto | The group motto.
+about | The group mission statement.
 theme | 
-tags | 
+tags | Comma separated list of tags.
 avatarImageIndex | 
 isPublic | 
 membershipOption | 
 isPublicTopicAdminOnly | 
 isDefaultPostPublic | 
-clanMembershipTypes | 
+clanMembershipTypes | A list of clanMembershipTypes. 1=Xbox, 2=PSN, 10=Demon
 attributes | 
 allowChat | 
 locale | 

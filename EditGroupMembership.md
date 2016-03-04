@@ -9,14 +9,14 @@ Changes the group membership type for a user.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
-membershipType | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
+membershipType | A valid group membershipType. 0=Member, 1=Admin, 2=Founder (probably will throw an error)
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-clanPlatformType | 
+clanPlatformType | Unknown. Default is 0.
 
 ### JSON POST Parameters
 None

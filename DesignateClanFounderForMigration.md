@@ -9,9 +9,9 @@ Designate a member as the new founder of a group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
-clanMembershipType | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
+clanMembershipType | A valid clan membership type. 0=Member, 1=Xbox, 2=PSN
 
 ### Query String Parameters
 None

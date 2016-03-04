@@ -14,8 +14,8 @@ i |
 ### Query String Parameters
 Name | Description
 ---- | -----------
-itemsperpage | 
-currentpage | 
+itemsperpage | The number of items per page. Default is 50.
+currentpage | The current page. Starts a 1.
 
 ### JSON POST Parameters
 None

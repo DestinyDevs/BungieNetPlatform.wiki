@@ -9,8 +9,8 @@ Approve a member into a given group that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
 
 ### Query String Parameters
 None
@@ -18,7 +18,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-message | 
+message | A message to include with the approval.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Members/5197148/ApproveV2/

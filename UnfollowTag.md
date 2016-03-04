@@ -12,7 +12,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-tag | 
+tag | A hashtag.
 
 ### JSON POST Parameters
 None

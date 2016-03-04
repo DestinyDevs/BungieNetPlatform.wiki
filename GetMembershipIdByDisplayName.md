@@ -10,12 +10,12 @@ Returns the numerical id of a player based on their display name, zero if not fo
 Name | Description
 ---- | -----------
 membershipType | 
-displayName | 
+displayName | A valid PSN Id or Gamertag display name.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-ignorecase | 
+ignorecase | Default is false when not specified. True to cause a caseless search to be used.
 
 ### JSON POST Parameters
 None

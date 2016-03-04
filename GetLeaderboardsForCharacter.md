@@ -11,7 +11,7 @@ Name | Description
 ---- | -----------
 membershipType | 
 membershipId | 
-characterId | 
+characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description

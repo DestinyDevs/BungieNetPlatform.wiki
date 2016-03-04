@@ -9,7 +9,7 @@ Returns the account information for the given membershipId and type, including a
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipId | 
+membershipId | Destiny membership ID.
 membershipType | 
 
 ### Query String Parameters

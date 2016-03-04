@@ -28,7 +28,6 @@ POST https://www.bungie.net/Platform/Ignore/Ignore/
    "ModeratorRequest":"0"
 }
 ```
-
 ```javascript
 {
    "Response":{

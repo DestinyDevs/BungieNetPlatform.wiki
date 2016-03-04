@@ -9,7 +9,7 @@ Returns a paged list of groups allied with a given group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 Name | Description

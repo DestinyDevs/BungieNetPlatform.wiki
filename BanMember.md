@@ -9,8 +9,8 @@ Ban a member for a period of time from a group that the current user is an admin
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
 
 ### Query String Parameters
 None
@@ -18,8 +18,8 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-comment | 
-length | 
+comment | A comment to send to the member with the ban.
+length | The length of the ban. 1=Week, 2=Two Weeks, 3=Three Weeks, 4=Month, 5=Three Months, 6=Six Months, 7=Year, 8=Forever, 9=Three Minutes, 10=An Hour, 11=Thirty Days
 
 ## Example
 POST https://www.bungie.net/Group/39966/Members/5197148/Ban/

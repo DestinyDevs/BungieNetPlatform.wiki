@@ -12,16 +12,16 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-page | 
-count | 
-name | 
+page | The page offset.
+count | The number of results per page. Default is 10.
+name | Filter by name.
 direction | 
 weaponPerformance | 
 impactEffects | 
 guardianAttributes | 
 lightAbilities | 
 damageTypes | 
-definitions | 
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

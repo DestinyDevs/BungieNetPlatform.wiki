@@ -13,7 +13,7 @@ None
 Name | Description
 ---- | -----------
 modes | 
-code | 
+code | Unknown, further testing needed.
 
 ### JSON POST Parameters
 None

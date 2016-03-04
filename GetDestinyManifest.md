@@ -1,5 +1,5 @@
 ## Info
-Returns the current version of the [[Manifest|manifest]] as a json object.
+Returns the current version of the [[manifest|Manifest]] as a json object.
 * **URI:** [[/Destiny/Manifest/|https://www.bungie.net/Platform/Destiny/Manifest/]]
 * **Method:** GET
 * **Accessibility:** Public

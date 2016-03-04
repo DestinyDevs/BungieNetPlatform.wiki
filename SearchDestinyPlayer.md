@@ -10,7 +10,7 @@ Returns a list of players by username and platform.
 Name | Description
 ---- | -----------
 membershipType | 
-displayName | 
+displayName | A valid display name to search for.
 
 ### Query String Parameters
 None

@@ -12,7 +12,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-populatefriends | 
+populatefriends | true or false.
 
 ### JSON POST Parameters
 Name | Description
@@ -20,12 +20,12 @@ Name | Description
 contents[searchValue] | 
 contents[searchType] | 
 creationDate | 
-currentPage | 
+currentPage | The current page. Starts at 1.
 groupMemberCountFilter | 
-itemsPerPage | 
+itemsPerPage | Number of results per page. Default is 10.
 localeFilter | 
 membershipType | 
-sortBy | 
+sortBy | Default 0.
 tagText | 
 
 ## Example

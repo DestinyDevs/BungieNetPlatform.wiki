@@ -13,7 +13,7 @@ None
 Name | Description
 ---- | -----------
 page | 
-count | 
+count | The number of results to return. Default is 10.
 name | 
 order | 
 orderstathash | 
@@ -27,7 +27,7 @@ guardianAttributes |
 lightAbilities | 
 damageTypes | 
 matchrandomsteps | 
-definitions | 
+definitions | Include definitions in the response; true or false.
 sourcecat | 
 sourcehash | 
 

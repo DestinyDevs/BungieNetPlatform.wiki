@@ -9,8 +9,8 @@ Unban a member from a group that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
 
 ### Query String Parameters
 None

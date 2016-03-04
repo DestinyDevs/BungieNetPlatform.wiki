@@ -9,7 +9,7 @@ Create an alliance for a group that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 None

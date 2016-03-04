@@ -10,12 +10,12 @@ Returns advisor information about a given character.
 Name | Description
 ---- | -----------
 membershipType | 
-characterId | 
+characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

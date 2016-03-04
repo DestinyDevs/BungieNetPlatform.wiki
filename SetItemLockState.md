@@ -16,9 +16,9 @@ None
 Name | Description
 ---- | -----------
 membershipType | 
-itemId | 
-characterId | 
-state | 
+itemId | A valid instanceId of an item to lock/unlock.
+characterId | A valid Destiny characterId.
+state | The item lock state, true to lock, false to unlock.
 
 ## Example
 POST https://www.bungie.net/platform/Destiny/SetLockState/

@@ -9,7 +9,7 @@ Edit a group that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 None
@@ -17,12 +17,12 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-name | 
+name | The name of the group. Max 25 characters.
 clanCallSign | 
-motto | 
-about | 
+motto | One line statement about the group.
+about | Description about the group.
 theme | 
-tags | 
+tags | List of tags this group applies to. Comma separated.
 avatarImageIndex | 
 chatSecurity | 
 allowChat | 

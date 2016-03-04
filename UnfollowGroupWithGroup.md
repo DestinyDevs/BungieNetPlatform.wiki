@@ -9,8 +9,8 @@ Unfollow another group followed by a group the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-followGroupId | 
+groupId | A valid groupId.
+followGroupId | The groupId of the group to unfollow.
 
 ### Query String Parameters
 None

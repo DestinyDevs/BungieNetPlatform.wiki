@@ -16,7 +16,7 @@ None
 Name | Description
 ---- | -----------
 membershipType | 
-characterId | 
+characterId | A valid characterId associated with the logged in account.
 itemIds][ | 
 
 ## Example

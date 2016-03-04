@@ -10,7 +10,7 @@ Returns a list of friends for a given membershipType.
 Name | Description
 ---- | -----------
 membershipType | 
-page | 
+page | The current page to return.
 
 ### Query String Parameters
 None

@@ -9,13 +9,13 @@ Kick a member from a group/clan that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-clanPlatformType | 
+clanPlatformType | A valid clan membership type. 0=Group, 1=Xbox, 2=PSN
 
 ### JSON POST Parameters
 None

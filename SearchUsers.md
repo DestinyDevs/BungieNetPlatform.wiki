@@ -12,7 +12,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-q | 
+q | A valid BungieNet user name
 
 ### JSON POST Parameters
 None

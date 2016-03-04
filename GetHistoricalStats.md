@@ -11,7 +11,7 @@ Name | Description
 ---- | -----------
 membershipType | 
 membershipId | 
-characterId | 
+characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description
@@ -19,10 +19,10 @@ Name | Description
 periodType | 
 modes | 
 groups | 
-monthstart | 
-monthend | 
-daystart | 
-dayend | 
+monthstart | First month to return when monthly stats are requested. Use the format YYYY-MM.
+monthend | Last month to return when monthly stats are requested. Use the format YYYY-MM.
+daystart | First day to return when daily stats are requested. Use the format YYYY-MM-DD.
+dayend | Last day to return when daily stats are requested. Use the format YYYY-MM-DD.
 
 ### JSON POST Parameters
 None

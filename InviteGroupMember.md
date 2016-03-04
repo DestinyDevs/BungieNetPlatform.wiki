@@ -9,8 +9,8 @@ Send a user an invitation to join the group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId.
 
 ### Query String Parameters
 None
@@ -18,8 +18,8 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-title | 
-message | 
+title | The message title. Not displayed anywhere.
+message | The message to send with the invitation.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/InviteGroupMember/5197148/

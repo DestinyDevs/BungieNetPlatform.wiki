@@ -16,11 +16,11 @@ None
 Name | Description
 ---- | -----------
 membershipType | 
-itemReferenceHash | 
-itemId | 
-stackSize | 
-characterId | 
-transferToVault | 
+itemReferenceHash | The inventoryItemHash for an item.
+itemId | The instanceId of an equipable item. Should be "0" otherwise.
+stackSize | How many items to transfer. Should be "1" for equipable items.
+characterId | The characterId the item is being moved to or from.
+transferToVault | Move the item to or from the vault; true or false
 
 ## Example
 POST https://www.bungie.net/Platform/Destiny/TransferItem

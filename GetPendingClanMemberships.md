@@ -9,9 +9,9 @@ Get a paged list of pending members for a clan in a given group that the current
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-clanMembershipType | 
-currentPage | 
+groupId | A valid groupId.
+clanMembershipType | A valid clan membership type. 1=Xbox, 2=PSN
+currentPage | The current page. Starts at 1.
 
 ### Query String Parameters
 None

@@ -9,8 +9,8 @@ Enable clan features for a group the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-clanMembershipType | 
+groupId | A valid groupId.
+clanMembershipType | A valid clan membership type. 1=Xbox, 2=PSN
 
 ### Query String Parameters
 Name | Description

@@ -9,17 +9,17 @@ Returns a list of members for a given group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-itemsPerPage | 
-currentPage | 
-memberType | 
-platformType | 
-sort | 
-nameSearch | 
+itemsPerPage | Items per page. Default is 10.
+currentPage | The current page. Starts at 1. Required.
+memberType | Default is -1. -1=All Members, 0=Member, 1=Admin, 2=Founder
+platformType | A valid clan membership type. Default is 0. 0=None, 1=Xbox, 2=PSN
+sort | Default is 0.
+nameSearch | Not working?
 
 ### JSON POST Parameters
 None

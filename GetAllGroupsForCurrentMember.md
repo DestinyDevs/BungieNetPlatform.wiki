@@ -12,8 +12,8 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-clanonly | 
-populatefriends | 
+clanonly | true or false. Default false.
+populatefriends | true or false. Default false.
 
 ### JSON POST Parameters
 None

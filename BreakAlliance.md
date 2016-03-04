@@ -9,8 +9,8 @@ Break alliance with an allied group for a group that the current user is an admi
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-allyGroupId | 
+groupId | A valid groupId.
+allyGroupId | The groupId of the ally.
 
 ### Query String Parameters
 None

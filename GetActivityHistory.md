@@ -11,15 +11,15 @@ Name | Description
 ---- | -----------
 membershipType | 
 membershipId | 
-characterId | 
+characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
 mode | 
-count | 
-page | 
-definitions | 
+count | The number of results to return.
+page | The page offset.
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

@@ -16,10 +16,10 @@ None
 Name | Description
 ---- | -----------
 membershipType | 
-membershipId | 
-characterId | 
-itemId | 
-state | 
+membershipId | A valid membership ID.
+characterId | A valid character ID.
+itemId | The unique item hash of the quest item.
+state | true = tracked, false = not-tracked
 
 ## Example
 POST https://www.bungie.net/Platform/Destiny/SetQuestTrackedState/

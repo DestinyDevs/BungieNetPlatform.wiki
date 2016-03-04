@@ -10,13 +10,13 @@ Returns information about a Vendor for a given Destiny character with metadata.
 Name | Description
 ---- | -----------
 membershipType | 
-characterId | 
-vendorId | 
+characterId | A valid characterId that is associated with the given account.
+vendorId | A valid vendorId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

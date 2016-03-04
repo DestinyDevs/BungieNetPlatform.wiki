@@ -14,7 +14,7 @@ h |
 ### Query String Parameters
 Name | Description
 ---- | -----------
-format | 
+format | Unknown. Default is 0.
 
 ### JSON POST Parameters
 None

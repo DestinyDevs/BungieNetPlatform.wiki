@@ -9,7 +9,7 @@ Invite selected groups to join an alliance that the current user is an admin for
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 None
@@ -18,7 +18,7 @@ None
 Name | Description
 ---- | -----------
 targetIds[] | 
-messageContent[message] | 
+messageContent[message] | A message to include in the invite.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Allies/InviteMany/

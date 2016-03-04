@@ -9,8 +9,8 @@ Request to join a group's clan.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-clanMembershipType | 
+groupId | A valid groupId.
+clanMembershipType | What platform the clan is for. 1=Xbox, 2=PSN
 
 ### Query String Parameters
 None
@@ -18,7 +18,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-message | 
+message | A message to include with the request.
 
 ## Example
 POST https://www.bungie.net/Group/177526/Clans/Join/2/

@@ -9,7 +9,7 @@ Respond to an invitation message.
 ### Path Parameters
 Name | Description
 ---- | -----------
-invitationId | 
+invitationId | A valid invitationId.
 invitationResponseState | 
 
 ### Query String Parameters

@@ -9,13 +9,13 @@ Returns a list of members for a group that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-itemsPerPage | 
-currentPage | 
+itemsPerPage | Items per page. Default is 10.
+currentPage | The current page. Starts at 1. Required.
 
 ### JSON POST Parameters
 None

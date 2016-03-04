@@ -9,9 +9,9 @@ Send a member an invitation to join the clan.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-membershipId | 
-clanMembershipType | 
+groupId | A valid groupId.
+membershipId | A valid Bungie.net membershipId that is in the group.
+clanMembershipType | A valid clan membership type. 1=Xbox, 2=PSN
 
 ### Query String Parameters
 None
@@ -19,8 +19,8 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-title | 
-message | 
+title | The message title. Not displayed anywhere.
+message | The message to send with the invitation.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/InviteToClan/5197148/2/

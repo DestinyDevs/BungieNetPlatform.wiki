@@ -9,7 +9,7 @@ Approve all pending members for a group that the current user is an admin for.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 None
@@ -17,7 +17,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-message | 
+message | A message to include with the approval.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Members/ApproveAll/

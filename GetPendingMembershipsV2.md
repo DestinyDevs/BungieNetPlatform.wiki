@@ -9,12 +9,12 @@ Get a paged list of pending members for a given group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-currentPage | 
+currentPage | The current page of results to return. Starts at 1.
 
 ### JSON POST Parameters
 None

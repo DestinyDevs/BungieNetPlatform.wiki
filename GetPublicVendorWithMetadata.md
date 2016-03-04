@@ -9,12 +9,12 @@ Returns Public information for a given Vendor, with metadata.
 ### Path Parameters
 Name | Description
 ---- | -----------
-vendorId | 
+vendorId | A valid vendorId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

@@ -10,14 +10,14 @@ Returns an item from a Vendor's inventory for a given character with metadata.
 Name | Description
 ---- | -----------
 membershipType | 
-characterId | 
-vendorId | 
-itemId | 
+characterId | A valid characterId that is associated with the given account.
+vendorId | A valid vendorId.
+itemId | A valid vendorItemIndex see [[GetDestinyAccountCharacterVendor]]
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

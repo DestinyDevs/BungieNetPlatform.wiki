@@ -14,9 +14,9 @@ membershipType |
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
-flavour | 
-single | 
+definitions | Include definitions in the response; true or false.
+flavour | Indicates flavour stats should be included with player card data. More testing needed.
+single | Return data for a single cardId.
 
 ### JSON POST Parameters
 None

@@ -9,7 +9,7 @@ Refreshes settings for user's clan in Destiny.
 ### Path Parameters
 Name | Description
 ---- | -----------
-clanMembershipType | 
+clanMembershipType | A valid clan membership type. 1=Xbox, 2=PSN
 
 ### Query String Parameters
 None

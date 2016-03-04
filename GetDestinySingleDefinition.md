@@ -15,7 +15,7 @@ l |
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response; true or false.
 version | 
 
 ### JSON POST Parameters

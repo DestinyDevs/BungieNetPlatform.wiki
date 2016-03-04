@@ -11,13 +11,13 @@ Name | Description
 ---- | -----------
 membershipType | 
 membershipId | 
-characterId | 
-itemInstanceId | 
+characterId | A valid characterId that is associated with the given account.
+itemInstanceId | A valid item instance that is in the character's inventory.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters
 None

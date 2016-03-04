@@ -15,8 +15,8 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-groupName | 
-groupAbout | 
+groupName | The name of the group.
+groupAbout | A description about the group.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/Create/Minimal/

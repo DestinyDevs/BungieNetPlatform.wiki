@@ -9,8 +9,8 @@ Leave the clan for a given group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
-clanMembershipType | 
+groupId | A valid groupId.
+clanMembershipType | What platform the clan is for. 0=?, 1=Xbox, 2=PSN
 
 ### Query String Parameters
 None
