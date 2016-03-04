@@ -648,6 +648,4 @@ http://www.bungie.net/Platform/User/SearchUsers/?q=DeeJ
 }
 ```
 
-|qsname1 = q|qsdesc1 = A valid BungieNet user name
-
 ## References
