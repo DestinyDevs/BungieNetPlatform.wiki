@@ -2,7 +2,7 @@
 
 * **URI:** [[/Admin/Member/Search/|https://www.bungie.net/Platform/Admin/Member/Search/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters
