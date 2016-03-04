@@ -1,3 +1,3 @@
 * [[Home]]
-* [[Globals]]
+* [[Enums]]
 * [[Endpoints]]
