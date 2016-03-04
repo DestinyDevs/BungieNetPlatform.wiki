@@ -1,11 +1,11 @@
 This is where all the endpoints go.
 
-## JSONPService
+## JSONPService (1 Endpoint)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetCurrentUser]] | /JSONP/GetBungieNetUser/
 
-## UserService
+## UserService (29 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[CreateUser]] | /User/CreateUser/
@@ -38,7 +38,7 @@ POST | [[UpdateStateInfoForMobileAppPair]] | /User/UpdateStateInfoForMobileAppPa
 POST | [[UpdateUser]] | /User/UpdateUser/
 POST | [[UpdateUserAdmin]] | /User/UpdateUserAdmin/{e}/
 
-## MessageService
+## MessageService (30 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[CreateConversation]] | /Message/CreateConversation/
@@ -72,7 +72,7 @@ POST | [[SaveMessageV4]] | /Message/SaveMessageV4/
 POST | [[UpdateConversationLastViewedTimestamp]] | /Message/Conversations/UpdateLastViewedTimestamp/
 POST | [[UserIsTyping]] | /Message/UserIsTyping/
 
-## NotificationService
+## NotificationService (4 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetRealTimeEvents]] | /Notification/Events/{h}/{i}/
@@ -80,7 +80,7 @@ GET | [[GetRecentNotificationCount]] | /Notification/GetCount/
 GET | [[GetRecentNotifications]] | /Notification/GetRecent/
 GET | [[ResetNotification]] | /Notification/Reset/
 
-## ContentService
+## ContentService (18 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetCareer]] | /Content/Careers/{h}/
@@ -102,17 +102,17 @@ GET | [[SearchContentByTagAndType]] | /Content/SearchContentByTagAndType/{n}/{m}
 POST | [[SearchContentEx]] | /Content/SearchEx/{f}/
 GET | [[SearchContentWithText]] | /Content/Search/{j}/
 
-## ExternalSocialService
+## ExternalSocialService (1 Endpoint)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetAggregatedSocialFeed]] | /ExternalSocial/GetAggregatedSocialFeed/{j}/
 
-## SurveyService
+## SurveyService (1 Endpoint)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetSurvey]] | /Survey/GetSurvey/
 
-## ForumService
+## ForumService (24 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ChangeLockState]] | /Forum/ChangeLockState/{g}/{e}/
@@ -140,7 +140,7 @@ POST | [[PollVote]] | /Forum/Poll/Vote/{g}/{e}/
 POST | [[RatePost]] | /Forum/RatePost/{f}/{g}/
 POST | [[UnmarkReplyAsAnswer]] | /Forum/UnmarkReplyAsAnswer/{e}/
 
-## ActivityService
+## ActivityService (28 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[FollowGroup]] | /Activity/Group/{g}/Follow/
@@ -172,7 +172,7 @@ POST | [[UnfollowGroup]] | /Activity/Group/{g}/Unfollow/
 POST | [[UnfollowTag]] | /Activity/Tag/Unfollow/
 POST | [[UnfollowUser]] | /Activity/User/{g}/Unfollow/
 
-## GroupService
+## GroupService (78 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApproveAllPending]] | /Group/{groupId}/Members/ApproveAll/
@@ -254,7 +254,7 @@ POST | [[UnfollowAllGroupsWithGroup]] | /Group/{groupId}/UnfollowAll/
 POST | [[UnfollowGroupsWithGroup]] | /Group/{groupId}/UnfollowList/
 POST | [[UnfollowGroupWithGroup]] | /Group/{groupId}/Unfollow/{followGroupId}/
 
-## IgnoreService
+## IgnoreService (7 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[FlagItem]] | /Ignore/Flag/
@@ -265,13 +265,13 @@ POST | [[IgnoreItem]] | /Ignore/Ignore/
 GET | [[MyLastReport]] | /Ignore/MyLastReport/
 POST | [[UnignoreItem]] | /Ignore/Unignore/
 
-## GameService
+## GameService (2 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetPlayerGamesById]] | /Game/GetPlayerGamesById/{e}/
 POST | [[ReachModelSneakerNet]] | /Game/ReachModelSneakerNet/{g}/
 
-## AdminService
+## AdminService (16 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[AdminUserSearch]] | /Admin/Member/Search/
@@ -291,7 +291,7 @@ POST | [[OverrideMsgBanOnUser]] | /Admin/Member/{e}/SetMsgBan/
 POST | [[OverturnReport]] | /Admin/Reports/Overturn/
 POST | [[ResolveReport]] | /Admin/Assigned/Resolve/
 
-## TokensService
+## TokensService (14 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApplyOfferToCurrentDestinyMembership]] | /Tokens/ApplyOfferToCurrentDestinyMembership/{e}/{h}/
@@ -309,7 +309,7 @@ GET | [[RAFGetNewPlayerBondDetails]] | /Tokens/RAF/GetNewPlayerBondDetails/
 GET | [[RAFGetVeteranBondDetails]] | /Tokens/RAF/GetVeteranBondDetails/
 POST | [[VerifyAge]] | /Tokens/VerifyAge/
 
-## DestinyService
+## DestinyService (56 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[BuyItem]] | /Destiny/BuyItem/
@@ -369,7 +369,7 @@ POST | [[SetItemLockState]] | /Destiny/SetLockState/
 POST | [[SetQuestTrackedState]] | /Destiny/SetQuestTrackedState/
 POST | [[TransferItem]] | /Destiny/TransferItem/
 
-## CommunitycontentService
+## CommunitycontentService (5 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[AlterApprovalState]] | /CommunityContent/AlterApprovalState/{e}/
@@ -378,7 +378,7 @@ GET | [[GetApprovalQueue]] | /CommunityContent/Queue/{i}/{e}/{h}/
 GET | [[GetCommunityContent]] | /CommunityContent/Get/{k}/{h}/{j}/
 POST | [[SubmitContent]] | /CommunityContent/Submit/
 
-## CoreService
+## CoreService (5 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetAvailableLocales]] | //GetAvailableLocales/
