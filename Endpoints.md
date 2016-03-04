@@ -18,7 +18,7 @@ GET | [[GetBungieNetUserById]] | /User/GetBungieNetUserById/{membershipId}/
 GET | [[GetCountsForCurrentUser]] | /User/GetCounts/
 GET | [[GetCredentialTypesForAccount]] | /User/GetCredentialTypesForAccount/
 GET | [[GetCurrentBungieAccount]] | /User/GetCurrentBungieAccount/
-GET | [[GetCurrentUser]] | /User/GetBungieNetUser/
+GET | [[GetCurrentUser-(User)]] | /User/GetBungieNetUser/
 GET | [[GetMobileAppPairings]] | /User/GetMobileAppPairings/
 GET | [[GetMobileAppPairingsUncached]] | /User/GetMobileAppPairingsUncached/
 GET | [[GetNotificationSettings]] | /User/GetNotificationSettings/
@@ -203,8 +203,8 @@ GET | [[GetAdminsOfGroupV2]] | /Group/{g}/AdminsV2/
 GET | [[GetAllGroupsForCurrentMember]] | /Group/MyGroups/All/
 GET | [[GetAllGroupsForMember]] | /Group/User/{membershipId}/All/
 GET | [[GetAlliedGroups]] | /Group/{groupId}/Allies/
-GET | [[GetAvailableAvatars]] | /Group/GetAvailableAvatars/
-GET | [[GetAvailableThemes]] | /Group/GetAvailableThemes/
+GET | [[GetAvailableAvatars-(Group)]] | /Group/GetAvailableAvatars/
+GET | [[GetAvailableThemes-(Group)]] | /Group/GetAvailableThemes/
 GET | [[GetBannedMembersOfGroup]] | /Group/{groupId}/Banned/
 GET | [[GetBannedMembersOfGroupV2]] | /Group/{groupId}/BannedV2/
 GET | [[GetClanAttributeDefinitions]] | /Group/GetClanAttributeDefinitions/
