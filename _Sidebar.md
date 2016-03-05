@@ -1,10 +1,10 @@
 * [[Home]]
-* [Guides](#top)
+* [[Guides]]
   * [[Getting Started|Getting-Started]]
   * [[API Details|API-Details]]
   * [[Manifest]]
   * [[Authentication]]
-* [References](#top)
+* [[References]]
   * [[Error Codes|Error-Codes]]
   * [[Enums]]
   * [[Endpoints]]
