@@ -7,3 +7,4 @@
 * [[Error Codes|Error-Codes]]
 * [[Enums]]
 * [[Endpoints]]
+* [[Definitions]]
