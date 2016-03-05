@@ -1,4 +1,4 @@
-Definitions are the static representations of data used in Destiny. They can be included in most endpoints by setting definitions=true, but can also be requested using the [[GetDestinySingleDefinition]] endpoint or downloaded as part of the [[mobile manifest|Manifest]].
+Definitions are the static representations of data used in Destiny. They can be included in most endpoints by setting `definitions=true`, but can also be requested using the [[GetDestinySingleDefinition]] endpoint or downloaded as part of the [[mobile manifest|Manifest]].
 
 ## Manifest
 * asset
