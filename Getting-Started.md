@@ -51,7 +51,7 @@ $.ajax({
 ```
 
 ### C# (Blocking)
-```c#
+```cs
 // Uses JSON.NET - http://www.nuget.org/packages/Newtonsoft.Json
 using (var client = new HttpClient())
 {
@@ -66,7 +66,7 @@ using (var client = new HttpClient())
 ```
 
 ### C# (Non-Blocking)
-```c#
+```cs
 // Uses JSON.NET - http://www.nuget.org/packages/Newtonsoft.Json
 using (var client = new HttpClient())
 {
