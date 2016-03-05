@@ -1,9 +1,0 @@
-Name | Value
----- | -----
-User | 0
-Post | 1
-Topic | 2
-Group | 3
-Tag | 4
-CommunityContent | 5
-None | -1
