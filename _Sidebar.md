@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Guides]]
   * [[Getting Started|Getting-Started]]
+  * [[API Details|API-Details]]
   * [[Manifest]]
   * [[Authentication]]
 * [[Error Codes|Error-Codes]]
