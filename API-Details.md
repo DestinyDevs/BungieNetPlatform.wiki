@@ -25,7 +25,7 @@ Bungie.net needs to identify which account is making a request, which is of cour
 
 You should also provide the following cookies to aid in diagnostic tasks:
 
-* bungledid[1]
+* [bungledid](https://www.bungie.net/en/Clan/Post/39966/85087279/0/0/1)
 
 ## Minimum Response Details
 Each endpoint returns a single JSON-encoded object with at least the following properties:
@@ -39,6 +39,3 @@ Each endpoint returns a single JSON-encoded object with at least the following p
     "MessageData": {}
 }
 ```
-
-## References
-1. https://www.bungie.net/en/Clan/Post/39966/85087279/0/0/1
