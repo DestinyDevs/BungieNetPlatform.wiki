@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Getting Started|Getting-Started]]
+* [[Authentication]]
+* [[Error Codes|Error-Codes]]
 * [[Enums]]
 * [[Endpoints]]
-* [[Error Codes|Error-Codes]]
