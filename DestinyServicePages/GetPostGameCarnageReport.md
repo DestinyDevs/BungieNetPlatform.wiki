@@ -21,7 +21,8 @@ None
 
 ## Example
 https://www.bungie.net/Platform/Destiny/Stats/PostGameCarnageReport/2612614223/
- This response has been truncated to make it easier to see the full structure.```javascript
+ This response has been truncated to make it easier to see the full structure.
+```javascript
 {
     "Response": {
         "data": {
