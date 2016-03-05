@@ -2,3 +2,4 @@
 * [[Getting Started|Getting-Started]]
 * [[Enums]]
 * [[Endpoints]]
+* [[Error Codes|Error-Codes]]
