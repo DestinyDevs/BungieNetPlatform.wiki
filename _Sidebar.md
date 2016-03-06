@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Changelog]]
 * [[Guides]]
   * [[Getting Started|Getting-Started]]
   * [[API Details|API-Details]]
