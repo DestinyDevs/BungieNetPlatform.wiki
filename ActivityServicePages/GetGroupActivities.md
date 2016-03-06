@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/Activity/Group/{h}/Activities/|https://www.bungie.net/Platform/Activity/Group/{h}/Activities/]]

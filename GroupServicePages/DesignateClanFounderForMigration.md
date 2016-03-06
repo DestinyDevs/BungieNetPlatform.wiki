@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Designate a member as the new founder of a group. 
 * **URI:** [[/Group/{groupId}/DesignateClanFounderForMigration/{membershipId}/{clanMembershipType}/|https://www.bungie.net/Platform/Group/{groupId}/DesignateClanFounderForMigration/{membershipId}/{clanMembershipType}/]]

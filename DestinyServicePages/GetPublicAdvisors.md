@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns information about current daily, weekly and special events.
 * **URI:** [[/Destiny/Advisors/|https://www.bungie.net/Platform/Destiny/Advisors/]]

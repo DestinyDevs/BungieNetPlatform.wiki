@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Updates the current user's profile settings. Note this page is for documentation purposes, it is recommended that any profile changes be made through Bungie.net!
 * **URI:** [[/User/UpdateUser/|https://www.bungie.net/Platform/User/UpdateUser/]]

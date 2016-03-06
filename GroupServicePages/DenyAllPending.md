@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Deny all pending members to group. 
 * **URI:** [[/Group/{groupId}/Members/DenyAll/|https://www.bungie.net/Platform/Group/{groupId}/Members/DenyAll/]]

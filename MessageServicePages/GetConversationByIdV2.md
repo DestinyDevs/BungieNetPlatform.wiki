@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/Message/GetConversationByIdV2/{e}/|https://www.bungie.net/Platform/Message/GetConversationByIdV2/{e}/]]

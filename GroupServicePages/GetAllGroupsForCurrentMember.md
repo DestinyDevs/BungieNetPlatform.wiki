@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Get all groups for the current user.
 * **URI:** [[/Group/MyGroups/All/|https://www.bungie.net/Platform/Group/MyGroups/All/]]

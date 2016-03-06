@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns leaderboard stats for a given character compared against friends. Note you may need to re-authenticate with PSN/Xbox in order to see full rankings.
 * **URI:** [[/Destiny/Stats/Leaderboards/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/{membershipType}/{membershipId}/{characterId}/]]

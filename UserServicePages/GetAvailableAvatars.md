@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of available avatars users can set on their profile.
 * **URI:** [[/User/GetAvailableAvatars/|https://www.bungie.net/Platform/User/GetAvailableAvatars/]]

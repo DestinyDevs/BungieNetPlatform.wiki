@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Refreshes settings for user's clan in Destiny.
 * **URI:** [[/Group/MyClans/Refresh/{clanMembershipType}/|https://www.bungie.net/Platform/Group/MyClans/Refresh/{clanMembershipType}/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/Survey/GetSurvey/|https://www.bungie.net/Platform/Survey/GetSurvey/]]

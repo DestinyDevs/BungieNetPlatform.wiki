@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Leave the clan for a given group. 
 * **URI:** [[/Group/{groupId}/Clans/Leave/{clanMembershipType}/|https://www.bungie.net/Platform/Group/{groupId}/Clans/Leave/{clanMembershipType}/]]

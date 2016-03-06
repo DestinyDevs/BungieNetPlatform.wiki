@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 This is possibly a retired service.
 * **URI:** [[/Activity/Friends/|https://www.bungie.net/Platform/Activity/Friends/]]

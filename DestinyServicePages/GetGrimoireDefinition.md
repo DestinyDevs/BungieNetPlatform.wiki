@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns Grimoire definitions. This is the equivalent pulling the [[GrimoireDefinition]] from the [[Manifest]].
 * **URI:** [[/Destiny/Vanguard/Grimoire/Definition/|https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/Definition/]]

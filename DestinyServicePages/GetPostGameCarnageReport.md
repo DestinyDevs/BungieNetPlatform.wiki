@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Gets the available post game carnage report for the activity ID.
 * **URI:** [[/Destiny/Stats/PostGameCarnageReport/{activityInstanceId}/|https://www.bungie.net/Platform/Destiny/Stats/PostGameCarnageReport/{activityInstanceId}/]]

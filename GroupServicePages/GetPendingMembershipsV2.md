@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Get a paged list of pending members for a given group.
 * **URI:** [[/Group/{groupId}/Members/PendingV2/|https://www.bungie.net/Platform/Group/{groupId}/Members/PendingV2/]]

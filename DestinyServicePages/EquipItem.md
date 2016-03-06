@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Equips an item from a character's inventory. The endpoint will fail if the character is logged in and doing an activity.
 * **URI:** [[/Destiny/EquipItem/|https://www.bungie.net/Platform/Destiny/EquipItem/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns advisor information about the vendor Xur in Destiny.
 * **URI:** [[/Destiny/Advisors/Xur/|https://www.bungie.net/Platform/Destiny/Advisors/Xur/]]

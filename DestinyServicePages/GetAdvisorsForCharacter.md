@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns advisor information about a given character.
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Advisors/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Advisors/]]

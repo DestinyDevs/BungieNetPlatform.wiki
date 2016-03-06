@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Gets aggregate historical stats organized around each character for a given account.
 * **URI:** [[/Destiny/Stats/Account/{membershipType}/{membershipId}/|https://www.bungie.net/Platform/Destiny/Stats/Account/{membershipType}/{membershipId}/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of recent notifications for the current user.
 * **URI:** [[/Notification/GetRecent/|https://www.bungie.net/Platform/Notification/GetRecent/]]

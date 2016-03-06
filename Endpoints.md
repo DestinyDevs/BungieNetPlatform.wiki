@@ -1,4 +1,4 @@
-This is where all the endpoints go.
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## <a name="JSONPService"></a>JSONPService (1 Endpoint)
 Method | Name | Endpoint

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Searches for groups matching input string.  Returns matching group information.
 * **URI:** [[/Group/Search/|https://www.bungie.net/Platform/Group/Search/]]

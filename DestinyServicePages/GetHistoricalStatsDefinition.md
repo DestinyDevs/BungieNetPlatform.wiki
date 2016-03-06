@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the equivalent of the [[DestinyHistoricalStatsDefinition]] with the statId as the key.
 * **URI:** [[/Destiny/Stats/Definition/|https://www.bungie.net/Platform/Destiny/Stats/Definition/]]

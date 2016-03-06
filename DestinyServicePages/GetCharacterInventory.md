@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the inventory of a Destiny character.
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Inventory/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Inventory/]]

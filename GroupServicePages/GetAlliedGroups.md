@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a paged list of groups allied with a given group.
 * **URI:** [[/Group/{groupId}/Allies/|https://www.bungie.net/Platform/Group/{groupId}/Allies/]]

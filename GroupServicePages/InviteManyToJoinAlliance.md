@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Invite selected groups to join an alliance that the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Allies/InviteMany/|https://www.bungie.net/Platform/Group/{groupId}/Allies/InviteMany/]]

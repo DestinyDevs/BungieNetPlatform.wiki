@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Request to join a group's clan.
 * **URI:** [[/Group/{groupId}/Clans/Join/{clanMembershipType}/|https://www.bungie.net/Platform/Group/{groupId}/Clans/Join/{clanMembershipType}/]]

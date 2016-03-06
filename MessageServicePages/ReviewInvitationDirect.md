@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Respond to an invitation message. 
 * **URI:** [[/Message/Invitations/ReviewDirect/{invitationId}/{invitationResponseState}/|https://www.bungie.net/Platform/Message/Invitations/ReviewDirect/{invitationId}/{invitationResponseState}/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Changes the lock state on an equipable item.
 * **URI:** [[/Destiny/SetLockState/|https://www.bungie.net/Platform/Destiny/SetLockState/]]

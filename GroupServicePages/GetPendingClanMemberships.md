@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Get a paged list of pending members for a clan in a given group that the current user is an admin for.
 * **URI:** [[/Group/{groupId}/Clan/{clanMembershipType}/Pending/{currentPage}/|https://www.bungie.net/Platform/Group/{groupId}/Clan/{clanMembershipType}/Pending/{currentPage}/]]

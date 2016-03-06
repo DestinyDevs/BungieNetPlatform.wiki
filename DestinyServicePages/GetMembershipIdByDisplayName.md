@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the numerical id of a player based on their display name, zero if not found.
 * **URI:** [[/Destiny/{membershipType}/Stats/GetMembershipIdByDisplayName/{displayName}/|https://www.bungie.net/Platform/Destiny/{membershipType}/Stats/GetMembershipIdByDisplayName/{displayName}/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Gets details about unique weapon usage, including all exotic weapons.
 * **URI:** [[/Destiny/Stats/UniqueWeapons/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/UniqueWeapons/{membershipType}/{membershipId}/{characterId}/]]

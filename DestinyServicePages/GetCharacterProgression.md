@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns progression information for a given Destiny character.
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Progression/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Progression/]]

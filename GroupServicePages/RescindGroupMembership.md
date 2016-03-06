@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/Group/{groupId}/Members/Rescind/|https://www.bungie.net/Platform/Group/{groupId}/Members/Rescind/]]

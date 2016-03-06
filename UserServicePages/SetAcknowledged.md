@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Acknowledges that the user has viewed a given notification, (ie new Grimoire Card)
 * **URI:** [[/User/Acknowledged/{f}/|https://www.bungie.net/Platform/User/Acknowledged/{f}/]]

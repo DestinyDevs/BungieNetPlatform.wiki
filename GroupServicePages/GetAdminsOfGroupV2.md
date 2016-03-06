@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Return a paged list of admins for a group.
 * **URI:** [[/Group/{g}/AdminsV2/|https://www.bungie.net/Platform/Group/{g}/AdminsV2/]]

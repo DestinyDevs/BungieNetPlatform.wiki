@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/User/MessageFlags/Success/Update/{g}/|https://www.bungie.net/Platform/User/MessageFlags/Success/Update/{g}/]]

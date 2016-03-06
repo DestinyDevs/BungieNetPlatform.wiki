@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Unfollow another group followed by a group the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Unfollow/{followGroupId}/|https://www.bungie.net/Platform/Group/{groupId}/Unfollow/{followGroupId}/]]

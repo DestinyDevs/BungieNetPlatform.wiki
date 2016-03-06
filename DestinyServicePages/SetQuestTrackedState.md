@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Set the track state of a given quest.
 * **URI:** [[/Destiny/SetQuestTrackedState/|https://www.bungie.net/Platform/Destiny/SetQuestTrackedState/]]

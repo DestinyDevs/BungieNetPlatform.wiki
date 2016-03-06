@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns Public information for a given Vendor, with metadata.
 * **URI:** [[/Destiny/Vendors/{vendorId}/Metadata/|https://www.bungie.net/Platform/Destiny/Vendors/{vendorId}/Metadata/]]

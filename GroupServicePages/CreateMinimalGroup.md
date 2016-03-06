@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Create a group with minimal settings. Used for creating an alliance.
 * **URI:** [[/Group/Create/Minimal/|https://www.bungie.net/Platform/Group/Create/Minimal/]]

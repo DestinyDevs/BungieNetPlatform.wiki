@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the specific item from the current manifest a json object.
 * **URI:** [[/Destiny/Manifest/{manifestId}/{l}/|https://www.bungie.net/Platform/Destiny/Manifest/{manifestId}/{l}/]]

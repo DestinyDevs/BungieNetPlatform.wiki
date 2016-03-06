@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of members for a given group.
 * **URI:** [[/Group/{groupId}/MembersV3/|https://www.bungie.net/Platform/Group/{groupId}/MembersV3/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the user information for the given BungieNet user name query
 * **URI:** [[/User/SearchUsers/|https://www.bungie.net/Platform/User/SearchUsers/]]

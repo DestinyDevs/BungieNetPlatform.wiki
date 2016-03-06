@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/Activity/User/{e}/Following/Groups/Paged/{f}/|https://www.bungie.net/Platform/Activity/User/{e}/Following/Groups/Paged/{f}/]]

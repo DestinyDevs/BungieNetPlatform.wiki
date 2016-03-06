@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Unfollow a given tag.
 * **URI:** [[/Activity/Tag/Unfollow/|https://www.bungie.net/Platform/Activity/Tag/Unfollow/]]

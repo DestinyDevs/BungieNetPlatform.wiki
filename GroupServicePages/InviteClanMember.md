@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Send a member an invitation to join the clan.
 * **URI:** [[/Group/{groupId}/InviteToClan/{membershipId}/{clanMembershipType}/|https://www.bungie.net/Platform/Group/{groupId}/InviteToClan/{membershipId}/{clanMembershipType}/]]

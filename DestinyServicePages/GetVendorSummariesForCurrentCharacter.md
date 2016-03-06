@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a summary of Vendors for a given Destiny character.
 * **URI:** [[/Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/Summaries/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/Summaries/]]

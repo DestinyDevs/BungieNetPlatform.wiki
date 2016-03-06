@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns Destiny account information for the supplied membership.
 * **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/]]

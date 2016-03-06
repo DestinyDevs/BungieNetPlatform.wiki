@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Break alliance with an allied group for a group that the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Relationship/{allyGroupId}/BreakAlliance/|https://www.bungie.net/Platform/Group/{groupId}/Relationship/{allyGroupId}/BreakAlliance/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the account information for the given membershipId and type, including any exposed BungieNet and Destiny information. Will respect privacy of links based on requesting user for anonymous requests.
 * **URI:** [[/User/GetBungieAccount/{membershipId}/{membershipType}/|https://www.bungie.net/Platform/User/GetBungieAccount/{membershipId}/{membershipType}/]]

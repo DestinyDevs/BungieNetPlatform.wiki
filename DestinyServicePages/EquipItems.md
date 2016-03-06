@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Equips multiple items from a character's inventory and returns the updated inventory and character information. The endpoint will fail if the character is logged in and doing an activity.
 * **URI:** [[/Destiny/EquipItems/|https://www.bungie.net/Platform/Destiny/EquipItems/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of friends for a given membershipType.
 * **URI:** [[/Activity/Friends/Paged/{membershipType}/{page}/|https://www.bungie.net/Platform/Activity/Friends/Paged/{membershipType}/{page}/]]

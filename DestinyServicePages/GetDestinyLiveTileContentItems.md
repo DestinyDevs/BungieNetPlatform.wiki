@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of "tiles" used on the Bungie.net website.
 * **URI:** [[/Destiny/LiveTiles/|https://www.bungie.net/Platform/Destiny/LiveTiles/]]

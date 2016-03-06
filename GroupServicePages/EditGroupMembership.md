@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Changes the group membership type for a user. 
 * **URI:** [[/Group/{groupId}/Members/{membershipId}/SetMembershipType/{membershipType}/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/SetMembershipType/{membershipType}/]]

@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Enable clan features for a group the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Clans/Enable/{clanMembershipType}/|https://www.bungie.net/Platform/Group/{groupId}/Clans/Enable/{clanMembershipType}/]]

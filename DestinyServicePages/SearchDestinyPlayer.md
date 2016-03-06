@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of players by username and platform.
 * **URI:** [[/Destiny/SearchDestinyPlayer/{membershipType}/{displayName}/|https://www.bungie.net/Platform/Destiny/SearchDestinyPlayer/{membershipType}/{displayName}/]]

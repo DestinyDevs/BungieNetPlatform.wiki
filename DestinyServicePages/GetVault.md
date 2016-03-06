@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the contents of player's Vault.
 * **URI:** [[/Destiny/{membershipType}/MyAccount/Vault/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/Vault/]]

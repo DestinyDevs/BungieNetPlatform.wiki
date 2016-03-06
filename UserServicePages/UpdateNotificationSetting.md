@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Updates the current user's notification settings.
 * **URI:** [[/User/Notification/Update/|https://www.bungie.net/Platform/User/Notification/Update/]]

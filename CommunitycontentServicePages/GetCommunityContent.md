@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 
 * **URI:** [[/CommunityContent/Get/{k}/{h}/{j}/|https://www.bungie.net/Platform/CommunityContent/Get/{k}/{h}/{j}/]]

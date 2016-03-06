@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Approve a member into a given group that the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Members/{membershipId}/ApproveV2/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/ApproveV2/]]

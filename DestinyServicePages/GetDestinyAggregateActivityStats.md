@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Gets all activities the character has participated in together with aggregate statistics for those activities.
 * **URI:** [[/Destiny/Stats/AggregateActivityStats/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/AggregateActivityStats/{membershipType}/{membershipId}/{characterId}/]]

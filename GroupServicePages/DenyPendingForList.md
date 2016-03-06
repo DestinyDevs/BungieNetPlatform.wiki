@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Deny specified pending members for a group that the current user is an admin for. 
 * **URI:** [[/Group/{groupId}/Members/DenyList/|https://www.bungie.net/Platform/Group/{groupId}/Members/DenyList/]]

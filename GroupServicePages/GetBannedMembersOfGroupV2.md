@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a list of members for a group that the current user is an admin for.
 * **URI:** [[/Group/{groupId}/BannedV2/|https://www.bungie.net/Platform/Group/{groupId}/BannedV2/]]

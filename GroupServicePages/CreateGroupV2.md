@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Create a new group. 
 * **URI:** [[/Group/Create/V2/|https://www.bungie.net/Platform/Group/Create/V2/]]

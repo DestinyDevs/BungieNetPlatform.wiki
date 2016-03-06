@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns a paged list of conversations for the current user.
 * **URI:** [[/Message/GetConversationsV5/{h}/|https://www.bungie.net/Platform/Message/GetConversationsV5/{h}/]]

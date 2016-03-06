@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns the Grimoire for the currently signed in account.
 * **URI:** [[/Destiny/Vanguard/Grimoire/{membershipType}/|https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/{membershipType}/]]

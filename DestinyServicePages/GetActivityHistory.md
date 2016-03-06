@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Returns recent activity history for a given character.
 * **URI:** [[/Destiny/Stats/ActivityHistory/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/ActivityHistory/{membershipType}/{membershipId}/{characterId}/]]

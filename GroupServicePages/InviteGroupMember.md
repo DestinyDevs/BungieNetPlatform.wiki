@@ -1,3 +1,5 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
 ## Info
 Send a user an invitation to join the group.
 * **URI:** [[/Group/{groupId}/Invite/{membershipId}/|https://www.bungie.net/Platform/Group/{groupId}/Invite/{membershipId}/]]
