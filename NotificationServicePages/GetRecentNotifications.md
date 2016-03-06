@@ -20,7 +20,7 @@ format | Unknown. Default is 0.
 None
 
 ## Example
-https://www.bungie.net/Platform/Notification/GetRecent/
+GET https://www.bungie.net/Platform/Notification/GetRecent/
  ```javascript
 {
     "Response": {

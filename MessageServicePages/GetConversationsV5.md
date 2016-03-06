@@ -2,7 +2,7 @@
 
 ## Info
 Returns a paged list of conversations for the current user.
-* **URI:** [[/Message/GetConversationsV5/{h}/|https://www.bungie.net/Platform/Message/GetConversationsV5/{h}/]]
+* **URI:** [[/Message/GetConversationsV5/{currentPage}/|https://www.bungie.net/Platform/Message/GetConversationsV5/{currentPage}/]]
 * **Method:** GET
 * **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,7 +11,7 @@ Returns a paged list of conversations for the current user.
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+currentPage | The current page. Starts at 1.
 
 ### Query String Parameters
 Name | Description
@@ -22,7 +22,7 @@ format | Unknown. Default is 0.
 None
 
 ## Example
-https://www.bungie.net/Platform/Message/GetConversationsV5/1/
+GET https://www.bungie.net/Platform/Message/GetConversationsV5/1/
  ```javascript
 {
     "Response": {

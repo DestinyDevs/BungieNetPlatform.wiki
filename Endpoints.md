@@ -49,7 +49,7 @@ GET | [[GetConversationByIdV2|GetConversationByIdV2]] | /Message/GetConversation
 GET | [[GetConversationsV2|GetConversationsV2]] | /Message/GetConversationsV2/{h}/{e}/
 GET | [[GetConversationsV3|GetConversationsV3]] | /Message/GetConversationsV3/{h}/{e}/
 GET | [[GetConversationsV4|GetConversationsV4]] | /Message/GetConversationsV4/{h}/
-GET | [[GetConversationsV5|GetConversationsV5]] | /Message/GetConversationsV5/{h}/
+GET | [[GetConversationsV5|GetConversationsV5]] | /Message/GetConversationsV5/{currentPage}/
 GET | [[GetConversationThreadV2|GetConversationThreadV2]] | /Message/GetConversationThreadV2/{e}/{i}/{f}/
 GET | [[GetConversationThreadV3|GetConversationThreadV3]] | /Message/GetConversationThreadV3/{e}/{i}/
 GET | [[GetConversationWithMemberId|GetConversationWithMemberId]] | /Message/GetConversationWithMember/{memberId}/
