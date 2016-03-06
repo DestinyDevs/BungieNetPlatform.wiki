@@ -198,8 +198,8 @@ POST | [[EditGroupV2|EditGroupV2]] | /Group/{groupId}/EditV2/
 POST | [[EnableClanForGroup|EnableClanForGroup]] | /Group/{groupId}/Clans/Enable/{clanMembershipType}/
 POST | [[FollowGroupsWithGroup|FollowGroupsWithGroup]] | /Group/{groupId}/FollowList/
 POST | [[FollowGroupWithGroup|FollowGroupWithGroup]] | /Group/{groupId}/Follow/{followGroupId}/
-GET | [[GetAdminsOfGroup|GetAdminsOfGroup]] | /Group/{g}/Admins/
-GET | [[GetAdminsOfGroupV2|GetAdminsOfGroupV2]] | /Group/{g}/AdminsV2/
+GET | [[GetAdminsOfGroup|GetAdminsOfGroup]] | /Group/{groupId}/Admins/
+GET | [[GetAdminsOfGroupV2|GetAdminsOfGroupV2]] | /Group/{groupId}/AdminsV2/
 GET | [[GetAllGroupsForCurrentMember|GetAllGroupsForCurrentMember]] | /Group/MyGroups/All/
 GET | [[GetAllGroupsForMember|GetAllGroupsForMember]] | /Group/User/{membershipId}/All/
 GET | [[GetAlliedGroups|GetAlliedGroups]] | /Group/{groupId}/Allies/

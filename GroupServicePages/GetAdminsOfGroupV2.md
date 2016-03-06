@@ -2,7 +2,7 @@
 
 ## Info
 Return a paged list of admins for a group.
-* **URI:** [[/Group/{g}/AdminsV2/|https://www.bungie.net/Platform/Group/{g}/AdminsV2/]]
+* **URI:** [[/Group/{groupId}/AdminsV2/|https://www.bungie.net/Platform/Group/{groupId}/AdminsV2/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[GroupService|Endpoints#GroupService]]
@@ -11,7 +11,7 @@ Return a paged list of admins for a group.
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 Name | Description

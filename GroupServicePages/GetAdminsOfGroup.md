@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Group/{g}/Admins/|https://www.bungie.net/Platform/Group/{g}/Admins/]]
+* **URI:** [[/Group/{groupId}/Admins/|https://www.bungie.net/Platform/Group/{groupId}/Admins/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[GroupService|Endpoints#GroupService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 Name | Description
