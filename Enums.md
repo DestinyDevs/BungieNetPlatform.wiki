@@ -1,5 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
+This listing is based on [platform.lib.js](https://www.bungie.net/Scripts/platform.lib.min.js) file used by [Bungie.net](https://www.bungie.net).
+
 ## <a name="Acl"></a>Acl
 Name | Value
 ---- | -----
