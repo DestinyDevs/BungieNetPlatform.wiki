@@ -21,7 +21,7 @@ populatefriends | true or false. Default false.
 None
 
 ## Example
-https://www.bungie.net/Platform/Group/MyGroups/All/
+GET https://www.bungie.net/Platform/Group/MyGroups/All/
  ```javascript
 {
     "Response": {

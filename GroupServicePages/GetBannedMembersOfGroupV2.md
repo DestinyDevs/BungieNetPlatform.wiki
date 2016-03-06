@@ -23,7 +23,7 @@ currentPage | The current page to return. Starts at 1.
 None
 
 ## Example
-https://www.bungie.net/Platform/Group/177526/BannedV2/
+GET https://www.bungie.net/Platform/Group/177526/BannedV2/
  ```javascript
 {
     "Response": {

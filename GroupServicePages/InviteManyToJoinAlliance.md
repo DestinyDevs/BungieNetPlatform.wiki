@@ -19,8 +19,8 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-targetIds | 
-messageContent.message | 
+targetIds | An array of groupIds.
+messageContent.message | A message to include in the invite.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Allies/InviteMany/

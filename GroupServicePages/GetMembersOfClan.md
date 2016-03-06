@@ -25,7 +25,7 @@ platformType | A valid clan membership type. Default is 0. Required. 0=None, 1=X
 None
 
 ## Example
-https://www.bungie.net/Platform/Group/177526/ClanMembers/
+GET https://www.bungie.net/Platform/Group/177526/ClanMembers/
  ```javascript
 {
     "Response": {

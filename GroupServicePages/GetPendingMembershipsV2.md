@@ -4,7 +4,7 @@
 Get a paged list of pending members for a given group.
 * **URI:** [[/Group/{groupId}/Members/PendingV2/|https://www.bungie.net/Platform/Group/{groupId}/Members/PendingV2/]]
 * **Method:** GET
-* **Accessibility:** Public
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -22,7 +22,7 @@ currentPage | The current page to return. Starts at 1.
 None
 
 ## Example
-https://www.bungie.net/Platform/Group/39966/Members/PendingV2/
+GET https://www.bungie.net/Platform/Group/39966/Members/PendingV2/
  ```javascript
 {
     "Response": {

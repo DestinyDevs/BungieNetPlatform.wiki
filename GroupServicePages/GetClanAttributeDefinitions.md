@@ -18,7 +18,7 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/Group/GetClanAttributeDefinitions/
+GET https://www.bungie.net/Platform/Group/GetClanAttributeDefinitions/
  ```javascript
 {
     "Response": [

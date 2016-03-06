@@ -15,7 +15,15 @@ None
 None
 
 ### JSON POST Parameters
-None
+Name | Description
+---- | -----------
+ignoredItemId | A valid ignoredItemId
+[[ignoredItemType|Enums#IgnoredItemType]] | The type of item to ignore.
+comment | 
+reason | 
+itemContextId | 
+itemContextType | 
+ModeratorRequest | 
 
 ## Example
 POST https://www.bungie.net/Platform/Ignore/Ignore/

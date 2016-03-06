@@ -19,8 +19,8 @@ populatefriends | true or false.
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-contents.searchValue | 
-contents.searchType | 
+contents.searchValue | Group name to search for.
+contents.searchType | Default 0.
 creationDate | 
 currentPage | The current page to return. Starts at 1.
 groupMemberCountFilter | 
