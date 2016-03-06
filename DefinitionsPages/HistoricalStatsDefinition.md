@@ -1,6 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
+The historicalStatsDefinition holds static information about activity stats that are aggregated over time.
 
 ## Stats
 * **Entries:** 1733

@@ -1,6 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
+The directorBookDefinition represents the structure used to feed the home screen (called the Director) in Destiny while sitting in Orbit. At one point, the image assets in this definition could be used to render the Director outside of the game however they are now out of date.
 
 ## Stats
 * **Entries:** 9

@@ -1,6 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
+The vendorDefinition holds static information about each vendor found within Destiny. This includes kiosks and the vault.
 
 ## Stats
 * **Entries:** 33

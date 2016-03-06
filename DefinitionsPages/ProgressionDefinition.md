@@ -1,6 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
+The progressionDefinition represents static progression information for a given object within Destiny such as Bounties, Items, and Activities.
 
 ## Stats
 * **Entries:** 243
