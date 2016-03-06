@@ -11,7 +11,7 @@ Returns the Grimoire for a given account.
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | 
 
 ### Query String Parameters

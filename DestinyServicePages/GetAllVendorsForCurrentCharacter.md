@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 characterId | 
 
 ### Query String Parameters

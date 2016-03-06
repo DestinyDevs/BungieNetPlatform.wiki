@@ -11,7 +11,7 @@ Returns Destiny account information for the supplied membership.
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | 
 
 ### Query String Parameters

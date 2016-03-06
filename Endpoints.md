@@ -31,7 +31,7 @@ POST | [[RegisterMobileAppPair|RegisterMobileAppPair]] | /User/RegisterMobileApp
 GET | [[SearchUsers|SearchUsers]] | /User/SearchUsers/
 GET | [[SearchUsersPaged|SearchUsersPaged]] | /User/SearchUsersPaged/{searchTerm}/{page}/
 GET | [[SearchUsersPagedV2|SearchUsersPagedV2]] | /User/SearchUsersPaged/{searchTerm}/{page}/{h}/
-POST | [[SetAcknowledged|SetAcknowledged]] | /User/Acknowledged/{f}/
+POST | [[SetAcknowledged|SetAcknowledged]] | /User/Acknowledged/{ackId}/
 POST | [[UnregisterMobileAppPair|UnregisterMobileAppPair]] | /User/UnregisterMobileAppPair/{e}/
 POST | [[UpdateNotificationSetting|UpdateNotificationSetting]] | /User/Notification/Update/
 POST | [[UpdateStateInfoForMobileAppPair|UpdateStateInfoForMobileAppPair]] | /User/UpdateStateInfoForMobileAppPair/

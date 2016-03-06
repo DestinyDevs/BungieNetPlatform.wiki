@@ -17,7 +17,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 itemId | 
 characterId | 
 

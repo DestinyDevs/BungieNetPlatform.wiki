@@ -12,7 +12,7 @@
 Name | Description
 ---- | -----------
 groupId | 
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 
 ### Query String Parameters
 None

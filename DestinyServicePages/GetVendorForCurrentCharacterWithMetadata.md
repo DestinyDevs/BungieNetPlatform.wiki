@@ -11,7 +11,7 @@ Returns information about a Vendor for a given Destiny character with metadata.
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 characterId | A valid characterId that is associated with the given account.
 vendorId | A valid vendorId.
 

@@ -11,7 +11,7 @@ Returns leaderboard stats compared against friends. Note you may need to re-auth
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | 
 
 ### Query String Parameters

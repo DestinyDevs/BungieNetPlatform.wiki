@@ -11,7 +11,7 @@ Returns Destiny excellence badges for a given account. No longer in use.
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | 
 
 ### Query String Parameters

@@ -12,7 +12,7 @@ Returns the account information for the given membershipId and type, including a
 Name | Description
 ---- | -----------
 membershipId | A valid Bungie.net membership ID.
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 
 ### Query String Parameters
 None

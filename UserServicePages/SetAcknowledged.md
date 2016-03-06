@@ -2,7 +2,7 @@
 
 ## Info
 Acknowledges that the user has viewed a given notification, (ie new Grimoire Card)
-* **URI:** [[/User/Acknowledged/{f}/|https://www.bungie.net/Platform/User/Acknowledged/{f}/]]
+* **URI:** [[/User/Acknowledged/{ackId}/|https://www.bungie.net/Platform/User/Acknowledged/{ackId}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -11,7 +11,7 @@ Acknowledges that the user has viewed a given notification, (ie new Grimoire Car
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+ackId | 
 
 ### Query String Parameters
 None

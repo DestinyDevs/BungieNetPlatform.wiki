@@ -17,7 +17,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-membershipType | 
+[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | A valid membership ID.
 characterId | A valid character ID.
 itemId | The unique item hash of the quest item.
