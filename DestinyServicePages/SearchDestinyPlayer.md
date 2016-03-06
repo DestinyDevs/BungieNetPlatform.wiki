@@ -21,8 +21,8 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/SearchDestinyPlayer/2/lowlines/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/SearchDestinyPlayer/2/lowlines/
+```javascript
 {
     "Response": [
         {

@@ -23,8 +23,8 @@ accountId | A valid destinyMembershipId.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/2/MyAccount/Vault/?accountId=4611686018428939884
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/2/MyAccount/Vault/?accountId=4611686018428939884
+```javascript
 {
     "Response": {
         "data": {

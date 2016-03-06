@@ -14,7 +14,7 @@ Name | Description
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 characterId | A valid characterId that is associated with the given account.
 vendorId | A valid vendorId.
-itemId | A valid vendorItemIndex see [[GetDestinyAccountCharacterVendor]]
+itemId | A valid vendorItemIndex see [[GetVendorForCurrentCharacter]]
 
 ### Query String Parameters
 Name | Description
@@ -25,8 +25,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendor/134701236/Item/15/Metadata/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendor/134701236/Item/15/Metadata/
+```javascript
 {
     "Response": {
         "data": {
