@@ -19,7 +19,7 @@ Name | Description
 ---- | -----------
 membershipType | 
 characterId | A valid characterId associated with the logged in account.
-itemIds][ | 
+itemIds | 
 
 ## Example
 POST https://www.bungie.net/Platform/Destiny/EquipItems/
