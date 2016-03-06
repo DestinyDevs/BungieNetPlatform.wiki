@@ -11,7 +11,7 @@ Returns the account information for the given membershipId and type, including a
 ### Path Parameters
 Name | Description
 ---- | -----------
-membershipId | Destiny membership ID.
+membershipId | A valid Bungie.net membership ID.
 membershipType | 
 
 ### Query String Parameters
@@ -21,7 +21,7 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/User/GetBungieAccount/8011/254/
+GET https://www.bungie.net/Platform/User/GetBungieAccount/8011/254/
  ```javascript
 {
     "Response": {
