@@ -193,7 +193,7 @@ POST | [[DesignateClanFounderForMigration|DesignateClanFounderForMigration]] | /
 POST | [[DisableClanForGroup|DisableClanForGroup]] | /Group/{groupId}/Clans/Disable/{clanMembershipType}/
 POST | [[DisbandAlliance|DisbandAlliance]] | /Group/{groupId}/BreakAllAlliances/
 POST | [[EditGroup|EditGroup]] | /Group/{groupId}/Edit/
-POST | [[EditGroupMembership|EditGroupMembership]] | /Group/{groupId}/Members/{membershipId}/SetMembershipType/{membershipType}/
+POST | [[EditGroupMembership|EditGroupMembership]] | /Group/{groupId}/Members/{membershipId}/SetMembershipType/{groupMembershipType}/
 POST | [[EditGroupV2|EditGroupV2]] | /Group/{groupId}/EditV2/
 POST | [[EnableClanForGroup|EnableClanForGroup]] | /Group/{groupId}/Clans/Enable/{clanMembershipType}/
 POST | [[FollowGroupsWithGroup|FollowGroupsWithGroup]] | /Group/{groupId}/FollowList/

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/BreakAllAlliances/|https://www.bungie.net/Platform/Group/{groupId}/BreakAllAlliances/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters
@@ -20,6 +20,16 @@ None
 None
 
 ## Example
-
+POST https://www.bungie.net/Platform/Group/177526/BreakAllAlliances/
+```javascript
+{
+    "Response": 0,
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {}
+}
+```
 
 ## References

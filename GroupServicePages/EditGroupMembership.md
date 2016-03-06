@@ -2,7 +2,7 @@
 
 ## Info
 Changes the group membership type for a user. 
-* **URI:** [[/Group/{groupId}/Members/{membershipId}/SetMembershipType/{membershipType}/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/SetMembershipType/{membershipType}/]]
+* **URI:** [[/Group/{groupId}/Members/{membershipId}/SetMembershipType/{groupMembershipType}/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/SetMembershipType/{groupMembershipType}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 groupId | A valid groupId.
 membershipId | A valid Bungie.net membershipId that is in the group.
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
+groupMembershipType | A valid group membershipType. 0=Member, 1=Admin, 2=Founder (probably will throw an error)
 
 ### Query String Parameters
 Name | Description

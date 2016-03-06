@@ -20,7 +20,7 @@ None
 Name | Description
 ---- | -----------
 message | A message to send to the pending member.
-membershipIds | 
+membershipIds | An array of Bungie.net membershipIds.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Members/DenyList/
