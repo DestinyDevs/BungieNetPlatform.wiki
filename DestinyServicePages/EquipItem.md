@@ -19,7 +19,7 @@ Name | Description
 ---- | -----------
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 itemId | The instanceId of an equipable item.
-characterId | The character that the item is attached to.
+characterId | A valid characterId that is associated with the given account.
 
 ## Example
 POST https://www.bungie.net/Platform/Destiny/EquipItem

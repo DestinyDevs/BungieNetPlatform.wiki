@@ -18,7 +18,7 @@ None
 Name | Description
 ---- | -----------
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
-characterId | A valid characterId associated with the logged in account.
+characterId | A valid characterId that is associated with the given account.
 itemIds | An array of item instanceIds to equip.
 
 ## Example

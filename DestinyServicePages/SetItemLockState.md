@@ -19,7 +19,7 @@ Name | Description
 ---- | -----------
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 itemId | A valid instanceId of an item to lock/unlock.
-characterId | A valid Destiny characterId.
+characterId | A valid characterId that is associated with the given account.
 state | The item lock state, true to lock, false to unlock.
 
 ## Example

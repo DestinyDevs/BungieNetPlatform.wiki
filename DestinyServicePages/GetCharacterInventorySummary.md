@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 destinyMembershipId | A valid destinyMembershipId.
-characterId | 
+characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description

@@ -21,7 +21,7 @@ Name | Description
 itemReferenceHash | The inventoryItemHash for an item.
 itemId | The instanceId of an equipable item. Should be "0" otherwise.
 stackSize | How many items to transfer. Should be "1" for equipable items.
-characterId | The characterId the item is being moved to or from.
+characterId | A valid characterId that is associated with the given account.
 transferToVault | Move the item to or from the vault; true or false
 
 ## Example

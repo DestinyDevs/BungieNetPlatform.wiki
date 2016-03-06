@@ -18,7 +18,7 @@ characterId | A valid characterId that is associated with the given account.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-mode | 
+[[mode|Enums#DestinyActivityModeType]] | Game mode to return. Required.
 count | The number of results to return.
 page | The current page to return. Starts at 1.
 definitions | Include definitions in the response. Use while testing.
@@ -27,8 +27,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/ActivityHistory/2/4611686018428939884/2305843009214854213/?mode=ArenaChallenge
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Stats/ActivityHistory/2/4611686018428939884/2305843009214854213/?mode=ArenaChallenge
+```javascript
 {
     "Response": {
         "data": {

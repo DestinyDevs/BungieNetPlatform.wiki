@@ -24,8 +24,9 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/2/Account/4611686018428939884/Character/2305843009234425075/Advisors/
- Note: Response has been truncated.
+GET https://www.bungie.net/Platform/Destiny/2/Account/4611686018428939884/Character/2305843009234425075/Advisors/
+
+Note: Response has been truncated.
 ```javascript
 {
     "Response": {

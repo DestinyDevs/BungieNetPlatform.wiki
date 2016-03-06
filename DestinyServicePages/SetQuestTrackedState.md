@@ -19,7 +19,7 @@ Name | Description
 ---- | -----------
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 membershipId | A valid membership ID.
-characterId | A valid character ID.
+characterId | A valid characterId that is associated with the given account.
 itemId | The unique item hash of the quest item.
 state | true = tracked, false = not-tracked
 
