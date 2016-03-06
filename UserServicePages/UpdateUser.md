@@ -15,7 +15,23 @@ None
 None
 
 ### JSON POST Parameters
-None
+Name | Description
+---- | -----------
+about | 
+adultMode | 
+displayName | 
+emailAddress | 
+emailUsage | 
+locale | 
+localeInheritDefault | 
+profilePicture | 
+profileTheme | 
+showActivity | 
+showFacebookPublic | 
+showGamertagPublic | 
+showGroupMessaging | 
+showPsnPublic | 
+uniqueName | 
 
 ## Example
 POST https://www.bungie.net/Platform/User/UpdateUser/
