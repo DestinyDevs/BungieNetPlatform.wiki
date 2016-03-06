@@ -18,7 +18,7 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/User/GetAvailableThemes/
+GET https://www.bungie.net/Platform/User/GetAvailableThemes/
  ```javascript
 {
     "Response": [
