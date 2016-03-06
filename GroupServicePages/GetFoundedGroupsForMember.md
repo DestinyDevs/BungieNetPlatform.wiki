@@ -12,7 +12,7 @@
 Name | Description
 ---- | -----------
 membershipId | 
-currentPage | 
+currentPage | The current page to return. Starts at 1.
 
 ### Query String Parameters
 Name | Description

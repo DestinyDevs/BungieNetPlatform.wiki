@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 groupId | A valid groupId.
 clanMembershipType | A valid clan membership type. 1=Xbox, 2=PSN
-currentPage | The current page. Starts at 1.
+currentPage | The current page to return. Starts at 1.
 
 ### Query String Parameters
 None

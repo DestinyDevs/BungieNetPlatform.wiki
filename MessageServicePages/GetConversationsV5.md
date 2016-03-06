@@ -11,7 +11,7 @@ Returns a paged list of conversations for the current user.
 ### Path Parameters
 Name | Description
 ---- | -----------
-currentPage | The current page. Starts at 1.
+currentPage | The current page to return. Starts at 1.
 
 ### Query String Parameters
 Name | Description

@@ -17,7 +17,7 @@ groupId | A valid groupId.
 Name | Description
 ---- | -----------
 itemsPerPage | Items per page. Default is 10.
-currentPage | The current page. Starts at 1. Required.
+currentPage | The current page to return. Starts at 1.
 
 ### JSON POST Parameters
 None

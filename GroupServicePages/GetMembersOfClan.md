@@ -16,7 +16,7 @@ groupId | A valid groupId.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-currentPage | The current page. Starts at 1. Required.
+currentPage | The current page to return. Starts at 1.
 memberType | Default is -1. -1=All Members, 0=Member, 1=Admin, 2=Founder
 sort | Default is 0.
 platformType | A valid clan membership type. Default is 0. Required. 0=None, 1=Xbox, 2=PSN

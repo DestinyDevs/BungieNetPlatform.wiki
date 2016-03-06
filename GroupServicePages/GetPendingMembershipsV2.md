@@ -16,7 +16,7 @@ groupId | A valid groupId.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-currentPage | The current page of results to return. Starts at 1.
+currentPage | The current page to return. Starts at 1.
 
 ### JSON POST Parameters
 None

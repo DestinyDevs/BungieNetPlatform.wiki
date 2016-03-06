@@ -14,7 +14,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-page | The page offset.
+page | The current page to return. Starts at 1.
 count | The number of results per page. Default is 10.
 name | Filter by name.
 direction | 

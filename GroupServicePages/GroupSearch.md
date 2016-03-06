@@ -22,7 +22,7 @@ Name | Description
 contents.searchValue | 
 contents.searchType | 
 creationDate | 
-currentPage | The current page. Starts at 1.
+currentPage | The current page to return. Starts at 1.
 groupMemberCountFilter | 
 itemsPerPage | Number of results per page. Default is 10.
 localeFilter | 

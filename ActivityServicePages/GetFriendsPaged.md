@@ -2,7 +2,7 @@
 
 ## Info
 Returns a list of friends for a given membershipType.
-* **URI:** [[/Activity/Friends/Paged/{membershipType}/{page}/|https://www.bungie.net/Platform/Activity/Friends/Paged/{membershipType}/{page}/]]
+* **URI:** [[/Activity/Friends/Paged/{membershipType}/{currentPage}/|https://www.bungie.net/Platform/Activity/Friends/Paged/{membershipType}/{currentPage}/]]
 * **Method:** GET
 * **Accessibility:** Private
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -12,7 +12,7 @@ Returns a list of friends for a given membershipType.
 Name | Description
 ---- | -----------
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-page | The current page to return. Starts at 1.
+currentPage | The current page to return. Starts at 1.
 
 ### Query String Parameters
 None

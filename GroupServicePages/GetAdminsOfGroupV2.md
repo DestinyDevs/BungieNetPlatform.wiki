@@ -17,7 +17,7 @@ g |
 Name | Description
 ---- | -----------
 itemsPerPage | Items per page. Default is 10.
-currentPage | The current page. Starts at 1.
+currentPage | The current page to return. Starts at 1.
 
 ### JSON POST Parameters
 None

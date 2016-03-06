@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-page | 
+page | The current page to return. Starts at 1.
 pageSize | 
 group | 
 sort | 

@@ -12,7 +12,7 @@
 Name | Description
 ---- | -----------
 searchTerm | 
-page | 
+page | The current page to return. Starts at 1.
 
 ### Query String Parameters
 None

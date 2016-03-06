@@ -158,7 +158,7 @@ GET | [[GetForumActivityForUser|GetForumActivityForUser]] | /Activity/User/{j}/A
 GET | [[GetForumActivityForUserV2|GetForumActivityForUserV2]] | /Activity/User/{i}/Activities/ForumsV2/
 GET | [[GetFriends|GetFriends]] | /Activity/Friends/
 GET | [[GetFriendsAllNoPresence|GetFriendsAllNoPresence]] | /Activity/Friends/AllNoPresence/{e}/
-GET | [[GetFriendsPaged|GetFriendsPaged]] | /Activity/Friends/Paged/{membershipType}/{page}/
+GET | [[GetFriendsPaged|GetFriendsPaged]] | /Activity/Friends/Paged/{membershipType}/{currentPage}/
 GET | [[GetGroupActivities|GetGroupActivities]] | /Activity/Group/{h}/Activities/
 GET | [[GetGroupsFollowedByCurrentUser|GetGroupsFollowedByCurrentUser]] | /Activity/Following/Groups/
 GET | [[GetGroupsFollowedByUser|GetGroupsFollowedByUser]] | /Activity/User/{g}/Following/Groups/

@@ -17,7 +17,7 @@ profileId | A valid Bungie.net membership ID.
 Name | Description
 ---- | -----------
 itemsperpage | The number of items per page. Default is 50.
-currentpage | The current page. Starts a 1.
+currentpage | The current page to return. Starts at 1.
 
 ### JSON POST Parameters
 None

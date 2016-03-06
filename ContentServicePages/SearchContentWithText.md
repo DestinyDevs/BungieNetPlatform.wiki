@@ -19,7 +19,7 @@ Name | Description
 head | 
 ctype | 
 tag | 
-currentpage | 
+currentpage | The current page to return. Starts at 1.
 searchtext | 
 
 ### JSON POST Parameters

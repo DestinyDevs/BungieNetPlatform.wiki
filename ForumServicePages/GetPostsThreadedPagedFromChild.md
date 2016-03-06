@@ -12,7 +12,7 @@
 Name | Description
 ---- | -----------
 childPostId | 
-page | 
+page | The current page to return. Starts at 1.
 pageSize | 
 replySize | 
 rootThreadMode | 

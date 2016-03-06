@@ -16,7 +16,7 @@ i |
 ### Query String Parameters
 Name | Description
 ---- | -----------
-currentpage | 
+currentpage | The current page to return. Starts at 1.
 format | 
 
 ### JSON POST Parameters

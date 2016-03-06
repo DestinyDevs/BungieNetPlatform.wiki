@@ -19,7 +19,7 @@ j |
 Name | Description
 ---- | -----------
 head | 
-currentpage | 
+currentpage | The current page to return. Starts at 1.
 itemsperpage | 
 
 ### JSON POST Parameters

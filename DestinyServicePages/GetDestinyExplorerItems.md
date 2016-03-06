@@ -14,7 +14,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-page | 
+page | The current page to return. Starts at 1.
 count | The number of results to return. Default is 10.
 name | 
 order | 

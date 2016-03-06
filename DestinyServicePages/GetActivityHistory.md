@@ -20,7 +20,7 @@ Name | Description
 ---- | -----------
 mode | 
 count | The number of results to return.
-page | The page offset.
+page | The current page to return. Starts at 1.
 definitions | Include definitions in the response; true or false.
 
 ### JSON POST Parameters

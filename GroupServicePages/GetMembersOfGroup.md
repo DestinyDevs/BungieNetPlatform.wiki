@@ -17,7 +17,7 @@ groupId |
 Name | Description
 ---- | -----------
 itemsPerPage | 
-currentPage | 
+currentPage | The current page to return. Starts at 1.
 memberType | 
 platformType | 
 sort | 
