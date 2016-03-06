@@ -1,7 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Returns number of bungie.net notifications
+Returns number of bungie.net notifications.
 * **URI:** [[/User/GetCounts/|https://www.bungie.net/Platform/User/GetCounts/]]
 * **Method:** GET
 * **Accessibility:** Private
@@ -18,7 +18,7 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/User/GetCounts/
+GET https://www.bungie.net/Platform/User/GetCounts/
  ```javascript
 {
    "Response":{
