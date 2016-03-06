@@ -15,6 +15,8 @@ Frontend (Pages):
 * Added dark theme using colours sourced from current [Bungie.net](https://www.bungie.net) website.
 * Code syntax highlighting supported with [highlight.js](https://highlightjs.org/) library.
 * Code examples are collapsed by default to make it easier to skim through a page.
-* Added search functionality for looking up pages by name. Runs entirely in JavaScript using a lookup table.
 * Added an "Edit Wiki" link at the top of every page to quickly go in and make changes. Note this won't update the frontend until all the static pages have been recompiled and pushed back into the repo.
 * Made tables sortable.
+
+Planned Features:
+* Add search functionality for looking up pages by name. Will entirely in JavaScript using a lookup table.
