@@ -18,8 +18,8 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/Definition/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Stats/Definition/
+```javascript
 {
     "Response": {
         "activitiesCleared": {

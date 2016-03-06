@@ -24,8 +24,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/TigerPSN/Account/4611686018428939884/Character/2305843009221011538/Activities/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/TigerPSN/Account/4611686018428939884/Character/2305843009221011538/Activities/
+```javascript
 {
     "Response": {
         "data": {

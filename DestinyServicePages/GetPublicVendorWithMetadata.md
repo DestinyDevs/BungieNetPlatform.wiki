@@ -22,8 +22,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Vendors/1527174714/Metadata/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Vendors/1527174714/Metadata/
+```javascript
 {
     "Response": {
         "data": {

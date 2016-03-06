@@ -11,7 +11,7 @@ Gets the available post game carnage report for the activity ID.
 ### Path Parameters
 Name | Description
 ---- | -----------
-activityInstanceId | 
+activityInstanceId | A valid activityInstanceId.
 
 ### Query String Parameters
 Name | Description
@@ -22,8 +22,9 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/PostGameCarnageReport/2612614223/
- This response has been truncated to make it easier to see the full structure.
+GET https://www.bungie.net/Platform/Destiny/Stats/PostGameCarnageReport/2612614223/
+
+This response has been truncated to make it easier to see the full structure.
 ```javascript
 {
     "Response": {

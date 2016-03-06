@@ -18,14 +18,15 @@ characterId | A valid characterId that is associated with the given account.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-modes | 
+[[modes|Enums#DestinyActivityModeType]] | Game modes to return. Comma separated.
 
 ### JSON POST Parameters
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/2/4611686018428939884/2305843009214854213/
- This response has been truncated to make it easier to see the full structure.
+GET https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/2/4611686018428939884/2305843009214854213/
+
+This response has been truncated to make it easier to see the full structure.
 ```javascript
 {
     "Response": {

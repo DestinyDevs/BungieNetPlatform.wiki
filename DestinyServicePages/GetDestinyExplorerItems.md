@@ -16,18 +16,18 @@ Name | Description
 ---- | -----------
 page | The current page to return. Starts at 1.
 count | The number of results to return. Default is 10.
-name | 
-order | 
+name | Filter by name.
+[[order|Enums#DestinyExplorerOrderBy]] | Order results.
 orderstathash | 
 direction | 
-rarity | 
+[[rarity|Enums#TierType]] | Filter by item rarity.
 step | 
 categories | 
 weaponPerformance | 
 impactEffects | 
 guardianAttributes | 
 lightAbilities | 
-damageTypes | 
+[[damageTypes|Enums#DamageType]] | Filter by damage type.
 matchrandomsteps | 
 definitions | Include definitions in the response. Use while testing.
 sourcecat | 
@@ -37,8 +37,8 @@ sourcehash |
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Explorer/Items/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Explorer/Items/
+```javascript
 {
     "Response": {
         "data": {

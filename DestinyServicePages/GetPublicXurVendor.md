@@ -20,8 +20,9 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Advisors/Xur/
- When Xur isn't available.
+GET https://www.bungie.net/Platform/Destiny/Advisors/Xur/
+
+When Xur isn't available.
 ```javascript
 {
     "Response": {
@@ -36,6 +37,7 @@ https://www.bungie.net/Platform/Destiny/Advisors/Xur/
     }
 }
 ```
+
 When Xur is available.
 ```javascript
 {

@@ -18,8 +18,8 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/LiveTiles
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/LiveTiles
+```javascript
 {
     "Response": [
         {

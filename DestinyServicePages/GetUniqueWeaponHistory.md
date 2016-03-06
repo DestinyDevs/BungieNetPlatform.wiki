@@ -24,8 +24,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/UniqueWeapons/2/4611686018428939884/2305843009214854213/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Stats/UniqueWeapons/2/4611686018428939884/2305843009214854213/
+```javascript
 {
     "Response": {
         "data": {

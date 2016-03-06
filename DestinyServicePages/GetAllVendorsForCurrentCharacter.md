@@ -23,6 +23,32 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
+GET https://www.bungie.net/Platform/Destiny/2/MyAccount/Character/2305843009221011538/Vendors/Summaries/
+```javascript
+{
+    "Response": {
+        "data": {
+            "vendors": [
+                {
+                    "vendorHash": 134701236,
+                    "ackState": {
+                        "needsAck": false,
+                        "ackId": ""
+                    },
+                    "nextRefreshDate": "2015-05-26T08:00:00Z",
+                    "enabled": true
+                }
+            ]
+        }
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
 
+    }
+}
+```
 
 ## References

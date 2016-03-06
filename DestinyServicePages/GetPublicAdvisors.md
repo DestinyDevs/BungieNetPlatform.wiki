@@ -20,8 +20,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Advisors
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Advisors
+```javascript
 {
     "Response": {
         "data": {

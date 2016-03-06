@@ -2,7 +2,7 @@
 
 ## Info
 Returns the specific item from the current manifest a json object.
-* **URI:** [[/Destiny/Manifest/{manifestId}/{l}/|https://www.bungie.net/Platform/Destiny/Manifest/{manifestId}/{l}/]]
+* **URI:** [[/Destiny/Manifest/{definitionType}/{definitionId}/|https://www.bungie.net/Platform/Destiny/Manifest/{definitionType}/{definitionId}/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,8 +11,8 @@ Returns the specific item from the current manifest a json object.
 ### Path Parameters
 Name | Description
 ---- | -----------
-manifestId | 
-l | 
+[[definitionType|Enums#DestinyDefinitionType]] | The type of definition to return.
+definitionId | A valid definitionId.
 
 ### Query String Parameters
 Name | Description
@@ -24,8 +24,8 @@ version |
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Manifest/1/2167126461/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Manifest/1/2167126461/
+```javascript
 {
     "Response": {
         "data": {

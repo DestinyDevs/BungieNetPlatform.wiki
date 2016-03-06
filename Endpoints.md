@@ -335,7 +335,7 @@ GET | [[GetDestinyExplorerItems|GetDestinyExplorerItems]] | /Destiny/Explorer/It
 GET | [[GetDestinyExplorerTalentNodeSteps|GetDestinyExplorerTalentNodeSteps]] | /Destiny/Explorer/TalentNodeSteps/
 GET | [[GetDestinyLiveTileContentItems|GetDestinyLiveTileContentItems]] | /Destiny/LiveTiles/
 GET | [[GetDestinyManifest|GetDestinyManifest]] | /Destiny/Manifest/
-GET | [[GetDestinySingleDefinition|GetDestinySingleDefinition]] | /Destiny/Manifest/{manifestId}/{l}/
+GET | [[GetDestinySingleDefinition|GetDestinySingleDefinition]] | /Destiny/Manifest/{definitionType}/{definitionId}/
 GET | [[GetExcellenceBadges|GetExcellenceBadges]] | /Destiny/Stats/GetExcellenceBadges/{membershipType}/{destinyMembershipId}/
 GET | [[GetGrimoireByMembership|GetGrimoireByMembership]] | /Destiny/Vanguard/Grimoire/{membershipType}/{destinyMembershipId}/
 GET | [[GetGrimoireDefinition|GetGrimoireDefinition]] | /Destiny/Vanguard/Grimoire/Definition/

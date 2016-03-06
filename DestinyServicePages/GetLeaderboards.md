@@ -17,14 +17,15 @@ destinyMembershipId | A valid destinyMembershipId.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-modes | 
+[[modes|Enums#DestinyActivityModeType]] | Game modes to return. Comma separated.
 
 ### JSON POST Parameters
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/2/4611686018428939884/
- This response has been truncated to make it easier to see the full structure.
+GET https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/2/4611686018428939884/
+
+This response has been truncated to make it easier to see the full structure.
 ```javascript
 {
     "Response": {

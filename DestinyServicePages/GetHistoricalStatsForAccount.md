@@ -17,14 +17,15 @@ destinyMembershipId | A valid destinyMembershipId.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-groups | 
+[[groups|Enums#DestinyStatsGroupType]] | Groups of stats to include, otherwise only general stats are returned. Comma separated.
 
 ### JSON POST Parameters
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/Account/2/4611686018428939884/
- This response has been truncated to make it easier to see the full structure.
+GET https://www.bungie.net/Platform/Destiny/Stats/Account/2/4611686018428939884/
+
+This response has been truncated to make it easier to see the full structure.
 ```javascript
 {
     "Response": {

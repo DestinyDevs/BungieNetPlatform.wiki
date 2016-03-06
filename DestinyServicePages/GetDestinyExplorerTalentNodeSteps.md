@@ -22,15 +22,15 @@ weaponPerformance |
 impactEffects | 
 guardianAttributes | 
 lightAbilities | 
-damageTypes | 
+[[damageTypes|Enums#DamageType]] | Filter by damage type.
 definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Explorer/TalentNodeSteps/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Explorer/TalentNodeSteps/
+```javascript
 {
     "Response": {
         "data": {

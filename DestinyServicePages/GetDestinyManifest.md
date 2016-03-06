@@ -18,8 +18,8 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Manifest/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Manifest/
+```javascript
 {
     "Response": {
         "version": "45194.15.05.13.1136-2",

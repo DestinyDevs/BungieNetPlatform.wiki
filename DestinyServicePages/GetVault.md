@@ -17,7 +17,7 @@ Name | Description
 Name | Description
 ---- | -----------
 definitions | Include definitions in the response. Use while testing.
-accountId | 
+accountId | A valid destinyMembershipId.
 
 ### JSON POST Parameters
 None

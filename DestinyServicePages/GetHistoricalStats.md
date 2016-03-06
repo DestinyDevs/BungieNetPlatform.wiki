@@ -18,9 +18,9 @@ characterId | A valid characterId that is associated with the given account.
 ### Query String Parameters
 Name | Description
 ---- | -----------
-periodType | 
-modes | 
-groups | 
+[[periodType|Enums#PeriodType]] | Indicates a specific period type to return.
+[[modes|Enums#DestinyActivityModeType]] | Game modes to return. Comma separated.
+[[groups|Enums#DestinyStatsGroupType]] | Group of stats to include, otherwise only general stats are returned. Comma separated.
 monthstart | First month to return when monthly stats are requested. Use the format YYYY-MM.
 monthend | Last month to return when monthly stats are requested. Use the format YYYY-MM.
 daystart | First day to return when daily stats are requested. Use the format YYYY-MM-DD.
@@ -30,8 +30,9 @@ dayend | Last day to return when daily stats are requested. Use the format YYYY-
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/2/4611686018428939884/2305843009214854213/
- This response has been truncated to make it easier to see the full structure.
+GET https://www.bungie.net/Platform/Destiny/Stats/2/4611686018428939884/2305843009214854213/
+
+This response has been truncated to make it easier to see the full structure.
 ```javascript
 {
     "Response": {

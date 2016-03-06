@@ -24,8 +24,8 @@ single | Return data for a single cardId.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/2/?single=101005
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Vanguard/Grimoire/2/?single=101005
+```javascript
 {
     "Response": {
         "data": {

@@ -14,15 +14,16 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-modes | 
+[[modes|Enums#DestinyActivityModeType]] | Game modes to return. Comma separated.
 code | Unknown, further testing needed.
 
 ### JSON POST Parameters
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/LeaderboardsForPsn/
- This response has been truncated to make it easier to see the full structure.
+GET https://www.bungie.net/Platform/Destiny/Stats/LeaderboardsForPsn/
+
+This response has been truncated to make it easier to see the full structure.
 ```javascript
 {
     "Response": {

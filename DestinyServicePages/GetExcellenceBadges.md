@@ -23,8 +23,8 @@ definitions | Include definitions in the response. Use while testing.
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/Stats/GetExcellenceBadges/2/4611686018428939884/?definitions=true
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/Stats/GetExcellenceBadges/2/4611686018428939884/?definitions=true
+```javascript
 {
     "Response": {
         "data": {

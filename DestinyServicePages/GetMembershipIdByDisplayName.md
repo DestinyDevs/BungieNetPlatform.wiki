@@ -23,8 +23,8 @@ ignorecase | Default is false when not specified. True to cause a caseless searc
 None
 
 ## Example
-https://www.bungie.net/Platform/Destiny/2/Stats/GetMembershipIdByDisplayName/lowlines/
- ```javascript
+GET https://www.bungie.net/Platform/Destiny/2/Stats/GetMembershipIdByDisplayName/lowlines/
+```javascript
 {
     "Response": "4611686018428939884",
     "ErrorCode": 1,
