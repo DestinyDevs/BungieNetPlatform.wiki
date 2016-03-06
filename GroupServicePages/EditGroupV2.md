@@ -38,7 +38,7 @@ isDefaultPostPublic |
 clanReviewType | 
 enableInvitationMessagingForAdmins | 
 clanName | 
-clanMembershipTypes | 
+[[clanMembershipTypes|Enums#BungieMembershipType]] | An array of clanMembershipTypes. 1=Xbox, 2=PSN, 10=Demon
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/EditV2/
