@@ -11,7 +11,7 @@ Acknowledges that the user has viewed a given notification, (ie new Grimoire Car
 ### Path Parameters
 Name | Description
 ---- | -----------
-ackId | 
+ackId | The acknowledge id of a given item.
 
 ### Query String Parameters
 None
@@ -21,7 +21,8 @@ None
 
 ## Example
 POST https://www.bungie.net/Platform/User/Acknowledged/1_68803000/
- This will acknowledge that the "Wanted: Skoriks, Archon-Slayer" Grimoire Card has been viewed.
+
+This will acknowledge that the "Wanted: Skoriks, Archon-Slayer" Grimoire Card has been viewed.
 ```javascript
 {
     "Response": true,
