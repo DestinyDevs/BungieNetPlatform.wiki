@@ -18,7 +18,7 @@ None
 None
 
 ## Example
-https://www.bungie.net/Platform/Activity/Friends/
+GET https://www.bungie.net/Platform/Activity/Friends/
  ```javascript
 {
     "ErrorCode": 224,
