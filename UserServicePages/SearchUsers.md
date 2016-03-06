@@ -1,7 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Returns the user information for the given BungieNet user name query
+Returns the user information for the given BungieNet user name query.
 * **URI:** [[/User/SearchUsers/|https://www.bungie.net/Platform/User/SearchUsers/]]
 * **Method:** GET
 * **Accessibility:** Public
@@ -14,13 +14,13 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-q | A valid BungieNet user name
+q | A valid Bungie.net username
 
 ### JSON POST Parameters
 None
 
 ## Example
-http://www.bungie.net/Platform/User/SearchUsers/?q=DeeJ
+GET http://www.bungie.net/Platform/User/SearchUsers/?q=DeeJ
  ```javascript
 {
   "Response": [
