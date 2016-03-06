@@ -20,7 +20,7 @@ None
 Name | Description
 ---- | -----------
 message | A message to include with the approval.
-membershipIds | 
+membershipIds | An array of Bungie.net membershipIds.
 
 ## Example
 POST https://www.bungie.net/Platform/Group/177526/Members/ApproveList/
