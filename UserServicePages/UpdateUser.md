@@ -18,20 +18,20 @@ None
 Name | Description
 ---- | -----------
 about | 
-adultMode | 
+adultMode | true or false
 displayName | 
 emailAddress | 
-emailUsage | 
+emailUsage | Default 31?
 locale | 
-localeInheritDefault | 
-profilePicture | 
-profileTheme | 
-showActivity | 
-showFacebookPublic | 
-showGamertagPublic | 
-showGroupMessaging | 
-showPsnPublic | 
-uniqueName | 
+localeInheritDefault | true or false
+profilePicture | A valid profilePictureId.
+profileTheme | A valid profileThemeId.
+showActivity | true or false
+showFacebookPublic | true or false
+showGamertagPublic | true or false
+showGroupMessaging | true or false
+showPsnPublic | true or false
+uniqueName | Default to membershipId.
 
 ## Example
 POST https://www.bungie.net/Platform/User/UpdateUser/
