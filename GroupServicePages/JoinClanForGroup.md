@@ -12,7 +12,7 @@ Request to join a group's clan.
 Name | Description
 ---- | -----------
 groupId | A valid groupId.
-clanMembershipType | What platform the clan is for. 1=Xbox, 2=PSN
+[[clanMembershipType|Enums#Enums#BungieMembershipType]] | A valid clan membership type. 1=Xbox, 2=PSN, 10=Demon
 
 ### Query String Parameters
 None

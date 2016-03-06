@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 groupId | A valid groupId.
 membershipId | A valid Bungie.net membershipId that is in the group.
-clanMembershipType | A valid clan membership type. 0=Member, 1=Xbox, 2=PSN
+[[clanMembershipType|Enums#Enums#BungieMembershipType]] | A valid clan membership type. 1=Xbox, 2=PSN, 10=Demon
 
 ### Query String Parameters
 None
