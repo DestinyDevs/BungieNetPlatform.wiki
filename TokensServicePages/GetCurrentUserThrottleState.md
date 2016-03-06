@@ -18,6 +18,24 @@ None
 None
 
 ## Example
+GET https://www.bungie.net/Platform/Tokens/ThrottleState/
+```javascript
+{
+    "Response": {
+        "IsThrottled": false,
+        "ThrottleExpires": "2000-01-01T00:01:00Z",
+        "NumberOfFailedAttemptsToday": 0,
+        "MaximumFailedAttemptsPerDay": 3,
+        "AgeVerificationState": true
+    },
+    "ErrorCode": 1,
+    "ThrottleSeconds": 0,
+    "ErrorStatus": "Success",
+    "Message": "Ok",
+    "MessageData": {
 
+    }
+}
+```
 
 ## References

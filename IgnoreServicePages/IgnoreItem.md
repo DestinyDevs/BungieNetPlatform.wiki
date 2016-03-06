@@ -17,7 +17,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-ignoredItemId | A valid ignoredItemId
+ignoredItemId | A valid ignoredItemId.
 [[ignoredItemType|Enums#IgnoredItemType]] | The type of item to ignore.
 comment | 
 reason | 

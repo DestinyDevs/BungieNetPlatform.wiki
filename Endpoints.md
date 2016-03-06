@@ -296,7 +296,7 @@ Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApplyOfferToCurrentDestinyMembership|ApplyOfferToCurrentDestinyMembership]] | /Tokens/ApplyOfferToCurrentDestinyMembership/{e}/{h}/
 POST | [[BreakBond|BreakBond]] | /Tokens/RAF/BreakBond/
-POST | [[ClaimAndApplyOnToken|ClaimAndApplyOnToken]] | /Tokens/ClaimAndApplyToken/{e}/
+POST | [[ClaimAndApplyOnToken|ClaimAndApplyOnToken]] | /Tokens/ClaimAndApplyToken/{tokenType}/
 POST | [[ClaimToken|ClaimToken]] | /Tokens/Claim/
 POST | [[ConsumeMarketplacePlatformCodeOffer|ConsumeMarketplacePlatformCodeOffer]] | /Tokens/ConsumeMarketplacePlatformCodeOffer/{f}/{e}/{g}/
 GET | [[GetCurrentUserOfferHistory|GetCurrentUserOfferHistory]] | /Tokens/OfferHistory/
