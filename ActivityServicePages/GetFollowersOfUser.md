@@ -2,7 +2,7 @@
 
 ## Info
 Returns a list of Bungie.net users following a given user.
-* **URI:** [[/Activity/User/{i}/Followers/|https://www.bungie.net/Platform/Activity/User/{i}/Followers/]]
+* **URI:** [[/Activity/User/{profileId}/Followers/|https://www.bungie.net/Platform/Activity/User/{profileId}/Followers/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,7 +11,7 @@ Returns a list of Bungie.net users following a given user.
 ### Path Parameters
 Name | Description
 ---- | -----------
-i | 
+profileId | A valid Bungie.net membership ID.
 
 ### Query String Parameters
 Name | Description
@@ -23,7 +23,7 @@ currentpage | The current page. Starts a 1.
 None
 
 ## Example
-https://www.bungie.net/Platform/Activity/User/5197148/Followers/
+GET https://www.bungie.net/Platform/Activity/User/5197148/Followers/
  ```javascript
 {
     "Response": {

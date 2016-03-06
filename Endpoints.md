@@ -153,7 +153,7 @@ GET | [[GetEntitiesFollowedByUser|GetEntitiesFollowedByUser]] | /Activity/User/{
 GET | [[GetEntitiesFollowedByUserV2|GetEntitiesFollowedByUserV2]] | /Activity/User/{e}/Following/V2/{g}/{f}/
 GET | [[GetFollowersOfGroup|GetFollowersOfGroup]] | /Activity/Group/{i}/Followers/
 GET | [[GetFollowersOfTag|GetFollowersOfTag]] | /Activity/Tag/Followers/
-GET | [[GetFollowersOfUser|GetFollowersOfUser]] | /Activity/User/{i}/Followers/
+GET | [[GetFollowersOfUser|GetFollowersOfUser]] | /Activity/User/{profileId}/Followers/
 GET | [[GetForumActivityForUser|GetForumActivityForUser]] | /Activity/User/{j}/Activities/Forums/
 GET | [[GetForumActivityForUserV2|GetForumActivityForUserV2]] | /Activity/User/{i}/Activities/ForumsV2/
 GET | [[GetFriends|GetFriends]] | /Activity/Friends/
