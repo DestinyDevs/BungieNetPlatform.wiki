@@ -11,7 +11,7 @@ Returns an item from a Vendor's inventory for a given character with metadata.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 characterId | A valid characterId that is associated with the given account.
 vendorId | A valid vendorId.
 itemId | A valid vendorItemIndex see [[GetDestinyAccountCharacterVendor]]

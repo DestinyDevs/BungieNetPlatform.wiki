@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 groupId | A valid groupId.
 membershipId | A valid Bungie.net membershipId that is in the group.
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 
 ### Query String Parameters
 Name | Description

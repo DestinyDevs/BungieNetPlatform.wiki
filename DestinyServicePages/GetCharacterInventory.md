@@ -11,7 +11,7 @@ Returns the inventory of a Destiny character.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | 
 characterId | A valid characterId that is associated with the given account.
 

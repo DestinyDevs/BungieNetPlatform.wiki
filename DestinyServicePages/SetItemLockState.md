@@ -17,7 +17,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 itemId | A valid instanceId of an item to lock/unlock.
 characterId | A valid Destiny characterId.
 state | The item lock state, true to lock, false to unlock.

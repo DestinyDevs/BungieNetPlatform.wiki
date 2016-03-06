@@ -11,7 +11,7 @@ Returns a list of triumph sets for a given account.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 membershipId | 
 
 ### Query String Parameters

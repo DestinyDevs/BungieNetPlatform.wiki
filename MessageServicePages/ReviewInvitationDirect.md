@@ -12,7 +12,7 @@ Respond to an invitation message.
 Name | Description
 ---- | -----------
 invitationId | A valid invitationId.
-invitationResponseState | 
+[[invitationResponseState|Enums#InvitationResponseState]] | How to respond to the invitation.
 
 ### Query String Parameters
 None

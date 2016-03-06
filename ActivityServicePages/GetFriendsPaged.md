@@ -11,7 +11,7 @@ Returns a list of friends for a given membershipType.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 page | The current page to return.
 
 ### Query String Parameters

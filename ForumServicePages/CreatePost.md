@@ -15,7 +15,17 @@ None
 None
 
 ### JSON POST Parameters
-None
+Name | Description
+---- | -----------
+body | The body of the post.
+category | 
+groupId | A valid groupId.
+isGroupPrivate | true or false
+metadata | 
+parentPostId | A valid parentPostId.
+subTopicOverride | true or false
+subject | The subject of the post.
+urlLinkOrImage | 
 
 ## Example
 POST https://www.bungie.net/Platform/Forum/CreatePost/

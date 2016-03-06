@@ -11,7 +11,7 @@ Returns a list of players by username and platform.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 displayName | A valid display name to search for.
 
 ### Query String Parameters
