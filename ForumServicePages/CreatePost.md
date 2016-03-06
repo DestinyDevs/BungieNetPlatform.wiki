@@ -18,7 +18,7 @@ None
 Name | Description
 ---- | -----------
 body | The body of the post.
-category | 
+[[category|Enums#ForumPostCategory]] | The forum post category.
 groupId | A valid groupId.
 isGroupPrivate | true or false
 metadata | 
