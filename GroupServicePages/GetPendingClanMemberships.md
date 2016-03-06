@@ -12,7 +12,7 @@ Get a paged list of pending members for a clan in a given group that the current
 Name | Description
 ---- | -----------
 groupId | A valid groupId.
-[[clanMembershipType|Enums#Enums#BungieMembershipType]] | A valid clan membership type. 1=Xbox, 2=PSN, 10=Demon
+[[clanMembershipType|Enums#BungieMembershipType]] | A valid clan membership type. 1=Xbox, 2=PSN, 10=Demon
 currentPage | The current page to return. Starts at 1.
 
 ### Query String Parameters

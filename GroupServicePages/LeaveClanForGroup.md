@@ -12,7 +12,7 @@ Leave the clan for a given group.
 Name | Description
 ---- | -----------
 groupId | A valid groupId.
-[[clanMembershipType|Enums#Enums#BungieMembershipType]] | A valid clan membership type. 1=Xbox, 2=PSN, 10=Demon
+[[clanMembershipType|Enums#BungieMembershipType]] | A valid clan membership type. 1=Xbox, 2=PSN, 10=Demon
 
 ### Query String Parameters
 None
