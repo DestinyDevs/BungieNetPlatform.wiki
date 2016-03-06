@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 
 ### Query String Parameters
 None

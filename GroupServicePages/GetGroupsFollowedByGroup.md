@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 currentPage | The current page to return. Starts at 1.
 
 ### Query String Parameters

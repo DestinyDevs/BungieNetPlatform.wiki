@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-groupId | 
+groupId | A valid groupId.
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
 
 ### Query String Parameters
