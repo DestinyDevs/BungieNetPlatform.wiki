@@ -20,10 +20,10 @@ populatefriends | true or false.
 Name | Description
 ---- | -----------
 contents.searchValue | Group name to search for.
-contents.searchType | Default 0.
+[[contents.searchType|Enums#GroupTypeSearchFilter]] | Filter by group type. Default 0.
 creationDate | 
 currentPage | The current page to return. Starts at 1.
-groupMemberCountFilter | 
+[[groupMemberCountFilter|Enums#GroupMemberCountFilter]] | Filter groups based on how many members they have.
 itemsPerPage | Number of results per page. Default is 10.
 localeFilter | 
 [[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
