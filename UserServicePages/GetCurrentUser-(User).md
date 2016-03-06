@@ -1,7 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Returns account information for the current user
+Returns account information for the current user.
 * **URI:** [[/User/GetBungieNetUser/|https://www.bungie.net/Platform/User/GetBungieNetUser/]]
 * **Method:** GET
 * **Accessibility:** Private
