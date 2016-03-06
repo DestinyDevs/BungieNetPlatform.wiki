@@ -14,7 +14,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

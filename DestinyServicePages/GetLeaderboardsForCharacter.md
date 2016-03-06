@@ -2,7 +2,7 @@
 
 ## Info
 Returns leaderboard stats for a given character compared against friends. Note you may need to re-authenticate with PSN/Xbox in order to see full rankings.
-* **URI:** [[/Destiny/Stats/Leaderboards/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/{membershipType}/{membershipId}/{characterId}/]]
+* **URI:** [[/Destiny/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/{characterId}/]]
 * **Method:** GET
 * **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,8 +11,8 @@ Returns leaderboard stats for a given character compared against friends. Note y
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters

@@ -11,13 +11,13 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 characterId | 
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

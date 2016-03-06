@@ -2,7 +2,7 @@
 
 ## Info
 Returns Destiny character information with a given characterId. This endpoint is an extended version of [[GetCharacterSummary]].
-* **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Complete/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Complete/]]
+* **URI:** [[/Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Complete/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Complete/]]
 * **Method:** GET
 * **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,14 +11,14 @@ Returns Destiny character information with a given characterId. This endpoint is
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

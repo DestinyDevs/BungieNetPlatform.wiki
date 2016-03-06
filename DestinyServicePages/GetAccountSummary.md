@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Summary/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Summary/]]
+* **URI:** [[/Destiny/{membershipType}/Account/{destinyMembershipId}/Summary/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{destinyMembershipId}/Summary/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,13 +11,13 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | 
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

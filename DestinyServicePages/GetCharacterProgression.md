@@ -2,7 +2,7 @@
 
 ## Info
 Returns progression information for a given Destiny character.
-* **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Progression/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Character/{characterId}/Progression/]]
+* **URI:** [[/Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Progression/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Progression/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,14 +11,14 @@ Returns progression information for a given Destiny character.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

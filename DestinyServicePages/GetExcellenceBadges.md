@@ -2,7 +2,7 @@
 
 ## Info
 Returns Destiny excellence badges for a given account. No longer in use.
-* **URI:** [[/Destiny/Stats/GetExcellenceBadges/{membershipType}/{membershipId}/|https://www.bungie.net/Platform/Destiny/Stats/GetExcellenceBadges/{membershipType}/{membershipId}/]]
+* **URI:** [[/Destiny/Stats/GetExcellenceBadges/{membershipType}/{destinyMembershipId}/|https://www.bungie.net/Platform/Destiny/Stats/GetExcellenceBadges/{membershipType}/{destinyMembershipId}/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,13 +11,13 @@ Returns Destiny excellence badges for a given account. No longer in use.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

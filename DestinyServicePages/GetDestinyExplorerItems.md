@@ -29,7 +29,7 @@ guardianAttributes |
 lightAbilities | 
 damageTypes | 
 matchrandomsteps | 
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 sourcecat | 
 sourcehash | 
 

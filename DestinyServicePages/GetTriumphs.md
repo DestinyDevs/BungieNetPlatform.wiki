@@ -2,7 +2,7 @@
 
 ## Info
 Returns a list of triumph sets for a given account.
-* **URI:** [[/Destiny/{membershipType}/Account/{membershipId}/Triumphs/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{membershipId}/Triumphs/]]
+* **URI:** [[/Destiny/{membershipType}/Account/{destinyMembershipId}/Triumphs/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{destinyMembershipId}/Triumphs/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,13 +11,13 @@ Returns a list of triumph sets for a given account.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 
 ### JSON POST Parameters
 None

@@ -26,7 +26,7 @@ currentPage | The current page to return. Starts at 1.
 groupMemberCountFilter | 
 itemsPerPage | Number of results per page. Default is 10.
 localeFilter | 
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 sortBy | Default 0.
 tagText | 
 

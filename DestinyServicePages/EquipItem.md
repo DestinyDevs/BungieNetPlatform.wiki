@@ -17,9 +17,9 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-itemId | 
-characterId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+itemId | The instanceId of an equipable item.
+characterId | The character that the item is attached to.
 
 ## Example
 POST https://www.bungie.net/Platform/Destiny/EquipItem
@@ -30,7 +30,7 @@ POST https://www.bungie.net/Platform/Destiny/EquipItem
     "characterId": "2305843009234425075"
 }
 ```
- ```javascript
+```javascript
 {
     "Response": 0,
     "ErrorCode": 1,

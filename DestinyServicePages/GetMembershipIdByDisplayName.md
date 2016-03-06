@@ -11,7 +11,7 @@ Returns the numerical id of a player based on their display name, zero if not fo
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 displayName | A valid PSN Id or Gamertag display name.
 
 ### Query String Parameters

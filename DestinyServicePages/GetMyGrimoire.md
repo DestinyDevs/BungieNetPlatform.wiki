@@ -11,12 +11,12 @@ Returns the Grimoire for the currently signed in account.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 
 ### Query String Parameters
 Name | Description
 ---- | -----------
-definitions | Include definitions in the response; true or false.
+definitions | Include definitions in the response. Use while testing.
 flavour | Indicates flavour stats should be included with player card data. More testing needed.
 single | Return data for a single cardId.
 

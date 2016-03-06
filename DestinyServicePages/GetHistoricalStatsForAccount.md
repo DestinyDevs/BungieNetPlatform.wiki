@@ -2,7 +2,7 @@
 
 ## Info
 Gets aggregate historical stats organized around each character for a given account.
-* **URI:** [[/Destiny/Stats/Account/{membershipType}/{membershipId}/|https://www.bungie.net/Platform/Destiny/Stats/Account/{membershipType}/{membershipId}/]]
+* **URI:** [[/Destiny/Stats/Account/{membershipType}/{destinyMembershipId}/|https://www.bungie.net/Platform/Destiny/Stats/Account/{membershipType}/{destinyMembershipId}/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,8 +11,8 @@ Gets aggregate historical stats organized around each character for a given acco
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 
 ### Query String Parameters
 Name | Description

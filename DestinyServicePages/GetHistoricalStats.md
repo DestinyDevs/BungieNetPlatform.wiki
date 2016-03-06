@@ -2,7 +2,7 @@
 
 ## Info
 Returns historical stat information about a given Destiny character.
-* **URI:** [[/Destiny/Stats/{membershipType}/{membershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/{membershipType}/{membershipId}/{characterId}/]]
+* **URI:** [[/Destiny/Stats/{membershipType}/{destinyMembershipId}/{characterId}/|https://www.bungie.net/Platform/Destiny/Stats/{membershipType}/{destinyMembershipId}/{characterId}/]]
 * **Method:** GET
 * **Accessibility:** Public
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,8 +11,8 @@ Returns historical stat information about a given Destiny character.
 ### Path Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
-membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 characterId | A valid characterId that is associated with the given account.
 
 ### Query String Parameters

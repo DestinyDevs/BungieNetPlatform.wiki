@@ -17,7 +17,7 @@ None
 ### JSON POST Parameters
 Name | Description
 ---- | -----------
-[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membership type.
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 itemReferenceHash | The inventoryItemHash for an item.
 itemId | The instanceId of an equipable item. Should be "0" otherwise.
 stackSize | How many items to transfer. Should be "1" for equipable items.
