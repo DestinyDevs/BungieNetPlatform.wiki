@@ -1,7 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-
+Returns common settings for the Bungie.net. The "systems" property can also be used to determine which services are online/offline and should be checked before making calls to the API unless your code is able to handle error responses.
 * **URI:** [[//Settings/|https://www.bungie.net/Platform//Settings/]]
 * **Method:** GET
 * **Accessibility:** 
