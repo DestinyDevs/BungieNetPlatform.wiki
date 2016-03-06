@@ -17,6 +17,7 @@ Frontend (Pages):
 * Code examples are collapsed by default to make it easier to skim through a page.
 * Added an "Edit Wiki" link at the top of every page to quickly go in and make changes. Note this won't update the frontend until all the static pages have been recompiled and pushed back into the repo.
 * Made tables sortable.
+* Added JavaScript Table of Contents generator that pulls h2-h6 tags.
 
 Planned Features:
 * Add search functionality for looking up pages by name. Will entirely in JavaScript using a lookup table.
