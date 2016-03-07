@@ -1,5 +1,5 @@
 ## Introduction
-The manifest is a collection compressed SQLite files holding static definitions of object found within Destiny. It be retrieved using the [[GetDestinyManifest]] endpoint and offers the definitions in 7 different languages.
+The manifest is a collection compressed SQLite files holding static definitions of objects found within Destiny. It be retrieved using the [[GetDestinyManifest]] endpoint and offers the definitions in 7 different languages.
 
 ## PHP 2.0
 This is an updated solution using some of the new knowledge mentioned in the old explanation (see below).
