@@ -1,5 +1,5 @@
 ## Introduction
-The [[mobile manifest|GetDestinyManifest]] endpoint provides a cached version of parts of the static information available for Destiny.
+The [[GetDestinyManifest]] endpoint provides a cached version of parts of the static information available for Destiny.
 
 ## PHP 2.0
 This is an updated solution using some of the new knowledge mentioned in the old explanation (see below).
