@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 page | The current page to return. Starts at 1.
 pageSize | The number of results to return. Seems to ignore this and returns 25 results.
-group | A valid groupId. Use 0 to all forum posts.
+group | A valid groupId. Use 0 to get all forum posts.
 [[sort|Enums#ForumTopicsSort]] | How to sort the result. Default is 0 (Default).
 [[quickDate|Enums#ForumTopicsQuickDate]] | Return results from a predefined date range. Default is 0 (All).
 [[categoryFilter|Enums#ForumTopicsCategoryFilters]] | Filter results by a topic category. Default is 0 (None).
