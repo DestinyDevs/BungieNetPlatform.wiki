@@ -4,7 +4,7 @@
 
 * **URI:** [[/Admin/Member/{e}/Reports/|https://www.bungie.net/Platform/Admin/Member/{e}/Reports/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters

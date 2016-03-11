@@ -12,7 +12,7 @@
     "identifier": "CREDITS",
     "activityTypeName": "Story",
     "activityTypeDescription": "Embark on adventures alone or with a fireteam to push back the Darkness and reclaim our lost worlds.",
-    "icon": "\/common\/destiny_content\/icons\/c487598f625c2b69319cc1f58e55623b.png",
+    "icon": "\/common\/destiny_content\/icons\/e45c33a051f926ec48a664f84117b901.png",
     "activeBackgroundVirtualPath": "\/img\/destiny_content\/ActivityTypeBackground\/Active\/ministory.png",
     "completedBackgroundVirtualPath": "\/img\/destiny_content\/ActivityTypeBackground\/Completed\/ministory.png",
     "hiddenOverrideVirtualPath": "\/img\/destiny_content\/ActivityTypeBackground\/Hidden\/ministory.png",

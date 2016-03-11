@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/Privacy/{e}/|https://www.bungie.net/Platform/Group/{groupId}/Privacy/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

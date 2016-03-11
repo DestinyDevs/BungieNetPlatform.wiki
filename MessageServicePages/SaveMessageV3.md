@@ -4,7 +4,7 @@
 
 * **URI:** [[/Message/SaveMessageV3/|https://www.bungie.net/Platform/Message/SaveMessageV3/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters

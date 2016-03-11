@@ -4,7 +4,7 @@
 
 * **URI:** [[/Admin/Assigned/|https://www.bungie.net/Platform/Admin/Assigned/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters

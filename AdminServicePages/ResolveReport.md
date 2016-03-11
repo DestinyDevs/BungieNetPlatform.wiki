@@ -4,7 +4,7 @@
 
 * **URI:** [[/Admin/Assigned/Resolve/|https://www.bungie.net/Platform/Admin/Assigned/Resolve/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/Members/Apply/|https://www.bungie.net/Platform/Group/{groupId}/Members/Apply/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

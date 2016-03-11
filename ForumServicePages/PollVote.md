@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/Poll/Vote/{g}/{e}/|https://www.bungie.net/Platform/Forum/Poll/Vote/{g}/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

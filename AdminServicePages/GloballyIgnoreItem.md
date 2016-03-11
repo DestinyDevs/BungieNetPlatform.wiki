@@ -4,7 +4,7 @@
 
 * **URI:** [[/Admin/Ignores/GloballyIgnore/|https://www.bungie.net/Platform/Admin/Ignores/GloballyIgnore/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters

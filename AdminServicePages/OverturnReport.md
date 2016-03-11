@@ -4,7 +4,7 @@
 
 * **URI:** [[/Admin/Reports/Overturn/|https://www.bungie.net/Platform/Admin/Reports/Overturn/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters

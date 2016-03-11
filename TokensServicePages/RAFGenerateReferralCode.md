@@ -4,7 +4,7 @@
 
 * **URI:** [[/Tokens/RAF/GenerateReferralCode/{e}/|https://www.bungie.net/Platform/Tokens/RAF/GenerateReferralCode/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters

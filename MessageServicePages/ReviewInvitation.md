@@ -4,7 +4,7 @@
 
 * **URI:** [[/Message/Invitations/{f}/{g}/{e}/|https://www.bungie.net/Platform/Message/Invitations/{f}/{g}/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters

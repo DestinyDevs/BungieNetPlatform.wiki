@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/Post/{f}/Moderate/|https://www.bungie.net/Platform/Forum/Post/{f}/Moderate/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

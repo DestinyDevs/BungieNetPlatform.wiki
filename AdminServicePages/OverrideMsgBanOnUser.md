@@ -4,7 +4,7 @@
 
 * **URI:** [[/Admin/Member/{e}/SetMsgBan/|https://www.bungie.net/Platform/Admin/Member/{e}/SetMsgBan/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
 
 ## Parameters

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Tokens/RAF/BreakBond/|https://www.bungie.net/Platform/Tokens/RAF/BreakBond/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters

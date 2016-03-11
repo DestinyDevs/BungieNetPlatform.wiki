@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/DeletePost/{f}/|https://www.bungie.net/Platform/Forum/DeletePost/{f}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

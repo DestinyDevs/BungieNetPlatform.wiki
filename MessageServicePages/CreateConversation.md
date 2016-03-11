@@ -4,7 +4,7 @@
 
 * **URI:** [[/Message/CreateConversation/|https://www.bungie.net/Platform/Message/CreateConversation/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters

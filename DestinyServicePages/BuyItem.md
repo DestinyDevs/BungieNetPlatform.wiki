@@ -4,7 +4,7 @@
 
 * **URI:** [[/Destiny/BuyItem/|https://www.bungie.net/Platform/Destiny/BuyItem/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters

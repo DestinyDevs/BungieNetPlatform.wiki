@@ -4,7 +4,7 @@
 
 * **URI:** [[/Ignore/Unignore/|https://www.bungie.net/Platform/Ignore/Unignore/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[IgnoreService|Endpoints#IgnoreService]]
 
 ## Parameters

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Tokens/Claim/|https://www.bungie.net/Platform/Tokens/Claim/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters

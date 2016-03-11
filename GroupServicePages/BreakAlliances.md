@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/BreakAlliances/|https://www.bungie.net/Platform/Group/{groupId}/BreakAlliances/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

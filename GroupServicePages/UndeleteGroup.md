@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/Undelete/|https://www.bungie.net/Platform/Group/{groupId}/Undelete/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

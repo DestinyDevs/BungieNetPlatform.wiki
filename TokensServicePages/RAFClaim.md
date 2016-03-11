@@ -4,7 +4,7 @@
 
 * **URI:** [[/Tokens/RAF/Claim/|https://www.bungie.net/Platform/Tokens/RAF/Claim/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Activity/Tag/Follow/|https://www.bungie.net/Platform/Activity/Tag/Follow/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
 
 ## Parameters

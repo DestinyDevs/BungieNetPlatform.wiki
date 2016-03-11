@@ -11,7 +11,7 @@
     "statHash": 2391494160,
     "statName": "Light",
     "statDescription": "Light increases your level, increasing the damage your abilities deal against higher-level enemies.",
-    "icon": "\/common\/destiny_content\/icons\/928b2335caf323a534444532072414ca.png",
+    "icon": "\/common\/destiny_content\/icons\/81b9778ff3ab42b528620a2d40c4d358.png",
     "statIdentifier": "STAT_LIGHT",
     "interpolate": false,
     "hash": 2391494160,

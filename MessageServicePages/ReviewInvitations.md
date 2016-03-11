@@ -4,7 +4,7 @@
 
 * **URI:** [[/Message/Invitations/ReviewListDirect/{e}/|https://www.bungie.net/Platform/Message/Invitations/ReviewListDirect/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters

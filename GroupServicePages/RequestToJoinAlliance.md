@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/Allies/RequestToJoin/{allyGroupId}/|https://www.bungie.net/Platform/Group/{groupId}/Allies/RequestToJoin/{allyGroupId}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

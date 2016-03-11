@@ -4,7 +4,7 @@
 
 * **URI:** [[/CommunityContent/AlterApprovalState/{e}/|https://www.bungie.net/Platform/CommunityContent/AlterApprovalState/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
 
 ## Parameters

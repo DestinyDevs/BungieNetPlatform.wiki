@@ -4,7 +4,7 @@
 
 * **URI:** [[/Ignore/Flag/|https://www.bungie.net/Platform/Ignore/Flag/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[IgnoreService|Endpoints#IgnoreService]]
 
 ## Parameters

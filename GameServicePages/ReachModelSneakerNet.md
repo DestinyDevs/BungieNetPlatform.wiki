@@ -4,7 +4,7 @@
 
 * **URI:** [[/Game/ReachModelSneakerNet/{g}/|https://www.bungie.net/Platform/Game/ReachModelSneakerNet/{g}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GameService|Endpoints#GameService]]
 
 ## Parameters

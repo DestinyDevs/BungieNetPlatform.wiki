@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/FollowList/|https://www.bungie.net/Platform/Group/{groupId}/FollowList/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

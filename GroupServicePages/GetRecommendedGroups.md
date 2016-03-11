@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/Recommended/|https://www.bungie.net/Platform/Group/Recommended/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/{groupId}/Members/{membershipId}/Deny/|https://www.bungie.net/Platform/Group/{groupId}/Members/{membershipId}/Deny/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

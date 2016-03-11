@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/MarkReplyAsAnswer/{e}/{f}/|https://www.bungie.net/Platform/Forum/MarkReplyAsAnswer/{e}/{f}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

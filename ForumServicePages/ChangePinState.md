@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/ChangePinState/{g}/{e}/|https://www.bungie.net/Platform/Forum/ChangePinState/{g}/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

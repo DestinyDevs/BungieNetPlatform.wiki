@@ -4,7 +4,7 @@
 Searches for groups matching input string.  Returns matching group information.
 * **URI:** [[/Group/Search/|https://www.bungie.net/Platform/Group/Search/]]
 * **Method:** POST
-* **Accessibility:** Public
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

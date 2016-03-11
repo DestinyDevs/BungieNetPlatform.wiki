@@ -4,7 +4,7 @@
 
 * **URI:** [[/Tokens/ApplyOfferToCurrentDestinyMembership/{e}/{h}/|https://www.bungie.net/Platform/Tokens/ApplyOfferToCurrentDestinyMembership/{e}/{h}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters

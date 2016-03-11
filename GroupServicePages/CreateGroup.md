@@ -4,7 +4,7 @@
 
 * **URI:** [[/Group/Create/|https://www.bungie.net/Platform/Group/Create/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
 
 ## Parameters

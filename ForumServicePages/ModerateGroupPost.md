@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/Post/{f}/GroupModerate/|https://www.bungie.net/Platform/Forum/Post/{f}/GroupModerate/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

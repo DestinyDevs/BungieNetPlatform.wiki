@@ -4,7 +4,7 @@
 
 * **URI:** [[/User/LinkOverride/|https://www.bungie.net/Platform/User/LinkOverride/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters

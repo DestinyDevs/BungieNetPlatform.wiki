@@ -4,7 +4,7 @@
 
 * **URI:** [[/User/RegisterMobileAppPair/|https://www.bungie.net/Platform/User/RegisterMobileAppPair/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
 
 ## Parameters

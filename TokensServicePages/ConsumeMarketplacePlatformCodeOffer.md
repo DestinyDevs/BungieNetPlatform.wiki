@@ -4,7 +4,7 @@
 
 * **URI:** [[/Tokens/ConsumeMarketplacePlatformCodeOffer/{f}/{e}/{g}/|https://www.bungie.net/Platform/Tokens/ConsumeMarketplacePlatformCodeOffer/{f}/{e}/{g}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
 
 ## Parameters

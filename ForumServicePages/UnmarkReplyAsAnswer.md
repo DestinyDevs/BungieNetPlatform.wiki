@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/UnmarkReplyAsAnswer/{e}/|https://www.bungie.net/Platform/Forum/UnmarkReplyAsAnswer/{e}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

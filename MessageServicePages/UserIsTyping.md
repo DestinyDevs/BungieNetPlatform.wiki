@@ -4,7 +4,7 @@
 
 * **URI:** [[/Message/UserIsTyping/|https://www.bungie.net/Platform/Message/UserIsTyping/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
 
 ## Parameters

@@ -4,7 +4,7 @@
 
 * **URI:** [[/Forum/RatePost/{f}/{g}/|https://www.bungie.net/Platform/Forum/RatePost/{f}/{g}/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
 
 ## Parameters

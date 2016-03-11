@@ -4,7 +4,7 @@
 
 * **URI:** [[/Destiny/{e}/RefundItem/|https://www.bungie.net/Platform/Destiny/{e}/RefundItem/]]
 * **Method:** POST
-* **Accessibility:** 
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
