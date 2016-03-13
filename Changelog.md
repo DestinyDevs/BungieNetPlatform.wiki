@@ -3,6 +3,13 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## March 13, 2016
+Added 2 new Angular modules to the frontend (see below).
+
+Frontend (Pages):
+* Added Search Wiki module.
+* Added [[API Test|API-Test]] module.
+
 ## March 6, 2016
 Initial GitHub Wiki was setup and existing pages were pulled from the old [BungieNetPlatform Wikia](http://bungienetplatform.wikia.com/wiki/Bungienetplatform_Wikia).
 
