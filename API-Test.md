@@ -12,4 +12,4 @@ This application was developed in good faith and neither your API Key or Bungie.
 
 ## Test Form
 <span class="wiki-builder">This application can only be used on the frontend.</span>
-<div id="api-test" ng-app="api-test" ng-controller="ApiCtrl" api-test></div>
+<div id="api-test" ng-controller="ApiCtrl" api-test></div>
