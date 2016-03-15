@@ -2,6 +2,8 @@
 
 ## Info
 Equips multiple items from a character's inventory and returns the updated inventory and character information. The endpoint will fail if the character is logged in and doing an activity.
+
+**Note:** This is an [experimental endpoint](https://www.bungie.net/en/Clan/Post/39966/187691777/1) that was accidentally left in. While it should work as intended, it may return [incorrect response data and has a higher bandwidth](https://www.bungie.net/en/Clan/Post/39966/196303703/0/0) than simply making multiple [[EquipItem]] requests.
 * **URI:** [[/Destiny/EquipItems/|https://www.bungie.net/Platform/Destiny/EquipItems/]]
 * **Method:** POST
 * **Accessibility:** Private
