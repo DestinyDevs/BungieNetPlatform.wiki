@@ -2,6 +2,8 @@ Whether a player is shooting enemies, racing around a track or getting headshots
 
 Note: The the time of writing, these are the only stat groups currently in use.
 
+You can get the full data structure used to generate this section [here](http://destinydevs.github.io/BungieNetPlatform/data/historical-stats.json).
+
 ## General
 General stats not tied to a specific definition. [[View List|GeneralHistoricalStats]]
 
