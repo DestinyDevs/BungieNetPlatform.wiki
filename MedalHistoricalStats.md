@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-Icon | Stat | Description
+Icon | Name | Description
 ---- | ---- | -----------
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m127ecce38e366af72054570a6fdbecd9.png) | Way of the Gun<br/>medalsAbilityGhostGunKillMulti | Kill 3 enemies with a single Golden Gun charge.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m3ec59d88f90dc142b29208f5079ebe60.png) | Cry Havoc<br/>medalsAbilityHavocKillMulti | Kill 3 enemies with a single Fist of Havoc.
