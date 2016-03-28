@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Mecher Orbiks-11]
+## Mecher Orbiks-11
 ### Info
 * **enemyId:** R1S3WantedEventMajor8
 * **enemyName:** ###R1S3WantedEventMajor8###

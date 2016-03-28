@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Abyssal Lamp]
+## Abyssal Lamp
 ### Info
 * **enemyId:** R1S2RaidMoon0LanternDisplayName
 * **enemyName:** ###R1S2RaidMoon0LanternDisplayName###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Xyor, the Unwed]
+## Xyor, the Unwed
 ### Info
 * **enemyId:** R1S1BountyMoon2Major0
 * **enemyName:** ###R1S1BountyMoon2Major0###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Scorch Captain]
+## Scorch Captain
 ### Info
 * **enemyId:** AiMajorCaptainSpearLauncherHouseOfWolves
 * **enemyName:** ###AiMajorCaptainSpearLauncherHouseOfWolves###

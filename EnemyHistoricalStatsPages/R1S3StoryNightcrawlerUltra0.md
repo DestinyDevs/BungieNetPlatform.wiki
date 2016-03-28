@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Skoriks, Archon-Slayer]
+## Skoriks, Archon-Slayer
 ### Info
 * **enemyId:** R1S3StoryNightcrawlerUltra0
 * **enemyName:** ###R1S3StoryNightcrawlerUltra0###

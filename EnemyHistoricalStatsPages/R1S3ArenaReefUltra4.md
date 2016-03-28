@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Wretched Knight]
+## Wretched Knight
 ### Info
 * **enemyId:** R1S3ArenaReefUltra4
 * **enemyName:** ###R1S3ArenaReefUltra4###

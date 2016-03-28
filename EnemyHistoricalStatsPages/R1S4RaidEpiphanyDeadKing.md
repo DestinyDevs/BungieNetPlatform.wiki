@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Oryx, The Taken King]
+## Oryx, The Taken King
 ### Info
 * **enemyId:** R1S4RaidEpiphanyDeadKing
 * **enemyName:** ###R1S4RaidEpiphanyDeadKing###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Paskin, King Baron]
+## Paskin, King Baron
 ### Info
 * **enemyId:** R1S3StoryCosmo7Major2
 * **enemyName:** ###R1S3StoryCosmo7Major2###

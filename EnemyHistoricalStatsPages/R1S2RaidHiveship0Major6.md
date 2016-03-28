@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Dredge Exploder]
+## Dredge Exploder
 ### Info
 * **enemyId:** R1S2RaidHiveship0Major6
 * **enemyName:** ###R1S2RaidHiveship0Major6###

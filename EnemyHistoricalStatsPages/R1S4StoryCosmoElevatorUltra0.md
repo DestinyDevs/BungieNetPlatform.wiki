@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Echo of Oryx]
+## Echo of Oryx
 ### Info
 * **enemyId:** R1S4StoryCosmoElevatorUltra0
 * **enemyName:** ###R1S4StoryCosmoElevatorUltra0###

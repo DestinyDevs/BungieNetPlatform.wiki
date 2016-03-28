@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Ascendant Acolyte]
+## Ascendant Acolyte
 ### Info
 * **enemyId:** HiveEliteAcolyteA
 * **enemyName:** ###HiveEliteAcolyteA###

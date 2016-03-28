@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Vechron, Spire Lord]
+## Vechron, Spire Lord
 ### Info
 * **enemyId:** R1S3StoryTraitorMajor0
 * **enemyName:** ###R1S3StoryTraitorMajor0###

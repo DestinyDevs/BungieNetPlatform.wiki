@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Depraved Goblin]
+## Depraved Goblin
 ### Info
 * **enemyId:** R1S2StrikeMars3Minor0
 * **enemyName:** ###R1S2StrikeMars3Minor0###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Valus Tlu'urn]
+## Valus Tlu'urn
 ### Info
 * **enemyId:** R1S4StrikeHiveshipOverlordUltra0
 * **enemyName:** ###R1S4StrikeHiveshipOverlordUltra0###

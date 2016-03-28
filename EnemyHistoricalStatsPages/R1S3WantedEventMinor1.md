@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Wolf Vandal]
+## Wolf Vandal
 ### Info
 * **enemyId:** R1S3WantedEventMinor1
 * **enemyName:** ###R1S3WantedEventMinor1###

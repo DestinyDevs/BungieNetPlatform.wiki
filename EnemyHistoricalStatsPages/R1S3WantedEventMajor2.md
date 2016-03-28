@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Drevis, Wolf Baroness]
+## Drevis, Wolf Baroness
 ### Info
 * **enemyId:** R1S3WantedEventMajor2
 * **enemyName:** ###R1S3WantedEventMajor2###

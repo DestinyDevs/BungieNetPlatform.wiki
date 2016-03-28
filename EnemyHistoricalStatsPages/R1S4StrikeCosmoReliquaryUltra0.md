@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [S.A.B.E.R.-2]
+## S.A.B.E.R.-2
 ### Info
 * **enemyId:** R1S4StrikeCosmoReliquaryUltra0
 * **enemyName:** ###R1S4StrikeCosmoReliquaryUltra0###

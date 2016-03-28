@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Phyksin, King Baron]
+## Phyksin, King Baron
 ### Info
 * **enemyId:** R1S2StrikeCosmo2Major0
 * **enemyName:** ###R1S2StrikeCosmo2Major0###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Thalnok, Fanatic of Crota]
+## Thalnok, Fanatic of Crota
 ### Info
 * **enemyId:** R1S4EventRobHiveshipMajor11
 * **enemyName:** ###R1S4EventRobHiveshipMajor11###

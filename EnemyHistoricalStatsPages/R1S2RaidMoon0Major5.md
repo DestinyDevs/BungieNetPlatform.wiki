@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Thrall]
+## Thrall
 ### Info
 * **enemyId:** R1S2RaidMoon0Major5
 * **enemyName:** ###R1S2RaidMoon0Major5###

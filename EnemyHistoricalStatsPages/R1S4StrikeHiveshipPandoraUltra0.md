@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Alak-Hul, The Darkblade]
+## Alak-Hul, The Darkblade
 ### Info
 * **enemyId:** R1S4StrikeHiveshipPandoraUltra0
 * **enemyName:** ###R1S4StrikeHiveshipPandoraUltra0###

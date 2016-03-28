@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Bracus Horu'usk]
+## Bracus Horu'usk
 ### Info
 * **enemyId:** R1S4EventRobHiveshipMajor0
 * **enemyName:** ###R1S4EventRobHiveshipMajor0###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Ir Anûk, Deathsinger]
+## Ir Anûk, Deathsinger
 ### Info
 * **enemyId:** R1S4RaidEpiphanyTwinWizardA
 * **enemyName:** ###R1S4RaidEpiphanyTwinWizardA###

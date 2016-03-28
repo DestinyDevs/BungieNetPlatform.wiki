@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Krughor]
+## Krughor
 ### Info
 * **enemyId:** R1S4EventRobHiveshipMajor1
 * **enemyName:** ###R1S4EventRobHiveshipMajor1###

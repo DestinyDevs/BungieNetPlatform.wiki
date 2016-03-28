@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Servant of the Eyes]
+## Servant of the Eyes
 ### Info
 * **enemyId:** R1S2BountyCosmoMinor1
 * **enemyName:** ###R1S2BountyCosmoMinor1###

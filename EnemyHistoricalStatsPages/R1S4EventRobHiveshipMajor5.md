@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Alzok Däl]
+## Alzok Däl
 ### Info
 * **enemyId:** R1S4EventRobHiveshipMajor5
 * **enemyName:** ###R1S4EventRobHiveshipMajor5###

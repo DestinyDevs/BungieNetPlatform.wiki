@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Gulrot, Unclean]
+## Gulrot, Unclean
 ### Info
 * **enemyId:** R1S3ArenaReefUltra6
 * **enemyName:** ###R1S3ArenaReefUltra6###

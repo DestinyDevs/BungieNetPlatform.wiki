@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Saviks, Queenbreaker]
+## Saviks, Queenbreaker
 ### Info
 * **enemyId:** R1S3WantedEventMajor9
 * **enemyName:** ###R1S3WantedEventMajor9###

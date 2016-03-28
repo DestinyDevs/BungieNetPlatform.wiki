@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Gatekeeper]
+## Gatekeeper
 ### Info
 * **enemyId:** R1S2RaidMoon0Major1
 * **enemyName:** ###R1S2RaidMoon0Major1###

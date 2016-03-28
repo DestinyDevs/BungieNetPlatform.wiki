@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Wolf Walker]
+## Wolf Walker
 ### Info
 * **enemyId:** R1S3StrikeMoonUltra0
 * **enemyName:** ###R1S3StrikeMoonUltra0###

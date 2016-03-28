@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Taniks, the Scarred]
+## Taniks, the Scarred
 ### Info
 * **enemyId:** R1S3StrikeMoonUltra1
 * **enemyName:** ###R1S3StrikeMoonUltra1###

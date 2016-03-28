@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Baxx, Hand of Oryx]
+## Baxx, Hand of Oryx
 ### Info
 * **enemyId:** Baxx
 * **enemyName:** ###Baxx###

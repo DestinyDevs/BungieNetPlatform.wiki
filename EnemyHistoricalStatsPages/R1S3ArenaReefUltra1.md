@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Pilot Servitor]
+## Pilot Servitor
 ### Info
 * **enemyId:** R1S3ArenaReefUltra1
 * **enemyName:** ###R1S3ArenaReefUltra1###

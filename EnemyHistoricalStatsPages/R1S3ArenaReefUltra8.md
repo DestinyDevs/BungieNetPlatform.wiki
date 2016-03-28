@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Kaliks Reborn]
+## Kaliks Reborn
 ### Info
 * **enemyId:** R1S3ArenaReefUltra8
 * **enemyName:** ###R1S3ArenaReefUltra8###

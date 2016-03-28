@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Kaliks-12]
+## Kaliks-12
 ### Info
 * **enemyId:** R1S3WantedEventMajor4
 * **enemyName:** ###R1S3WantedEventMajor4###

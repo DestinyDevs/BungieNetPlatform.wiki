@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Ir Halak, Deathsinger]
+## Ir Halak, Deathsinger
 ### Info
 * **enemyId:** R1S4RaidEpiphanyTwinWizard
 * **enemyName:** ###R1S4RaidEpiphanyTwinWizard###

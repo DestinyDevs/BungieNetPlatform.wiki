@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [The Warpriest]
+## The Warpriest
 ### Info
 * **enemyId:** R1S4RaidEpiphanyUltraKnight
 * **enemyName:** ###R1S4RaidEpiphanyUltraKnight###

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Repeater Shank]
+## Repeater Shank
 ### Info
 * **enemyId:** AiShankShockTurret
 * **enemyName:** ###AiShankShockTurret###

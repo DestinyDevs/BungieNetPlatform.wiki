@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Alzok Däl, Gornuk Däl, Zyrok Däl]
+## Alzok Däl, Gornuk Däl, Zyrok Däl
 ### Info
 * **enemyId:** R1S4EventRobHiveshipWizards
 * **enemyName:** ###R1S4EventRobHiveshipWizards###

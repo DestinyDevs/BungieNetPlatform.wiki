@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Might of Crota]
+## Might of Crota
 ### Info
 * **enemyId:** R1S2BountyCosmoUltra0
 * **enemyName:** ###R1S2BountyCosmoUltra0###

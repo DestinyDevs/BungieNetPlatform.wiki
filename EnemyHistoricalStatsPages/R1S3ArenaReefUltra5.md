@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Urrox, Flame Prince]
+## Urrox, Flame Prince
 ### Info
 * **enemyId:** R1S3ArenaReefUltra5
 * **enemyName:** ###R1S3ArenaReefUltra5###

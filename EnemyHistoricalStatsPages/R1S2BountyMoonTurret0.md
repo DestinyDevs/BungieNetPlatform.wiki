@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Soul of Crota]
+## Soul of Crota
 ### Info
 * **enemyId:** R1S2BountyMoonTurret0
 * **enemyName:** ###R1S2BountyMoonTurret0###

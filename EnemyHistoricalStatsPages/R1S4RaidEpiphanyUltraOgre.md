@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Golgoroth]
+## Golgoroth
 ### Info
 * **enemyId:** R1S4RaidEpiphanyUltraOgre
 * **enemyName:** ###R1S4RaidEpiphanyUltraOgre###

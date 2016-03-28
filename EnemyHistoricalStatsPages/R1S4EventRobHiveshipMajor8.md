@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Vorlog]
+## Vorlog
 ### Info
 * **enemyId:** R1S4EventRobHiveshipMajor8
 * **enemyName:** ###R1S4EventRobHiveshipMajor8###

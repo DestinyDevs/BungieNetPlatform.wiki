@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Urzok, the Hated]
+## Urzok, the Hated
 ### Info
 * **enemyId:** R1S2BountyCosmoMajor5
 * **enemyName:** ###R1S2BountyCosmoMajor5###

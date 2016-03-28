@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Eyes of Crota]
+## Eyes of Crota
 ### Info
 * **enemyId:** R1S2BountyCosmoMajor7
 * **enemyName:** ###R1S2BountyCosmoMajor7###

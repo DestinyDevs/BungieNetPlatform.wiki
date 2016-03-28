@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Stealth Vandal]
+## Stealth Vandal
 ### Info
 * **enemyId:** FallenMajorStealthVandalAShockBlade
 * **enemyName:** Stealth Elder Vandal

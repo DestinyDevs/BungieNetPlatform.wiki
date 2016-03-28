@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Val Aru'un]
+## Val Aru'un
 ### Info
 * **enemyId:** R1S3ArenaReefUltra2
 * **enemyName:** ###R1S3ArenaReefUltra2###

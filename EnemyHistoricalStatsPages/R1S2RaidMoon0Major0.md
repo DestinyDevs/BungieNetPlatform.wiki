@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Ir Yût, the Deathsinger]
+## Ir Yût, the Deathsinger
 ### Info
 * **enemyId:** R1S2RaidMoon0Major0
 * **enemyName:** ###R1S2RaidMoon0Major0###

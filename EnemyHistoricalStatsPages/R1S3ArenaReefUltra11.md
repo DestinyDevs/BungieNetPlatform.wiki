@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Valus Trau'ug]
+## Valus Trau'ug
 ### Info
 * **enemyId:** R1S3ArenaReefUltra11
 * **enemyName:** ###R1S3ArenaReefUltra11###

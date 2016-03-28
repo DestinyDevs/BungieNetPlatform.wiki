@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Balwûr]
+## Balwûr
 ### Info
 * **enemyId:** R1S4EventRobHiveshipMajor9
 * **enemyName:** ###R1S4EventRobHiveshipMajor9###

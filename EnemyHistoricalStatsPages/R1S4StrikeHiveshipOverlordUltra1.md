@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Valus Mau'ual]
+## Valus Mau'ual
 ### Info
 * **enemyId:** R1S4StrikeHiveshipOverlordUltra1
 * **enemyName:** ###R1S4StrikeHiveshipOverlordUltra1###

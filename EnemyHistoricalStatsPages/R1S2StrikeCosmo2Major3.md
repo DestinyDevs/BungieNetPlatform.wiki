@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Protector of the Will]
+## Protector of the Will
 ### Info
 * **enemyId:** R1S2StrikeCosmo2Major3
 * **enemyName:** ###R1S2StrikeCosmo2Major3###

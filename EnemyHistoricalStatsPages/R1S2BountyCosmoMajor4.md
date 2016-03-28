@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## [Heart of Crota]
+## Heart of Crota
 ### Info
 * **enemyId:** R1S2BountyCosmoMajor4
 * **enemyName:** ###R1S2BountyCosmoMajor4###
