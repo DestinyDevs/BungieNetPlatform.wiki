@@ -1,7 +1,7 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-ID | Name | Stats
--- | ---- | -----
+Enemy ID | Name | Stats
+-------- | ---- | -----
 [[AiMajorCaptainSpearLauncherHouseOfWolves]] | Scorch Captain | 4
 [[AiMajorShankShockTurret]] | Repeater Shank | 4
 [[AiShankExploder]] | Exploder Shank | 4
@@ -375,8 +375,8 @@ ID | Name | Stats
 
 ## Not Tracked
 These enemies do not yet have historical stats.
-ID | Name
--- | ----
+Enemy ID | Name
+-------- | ----
 [[HiveMajorThrallExploderA]] | Hallowed Thrall
 [[R1S1CosmoMajorCelebrant]] | Celebrant of Oryx
 [[R1S1EventCosmoMajorCaptain]] | Reaver Captain
