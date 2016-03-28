@@ -72,7 +72,7 @@
     ],
     "displayName": "SRL Record Book, Vol. 1",
     "displayDescription": "Sparrow Racing Logbook",
-    "icon": "\/common\/destiny_content\/icons\/9952fc2ebce6f6126e194b4964f8dc53.png",
+    "icon": "\/common\/destiny_content\/icons\/9d649f3c73dad9eb257a6e9bf3d68f36.png",
     "unavailableReason": "SRL Event Inactive",
     "hash": 3192310198,
     "index": 0

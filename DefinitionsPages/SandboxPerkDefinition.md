@@ -11,7 +11,7 @@
     "perkHash": 2152652274,
     "displayName": "Paramuscle Armature",
     "displayDescription": "Increased grenade throw distance.",
-    "displayIcon": "\/common\/destiny_content\/icons\/b21b65b5a00fd9da6407a61457c6d9f5.png",
+    "displayIcon": "\/common\/destiny_content\/icons\/2676353628d94cb42f36d5e3d6716036.png",
     "isDisplayable": true,
     "hash": 2152652274,
     "index": 0
