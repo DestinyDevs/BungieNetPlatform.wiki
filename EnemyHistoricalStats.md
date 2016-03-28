@@ -1,5 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
+## Tracked
 Enemy ID | Name | Stats
 -------- | ---- | -----
 [[AiMajorCaptainSpearLauncherHouseOfWolves]] | Scorch Captain | 4
@@ -375,6 +376,7 @@ Enemy ID | Name | Stats
 
 ## Not Tracked
 These enemies do not yet have historical stats.
+
 Enemy ID | Name
 -------- | ----
 [[HiveMajorThrallExploderA]] | Hallowed Thrall

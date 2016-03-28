@@ -3,10 +3,10 @@ Whether a player is shooting enemies, racing around a track or getting headshots
 Note: The the time of writing, these are the only stat groups currently in use.
 
 ## General
-General stats not tied to a specific definition. [[GeneralHistoricalStats|View List]]
+General stats not tied to a specific definition. [[View List|GeneralHistoricalStats]]
 
 ## Enemies
-There are up to 5 individual stats tracked for each enemy encountered in Destiny. They are named as `{statType}{enemyId}`, where statType is one of the below. Note that naming conventions are not always consistent and will require an expression to catch all variations. [[EnemyHistoricalStats|View List]]
+There are up to 5 individual stats tracked for each enemy encountered in Destiny. They are named as `{statType}{enemyId}`, where statType is one of the below. Note that naming conventions are not always consistent and will require an expression to catch all variations. [[View List|EnemyHistoricalStats]]
 
 * assistsAgainst
 * precisionKillsOf/precisionKillOf
@@ -15,16 +15,16 @@ There are up to 5 individual stats tracked for each enemy encountered in Destiny
 * killsDeathsRatio
 
 ## Activity
-These stats are tied to a specific activity instance such as how many times a player has died. [[ActivityHistoricalStats|View List]]
+These stats are tied to a specific activity instance such as how many times a player has died. [[View List|ActivityHistoricalStats]]
 
 ## Leaderboard
-These are special stats for leaderboards. [[LeaderboardHistoricalStats|View List]]
+These are special stats for leaderboards. [[View List|LeaderboardHistoricalStats]]
 
 ## Medals
-Medals are earned by doing certain achievements in PvP. [[MedalHistoricalStats|View List]]
+Medals are earned by doing certain achievements in PvP. [[View List|MedalHistoricalStats]]
 
 ## Weapons
-Each weapon type tracks 3 stats, kills (weaponKills), precisionKills (weaponPrecisionKills) and kills/precisionKills (weaponKillsPrecisionKills). [[WeaponHistoricalStats|View List]]
+Each weapon type tracks 3 stats, kills (weaponKills), precisionKills (weaponPrecisionKills) and kills/precisionKills (weaponKillsPrecisionKills). [[View List|WeaponHistoricalStats]]
 
 ## UniqueWeapons
-Same as Weapon stats except for unique weapon instances. [[UniqueWeaponHistoricalStats|View List]]
+Same as Weapon stats except for unique weapon instances. [[View List|UniqueWeaponHistoricalStats]]
