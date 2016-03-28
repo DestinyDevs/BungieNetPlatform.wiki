@@ -31,8 +31,8 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mfd3fb6025a8703cefaf9afcb996a8f48.png) | Hat Trick<br/>medalsDominionZoneCapturedSpree | In a single life, capture 3 Control zones.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m955725c8ef6419b860cad57b4c8f9b38.png) | Defender<br/>medalsDominionZoneDefenseKillSpree | In a single life, score 5 Zone Defense kills.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_ma9bf61a3706747ed8c4596d7ae537943.png) | At Any Cost<br/>medalsDominionZoneOffenseKillSpree | In a single life, kill 3 enemies while capturing a Control zone.
-  | Medal Score<br/>allMedalsScore |  
-  | Medals Earned<br/>allMedalsEarned |  
+&nbsp; | Medal Score<br/>allMedalsScore | &nbsp;
+&nbsp; | Medals Earned<br/>allMedalsEarned | &nbsp;
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mbacd26f29970ada09f819d6e308285cb.png) | First Blood<br/>medalsFirstBlood | Score the first kill in a match.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mf7552b8b42fe0cdce6baddafff91b2e4.png) | Uprising<br/>medalsFirstPlaceKillSpree | In a single match, kill the leader 3 times.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m521ab81bf41b7dfcbebad5626bb56fb8.png) | Get it Off!<br/>medalsGrenadeKillStick | Kill an enemy by sticking them with a grenade.
@@ -61,7 +61,7 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m8cc592ab584e146ed05ab24f92beace5.png) | Relic Hunter<br/>medalsSalvageZoneCapturedSpree | Help capture 3 Relic zones in a Salvage match.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m25c806bb571d215e8ae2e43285f74186.png) | Lockdown<br/>medalsTeamDominationHold1m | As a team, hold all 3 Control zones for 60 seconds.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m030491eb0af454a1321b9557ff5cfc69.png) | Strength of the Wolf<br/>medalsTeamKillSpree | As a team, kill 10 enemies with no one on your team dying.
-  | Medal: Unknown<br/>medalsUnknown |  
+&nbsp; | Medal: Unknown<br/>medalsUnknown | &nbsp;
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m2ef70c179989e54471aee1f294ef3295.png) | Gunner<br/>medalsVehicleFotcTurretKillSpree | In a single life, kill 5 players with a Turret.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m07e9665cac61596efbaee79026ed7cf5.png) | Bulldozer<br/>medalsVehicleInterceptorKillSplatter | Run over an enemy with an Interceptor.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mdb60638d8b5838cec06104204f87886b.png) | Chariot of Fire<br/>medalsVehicleInterceptorKillSpree | In a single life, kill 5 players while driving an Interceptor.
