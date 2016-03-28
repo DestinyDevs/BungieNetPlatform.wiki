@@ -3,24 +3,24 @@
 ## Tracked
 Enemy ID | Name | Race | Class | Stats
 -------- | ---- | ---- | ----- | -----
-[[AiMajorCaptainSpearLauncherHouseOfWolves]] | Scorch Captain | Fallen | FallenCaptain | 4
-[[AiMajorShankShockTurret]] | Repeater Shank | Fallen | FallenShank | 4
-[[AiShankExploder]] | Exploder Shank | Fallen | FallenShank | 4
-[[AiShankShockTurret]] | Repeater Shank | Fallen | FallenShank | 4
-[[AiShankWireRifle]] | Tracer Shank | Fallen | FallenShank | 4
-[[Baxx]] | Baxx, Hand of Oryx | Taken | TakenUltraOgreA | 3
+[[AiMajorCaptainSpearLauncherHouseOfWolves]] | [Scorch Captain]<br/>###AiMajorCaptainSpearLauncherHouseOfWolves### | Fallen | FallenCaptain | 4
+[[AiMajorShankShockTurret]] | [Repeater Shank]<br/>###AiMajorShankShockTurret### | Fallen | FallenShank | 4
+[[AiShankExploder]] | [Exploder Shank]<br/>###AiShankExploder### | Fallen | FallenShank | 4
+[[AiShankShockTurret]] | [Repeater Shank]<br/>###AiShankShockTurret### | Fallen | FallenShank | 4
+[[AiShankWireRifle]] | [Tracer Shank]<br/>###AiShankWireRifle### | Fallen | FallenShank | 4
+[[Baxx]] | [Baxx, Hand of Oryx]<br/>###Baxx### | Taken | TakenUltraOgreA | 3
 [[BossesAtVaultOfGlass]] | The Vault of Glass Bosses | &nbsp; | &nbsp; | 1
 [[Cabal]] | Cabal | Cabal | &nbsp; | 3
 [[CabalCenturion]] | Centurion | Cabal | CabalCenturion | 5
 [[CabalUltraCenturionA]] | Ultra Centurion | Cabal | CabalCenturion | 4
 [[CabalCenturionElite]] | Elite Centurion | Cabal | CabalCenturion | 4
-[[CabalChampions]] | Cabal Champions | Cabal | &nbsp; | 3
+[[CabalChampions]] | [Cabal Champions]<br/>###CabalChampions### | Cabal | &nbsp; | 3
 [[CabalColossus]] | Colossus | Cabal | CabalColossus | 5
 [[CabalColossusElite]] | Elite Colossus | Cabal | CabalColossus | 4
-[[CabalDropship]] | Harvester | Cabal | &nbsp; | 4
+[[CabalDropship]] | [Harvester]<br/>###CabalDropship### | Cabal | &nbsp; | 4
 [[CabalUltraGladiatorA]] | Ultra Colossus | Cabal | CabalColossus | 4
 [[CabalGoliath]] | Goliath Tank | Cabal | &nbsp; | 5
-[[CabalInterceptor]] | Interceptor | Cabal | &nbsp; | 4
+[[CabalInterceptor]] | [Interceptor]<br/>###CabalInterceptor### | Cabal | &nbsp; | 4
 [[CabalLegionary]] | Legionary | Cabal | CabalLegionary | 5
 [[CabalMajorCenturionA]] | Imperial Centurion | Cabal | CabalCenturion | 4
 [[CabalMajorGladiatorA]] | Imperial Colossus | Cabal | CabalColossus | 4
@@ -38,41 +38,41 @@ Enemy ID | Name | Race | Class | Stats
 [[FallenCaptainEliteShockBlade]] | Noble Captain | Fallen | FallenCaptain | 4
 [[FallenDreg]] | Dreg | Fallen | FallenDreg | 5
 [[FallenMajorCaptainA]] | Reaver Captain | Fallen | FallenCaptain | 4
-[[FallenMajorCaptainAShockBlade]] | Captain | Fallen | FallenCaptain | 4
+[[FallenMajorCaptainAShockBlade]] | [Captain]<br/>Elder Captain | Fallen | FallenCaptain | 4
 [[FallenMajorDregA]] | Reaver Dreg | Fallen | FallenDreg | 4
 [[FallenMajorDregAShockDagger]] | Dreg | Fallen | FallenDreg | 4
 [[FallenMajorDregAShrapnelLauncher]] | Dreg | Fallen | FallenDreg | 4
 [[FallenMajorServitorA]] | High Servitor | Fallen | FallenServitor | 4
 [[FallenMajorShankA]] | Reaver Shank | Fallen | FallenShank | 4
-[[FallenMajorStealthVandalA]] | Stealth Vandal | Fallen | FallenVandal | 4
-[[FallenMajorStealthVandalAShockBlade]] | Stealth Vandal | Fallen | FallenVandal | 4
-[[FallenMajorStealthVandalAWireRifle]] | Stealth Vandal | Fallen | FallenVandal | 4
+[[FallenMajorStealthVandalA]] | [Stealth Vandal]<br/>Stealth Reaver Vandal | Fallen | FallenVandal | 4
+[[FallenMajorStealthVandalAShockBlade]] | [Stealth Vandal]<br/>Stealth Elder Vandal | Fallen | FallenVandal | 4
+[[FallenMajorStealthVandalAWireRifle]] | [Stealth Vandal]<br/>Stealth Elder Vandal | Fallen | FallenVandal | 4
 [[FallenMajorVandalA]] | Reaver Vandal | Fallen | FallenVandal | 4
-[[FallenMajorVandalAShockBlade]] | Revear Vandal | Fallen | FallenVandal | 4
+[[FallenMajorVandalAShockBlade]] | [Revear Vandal]<br/>Stealth Elder Vandal | Fallen | FallenVandal | 4
 [[FallenPike]] | Pike Dreg | Fallen | FallenDreg | 5
-[[FallenReaver]] | Walker | Fallen | FallenReaver | 4
+[[FallenReaver]] | [Walker]<br/>###FallenReaver### | Fallen | FallenReaver | 4
 [[FallenServitor]] | Servitor | Fallen | FallenServitor | 5
 [[FallenUltraServitorA]] | Ultra Servitor | Fallen | FallenServitor | 4
 [[FallenServitorElite]] | Noble Servitor | Fallen | FallenServitor | 4
 [[FallenShank]] | Shank | Fallen | FallenShank | 5
-[[FallenSkiff]] | Skiff | Fallen | &nbsp; | 4
+[[FallenSkiff]] | [Skiff]<br/>###FallenSkiff### | Fallen | &nbsp; | 4
 [[FallenSpiderShank]] | ###FallenSpiderShank### | Fallen | FallenShank | 4
 [[FallenVandal]] | Vandal | Fallen | FallenVandal | 5
 [[FallenVandalElite]] | Noble Vandal | Fallen | FallenVandal | 4
 [[FallenVandalEliteShockBlade]] | Noble Vandal | Fallen | FallenVandal | 4
 [[FallenVandalStealth]] | Stealth Vandal | Fallen | FallenVandal | 4
-[[EliteHarpyA]] | Harpy Zealot | Vex | VexHarpy | 4
+[[EliteHarpyA]] | [Harpy Zealot]<br/>###EliteHarpyA### | Vex | VexHarpy | 4
 [[Hive]] | Hive | Hive | &nbsp; | 3
 [[HiveAcolyte]] | Acolyte | Hive | HiveAcolyte | 5
-[[HiveEliteAcolyteA]] | Ascendant Acolyte | Hive | HiveAcolyte | 4
-[[HiveChampions]] | Hive Champions | Hive | &nbsp; | 3
-[[HiveCutter]] | Tomb Ship | Hive | &nbsp; | 4
+[[HiveEliteAcolyteA]] | [Ascendant Acolyte]<br/>###HiveEliteAcolyteA### | Hive | HiveAcolyte | 4
+[[HiveChampions]] | [Hive Champions]<br/>###HiveChampions### | Hive | &nbsp; | 3
+[[HiveCutter]] | [Tomb Ship]<br/>###HiveCutter### | Hive | &nbsp; | 4
 [[HiveKnight]] | Knight | Hive | HiveKnight | 5
 [[HiveUltraKnightA]] | Ultra Knight | Hive | HiveKnight | 4
 [[HiveKnightElite]] | Ascendant Knight | Hive | HiveKnight | 4
 [[HiveMajorAcolyteA]] | Hallowed Acolyte | Hive | HiveAcolyte | 4
 [[HiveMajorKnightA]] | Hallowed Knight | Hive | HiveKnight | 4
-[[HiveMajorKnightACleaver]] | Knight | Hive | HiveKnight | 4
+[[HiveMajorKnightACleaver]] | [Knight]<br/>Chosen Knight | Hive | HiveKnight | 4
 [[HiveMajorOgreA]] | Hallowed Ogre | Hive | HiveOgre | 4
 [[HiveMajorThrallA]] | Hallowed Thrall | Hive | HiveThrall | 4
 [[HiveMajorWizardA]] | Hallowed Wizard | Hive | HiveWizard | 4
@@ -84,16 +84,16 @@ Enemy ID | Name | Race | Class | Stats
 [[HiveWizard]] | Wizard | Hive | HiveWizard | 5
 [[EliteHobgoblinA]] | Hobgoblin Zealot | Vex | VexHobgoblin | 4
 [[UltraHydraA]] | Ultra Hydra | Vex | VexHydra | 4
-[[Kagoor]] | Kagoor | Taken | TakenMajorWizardA | 3
+[[Kagoor]] | [Kagoor]<br/>###Kagoor### | Taken | TakenMajorWizardA | 3
 [[MajorHydraA]] | Axis Hydra | Vex | VexHydra | 4
 [[MajorStealthValdalAShockBlade]] | ###MajorStealthValdalAShockBlade### | &nbsp; | &nbsp; | 4
-[[MengoorAndCraadug]] | Mengoor and Cra'adug | Hive | &nbsp; | 3
-[[EliteOgreA]] | Ascendant Ogre | Hive | HiveOgre | 4
+[[MengoorAndCraadug]] | [Mengoor and Cra'adug]<br/>###MengoorAndCraadug### | Hive | &nbsp; | 3
+[[EliteOgreA]] | [Ascendant Ogre]<br/>###EliteOgreA### | Hive | HiveOgre | 4
 [[PlayerHunter]] | Hunter | Player | PlayerHunter | 4
 [[PlayerTitan]] | Titan | Player | PlayerTitan | 4
 [[PlayerWarlock]] | Warlock | Player | PlayerWarlock | 4
-[[PrimusTaaun]] | Primus Ta'aun | Taken | TakenUltraGladiatorA | 3
-[[R1S1BountyMoon2Major0]] | Xyor, the Unwed | Hive | HiveMajorWizardA | 4
+[[PrimusTaaun]] | [Primus Ta'aun]<br/>###PrimusTaaun### | Taken | TakenUltraGladiatorA | 3
+[[R1S1BountyMoon2Major0]] | [Xyor, the Unwed]<br/>###R1S1BountyMoon2Major0### | Hive | HiveMajorWizardA | 4
 [[R1S1EventCosmoMajor0]] | Captain | Fallen | FallenCaptain | 4
 [[R1S1EventCosmoMajor1]] | Commander | &nbsp; | &nbsp; | 4
 [[R1S1EventCosmoMajor2]] | Renegade Captain | Fallen | FallenCaptain | 4
@@ -164,7 +164,7 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S1StoryVenus5Major0]] | Grayliks, Winter Baron | Fallen | FallenMajorCaptainA | 4
 [[R1S1StoryVenus5Major1]] | Simiks-3 | Fallen | FallenMajorServitorA | 4
 [[R1S1StoryVenus6Major0]] | Kell's Guard | Fallen | FallenMajorVandalA | 4
-[[R1S1StoryVenus6Major1]] | Kell's Guard | Fallen | FallenMajorVandalA | 4
+[[R1S1StoryVenus6Major1]] | [Kell's Guard]<br/>###R1S1StoryVenus6Major1### | Fallen | FallenMajorVandalA | 4
 [[R1S1StoryVenus6Ultra0]] | Draksis, Winter Kell | Fallen | FallenUltraCaptainA | 4
 [[R1S1StoryVenus7Ultra0]] | Zydron, Gate Lord | Vex | VexUltraMinotaurA | 4
 [[R1S1StrikeCosmo1Major0]] | Naksis, Devil Baron | Fallen | FallenMajorCaptainA | 4
@@ -189,22 +189,22 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S1StrikeMoon2Ultra0]] | Phogoth, the Untamed | Hive | HiveUltraOgreA | 4
 [[R1S1StrikeVenus1Ultra0]] | Sekrion, Nexus Mind | Vex | UltraHydraA | 4
 [[R1S1StrikeVenus2Ultra0]] | Aksor, Archon Priest | Fallen | FallenUltraCaptainA | 4
-[[R1S2BountyCosmoMajor0]] | Blade of Crota | Hive | HiveMajorKnightACleaver | 4
-[[R1S2BountyCosmoMajor1]] | Sardon, Fist of Crota | Hive | HiveMajorKnightACleaver | 4
-[[R1S2BountyCosmoMajor2]] | Hand of Crota | Hive | HiveMajorKnightACleaver | 4
+[[R1S2BountyCosmoMajor0]] | [Blade of Crota]<br/>###R1S2BountyCosmoMajor0### | Hive | HiveMajorKnightACleaver | 4
+[[R1S2BountyCosmoMajor1]] | [Sardon, Fist of Crota]<br/>###R1S2BountyCosmoMajor1### | Hive | HiveMajorKnightACleaver | 4
+[[R1S2BountyCosmoMajor2]] | [Hand of Crota]<br/>###R1S2BountyCosmoMajor2### | Hive | HiveMajorKnightACleaver | 4
 [[R1S2BountyCosmoMajor3]] | ###R1S2BountyCosmoMajor3### | &nbsp; | &nbsp; | 4
-[[R1S2BountyCosmoMajor4]] | Heart of Crota | Hive | HiveWizard | 4
-[[R1S2BountyCosmoMajor5]] | Urzok, the Hated | Hive | HiveMajorKnightACleaver | 4
+[[R1S2BountyCosmoMajor4]] | [Heart of Crota]<br/>###R1S2BountyCosmoMajor4### | Hive | HiveWizard | 4
+[[R1S2BountyCosmoMajor5]] | [Urzok, the Hated]<br/>###R1S2BountyCosmoMajor5### | Hive | HiveMajorKnightACleaver | 4
 [[R1S2BountyCosmoMajor6]] | ###R1S2BountyCosmoMajor6### | &nbsp; | &nbsp; | 4
-[[R1S2BountyCosmoMajor7]] | Eyes of Crota | Hive | HiveAcolyte | 4
-[[R1S2BountyCosmoMinor0]] | Servant of the Hand | Hive | HiveThrall | 4
-[[R1S2BountyCosmoMinor1]] | Servant of the Eyes | Hive | HiveMajorKnightACleaver | 4
-[[R1S2BountyCosmoMinor2]] | Servant of the Heart | Hive | HiveAcolyte | 4
-[[R1S2BountyCosmoUltra0]] | Might of Crota | Hive | HiveOgre | 4
-[[R1S2BountyMoonMinor0]] | Watcher of Crota | Hive | HiveWizard | 4
+[[R1S2BountyCosmoMajor7]] | [Eyes of Crota]<br/>###R1S2BountyCosmoMajor7### | Hive | HiveAcolyte | 4
+[[R1S2BountyCosmoMinor0]] | [Servant of the Hand]<br/>###R1S2BountyCosmoMinor0### | Hive | HiveThrall | 4
+[[R1S2BountyCosmoMinor1]] | [Servant of the Eyes]<br/>###R1S2BountyCosmoMinor1### | Hive | HiveMajorKnightACleaver | 4
+[[R1S2BountyCosmoMinor2]] | [Servant of the Heart]<br/>###R1S2BountyCosmoMinor2### | Hive | HiveAcolyte | 4
+[[R1S2BountyCosmoUltra0]] | [Might of Crota]<br/>###R1S2BountyCosmoUltra0### | Hive | HiveOgre | 4
+[[R1S2BountyMoonMinor0]] | [Watcher of Crota]<br/>###R1S2BountyMoonMinor0### | Hive | HiveWizard | 4
 [[R1S2BountyMoonMinor1]] | ###R1S2BountyMoonMinor1### | &nbsp; | &nbsp; | 4
 [[R1S2BountyMoonMinor2]] | ###R1S2BountyMoonMinor2### | &nbsp; | &nbsp; | 4
-[[R1S2BountyMoonTurret0]] | Soul of Crota | Hive | &nbsp; | 4
+[[R1S2BountyMoonTurret0]] | [Soul of Crota]<br/>###R1S2BountyMoonTurret0### | Hive | &nbsp; | 4
 [[R1S2BountyMoonUltra0]] | ###R1S2BountyMoonUltra0### | &nbsp; | &nbsp; | 4
 [[R1S2EventAnyMajor1]] | ###R1S2EventAnyMajor1### | &nbsp; | &nbsp; | 4
 [[R1S2EventCosmoMinor0]] | ###R1S2EventCosmoMinor0### | &nbsp; | &nbsp; | 4
@@ -217,81 +217,81 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S2RaidHiveship0Major3]] | ###R1S2RaidHiveship0Major3### | &nbsp; | &nbsp; | 4
 [[R1S2RaidHiveship0Major4]] | ###R1S2RaidHiveship0Major4### | &nbsp; | &nbsp; | 4
 [[R1S2RaidHiveship0Major5]] | ###R1S2RaidHiveship0Major5### | &nbsp; | &nbsp; | 4
-[[R1S2RaidHiveship0Major6]] | Dredge Exploder | Hive | HiveMajorThrallExploderA | 4
+[[R1S2RaidHiveship0Major6]] | [Dredge Exploder]<br/>###R1S2RaidHiveship0Major6### | Hive | HiveMajorThrallExploderA | 4
 [[R1S2RaidHiveship0Ultra0]] | ###R1S2RaidHiveship0Ultra0### | &nbsp; | &nbsp; | 4
 [[R1S2RaidHiveship0Ultra1]] | ###R1S2RaidHiveship0Ultra1### | &nbsp; | &nbsp; | 4
 [[R1S2RaidHiveship0Ultra2]] | ###R1S2RaidHiveship0Ultra2### | &nbsp; | &nbsp; | 4
-[[R1S2RaidMoon0LanternDisplayName]] | Abyssal Lamp | Hive | &nbsp; | 4
-[[R1S2RaidMoon0Major0]] | Ir Yût, the Deathsinger | Hive | HiveMajorWizardA | 4
-[[R1S2RaidMoon0Major1]] | Gatekeeper | Hive | HiveMajorKnightACleaver | 4
-[[R1S2RaidMoon0Major2]] | Swordbearer | Hive | HiveMajorKnightACleaver | 4
+[[R1S2RaidMoon0LanternDisplayName]] | [Abyssal Lamp]<br/>###R1S2RaidMoon0LanternDisplayName### | Hive | &nbsp; | 4
+[[R1S2RaidMoon0Major0]] | [Ir Yût, the Deathsinger]<br/>###R1S2RaidMoon0Major0### | Hive | HiveMajorWizardA | 4
+[[R1S2RaidMoon0Major1]] | [Gatekeeper]<br/>###R1S2RaidMoon0Major1### | Hive | HiveMajorKnightACleaver | 4
+[[R1S2RaidMoon0Major2]] | [Swordbearer]<br/>###R1S2RaidMoon0Major2### | Hive | HiveMajorKnightACleaver | 4
 [[R1S2RaidMoon0Major3]] | ###R1S2RaidMoon0Major3### | &nbsp; | &nbsp; | 4
 [[R1S2RaidMoon0Major4]] | ###R1S2RaidMoon0Major4### | &nbsp; | &nbsp; | 4
-[[R1S2RaidMoon0Major5]] | Thrall | Hive | HiveThrall | 4
-[[R1S2RaidMoon0Ultra0]] | Crota, Son of Oryx | Hive | HiveUltraKnightA | 4
+[[R1S2RaidMoon0Major5]] | [Thrall]<br/>###R1S2RaidMoon0Major5### | Hive | HiveThrall | 4
+[[R1S2RaidMoon0Ultra0]] | [Crota, Son of Oryx]<br/>###R1S2RaidMoon0Ultra0### | Hive | HiveUltraKnightA | 4
 [[R1S2StoryCosmo5Major0]] | ###R1S2StoryCosmo5Major0### | &nbsp; | &nbsp; | 4
 [[R1S2StoryCosmo6Ultra0]] | ###R1S2StoryCosmo6Ultra0### | &nbsp; | &nbsp; | 4
-[[R1S2StoryMoon7Major0]] | Watcher of Crota | Hive | HiveMajorWizardA | 4
+[[R1S2StoryMoon7Major0]] | [Watcher of Crota]<br/>###R1S2StoryMoon7Major0### | Hive | HiveMajorWizardA | 4
 [[R1S2StoryMoon7Major1]] | ###R1S2StoryMoon7Major1### | &nbsp; | &nbsp; | 4
 [[R1S2StrikeCosmo1Major0]] | Omnigul, the Will of Crota | Hive | HiveWizard | 4
 [[R1S2StrikeCosmo1Major1]] | ###R1S2StrikeCosmo1Major1### | &nbsp; | &nbsp; | 4
-[[R1S2StrikeCosmo2Major0]] | Phyksin, King Baron | Fallen | FallenCaptain | 4
+[[R1S2StrikeCosmo2Major0]] | [Phyksin, King Baron]<br/>###R1S2StrikeCosmo2Major0### | Fallen | FallenCaptain | 4
 [[R1S2StrikeCosmo2Major1]] | ###R1S2StrikeCosmo2Major1### | &nbsp; | &nbsp; | 4
 [[R1S2StrikeCosmo2Major2]] | ###R1S2StrikeCosmo2Major2### | &nbsp; | &nbsp; | 4
-[[R1S2StrikeCosmo2Major3]] | Protector of the Will | Hive | HiveKnight | 4
+[[R1S2StrikeCosmo2Major3]] | [Protector of the Will]<br/>###R1S2StrikeCosmo2Major3### | Hive | HiveKnight | 4
 [[R1S2StrikeCosmoMajor0]] | ###R1S2StrikeCosmoMajor0### | &nbsp; | &nbsp; | 4
 [[R1S2StrikeMars3Major0]] | ###R1S2StrikeMars3Major0### | &nbsp; | &nbsp; | 4
-[[R1S2StrikeMars3Minor0]] | Depraved Goblin | Vex | VexGoblin | 4
+[[R1S2StrikeMars3Minor0]] | [Depraved Goblin]<br/>###R1S2StrikeMars3Minor0### | Vex | VexGoblin | 4
 [[R1S2StrikeMars3Minor1]] | ###R1S2StrikeMars3Minor1### | &nbsp; | &nbsp; | 4
 [[R1S2StrikeMars3Ultra0]] | The Undying Mind | Vex | UltraHydraA | 4
-[[R1S3ArenaReefMajor0]] | Worm Keeper | Hive | HiveMajorWizardA | 4
-[[R1S3ArenaReefUltra1]] | Pilot Servitor | Fallen | FallenUltraServitorA | 4
-[[R1S3ArenaReefUltra11]] | Valus Trau'ug | Cabal | CabalUltraCenturionA | 4
-[[R1S3ArenaReefUltra12]] | Skolas, Kell of Kells | Fallen | FallenUltraCaptainA | 4
-[[R1S3ArenaReefUltra2]] | Val Aru'un | Cabal | CabalUltraCenturionA | 4
-[[R1S3ArenaReefUltra3]] | Overmind Minotaur | Vex | VexUltraMinotaurA | 4
-[[R1S3ArenaReefUltra4]] | Wretched Knight | Hive | HiveUltraKnightA | 4
-[[R1S3ArenaReefUltra5]] | Urrox, Flame Prince | Hive | HiveUltraKnightA | 4
-[[R1S3ArenaReefUltra6]] | Gulrot, Unclean | Hive | HiveUltraOgreA | 4
-[[R1S3ArenaReefUltra8]] | Kaliks Reborn | Fallen | FallenUltraServitorA | 4
-[[R1S3ArenaReefUltra9]] | Qodron, Gate Lord | Vex | VexUltraMinotaurA | 4
-[[R1S3StoryCosmo7Major0]] | Vekis, King Baron | Fallen | FallenCaptain | 4
-[[R1S3StoryCosmo7Major1]] | Yavek, Wolf Baron | Fallen | FallenCaptain | 4
-[[R1S3StoryCosmo7Major2]] | Paskin, King Baron | Fallen | FallenCaptain | 4
-[[R1S3StoryNightcrawlerUltra0]] | Skoriks, Archon-Slayer | Fallen | FallenUltraCaptainA | 4
+[[R1S3ArenaReefMajor0]] | [Worm Keeper]<br/>###R1S3ArenaReefMajor0### | Hive | HiveMajorWizardA | 4
+[[R1S3ArenaReefUltra1]] | [Pilot Servitor]<br/>###R1S3ArenaReefUltra1### | Fallen | FallenUltraServitorA | 4
+[[R1S3ArenaReefUltra11]] | [Valus Trau'ug]<br/>###R1S3ArenaReefUltra11### | Cabal | CabalUltraCenturionA | 4
+[[R1S3ArenaReefUltra12]] | [Skolas, Kell of Kells]<br/>###R1S3ArenaReefUltra12### | Fallen | FallenUltraCaptainA | 4
+[[R1S3ArenaReefUltra2]] | [Val Aru'un]<br/>###R1S3ArenaReefUltra2### | Cabal | CabalUltraCenturionA | 4
+[[R1S3ArenaReefUltra3]] | [Overmind Minotaur]<br/>###R1S3ArenaReefUltra3### | Vex | VexUltraMinotaurA | 4
+[[R1S3ArenaReefUltra4]] | [Wretched Knight]<br/>###R1S3ArenaReefUltra4### | Hive | HiveUltraKnightA | 4
+[[R1S3ArenaReefUltra5]] | [Urrox, Flame Prince]<br/>###R1S3ArenaReefUltra5### | Hive | HiveUltraKnightA | 4
+[[R1S3ArenaReefUltra6]] | [Gulrot, Unclean]<br/>###R1S3ArenaReefUltra6### | Hive | HiveUltraOgreA | 4
+[[R1S3ArenaReefUltra8]] | [Kaliks Reborn]<br/>###R1S3ArenaReefUltra8### | Fallen | FallenUltraServitorA | 4
+[[R1S3ArenaReefUltra9]] | [Qodron, Gate Lord]<br/>###R1S3ArenaReefUltra9### | Vex | VexUltraMinotaurA | 4
+[[R1S3StoryCosmo7Major0]] | [Vekis, King Baron]<br/>###R1S3StoryCosmo7Major0### | Fallen | FallenCaptain | 4
+[[R1S3StoryCosmo7Major1]] | [Yavek, Wolf Baron]<br/>###R1S3StoryCosmo7Major1### | Fallen | FallenCaptain | 4
+[[R1S3StoryCosmo7Major2]] | [Paskin, King Baron]<br/>###R1S3StoryCosmo7Major2### | Fallen | FallenCaptain | 4
+[[R1S3StoryNightcrawlerUltra0]] | [Skoriks, Archon-Slayer]<br/>###R1S3StoryNightcrawlerUltra0### | Fallen | FallenUltraCaptainA | 4
 [[R1S3StoryPactMajor0]] | ###R1S3StoryPactMajor0### | &nbsp; | &nbsp; | 4
-[[R1S3StoryPactMajor1]] | Wolf High Servitor | Fallen | FallenServitor | 4
-[[R1S3StoryPersuitMajor0]] | Silent Fang | Fallen | FallenVandal | 4
-[[R1S3StoryPersuitMajor1]] | Wolves' Guard | Fallen | FallenCaptain | 4
-[[R1S3StoryPersuitMajor2]] | Wolf High Servitor | Fallen | FallenServitor | 4
-[[R1S3StoryTraitorMajor0]] | Vechron, Spire Lord | Vex | VexMajorHarpyA | 4
-[[R1S3StoryTraitorMajor1]] | Headless Praetorian | Vex | R1S1RaidVenus0Major4 | 4
-[[R1S3StrikeMoonMajor0]] | Wolf Captain | Fallen | FallenCaptain | 4
-[[R1S3StrikeMoonUltra0]] | Wolf Walker | Fallen | FallenReaver | 4
-[[R1S3StrikeMoonUltra1]] | Taniks, the Scarred | Fallen | FallenUltraCaptainA | 4
+[[R1S3StoryPactMajor1]] | [Wolf High Servitor]<br/>###R1S3StoryPactMajor1### | Fallen | FallenServitor | 4
+[[R1S3StoryPersuitMajor0]] | [Silent Fang]<br/>###R1S3StoryPersuitMajor0### | Fallen | FallenVandal | 4
+[[R1S3StoryPersuitMajor1]] | [Wolves' Guard]<br/>###R1S3StoryPersuitMajor1### | Fallen | FallenCaptain | 4
+[[R1S3StoryPersuitMajor2]] | [Wolf High Servitor]<br/>###R1S3StoryPersuitMajor2### | Fallen | FallenServitor | 4
+[[R1S3StoryTraitorMajor0]] | [Vechron, Spire Lord]<br/>###R1S3StoryTraitorMajor0### | Vex | VexMajorHarpyA | 4
+[[R1S3StoryTraitorMajor1]] | [Headless Praetorian]<br/>###R1S3StoryTraitorMajor1### | Vex | R1S1RaidVenus0Major4 | 4
+[[R1S3StrikeMoonMajor0]] | [Wolf Captain]<br/>###R1S3StrikeMoonMajor0### | Fallen | FallenCaptain | 4
+[[R1S3StrikeMoonUltra0]] | [Wolf Walker]<br/>###R1S3StrikeMoonUltra0### | Fallen | FallenReaver | 4
+[[R1S3StrikeMoonUltra1]] | [Taniks, the Scarred]<br/>###R1S3StrikeMoonUltra1### | Fallen | FallenUltraCaptainA | 4
 [[R1S3WantedEventMajor0]] | ###R1S3WantedEventMajor0### | &nbsp; | &nbsp; | 4
-[[R1S3WantedEventMajor1]] | Grayor, Wolf Assassin | Fallen | FallenMajorVandalA | 4
-[[R1S3WantedEventMajor10]] | Weksis, The Meek | Fallen | FallenMajorDregA | 4
-[[R1S3WantedEventMajor2]] | Drevis, Wolf Baroness | Fallen | FallenMajorCaptainA | 4
-[[R1S3WantedEventMajor3]] | Pirsis, Pallas-Bane | Fallen | FallenMajorCaptainA | 4
-[[R1S3WantedEventMajor4]] | Kaliks-12 | Fallen | FallenMajorServitorA | 4
-[[R1S3WantedEventMajor5]] | Veliniks, The Ravenous | Fallen | FallenMajorVandalAShockBlade | 4
-[[R1S3WantedEventMajor6]] | Peekis, The Disavowed | Fallen | FallenMajorDregA | 4
-[[R1S3WantedEventMajor7]] | Beltrik, The Veiled | Fallen | FallenMajorCaptainA | 4
-[[R1S3WantedEventMajor8]] | Mecher Orbiks-11 | Fallen | FallenMajorServitorA | 4
-[[R1S3WantedEventMajor9]] | Saviks, Queenbreaker | Fallen | FallenMajorCaptainA | 4
-[[R1S3WantedEventMinor0]] | Wolf Scavenger | Fallen | FallenDreg | 4
-[[R1S3WantedEventMinor1]] | Wolf Vandal | Fallen | FallenVandal | 4
+[[R1S3WantedEventMajor1]] | [Grayor, Wolf Assassin]<br/>###R1S3WantedEventMajor1### | Fallen | FallenMajorVandalA | 4
+[[R1S3WantedEventMajor10]] | [Weksis, The Meek]<br/>###R1S3WantedEventMajor10### | Fallen | FallenMajorDregA | 4
+[[R1S3WantedEventMajor2]] | [Drevis, Wolf Baroness]<br/>###R1S3WantedEventMajor2### | Fallen | FallenMajorCaptainA | 4
+[[R1S3WantedEventMajor3]] | [Pirsis, Pallas-Bane]<br/>###R1S3WantedEventMajor3### | Fallen | FallenMajorCaptainA | 4
+[[R1S3WantedEventMajor4]] | [Kaliks-12]<br/>###R1S3WantedEventMajor4### | Fallen | FallenMajorServitorA | 4
+[[R1S3WantedEventMajor5]] | [Veliniks, The Ravenous]<br/>###R1S3WantedEventMajor5### | Fallen | FallenMajorVandalAShockBlade | 4
+[[R1S3WantedEventMajor6]] | [Peekis, The Disavowed]<br/>###R1S3WantedEventMajor6### | Fallen | FallenMajorDregA | 4
+[[R1S3WantedEventMajor7]] | [Beltrik, The Veiled]<br/>###R1S3WantedEventMajor7### | Fallen | FallenMajorCaptainA | 4
+[[R1S3WantedEventMajor8]] | [Mecher Orbiks-11]<br/>###R1S3WantedEventMajor8### | Fallen | FallenMajorServitorA | 4
+[[R1S3WantedEventMajor9]] | [Saviks, Queenbreaker]<br/>###R1S3WantedEventMajor9### | Fallen | FallenMajorCaptainA | 4
+[[R1S3WantedEventMinor0]] | [Wolf Scavenger]<br/>###R1S3WantedEventMinor0### | Fallen | FallenDreg | 4
+[[R1S3WantedEventMinor1]] | [Wolf Vandal]<br/>###R1S3WantedEventMinor1### | Fallen | FallenVandal | 4
 [[R1S3WantedEventMinor2]] | ###R1S3WantedEventMinor2### | &nbsp; | &nbsp; | 4
-[[R1S3WantedEventMinor3]] | Wolf Servitor | Fallen | FallenServitor | 4
-[[R1S3WantedEventMinor4]] | Wolf Stealth Vandal | Fallen | FallenMajorStealthVandalA | 4
+[[R1S3WantedEventMinor3]] | [Wolf Servitor]<br/>###R1S3WantedEventMinor3### | Fallen | FallenServitor | 4
+[[R1S3WantedEventMinor4]] | [Wolf Stealth Vandal]<br/>###R1S3WantedEventMinor4### | Fallen | FallenMajorStealthVandalA | 4
 [[R1S3WantedEventMinor5]] | ###R1S3WantedEventMinor5### | &nbsp; | &nbsp; | 4
 [[R1S3WantedEventMinor6]] | ###R1S3WantedEventMinor6### | &nbsp; | &nbsp; | 4
 [[R1S3WantedEventMinor7]] | ###R1S3WantedEventMinor7### | &nbsp; | &nbsp; | 4
-[[R1S3WantedMajor0]] | Wolf Scavenger | Fallen | FallenMajorDregA | 4
+[[R1S3WantedMajor0]] | [Wolf Scavenger]<br/>###R1S3WantedMajor0### | Fallen | FallenMajorDregA | 4
 [[R1S3WantedMajor1]] | ###R1S3WantedMajor1### | &nbsp; | &nbsp; | 4
-[[R1S3WantedMajor10]] | Silent Fang | Fallen | FallenMajorVandalA | 4
-[[R1S3WantedMajor12]] | Tracer Shank | Fallen | AiShankWireRifle | 4
+[[R1S3WantedMajor10]] | [Silent Fang]<br/>###R1S3WantedMajor10### | Fallen | FallenMajorVandalA | 4
+[[R1S3WantedMajor12]] | [Tracer Shank]<br/>###R1S3WantedMajor12### | Fallen | AiShankWireRifle | 4
 [[R1S3WantedMajor13]] | ###R1S3WantedMajor13### | &nbsp; | &nbsp; | 4
 [[R1S3WantedMajor2]] | ###R1S3WantedMajor2### | &nbsp; | &nbsp; | 4
 [[R1S3WantedMajor3]] | ###R1S3WantedMajor3### | &nbsp; | &nbsp; | 4
@@ -299,67 +299,67 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S3WantedMajor5]] | ###R1S3WantedMajor5### | &nbsp; | &nbsp; | 4
 [[R1S3WantedMajor6]] | ###R1S3WantedMajor6### | &nbsp; | &nbsp; | 4
 [[R1S3WantedMajor8]] | ###R1S3WantedMajor8### | &nbsp; | &nbsp; | 4
-[[R1S4EventRobHiveshipMajor0]] | Bracus Horu'usk | Taken | TakenMajorCenturionA | 5
-[[R1S4EventRobHiveshipMajor1]] | Krughor | Hive | HiveMajorOgreA | 4
-[[R1S4EventRobHiveshipMajor10]] | Hagrist, Blade's Edge | Hive | HiveMajorKnightACleaver | 4
-[[R1S4EventRobHiveshipMajor11]] | Thalnok, Fanatic of Crota | Hive | HiveMajorKnightACleaver | 4
+[[R1S4EventRobHiveshipMajor0]] | [Bracus Horu'usk]<br/>###R1S4EventRobHiveshipMajor0### | Taken | TakenMajorCenturionA | 5
+[[R1S4EventRobHiveshipMajor1]] | [Krughor]<br/>###R1S4EventRobHiveshipMajor1### | Hive | HiveMajorOgreA | 4
+[[R1S4EventRobHiveshipMajor10]] | [Hagrist, Blade's Edge]<br/>###R1S4EventRobHiveshipMajor10### | Hive | HiveMajorKnightACleaver | 4
+[[R1S4EventRobHiveshipMajor11]] | [Thalnok, Fanatic of Crota]<br/>###R1S4EventRobHiveshipMajor11### | Hive | HiveMajorKnightACleaver | 4
 [[R1S4EventRobHiveshipMajor12]] | ###R1S4EventRobHiveshipMajor12### | &nbsp; | &nbsp; | 4
-[[R1S4EventRobHiveshipMajor2]] | Lokaar | Hive | HiveMajorWizardA | 4
-[[R1S4EventRobHiveshipMajor3]] | Mengoor | Hive | HiveMajorKnightACleaver | 4
-[[R1S4EventRobHiveshipMajor4]] | Cra'adug | Taken | TakenKnight | 4
-[[R1S4EventRobHiveshipMajor5]] | Alzok Däl | Hive | HiveMajorWizardA | 4
-[[R1S4EventRobHiveshipMajor6]] | Gornuk Däl | Hive | HiveMajorWizardA | 4
-[[R1S4EventRobHiveshipMajor7]] | Zyrok Däl | Hive | HiveMajorWizardA | 4
-[[R1S4EventRobHiveshipMajor8]] | Vorlog | Hive | HiveMajorKnightA | 4
-[[R1S4EventRobHiveshipMajor9]] | Balwûr | Hive | HiveMajorWizardA | 4
-[[R1S4EventRobHiveshipWizards]] | Alzok Däl, Gornuk Däl, Zyrok Däl | Hive | HiveWizard | 2
-[[R1S4RaidEpiphanyDeadKing]] | Oryx, The Taken King | Taken | &nbsp; | 4
-[[R1S4RaidEpiphanyUltraKnight]] | The Warpriest | Hive | HiveKnight | 4
-[[R1S4RaidEpiphanyUltraOgre]] | Golgoroth | Hive | HiveOgre | 4
-[[R1S4RaidEpiphanyTwinWizard]] | Ir Halak, Deathsinger | Hive | HiveWizard | 4
-[[R1S4RaidEpiphanyTwinWizardA]] | Ir Anûk, Deathsinger | Hive | HiveWizard | 4
-[[R1S4StoryCosmoElevatorUltra0]] | Echo of Oryx | &nbsp; | &nbsp; | 4
-[[R1S4StoryHiveshipTopknotUltra0]] | Oryx | &nbsp; | &nbsp; | 4
-[[R1S4StoryPhobosDarksnowMajor2]] | Syrok, Word of Oryx | Taken | TakenMajorKnightA | 4
-[[R1S4StrikeCosmoReliquaryUltra0]] | S.A.B.E.R.-2 | Fallen | FallenMajorShankA | 4
-[[R1S4StrikeHiveshipOverlordUltra0]] | Valus Tlu'urn | Cabal | CabalUltraCenturionA | 4
-[[R1S4StrikeHiveshipOverlordUltra1]] | Valus Mau'ual | Cabal | CabalUltraCenturionA | 4
-[[R1S4StrikeHiveshipPandoraUltra0]] | Alak-Hul, The Darkblade | Hive | HiveUltraKnightA | 4
-[[R1S4StrikeVenusTrackerUltra0]] | Theosyion, The Restorative Mind | Vex | UltraHydraA | 4
+[[R1S4EventRobHiveshipMajor2]] | [Lokaar]<br/>###R1S4EventRobHiveshipMajor2### | Hive | HiveMajorWizardA | 4
+[[R1S4EventRobHiveshipMajor3]] | [Mengoor]<br/>###R1S4EventRobHiveshipMajor3### | Hive | HiveMajorKnightACleaver | 4
+[[R1S4EventRobHiveshipMajor4]] | [Cra'adug]<br/>###R1S4EventRobHiveshipMajor4### | Taken | TakenKnight | 4
+[[R1S4EventRobHiveshipMajor5]] | [Alzok Däl]<br/>###R1S4EventRobHiveshipMajor5### | Hive | HiveMajorWizardA | 4
+[[R1S4EventRobHiveshipMajor6]] | [Gornuk Däl]<br/>###R1S4EventRobHiveshipMajor6### | Hive | HiveMajorWizardA | 4
+[[R1S4EventRobHiveshipMajor7]] | [Zyrok Däl]<br/>###R1S4EventRobHiveshipMajor7### | Hive | HiveMajorWizardA | 4
+[[R1S4EventRobHiveshipMajor8]] | [Vorlog]<br/>###R1S4EventRobHiveshipMajor8### | Hive | HiveMajorKnightA | 4
+[[R1S4EventRobHiveshipMajor9]] | [Balwûr]<br/>###R1S4EventRobHiveshipMajor9### | Hive | HiveMajorWizardA | 4
+[[R1S4EventRobHiveshipWizards]] | [Alzok Däl, Gornuk Däl, Zyrok Däl]<br/>###R1S4EventRobHiveshipWizards### | Hive | HiveWizard | 2
+[[R1S4RaidEpiphanyDeadKing]] | [Oryx, The Taken King]<br/>###R1S4RaidEpiphanyDeadKing### | Taken | &nbsp; | 4
+[[R1S4RaidEpiphanyUltraKnight]] | [The Warpriest]<br/>###R1S4RaidEpiphanyUltraKnight### | Hive | HiveKnight | 4
+[[R1S4RaidEpiphanyUltraOgre]] | [Golgoroth]<br/>###R1S4RaidEpiphanyUltraOgre### | Hive | HiveOgre | 4
+[[R1S4RaidEpiphanyTwinWizard]] | [Ir Halak, Deathsinger]<br/>###R1S4RaidEpiphanyTwinWizard### | Hive | HiveWizard | 4
+[[R1S4RaidEpiphanyTwinWizardA]] | [Ir Anûk, Deathsinger]<br/>###R1S4RaidEpiphanyTwinWizardA### | Hive | HiveWizard | 4
+[[R1S4StoryCosmoElevatorUltra0]] | [Echo of Oryx]<br/>###R1S4StoryCosmoElevatorUltra0### | &nbsp; | &nbsp; | 4
+[[R1S4StoryHiveshipTopknotUltra0]] | [Oryx]<br/>###R1S4StoryHiveshipTopknotUltra0### | &nbsp; | &nbsp; | 4
+[[R1S4StoryPhobosDarksnowMajor2]] | [Syrok, Word of Oryx]<br/>###R1S4StoryPhobosDarksnowMajor2### | Taken | TakenMajorKnightA | 4
+[[R1S4StrikeCosmoReliquaryUltra0]] | [S.A.B.E.R.-2]<br/>###R1S4StrikeCosmoReliquaryUltra0### | Fallen | FallenMajorShankA | 4
+[[R1S4StrikeHiveshipOverlordUltra0]] | [Valus Tlu'urn]<br/>###R1S4StrikeHiveshipOverlordUltra0### | Cabal | CabalUltraCenturionA | 4
+[[R1S4StrikeHiveshipOverlordUltra1]] | [Valus Mau'ual]<br/>###R1S4StrikeHiveshipOverlordUltra1### | Cabal | CabalUltraCenturionA | 4
+[[R1S4StrikeHiveshipPandoraUltra0]] | [Alak-Hul, The Darkblade]<br/>###R1S4StrikeHiveshipPandoraUltra0### | Hive | HiveUltraKnightA | 4
+[[R1S4StrikeVenusTrackerUltra0]] | [Theosyion, The Restorative Mind]<br/>###R1S4StrikeVenusTrackerUltra0### | Vex | UltraHydraA | 4
 [[RaidBosses]] | Raid Bosses | &nbsp; | &nbsp; | 1
-[[EliteShankA]] | Noble Shank | Fallen | FallenShank | 4
-[[SolProgeny]] | Sol Progeny | Vex | VexUltraMinotaurA | 2
+[[EliteShankA]] | [Noble Shank]<br/>###EliteShankA### | Fallen | FallenShank | 4
+[[SolProgeny]] | [Sol Progeny]<br/>Primeval Mind | Vex | VexUltraMinotaurA | 2
 [[SwarmPrinces]] | Swarm Princes | Hive | HiveMajorKnightACleaver | 2
-[[Taken]] | Taken | Taken | &nbsp; | 3
-[[TakenAcolyte]] | Taken Acolyte | Taken | HiveAcolyte | 5
+[[Taken]] | [Taken]<br/>###Taken### | Taken | &nbsp; | 3
+[[TakenAcolyte]] | [Taken Acolyte]<br/>###TakenAcolyte### | Taken | HiveAcolyte | 5
 [[TakenBlightDisturbance]] | ###TakenBlightDisturbance### | Taken | &nbsp; | 4
-[[TakenCaptain]] | Taken Captain | Taken | FallenCaptain | 5
-[[TakenCenturion]] | Taken Centurion | Taken | CabalCenturion | 5
-[[TakenChampions]] | Taken Champions | Taken | &nbsp; | 3
+[[TakenCaptain]] | [Taken Captain]<br/>###TakenCaptain### | Taken | FallenCaptain | 5
+[[TakenCenturion]] | [Taken Centurion]<br/>###TakenCenturion### | Taken | CabalCenturion | 5
+[[TakenChampions]] | [Taken Champions]<br/>###TakenChampions### | Taken | &nbsp; | 3
 [[TakenDreg]] | ###TakenDreg### | Taken | FallenDreg | 4
 [[TakenGladiator]] | ###TakenGladiator### | Taken | &nbsp; | 4
-[[TakenGoblin]] | Taken Goblin | Taken | VexGoblin | 5
+[[TakenGoblin]] | [Taken Goblin]<br/>###TakenGoblin### | Taken | VexGoblin | 5
 [[TakenHarpy]] | ###TakenHarpy### | Taken | VexHarpy | 4
-[[TakenHobgoblin]] | Taken Hobgoblin | Taken | VexHobgoblin | 5
-[[TakenHydra]] | Taken Hydra | Taken | VexHydra | 4
-[[TakenKnight]] | Taken Knight | Taken | HiveKnight | 5
+[[TakenHobgoblin]] | [Taken Hobgoblin]<br/>###TakenHobgoblin### | Taken | VexHobgoblin | 5
+[[TakenHydra]] | [Taken Hydra]<br/>###TakenHydra### | Taken | VexHydra | 4
+[[TakenKnight]] | [Taken Knight]<br/>###TakenKnight### | Taken | HiveKnight | 5
 [[TakenLegionary]] | ###TakenLegionary### | Taken | CabalLegionary | 4
-[[TakenMinotaur]] | Taken Minotaur | Taken | VexMinotaur | 5
-[[TakenOgre]] | Taken Ogre | Taken | HiveOgre | 4
-[[TakenPhalanx]] | Taken Phalanx | Taken | CabalPhalanx | 5
-[[TakenPsion]] | Taken Psion | Taken | CabalPsion | 5
+[[TakenMinotaur]] | [Taken Minotaur]<br/>###TakenMinotaur### | Taken | VexMinotaur | 5
+[[TakenOgre]] | [Taken Ogre]<br/>###TakenOgre### | Taken | HiveOgre | 4
+[[TakenPhalanx]] | [Taken Phalanx]<br/>###TakenPhalanx### | Taken | CabalPhalanx | 5
+[[TakenPsion]] | [Taken Psion]<br/>###TakenPsion### | Taken | CabalPsion | 5
 [[TakenServitor]] | ###TakenServitor### | Taken | FallenServitor | 4
 [[TakenShank]] | ###TakenShank### | Taken | FallenShank | 4
-[[TakenThrall]] | Taken Thrall | Taken | HiveThrall | 5
+[[TakenThrall]] | [Taken Thrall]<br/>###TakenThrall### | Taken | HiveThrall | 5
 [[TakenThrallExploder]] | ###TakenThrallExploder### | Taken | HiveThrall | 4
-[[TakenTurret]] | Acolyte's Eye | Taken | &nbsp; | 4
-[[TakenVandal]] | Taken Vandal | Taken | FallenVandal | 5
-[[TakenWizard]] | Taken Wizard | Taken | HiveWizard | 5
+[[TakenTurret]] | [Acolyte's Eye]<br/>###TakenTurret### | Taken | &nbsp; | 4
+[[TakenVandal]] | [Taken Vandal]<br/>###TakenVandal### | Taken | FallenVandal | 5
+[[TakenWizard]] | [Taken Wizard]<br/>###TakenWizard### | Taken | HiveWizard | 5
 [[TheGorgons]] | Gorgon | Vex | VexMajorHarpyA | 2
 [[ThePsionFlayers]] | The Psion Flayers | Cabal | CabalPsion | 2
 [[Unknown]] | Unknown | &nbsp; | &nbsp; | 4
 [[Vex]] | Vex | Vex | &nbsp; | 3
-[[VexCyclops]] | Cyclops | Vex | VexCyclops | 4
+[[VexCyclops]] | [Cyclops]<br/>###VexCyclops### | Vex | VexCyclops | 4
 [[VexGoblin]] | Goblin | Vex | VexGoblin | 5
 [[VexHarpy]] | Harpy | Vex | VexHarpy | 5
 [[VexHobgoblin]] | Hobgoblin | Vex | VexHobgoblin | 5
