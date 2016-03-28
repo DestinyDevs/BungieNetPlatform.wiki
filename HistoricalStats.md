@@ -6,12 +6,13 @@ Note: The the time of writing, these are the only stat groups currently in use.
 General stats not tied to a specific definition. [[GeneralHistoricalStats|View List]]
 
 ## Enemies
-There are up to 4 individual stats tracked for each enemy encountered in Destiny. They are named as `{statType}{enemyId}`, where statType is one of the below. Note that naming conventions are not always consistent and will require an expression to catch all variations. [[EnemyHistoricalStats|View List]]
+There are up to 5 individual stats tracked for each enemy encountered in Destiny. They are named as `{statType}{enemyId}`, where statType is one of the below. Note that naming conventions are not always consistent and will require an expression to catch all variations. [[EnemyHistoricalStats|View List]]
 
 * assistsAgainst
 * precisionKillsOf/precisionKillOf
 * deathsFrom
 * killsOf
+* killsDeathsRatio
 
 ## Activity
 These stats are tied to a specific activity instance such as how many times a player has died. [[ActivityHistoricalStats|View List]]
