@@ -10,3 +10,4 @@
   * [[Enums]]
   * [[Endpoints]]
   * [[Definitions]]
+  * [[HistoricalStats]]
