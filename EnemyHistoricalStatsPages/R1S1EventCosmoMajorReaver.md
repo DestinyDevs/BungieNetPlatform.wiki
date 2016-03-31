@@ -2,14 +2,14 @@
 
 ## Noble Devil Walker
 ### Info
-* **enemyId:** R1S1EventCosmoReaver
+* **enemyId:** R1S1EventCosmoMajorReaver
 * **enemyName:** Noble Devil Walker
 * **cardId:** 208130
-* **enemyTier:** Ultra
+* **enemyTier:** Minor
 * **raceName:** Fallen
 * **raceClass:** FallenReaver
 * **activityType:** Event
-* **activity:** EventCosmoReaver
+* **activity:** EventCosmo
 * **destination:** Cosmo
 * **location:** TheDivide
 

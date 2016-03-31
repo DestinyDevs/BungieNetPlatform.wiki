@@ -3,6 +3,19 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## March 31, 2016
+Added [[HistoricalStats]] section.
+
+Endpoints (Added):
+* POST [[MessageService/CreateConversationV2|CreateConversationV2]]
+* POST [[MessageService/ModerateGroupWall|ModerateGroupWall]]
+
+Endpoints (Removed):
+* POST [[ActivityService/FollowGroup|FollowGroup]]
+* GET [[ActivityService/GetFollowersOfGroup|GetFollowersOfGroup]]
+* GET [[ActivityService/GetGroupActivities|GetGroupActivities]]
+* POST [[ActivityService/UnfollowGroup|UnfollowGroup]]
+
 ## March 13, 2016
 Added 2 new Angular modules to the frontend (see below).
 

@@ -2,14 +2,14 @@
 
 ## Maniphage
 ### Info
-* **enemyId:** R1S1EventVenusManiphage
+* **enemyId:** R1S1EventVenusMajorManiphage
 * **enemyName:** Maniphage
 * **cardId:** 203160
-* **enemyTier:** Major
+* **enemyTier:** Minor
 * **raceName:** Vex
 * **raceClass:** MajorHydraA
 * **activityType:** Event
-* **activity:** EventVenusManiphage
+* **activity:** EventVenus
 * **destination:** Venus
 * **location:** TheCitadel
 

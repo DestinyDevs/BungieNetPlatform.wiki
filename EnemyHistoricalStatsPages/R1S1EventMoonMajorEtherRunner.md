@@ -1,15 +1,15 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## Noble Iron Walker
+## Ether Runner
 ### Info
-* **enemyId:** R1S1EventMoonReaver
-* **enemyName:** Noble Iron Walker
-* **cardId:** 208130
-* **enemyTier:** Ultra
+* **enemyId:** R1S1EventMoonMajorEtherRunner
+* **enemyName:** Ether Runner
+* **cardId:** 207140
+* **enemyTier:** Minor
 * **raceName:** Fallen
-* **raceClass:** FallenReaver
+* **raceClass:** FallenMajorServitorA
 * **activityType:** Event
-* **activity:** EventMoonReaver
+* **activity:** EventMoon
 * **destination:** Moon
 * **location:** AnchorOfLight
 

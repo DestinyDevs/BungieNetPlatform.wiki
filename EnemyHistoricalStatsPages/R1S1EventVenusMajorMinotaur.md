@@ -2,7 +2,7 @@
 
 ## Corrective Permutation
 ### Info
-* **enemyId:** R1S1EventVenusMinotaur
+* **enemyId:** R1S1EventVenusMajorMinotaur
 * **enemyName:** Corrective Permutation
 * **cardId:** 203140
 * **enemyTier:** Minor
@@ -12,7 +12,7 @@
 * **enemyShield:** VoidShield
 * **enemyOtherWeapons:** SlapRifle
 * **activityType:** Event
-* **activity:** EventVenusMinotaur
+* **activity:** EventVenus
 * **destination:** Venus
 * **location:** TheCitadel
 

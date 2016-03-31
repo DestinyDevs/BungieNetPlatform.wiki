@@ -2,14 +2,14 @@
 
 ## Pit Shank
 ### Info
-* **enemyId:** R1S1EventCosmoPitShank
+* **enemyId:** R1S1EventCosmoMajorPitShank
 * **enemyName:** Pit Shank
 * **cardId:** 207150
 * **enemyTier:** Minor
 * **raceName:** Fallen
 * **raceClass:** FallenShank
 * **activityType:** Event
-* **activity:** EventCosmoPitShank
+* **activity:** EventCosmo
 * **destination:** Cosmo
 * **location:** TheDivide
 

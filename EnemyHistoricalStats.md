@@ -383,24 +383,24 @@ Enemy ID | Name | Race | Class
 [[R1S1CosmoMajorCelebrant]] | Celebrant of Oryx | Hive | HiveMajorKnightA
 [[R1S1EventCosmoMajorCaptain]] | Reaver Captain | Fallen | FallenCaptain
 [[R1S1EventCosmoMajorKnight]] | Hallowed Knight | Hive | HiveKnight
-[[R1S1EventCosmoPitShank]] | Pit Shank | Fallen | FallenShank
-[[R1S1EventCosmoReaver]] | Noble Devil Walker | Fallen | FallenReaver
+[[R1S1EventCosmoMajorPitShank]] | Pit Shank | Fallen | FallenShank
+[[R1S1EventCosmoMajorReaver]] | Noble Devil Walker | Fallen | FallenReaver
 [[R1S1EventMarsMajorCenturion]] | Imperial Centurion | Cabal | CabalCenturion
 [[R1S1EventMarsMajorGeologist]] | Ordnance Geologist | Cabal | CabalMajorCenturionA
 [[R1S1EventMarsMajorMinotaur]] | Prohibitive Permutation | Vex | VexMinotaur
-[[R1S1EventMoonElyksis]] | Elyksis, Wolf Rebel | Fallen | FallenMajorVandalA
-[[R1S1EventMoonEtherRunner]] | Ether Runner | Fallen | FallenMajorServitorA
 [[R1S1EventMoonMajorCaptain]] | Reaver Captain | Fallen | FallenCaptain
-[[R1S1EventMoonReaver]] | Noble Iron Walker | Fallen | FallenReaver
-[[R1S1EventVenusManiphage]] | Maniphage | Vex | MajorHydraA
-[[R1S1EventVenusMinotaur]] | Corrective Permutation | Vex | VexMinotaur
-[[R1S1EventVenusRadian]] | Radian Clocker | Vex | MajorHydraA
-[[R1S1EventVenusReaver]] | Noble Winter Walker | Fallen | FallenReaver
+[[R1S1EventMoonMajorElyksis]] | Elyksis, Wolf Rebel | Fallen | FallenMajorVandalA
+[[R1S1EventMoonMajorEtherRunner]] | Ether Runner | Fallen | FallenMajorServitorA
+[[R1S1EventMoonMajorReaver]] | Noble Iron Walker | Fallen | FallenReaver
+[[R1S1EventVenusMajorManiphage]] | Maniphage | Vex | MajorHydraA
+[[R1S1EventVenusMajorMinotaur]] | Corrective Permutation | Vex | VexMinotaur
+[[R1S1EventVenusMajorRadian]] | Radian Clocker | Vex | MajorHydraA
+[[R1S1EventVenusMajorReaver]] | Noble Winter Walker | Fallen | FallenReaver
 [[R1S1VIPCosmoMajorKarrhisArchon]] | Karrhis, Archon Rising | Fallen | FallenUltraCaptainA
 [[R1S2StoryMoon7MajorKnight]] | Hallowed Knight | Hive | HiveKnight
 [[R1S2StrikeMars3MajorOculator]] | Divisive Oculator | Vex | VexCyclops
 [[R1S3ArenaReefMajorArchonServants]] | Archon Servants | Fallen | FallenMajorDregA
-[[R1S3ArenaReefMajorKaliksMinor]] | Kaliks Minor | Fallen | FallenMajorServitorA
+[[R1S3ArenaReefMajorKaliks]] | Kaliks Minor | Fallen | FallenMajorServitorA
 [[R1S3ArenaReefMajorQodronsEye]] | Qodron's Eye | Vex | VexMajorGoblinA
 [[R1S4BlightEventCosmoUltraFalsek]] | Falsek, Lost to Oryx | Taken | TakenUltraCaptainA
 [[R1S4BlightEventHiveshipUltraBalvog]] | Balvog, Shield of Oryx | Taken | TakenUltraKnightA
@@ -418,11 +418,11 @@ Enemy ID | Name | Race | Class
 [[R1S4EventHiveshipMajorPurtra]] | Purtra, the False Tongue | Taken | TakenMajorWizardA
 [[R1S4EventHiveshipMajorSurnon]] | Surnon, Darksong | Taken | TakenMajorWizardA
 [[R1S4EventHiveshipMajorTauugh]] | Valus Tau'ugh | Cabal | CabalMajorGladiatorA
+[[R1S4EventHiveshipMajorThrall]] | Blind Thrall | Hive | HiveThrall
 [[R1S4EventHiveshipMajorVeength]] | Ve'ength | Cabal | CabalMajorCenturionA
 [[R1S4EventHiveshipMajorWardenArc]] | Warden's Knight | Hive | HiveKnight
 [[R1S4EventHiveshipMajorWardenSolar]] | Warden's Knight | Hive | HiveKnight
 [[R1S4EventHiveshipMajorWardenVoid]] | Warden's Knight | Hive | HiveKnight
-[[R1S4EventHiveshipThrall]] | Blind Thrall | Hive | HiveThrall
 [[R1S4EventRobHiveshipUltraOgre]] | Servile Ogre | Hive | HiveOgre
 [[R1S4StoryCosmoMajorMysik]] | Mysik, Daughter of Oryx | Taken | TakenMajorWizardA
 [[R1S4StoryCosmoMajorThyshik]] | Thyshik, Daughter of Oryx | Taken | TakenMajorWizardA

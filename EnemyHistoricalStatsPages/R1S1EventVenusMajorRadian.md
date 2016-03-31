@@ -2,14 +2,14 @@
 
 ## Radian Clocker
 ### Info
-* **enemyId:** R1S1EventVenusRadian
+* **enemyId:** R1S1EventVenusMajorRadian
 * **enemyName:** Radian Clocker
 * **cardId:** 203160
-* **enemyTier:** Major
+* **enemyTier:** Minor
 * **raceName:** Vex
 * **raceClass:** MajorHydraA
 * **activityType:** Event
-* **activity:** EventVenusRadian
+* **activity:** EventVenus
 * **destination:** Venus
 * **location:** TheCitadel
 

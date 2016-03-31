@@ -2,16 +2,16 @@
 
 ## Elyksis, Wolf Rebel
 ### Info
-* **enemyId:** R1S1EventMoonElyksis
+* **enemyId:** R1S1EventMoonMajorElyksis
 * **enemyName:** Elyksis, Wolf Rebel
 * **cardId:** 207120
-* **enemyTier:** Major
+* **enemyTier:** Minor
 * **raceName:** Fallen
 * **raceClass:** FallenMajorVandalA
 * **enemyWeapon:** ShockRifle
 * **enemyOtherWeapons:** WireRifle, ShrapnelLauncher
 * **activityType:** Event
-* **activity:** EventMoonElyksis
+* **activity:** EventMoon
 * **destination:** Moon
 * **location:** Hellmouth
 

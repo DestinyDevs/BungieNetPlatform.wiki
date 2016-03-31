@@ -2,14 +2,14 @@
 
 ## Blind Thrall
 ### Info
-* **enemyId:** R1S4EventHiveshipThrall
+* **enemyId:** R1S4EventHiveshipMajorThrall
 * **enemyName:** Blind Thrall
 * **cardId:** 201130
 * **enemyTier:** Minor
 * **raceName:** Hive
 * **raceClass:** HiveThrall
 * **activityType:** Event
-* **activity:** EventHiveshipThrall
+* **activity:** EventHiveship
 * **destination:** Hiveship
 * **location:** Mausoleum
 

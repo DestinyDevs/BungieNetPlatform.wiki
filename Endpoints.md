@@ -40,10 +40,11 @@ POST | [[UpdateStateInfoForMobileAppPair|UpdateStateInfoForMobileAppPair]] | /Us
 POST | [[UpdateUser|UpdateUser]] | /User/UpdateUser/
 POST | [[UpdateUserAdmin|UpdateUserAdmin]] | /User/UpdateUserAdmin/{e}/
 
-## <a name="MessageService"></a>MessageService (30 Endpoints)
+## <a name="MessageService"></a>MessageService (32 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[CreateConversation|CreateConversation]] | /Message/CreateConversation/
+POST | [[CreateConversationV2|CreateConversationV2]] | /Message/CreateConversationV2/
 GET | [[GetAllianceInvitedToJoinInvitations|GetAllianceInvitedToJoinInvitations]] | /Message/AllianceInvitations/InvitationsToJoinAnotherGroup/{e}/{h}/
 GET | [[GetAllianceJoinInvitations|GetAllianceJoinInvitations]] | /Message/AllianceInvitations/RequestsToJoinYourGroup/{e}/{h}/
 GET | [[GetConversationById|GetConversationById]] | /Message/GetConversationById/{conversationId}/
@@ -64,6 +65,7 @@ GET | [[GetUnreadConversationCountV3|GetUnreadConversationCountV3]] | /Message/G
 GET | [[GetUnreadConversationCountV4|GetUnreadConversationCountV4]] | /Message/GetUnreadConversationCountV4/
 GET | [[GetUnreadGroupConversationCount|GetUnreadGroupConversationCount]] | /Message/GetUnreadGroupConversationCount/
 GET | [[LeaveConversation|LeaveConversation]] | /Message/LeaveConversation/{e}/
+POST | [[ModerateGroupWall|ModerateGroupWall]] | /Message/ModerateGroupWall/{f}/{e}/
 POST | [[ReviewAllInvitations|ReviewAllInvitations]] | /Message/Invitations/ReviewAllDirect/{e}/{f}/
 POST | [[ReviewInvitation|ReviewInvitation]] | /Message/Invitations/{f}/{g}/{e}/
 POST | [[ReviewInvitationDirect|ReviewInvitationDirect]] | /Message/Invitations/ReviewDirect/{invitationId}/{invitationResponseState}/
@@ -142,10 +144,9 @@ POST | [[PollVote|PollVote]] | /Forum/Poll/Vote/{g}/{e}/
 POST | [[RatePost|RatePost]] | /Forum/RatePost/{f}/{g}/
 POST | [[UnmarkReplyAsAnswer|UnmarkReplyAsAnswer]] | /Forum/UnmarkReplyAsAnswer/{e}/
 
-## <a name="ActivityService"></a>ActivityService (28 Endpoints)
+## <a name="ActivityService"></a>ActivityService (24 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
-POST | [[FollowGroup|FollowGroup]] | /Activity/Group/{g}/Follow/
 POST | [[FollowTag|FollowTag]] | /Activity/Tag/Follow/
 POST | [[FollowUser|FollowUser]] | /Activity/User/{g}/Follow/
 GET | [[GetAggregatedActivitiesForCurrentUser|GetAggregatedActivitiesForCurrentUser]] | /Activity/Aggregation/
@@ -153,7 +154,6 @@ GET | [[GetEntitiesFollowedByCurrentUser|GetEntitiesFollowedByCurrentUser]] | /A
 GET | [[GetEntitiesFollowedByCurrentUserV2|GetEntitiesFollowedByCurrentUserV2]] | /Activity/Following/V2/{f}/{e}/
 GET | [[GetEntitiesFollowedByUser|GetEntitiesFollowedByUser]] | /Activity/User/{g}/Following/
 GET | [[GetEntitiesFollowedByUserV2|GetEntitiesFollowedByUserV2]] | /Activity/User/{e}/Following/V2/{g}/{f}/
-GET | [[GetFollowersOfGroup|GetFollowersOfGroup]] | /Activity/Group/{i}/Followers/
 GET | [[GetFollowersOfTag|GetFollowersOfTag]] | /Activity/Tag/Followers/
 GET | [[GetFollowersOfUser|GetFollowersOfUser]] | /Activity/User/{profileId}/Followers/
 GET | [[GetForumActivityForUser|GetForumActivityForUser]] | /Activity/User/{j}/Activities/Forums/
@@ -161,7 +161,6 @@ GET | [[GetForumActivityForUserV2|GetForumActivityForUserV2]] | /Activity/User/{
 GET | [[GetFriends|GetFriends]] | /Activity/Friends/
 GET | [[GetFriendsAllNoPresence|GetFriendsAllNoPresence]] | /Activity/Friends/AllNoPresence/{e}/
 GET | [[GetFriendsPaged|GetFriendsPaged]] | /Activity/Friends/Paged/{membershipType}/{currentPage}/
-GET | [[GetGroupActivities|GetGroupActivities]] | /Activity/Group/{h}/Activities/
 GET | [[GetGroupsFollowedByCurrentUser|GetGroupsFollowedByCurrentUser]] | /Activity/Following/Groups/
 GET | [[GetGroupsFollowedByUser|GetGroupsFollowedByUser]] | /Activity/User/{g}/Following/Groups/
 GET | [[GetGroupsFollowedPagedByCurrentUser|GetGroupsFollowedPagedByCurrentUser]] | /Activity/Following/Groups/{e}/
@@ -170,7 +169,6 @@ GET | [[GetLikeAndShareActivityForUser|GetLikeAndShareActivityForUser]] | /Activ
 GET | [[GetLikeAndShareActivityForUserV2|GetLikeAndShareActivityForUserV2]] | /Activity/User/{i}/Activities/LikesAndSharesV2/
 GET | [[GetLikeShareAndForumActivityForUser|GetLikeShareAndForumActivityForUser]] | /Activity/User/{i}/Activities/LikeShareAndForum/
 GET | [[GetUsersFollowedByCurrentUser|GetUsersFollowedByCurrentUser]] | /Activity/Following/Users/
-POST | [[UnfollowGroup|UnfollowGroup]] | /Activity/Group/{g}/Unfollow/
 POST | [[UnfollowTag|UnfollowTag]] | /Activity/Tag/Unfollow/
 POST | [[UnfollowUser|UnfollowUser]] | /Activity/User/{g}/Unfollow/
 

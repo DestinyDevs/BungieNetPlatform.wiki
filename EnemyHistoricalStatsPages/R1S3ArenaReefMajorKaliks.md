@@ -1,17 +1,16 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## Ether Runner
+## Kaliks Minor
 ### Info
-* **enemyId:** R1S1EventMoonEtherRunner
-* **enemyName:** Ether Runner
+* **enemyId:** R1S3ArenaReefMajorKaliks
+* **enemyName:** Kaliks Minor
 * **cardId:** 207140
-* **enemyTier:** Major
+* **enemyTier:** Minor
 * **raceName:** Fallen
 * **raceClass:** FallenMajorServitorA
-* **activityType:** Event
-* **activity:** EventMoonEtherRunner
-* **destination:** Moon
-* **location:** AnchorOfLight
+* **activityType:** Arena
+* **activity:** ArenaReef
+* **destination:** Reef
 
 ### Stats
 statType | statId
