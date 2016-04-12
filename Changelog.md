@@ -12,7 +12,7 @@ Endpoints (Added):
 * POST [[ForumService/KickBanFireteamApplicant|KickBanFireteamApplicant]]
 * POST [[GroupService/Migrate|Migrate]]
 * GET [[DestinyService/GetClanLeaderboards|GetClanLeaderboards]]
-* GET [[DestinyService/GetItemReferenceDetail|GetItemReferenceDetail|]]
+* GET [[DestinyService/GetItemReferenceDetail|GetItemReferenceDetail]]
 
 Endpoints (Changed):
 * GET [[DestinyService/GetLeaderboards|GetLeaderboards]]
