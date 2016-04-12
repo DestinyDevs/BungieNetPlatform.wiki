@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 6
+* **Entries:** 7
 
 ## Structure
 ```javascript
@@ -11,17 +11,20 @@
     "eventHash": 1,
     "eventIdentifier": "SPECIAL_EVENT_QUEEN",
     "backgroundImageWeb": "TEST.JPG",
-    "title": "QUEEN'S WRATH",
+    "title": "Queen's Wrath",
     "subtitle": "LIMITED TIME EVENT",
+    "description": "",
     "link": "",
     "icon": "",
     "showNagMessage": true,
+    "returnInActivityAdvisor": false,
     "progressionHash": 452808717,
     "vendorHash": 3039124256,
     "factionHash": 807090922,
     "activeUnlockValueHash": 0,
     "bountyHashes": [],
     "questHashes": [],
+    "friendlyIdentifier": "queenswrath",
     "hash": 1,
     "index": 0
 }

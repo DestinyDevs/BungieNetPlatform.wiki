@@ -116,9 +116,10 @@ Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetSurvey|GetSurvey]] | /Survey/GetSurvey/
 
-## <a name="ForumService"></a>ForumService (24 Endpoints)
+## <a name="ForumService"></a>ForumService (27 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
+POST | [[ApproveFireteamThread|ApproveFireteamThread]] | /Forum/Recruit/Approve/{f}/
 POST | [[ChangeLockState|ChangeLockState]] | /Forum/ChangeLockState/{g}/{e}/
 POST | [[ChangePinState|ChangePinState]] | /Forum/ChangePinState/{g}/{e}/
 POST | [[CreateContentComment|CreateContentComment]] | /Forum/CreateContentComment/
@@ -136,6 +137,8 @@ GET | [[GetPostsThreadedPaged|GetPostsThreadedPaged]] | /Forum/GetPostsThreadedP
 GET | [[GetPostsThreadedPagedFromChild|GetPostsThreadedPagedFromChild]] | /Forum/GetPostsThreadedPagedFromChild/{childPostId}/{page}/{pageSize}/{replySize}/{rootThreadMode}/{sortMode}/
 GET | [[GetTopicForContent|GetTopicForContent]] | /Forum/GetTopicForContent/{contentId}/
 GET | [[GetTopicsPaged|GetTopicsPaged]] | /Forum/GetTopicsPaged/{page}/{pageSize}/{group}/{sort}/{quickDate}/{categoryFilter}/
+POST | [[JoinFireteamThread|JoinFireteamThread]] | /Forum/Recruit/Join/{f}/
+POST | [[KickBanFireteamApplicant|KickBanFireteamApplicant]] | /Forum/Recruit/KickBan/{g}/{e}/
 POST | [[MarkReplyAsAnswer|MarkReplyAsAnswer]] | /Forum/MarkReplyAsAnswer/{e}/{f}/
 POST | [[ModerateGroupPost|ModerateGroupPost]] | /Forum/Post/{f}/GroupModerate/
 POST | [[ModeratePost|ModeratePost]] | /Forum/Post/{f}/Moderate/
@@ -172,7 +175,7 @@ GET | [[GetUsersFollowedByCurrentUser|GetUsersFollowedByCurrentUser]] | /Activit
 POST | [[UnfollowTag|UnfollowTag]] | /Activity/Tag/Unfollow/
 POST | [[UnfollowUser|UnfollowUser]] | /Activity/User/{g}/Unfollow/
 
-## <a name="GroupService"></a>GroupService (78 Endpoints)
+## <a name="GroupService"></a>GroupService (79 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApproveAllPending|ApproveAllPending]] | /Group/{groupId}/Members/ApproveAll/
@@ -240,6 +243,7 @@ POST | [[InviteToJoinAlliance|InviteToJoinAlliance]] | /Group/{groupId}/Allies/I
 POST | [[JoinClanForGroup|JoinClanForGroup]] | /Group/{groupId}/Clans/Join/{clanMembershipType}/
 POST | [[KickMember|KickMember]] | /Group/{groupId}/Members/{membershipId}/Kick/
 POST | [[LeaveClanForGroup|LeaveClanForGroup]] | /Group/{groupId}/Clans/Leave/{clanMembershipType}/
+POST | [[Migrate|Migrate]] | /Group/{f}/Migrate/{e}/
 POST | [[OverrideFounderAdmin|OverrideFounderAdmin]] | /Group/{groupId}/Admin/FounderOverride/{membershipType}/
 POST | [[RefreshClanSettingsInDestiny|RefreshClanSettingsInDestiny]] | /Group/MyClans/Refresh/{clanMembershipType}/
 POST | [[RequestGroupMembership|RequestGroupMembership]] | /Group/{groupId}/Members/Apply/
@@ -309,7 +313,7 @@ GET | [[RAFGetNewPlayerBondDetails|RAFGetNewPlayerBondDetails]] | /Tokens/RAF/Ge
 GET | [[RAFGetVeteranBondDetails|RAFGetVeteranBondDetails]] | /Tokens/RAF/GetVeteranBondDetails/
 POST | [[VerifyAge|VerifyAge]] | /Tokens/VerifyAge/
 
-## <a name="DestinyService"></a>DestinyService (56 Endpoints)
+## <a name="DestinyService"></a>DestinyService (58 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[BuyItem|BuyItem]] | /Destiny/BuyItem/
@@ -330,6 +334,7 @@ GET | [[GetCharacterInventory|GetCharacterInventory]] | /Destiny/{membershipType
 GET | [[GetCharacterInventorySummary|GetCharacterInventorySummary]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Inventory/Summary/
 GET | [[GetCharacterProgression|GetCharacterProgression]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Progression/
 GET | [[GetCharacterSummary|GetCharacterSummary]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/
+GET | [[GetClanLeaderboards|GetClanLeaderboards]] | /Destiny/Stats/ClanLeaderboards/{e}/
 GET | [[GetDestinyAggregateActivityStats|GetDestinyAggregateActivityStats]] | /Destiny/Stats/AggregateActivityStats/{membershipType}/{destinyMembershipId}/{characterId}/
 GET | [[GetDestinyExplorerItems|GetDestinyExplorerItems]] | /Destiny/Explorer/Items/
 GET | [[GetDestinyExplorerTalentNodeSteps|GetDestinyExplorerTalentNodeSteps]] | /Destiny/Explorer/TalentNodeSteps/
@@ -343,6 +348,7 @@ GET | [[GetHistoricalStats|GetHistoricalStats]] | /Destiny/Stats/{membershipType
 GET | [[GetHistoricalStatsDefinition|GetHistoricalStatsDefinition]] | /Destiny/Stats/Definition/
 GET | [[GetHistoricalStatsForAccount|GetHistoricalStatsForAccount]] | /Destiny/Stats/Account/{membershipType}/{destinyMembershipId}/
 GET | [[GetItemDetail|GetItemDetail]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Inventory/{itemInstanceId}/
+GET | [[GetItemReferenceDetail|GetItemReferenceDetail]] | /Destiny/{f}/Account/{d}/Character/{h}/ItemReference/{i}/
 GET | [[GetLeaderboards|GetLeaderboards]] | /Destiny/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/
 GET | [[GetLeaderboardsForCharacter|GetLeaderboardsForCharacter]] | /Destiny/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/{characterId}/
 GET | [[GetLeaderboardsForPsn|GetLeaderboardsForPsn]] | /Destiny/Stats/LeaderboardsForPsn/

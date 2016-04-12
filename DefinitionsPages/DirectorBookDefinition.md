@@ -371,6 +371,31 @@ The directorBookDefinition represents the structure used to feed the home screen
                 }
             ],
             "uiModifier": 0
+        },
+        {
+            "nodeDefinitionHash": 381173143,
+            "styleHash": 1802004917,
+            "positionX": 1000,
+            "positionY": 510,
+            "positionZ": 0,
+            "activityBundleHashes": [
+                632771975
+            ],
+            "states": [
+                {
+                    "state": 0
+                },
+                {
+                    "state": 4
+                },
+                {
+                    "state": 3
+                },
+                {
+                    "state": 0
+                }
+            ],
+            "uiModifier": 1
         }
     ],
     "connections": [],
@@ -385,7 +410,7 @@ The directorBookDefinition represents the structure used to feed the home screen
                 "stepOperator": 1,
                 "flagHash": 2617018872,
                 "valueHash": 0,
-                "value": 3843
+                "value": 3844
             }
         ]
     },

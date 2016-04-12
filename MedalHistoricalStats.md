@@ -79,7 +79,7 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m9ecbbcf34149c6a1c8c845ac0d0b9091.png) | Annihilation<br/>medalsActivityCompleteVictoryEliminationShutout | As a team, win an Elimination match without being wiped.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_meef309ddbf708b5a5901d9179548713f.png) | Never Say Die<br/>medalsEliminationLastStandKill | Kill an enemy as the last Guardian standing on your team.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m2e40fd761d2d76d6be501e8f3f07cb6c.png) | From the Brink<br/>medalsEliminationLastStandRevive | Revive an ally as the last Guardian standing on your team.
-![](https://www.bungie.net/common/destiny_content/icons/icon_mc6d31ef5e788b733b1b3326dc23cd250.png) | Ace<br/>medalsEliminationWipeQuick | As a team, wipe the enemy team in the first 30 seconds of a round.
+![](https://www.bungie.net/common/destiny_content/icons/icon_mc6d31ef5e788b733b1b3326dc23cd250.png) | Ace<br/>medalsEliminationWipeQuick | As a fireteam, defeat the enemy team in the first 30 seconds of a round.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_md8545a9d8956c0ca2a700d75fa7a5f72.png) | Wrecking Ball<br/>medalsEliminationWipeSolo | Singlehandedly wipe the enemy team.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m7f5451453a58793961439b2c2ba9f3a9.png) | Bulletproof<br/>medalsActivityCompleteVictoryEliminationPerfect | As a team, win an Elimination match where no one on your team dies.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_ma5e571c8b02316e43f2b304d04670c35.png) | Scorched Earth<br/>medalsAbilityRadianceGrenadeKillMulti | Kill 3 enemies with grenades while Radiance is active.

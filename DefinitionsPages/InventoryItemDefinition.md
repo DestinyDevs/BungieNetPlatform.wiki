@@ -3,8 +3,8 @@
 ## Info
 
 ## Stats
-* **Entries:** 6271
-* **Classified:** 50
+* **Entries:** 6547
+* **Classified:** 64
 
 ## Structure
 ```javascript
@@ -13,6 +13,7 @@
     "itemName": "Faceguard of Kabr",
     "itemDescription": "Kabr fought the Vex alone. But somehow they didn't kill him.",
     "icon": "\/common\/destiny_content\/icons\/f01edf4553686a01fe57e40e5914e3ac.jpg",
+    "hasIcon": true,
     "secondaryIcon": "\/img\/misc\/missing_icon.png",
     "actionName": "Dismantle",
     "hasAction": true,
@@ -100,6 +101,7 @@
     "maxStackSize": 1,
     "itemIndex": 0,
     "setItemHashes": [],
+    "tooltipStyle": "",
     "questlineItemHash": 0,
     "needsFullCompletion": false,
     "objectiveHashes": [],
@@ -107,6 +109,7 @@
     "questTrackingUnlockValueHash": 0,
     "bountyResetUnlockHash": 0,
     "uniquenessHash": 2166136261,
+    "showActiveNodesInTooltip": false,
     "hash": 2147998056,
     "index": 0
 }

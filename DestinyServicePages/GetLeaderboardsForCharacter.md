@@ -19,6 +19,8 @@ characterId | A valid characterId that is associated with the given account.
 Name | Description
 ---- | -----------
 [[modes|Enums#DestinyActivityModeType]] | Game modes to return. Comma separated.
+statid | 
+maxtop | 
 
 ### JSON POST Parameters
 None

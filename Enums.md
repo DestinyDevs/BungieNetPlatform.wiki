@@ -245,6 +245,7 @@ MayhemClash | 26
 MayhemRumble | 27
 ZoneControl | 28
 Racing | 29
+ArenaElderChallenge | 30
 
 ## <a name="DestinyClass"></a>DestinyClass
 Name | Value
@@ -451,6 +452,7 @@ Announcement | 64
 ContentComment | 128
 BungieOfficial | 256
 NinjaOfficial | 512
+Recruitment | 1024
 
 ## <a name="ForumPostPopularity"></a>ForumPostPopularity
 Name | Value
@@ -467,6 +469,20 @@ Name | Value
 ---- | -----
 Default | 0
 OldestFirst | 1
+
+## <a name="ForumRecruitmentIntensityLabel"></a>ForumRecruitmentIntensityLabel
+Name | Value
+---- | -----
+None | 0
+Casual | 1
+Professional | 2
+
+## <a name="ForumRecruitmentToneLabel"></a>ForumRecruitmentToneLabel
+Name | Value
+---- | -----
+None | 0
+FamilyFriendly | 1
+Rowdy | 2
 
 ## <a name="ForumTopicsCategoryFilters"></a>ForumTopicsCategoryFilters
 Name | Value
@@ -696,6 +712,7 @@ USER_MESSAGE_BANNED | 30
 SUPPORT_FORM_RECEIVED | 31
 RAF_NEWBIE_NEEDS_TO_PLAY_TTK | 32
 RAF_TTK_QUEST_READY | 33
+RECRUIT_THREAD_READY | 34
 
 ## <a name="OfferRedeemMode"></a>OfferRedeemMode
 Name | Value

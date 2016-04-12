@@ -13,6 +13,7 @@ Definitions are the static representations of data used in Destiny. They can be 
   * [[DestinyActivityTypeDefinition|ActivityTypeDefinition]]
   * [[DestinyBondDefinition|BondDefinition]]
   * [[DestinyClassDefinition|ClassDefinition]]
+  * [[DestinyCombatantDefinition|CombatantDefinition]]
   * [[DestinyDamageTypeDefinition|DamageTypeDefinition]]
   * [[DestinyDestinationDefinition|DestinationDefinition]]
   * [[DestinyDirectorBookDefinition|DirectorBookDefinition]]

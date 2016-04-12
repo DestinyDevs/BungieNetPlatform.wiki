@@ -3,6 +3,52 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## April 13, 2016
+April Update Launched.
+
+Endpoints (Added):
+* POST [[ForumService/ApproveFireteamThread|ApproveFireteamThread]]
+* POST [[ForumService/JoinFireteamThread|JoinFireteamThread]]
+* POST [[ForumService/KickBanFireteamApplicant|KickBanFireteamApplicant]]
+* POST [[GroupService/Migrate|Migrate]]
+* GET [[DestinyService/GetClanLeaderboards|GetClanLeaderboards]]
+* GET [[DestinyService/GetItemReferenceDetail|GetItemReferenceDetail|]]
+
+Endpoints (Changed):
+* GET [[DestinyService/GetLeaderboards|GetLeaderboards]]
+* GET [[DestinyService/GetLeaderboardsForCharacter|GetLeaderboardsForCharacter]]
+
+Enums:
+* ForumPostCategory.Recruitment = 1024
+* NotificationType.RECRUIT_THREAD_READY = 34
+* DestinyActivityModeType.ArenaElderChallenge = 30
+* ForumRecruitmentToneLabel.None = 0
+* ForumRecruitmentToneLabel.FamilyFriendly = 1
+* ForumRecruitmentToneLabel.Rowdy = 2
+* ForumRecruitmentIntensityLabel.None = 0
+* ForumRecruitmentIntensityLabel.Casual = 1
+* ForumRecruitmentIntensityLabel.Professional = 2
+
+Historical Stats:
+A handful of stats that previously had no statName now have one. The "Ace" medal has had a description change.
+
+Definitions:
+* [[ActivityBundleDefinition]]: 223 > 225 entries (+2)
+* [[ActivityDefinition]]: 329 > 337 entries (+8) | 2 > 5 classified
+* [[BondDefinition]]: 3 > 4 entries (+1)
+* [[CombatantDefinition]] (New): 167 entries (+167)
+* [[GrimoireCardDefinition]]: 664 > 675 entries (+11)
+* [[InventoryItemDefinition]]: 6271 > 6547 entries (+276) | 50 > 64 classified
+* [[LocationDefinition]]: 130 > 133 entries (+3)
+* [[ObjectiveDefinition]]: 933 > 971 entries (+38) * new valueStyle property
+* [[ProgressionDefinition]]: 243 > 254 entries (+2) | 0 > 1 classified
+* [[RewardSourceDefinition]]: 47 > 48 entries (+1)
+* [[SandboxPerkDefinition]]: 959 > 973 entries (+14)
+* [[SpecialEventDefinition]]: 6 > 7 entries (+1)
+* [[TalenGridDefinition]]: 1083 > 1134 entries (+51)
+* [[UnlockFlagDefinition]]: 5717 > 5988 entries (+271)
+* [[VendorDefinition]]: 33 > 48 entries (+15)
+
 ## March 31, 2016
 Added [[HistoricalStats]] section.
 

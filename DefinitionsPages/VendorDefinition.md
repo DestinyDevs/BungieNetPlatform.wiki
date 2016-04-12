@@ -4,7 +4,7 @@
 The vendorDefinition holds static information about each vendor found within Destiny. This includes kiosks and the vault.
 
 ## Stats
-* **Entries:** 33
+* **Entries:** 48
 
 ## Structure
 ```javascript
@@ -13,7 +13,7 @@ The vendorDefinition holds static information about each vendor found within Des
         "vendorHash": 2244880194,
         "vendorName": "Ship Collection",
         "vendorDescription": "Ships",
-        "vendorIcon": "\/common\/destiny_content\/icons\/28efcb91362561a571fa1835c77c30b9.png",
+        "vendorIcon": "\/common\/destiny_content\/icons\/5bdc2497a6bc1383ccbd2abbc2e8e708.png",
         "vendorOrder": 31,
         "factionHash": 0,
         "resetIntervalMinutes": 0,
@@ -39,7 +39,8 @@ The vendorDefinition holds static information about each vendor found within Des
         "vendorCategoryHashes": [
             2
         ],
-        "vendorSubcategoryHash": 800
+        "vendorSubcategoryHash": 800,
+        "inhibitBuying": false
     },
     "acceptedItems": [],
     "categories": [
@@ -182,6 +183,20 @@ The vendorDefinition holds static information about each vendor found within Des
             "overlayIcon": "\/img\/misc\/missing_icon.png",
             "hasOverlay": false,
             "hideFromRegularPurchase": false
+        },
+        {
+            "categoryHash": 2027824930,
+            "displayTitle": "Eververse Trading Company",
+            "overlayCurrencyItemHash": 0,
+            "quantityAvailable": 0,
+            "showUnavailableItems": false,
+            "hideIfNoCurrency": false,
+            "overlayTitle": "",
+            "overlayDescription": "",
+            "overlayChoice": "",
+            "overlayIcon": "\/img\/misc\/missing_icon.png",
+            "hasOverlay": false,
+            "hideFromRegularPurchase": false
         }
     ],
     "failureStrings": [
@@ -189,7 +204,6 @@ The vendorDefinition holds static information about each vendor found within Des
         "Reward from Destination Treasure Chests",
         "Reward from Iron Banner Playlist",
         "Reward from Trials of Osiris matches",
-        "Reward for Trials of Osiris Flawless Victory",
         "Reward from Crucible Playlist",
         "Found in Dead Orbit Packages",
         "Obtained from the Queen's Wrath Event",
@@ -203,8 +217,10 @@ The vendorDefinition holds static information about each vendor found within Des
         "Purchase from Variks",
         "Purchase from Petra Venj",
         "Defeat Skolas in the Prison of Elders",
-        "The Taken King Quest Reward",
-        "Defeat Oryx in the King's Fall Raid (Heroic)"
+        "Vanguard Packages",
+        "Defeat Oryx in the King's Fall Raid (Heroic)",
+        "Sterling Treasure",
+        "House of Judgment Packages"
     ],
     "unlockValueHash": 0,
     "hash": 2244880194,

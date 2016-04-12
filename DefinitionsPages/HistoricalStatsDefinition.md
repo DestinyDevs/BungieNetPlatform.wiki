@@ -27,7 +27,8 @@ The historicalStatsDefinition holds static information about activity stats that
         18,
         20,
         22,
-        21
+        21,
+        30
     ],
     "category": 0,
     "statName": "Activities Cleared",

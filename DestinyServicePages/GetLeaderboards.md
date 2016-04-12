@@ -18,6 +18,8 @@ destinyMembershipId | A valid destinyMembershipId.
 Name | Description
 ---- | -----------
 [[modes|Enums#DestinyActivityModeType]] | Game modes to return. Comma separated.
+statid | 
+maxtop | 
 
 ### JSON POST Parameters
 None

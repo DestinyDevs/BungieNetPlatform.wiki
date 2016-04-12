@@ -50,7 +50,7 @@ offensiveKills | Offensive Kills
 orbsDropped | Orbs Dropped
 orbsGathered | Orbs Gathered
 playerCount | Player Count
-publicEventsCompleted | Public Events
+publicEventsCompleted | Public Events Completed
 publicEventsJoined | Public Events Joined
 relicsCaptured | Relics Captured
 remainingTimeAfterQuitSeconds | Remaining Time After Quit
@@ -61,12 +61,12 @@ zonesCaptured | Zones Captured
 zonesNeutralized | Zones Neutralized
 combatRating | Combat Rating
 fastestCompletion | Fastest Completion
-courtOfOryxWinsTier1 | ###courtOfOryxWinsTier1###
-courtOfOryxWinsTier2 | ###courtOfOryxWinsTier2###
-courtOfOryxWinsTier3 | ###courtOfOryxWinsTier3###
-courtOfOryxAttempts | ###courtOfOryxAttempts###
-courtOfOryxCompletions | ###courtOfOryxCompletions###
-longestKillDistance | ###longestKillDistance###
+courtOfOryxWinsTier1 | Tier 1 Court of Oryx Wins
+courtOfOryxWinsTier2 | Tier 2 Court of Oryx Wins
+courtOfOryxWinsTier3 | Tier 3 Court of Oryx Wins
+courtOfOryxAttempts | Court of Oryx Attempts
+courtOfOryxCompletions | Court of Oryx Completions
+longestKillDistance | Longest Kill Distance
 highestCharacterLevel | ###highestCharacterLevel###
 highestLightLevel | ###highestLightLevel###
 highestSandboxLevel | ###highestSandboxLevel###

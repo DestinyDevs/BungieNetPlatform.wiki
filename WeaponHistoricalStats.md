@@ -117,7 +117,7 @@ weaponPrecisionKills | weaponPrecisionKillsSuper
 weaponKills | weaponKillsSuper
 weaponKillsPrecisionKills | weaponKillsPrecisionKillsSuper
 
-## ###Relic###
+## Relic Kills
 * **weaponId:** Relic
 
 statType | statId

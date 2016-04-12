@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 933
+* **Entries:** 971
 
 ## Structure
 ```javascript
@@ -18,6 +18,7 @@
     "allowNegativeValue": false,
     "allowValueChangeWhenCompleted": false,
     "isCountingDownward": false,
+    "valueStyle": 0,
     "hash": 2149114975,
     "index": 0
 }
