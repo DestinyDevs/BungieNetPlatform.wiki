@@ -30,6 +30,7 @@ Enums:
 * ForumRecruitmentIntensityLabel.Professional = 2
 
 Historical Stats:
+
 A handful of stats that previously had no statName now have one. The "Ace" medal has had a description change.
 
 Definitions:
@@ -45,7 +46,7 @@ Definitions:
 * [[RewardSourceDefinition]]: 47 > 48 entries (+1)
 * [[SandboxPerkDefinition]]: 959 > 973 entries (+14)
 * [[SpecialEventDefinition]]: 6 > 7 entries (+1)
-* [[TalenGridDefinition]]: 1083 > 1134 entries (+51)
+* [[TalentGridDefinition]]: 1083 > 1134 entries (+51)
 * [[UnlockFlagDefinition]]: 5717 > 5988 entries (+271)
 * [[VendorDefinition]]: 33 > 48 entries (+15)
 
