@@ -3,6 +3,15 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## April 21, 2016
+
+Historical Stats:
+
+Added a bunch of unique named enemies found in strikes and other PvE activities that are currently not tracked. If you know of others, please let me know.
+
+Definitions:
+* [[UnlockFlagDefinition]]: 5988 > 5990 (+2)
+
 ## April 13, 2016
 April Update Launched.
 

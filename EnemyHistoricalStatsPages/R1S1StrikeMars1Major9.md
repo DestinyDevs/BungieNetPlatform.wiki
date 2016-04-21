@@ -4,7 +4,12 @@
 ### Info
 * **enemyId:** R1S1StrikeMars1Major9
 * **enemyName:** Flayer Guard
+* **cardId:** 205150
 * **enemyTier:** Major
+* **raceName:** Cabal
+* **raceClass:** CabalMajorCenturionA
+* **enemyWeapon:** ProjectionRifle
+* **enemyShield:** SolarShield
 * **activityType:** Strike
 * **activity:** StrikeMars1
 * **destination:** Mars

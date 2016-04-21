@@ -4,7 +4,11 @@
 ### Info
 * **enemyId:** R1S1StrikeMars1Major7
 * **enemyName:** Flayer Guard
+* **cardId:** 205140
 * **enemyTier:** Major
+* **raceName:** Cabal
+* **raceClass:** CabalMajorGladiatorA
+* **enemyWeapon:** HeavySlugThrower
 * **activityType:** Strike
 * **activity:** StrikeMars1
 * **destination:** Mars

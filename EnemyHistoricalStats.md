@@ -178,9 +178,9 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S1StrikeMars1Major4]] | Psion Operant | Cabal | CabalPsion | 4
 [[R1S1StrikeMars1Major5]] | Psion Operant | Cabal | CabalPsion | 4
 [[R1S1StrikeMars1Major6]] | Flayer Guard | &nbsp; | &nbsp; | 4
-[[R1S1StrikeMars1Major7]] | Flayer Guard | &nbsp; | &nbsp; | 4
+[[R1S1StrikeMars1Major7]] | Flayer Guard | Cabal | CabalMajorGladiatorA | 4
 [[R1S1StrikeMars1Major8]] | Flayer Guard | &nbsp; | &nbsp; | 4
-[[R1S1StrikeMars1Major9]] | Flayer Guard | &nbsp; | &nbsp; | 4
+[[R1S1StrikeMars1Major9]] | Flayer Guard | Cabal | CabalMajorCenturionA | 4
 [[R1S1StrikeMars2Major0]] | Val Zu'uarc | Cabal | CabalMajorCenturionA | 4
 [[R1S1StrikeMars2Major1]] | Val Bou'urc | Cabal | CabalMajorCenturionA | 4
 [[R1S1StrikeMars2Major2]] | Val Ma'aurg | Cabal | CabalMajorCenturionA | 4
@@ -402,18 +402,24 @@ Enemy ID | Name | Race | Class
 [[R1S3ArenaReefMajorArchonServants]] | Archon Servants | Fallen | FallenMajorDregA
 [[R1S3ArenaReefMajorKaliks]] | Kaliks Minor | Fallen | FallenMajorServitorA
 [[R1S3ArenaReefMajorQodronsEye]] | Qodron's Eye | Vex | VexMajorGoblinA
+[[R1S4ArenaReefSeditiousMind]] | Seditious Mind | Taken | TakenUltraHydraA
 [[R1S4BlightEventCosmoUltraFalsek]] | Falsek, Lost to Oryx | Taken | TakenUltraCaptainA
 [[R1S4BlightEventHiveshipUltraBalvog]] | Balvog, Shield of Oryx | Taken | TakenUltraKnightA
 [[R1S4BlightEventMarsUltraDruurng]] | Bracus Dru'urng | Taken | TakenUltraCenturionA
 [[R1S4BlightEventMoonUltraKrathoor]] | Krathoor | Taken | TakenUltraKnightA
+[[R1S4BlightEventVenusUltraChord]] | Blighted Chord | Taken | TakenUltraMinotaurA
 [[R1S4BlightEventVenusUltraLhoks]] | Lhoks, Exile Baron | Taken | TakenUltraCaptainA
 [[R1S4EventHiveshipUltraDumuzod]] | Dumuzod | Taken | TakenUltraKnightA
 [[R1S4EventHiveshipMajorAarta]] | Aarta | Taken | TakenMajorKnightA
 [[R1S4EventHiveshipMajorBlahgrish]] | Blahgrish | Hive | HiveMajorOgreA
 [[R1S4EventHiveshipMajorDakkadi]] | Daakkadi | Taken | TakenMajorKnightA
+[[R1S4EventHiveshipMajorDisrok]] | Disrok | Taken | TakenMajorWizardA
+[[R1S4EventHiveshipMajorDumuz-Nuna]] | Dumuz-Nuna | Taken | TakenMajorKnightA
 [[R1S4EventHiveshipMajorEcthar]] | Ecthar, Sword of Oryx | Hive | HiveMajorKnightA
 [[R1S4EventHiveshipMajorGornith]] | Gornith | Taken | TakenMajorKnightA
 [[R1S4EventHiveshipMajorGurroth]] | Gurroth | Taken | TakenMajorKnightA
+[[R1S4EventHiveshipMajorKilulu]] | Kilulu | Taken | TakenMajorKnightA
+[[R1S4EventHiveshipMajorMishkara]] | Mishkara | Taken | TakenMajorKnightA
 [[R1S4EventHiveshipMajorNengalish]] | Nengalish | Hive | HiveMajorKnightA
 [[R1S4EventHiveshipMajorPurtra]] | Purtra, the False Tongue | Taken | TakenMajorWizardA
 [[R1S4EventHiveshipMajorSurnon]] | Surnon, Darksong | Taken | TakenMajorWizardA
@@ -423,11 +429,18 @@ Enemy ID | Name | Race | Class
 [[R1S4EventHiveshipMajorWardenArc]] | Warden's Knight | Hive | HiveKnight
 [[R1S4EventHiveshipMajorWardenSolar]] | Warden's Knight | Hive | HiveKnight
 [[R1S4EventHiveshipMajorWardenVoid]] | Warden's Knight | Hive | HiveKnight
+[[R1S4EventHiveshipMajorWizard]] | Hallowed Wizard | Hive | HiveWizard
 [[R1S4EventRobHiveshipUltraOgre]] | Servile Ogre | Hive | HiveOgre
+[[R1S4RaidEpiphanyAdept]] | Adept | &nbsp; | HiveMajorAcoylteA
+[[R1S4RaidEpiphanyLightKnight]] | Light Eater Knight | Hive | HiveKnight
+[[R1S4RaidEpiphanyLightOgre]] | Light Eater Ogre | Hive | HiveOgre
+[[R1S4RaidEpiphanyVessel]] | Vessel | Taken | TakenMajorKnightA
 [[R1S4StoryCosmoMajorMysik]] | Mysik, Daughter of Oryx | Taken | TakenMajorWizardA
 [[R1S4StoryCosmoMajorThyshik]] | Thyshik, Daughter of Oryx | Taken | TakenMajorWizardA
 [[R1S4StoryCosmoMajorZyrak]] | Zyrak, Daughter of Oryx | Taken | TakenMajorWizardA
+[[R1S4StoryCosmoUltraTsugoth]] | Tsugoth, Gauntlet of Oryx | Taken | TakenUltraKnightA
 [[R1S4StoryHiveshipUltraInfantine]] | The Infantine | Hive | HiveUltraOgreA
+[[R1S4StoryHiveshipUltraTaaun]] | Primus Ta'aun | Cabal | CabalUltraGladiatorA
 [[R1S4StoryMarsMajorVekron]] | Vekron, the Conductive Mind | &nbsp; | VexMajorHydraA
 [[R1S4StoryMarsUltraOrbiks]] | Orbiks Prime | Fallen | FallenUltraServitorA
 [[R1S4StoryMarsUltraShoogurn]] | Bracus Sho'ogurn | Cabal | CabalUltraCenturionA
@@ -439,22 +452,30 @@ Enemy ID | Name | Race | Class
 [[R1S4StoryVenusUltraMorphon]] | Morphon, Blighted Mind | Taken | TakenUltraHydraA
 [[R1S4StrikeCosmoReliquaryMajorSepiks23]] | Sepiks-23 | Fallen | FallenMajorServitorA
 [[R1S4StrikeCosmoReliquaryMajorYathbor]] | Yathbor | Hive | HiveMajorOgreA
+[[R1S4StrikeCosmoReliquaryTurrentShank]] | Turrent Shank | Fallen | FallenShank
+[[R1S4StrikeHiveshipOverlordMinorBurners]] | Psion Burners | Cabal | CabalPsion
 [[R1S4StrikeHiveshipOverlordMajorGhoourn]] | Valus Gho'ourn | Cabal | CabalMajorGladiatorA
 [[R1S4StrikeHiveshipOverlordMajorThraaurg]] | Bracus Thra'aurg | Cabal | CabalMajorCenturionA
 [[R1S4StrikeHiveshipPandoraMajorAdleg]] | Adleg, Warden of Oryx | Taken | TakenMajorKnightA
+[[R1S4StrikeHiveshipPandoraMajorAgrax]] | Agrax, the Rotted | Taken | TakenMajorKnightA
+[[R1S4StrikeHiveshipPandoraMajorDrarok]] | Drarok, the Watching | Taken | TakenMajorWizardA
 [[R1S4StrikeHiveshipPandoraMajorHeolstor]] | Heolstor, Warden of Oryx | Hive | HiveMajorKnightA
+[[R1S4StrikeHiveshipPandoraMajorKalboh]] | Kalboh, the Unclaimed | Taken | TakenMajorKnightA
+[[R1S4StrikeHiveshipPandoraMajorNolthok]] | Nolthok, the Withering | Taken | TakenMajorWizardA
 [[R1S4StrikeHiveshipPandoraMajorThracu]] | Thracu, Warden of Oryx | Hive | HiveMajorKnightACleaver
 [[R1S4StrikeHiveshipPandoraMajorUrlot]] | Urlot, the Trampler | Taken | TakenMajorKnightA
 [[R1S4StrikeMars1MajorDraang]] | Bracus Dra'ang | Cabal | CabalMajorGladiatorA
 [[R1S4StrikeMars1MajorLharkiss]] | Lharkiss, Wolf Bane | Taken | TakenMajorVandalA
 [[R1S4StrikeMars2MajorHephone]] | Hephone, Corruption Mind | &nbsp; | TakenMajorHydraA
 [[R1S4StrikeMars2UltraSolProgeny]] | Sol Progeny | Taken | TakenUltraMinotaurA
+[[R1S4StrikeMars3Khendiss]] | Khendiss, Word Corrupter | Taken | TakenMajorWizardA
 [[R1S4TakenEventUltraBlightedDescendant]] | Blighted Descendant | Taken | TakenUltraMinotaurA
 [[R1S4TakenEventCosmoUltraDarnu]] | Darnu, Horn of Oryx | Taken | TakenUltraKnightA
 [[R1S4TakenEventCosmoUltraIrxori]] | Irxori, Lost to Oryx | Taken | TakenUltraCaptainA
 [[R1S4TakenEventCosmoUltraStirok]] | Stirok, Banner of Oryx | Taken | TakenUltraKnightA
 [[R1S4TakenEventUltraShooulth]] | Sho'outh, Horror of Oryx | Taken | TakenUltraCenturionA
 [[R1S4TakenEventVenusUltraGrayris]] | Grayris, Baroness | Taken | TakenUltraCaptainA
+[[R1S4VenusStrikeNixis]] | Nixis, Hunger of Oryx | Taken | TakenUltraCaptainA
 [[R1S4WantedEventUltraKeldar]] | Keldar, Archon Priest | Fallen | FallenUltraCaptainA
 [[TakenUltraCaptainA]] | Taken Ultra Captain | Taken | FallenCaptain
 [[TakenUltraCenturionA]] | Taken Ultra Centurion | Taken | CabalCenturion
