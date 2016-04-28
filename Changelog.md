@@ -11,6 +11,7 @@ Endpoints (Added):
 
 Endpoints (Changed):
 * POST [[GroupService/Migrate|Migrate]]
+* GET [[MessageService/GetConversationThreadV3]]
 
 Enums:
 * NotificationType.RECRUIT_THREAD_KICKED = 35
