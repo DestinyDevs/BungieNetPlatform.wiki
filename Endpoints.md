@@ -54,7 +54,7 @@ GET | [[GetConversationsV3|GetConversationsV3]] | /Message/GetConversationsV3/{h
 GET | [[GetConversationsV4|GetConversationsV4]] | /Message/GetConversationsV4/{h}/
 GET | [[GetConversationsV5|GetConversationsV5]] | /Message/GetConversationsV5/{currentPage}/
 GET | [[GetConversationThreadV2|GetConversationThreadV2]] | /Message/GetConversationThreadV2/{e}/{i}/{f}/
-GET | [[GetConversationThreadV3|GetConversationThreadV3]] | /Message/GetConversationThreadV3/{e}/{i}/
+GET | [[GetConversationThreadV3|GetConversationThreadV3]] | /Message/GetConversationThreadV3/{e}/{k}/
 GET | [[GetConversationWithMemberId|GetConversationWithMemberId]] | /Message/GetConversationWithMember/{memberId}/
 GET | [[GetConversationWithMemberIdV2|GetConversationWithMemberIdV2]] | /Message/GetConversationWithMemberV2/{e}/
 GET | [[GetGroupConversations|GetGroupConversations]] | /Message/GetGroupConversations/{h}/
@@ -116,7 +116,7 @@ Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetSurvey|GetSurvey]] | /Survey/GetSurvey/
 
-## <a name="ForumService"></a>ForumService (27 Endpoints)
+## <a name="ForumService"></a>ForumService (29 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApproveFireteamThread|ApproveFireteamThread]] | /Forum/Recruit/Approve/{f}/
@@ -135,10 +135,12 @@ GET | [[GetPostAndParent|GetPostAndParent]] | /Forum/GetPostAndParent/{childPost
 GET | [[GetPostAndParentAwaitingApproval|GetPostAndParentAwaitingApproval]] | /Forum/GetPostAndParentAwaitingApproval/{childPostId}/
 GET | [[GetPostsThreadedPaged|GetPostsThreadedPaged]] | /Forum/GetPostsThreadedPaged/{parentPostId}/{page}/{pageSize}/{replySize}/{getParentPost}/{rootThreadMode}/{sortMode}/
 GET | [[GetPostsThreadedPagedFromChild|GetPostsThreadedPagedFromChild]] | /Forum/GetPostsThreadedPagedFromChild/{childPostId}/{page}/{pageSize}/{replySize}/{rootThreadMode}/{sortMode}/
+POST | [[GetRecruitmentThreadSummaries|GetRecruitmentThreadSummaries]] | /Forum/Recruit/Summaries/
 GET | [[GetTopicForContent|GetTopicForContent]] | /Forum/GetTopicForContent/{contentId}/
 GET | [[GetTopicsPaged|GetTopicsPaged]] | /Forum/GetTopicsPaged/{page}/{pageSize}/{group}/{sort}/{quickDate}/{categoryFilter}/
 POST | [[JoinFireteamThread|JoinFireteamThread]] | /Forum/Recruit/Join/{f}/
 POST | [[KickBanFireteamApplicant|KickBanFireteamApplicant]] | /Forum/Recruit/KickBan/{g}/{e}/
+POST | [[LeaveFireteamThread|LeaveFireteamThread]] | /Forum/Recruit/Leave/{f}/
 POST | [[MarkReplyAsAnswer|MarkReplyAsAnswer]] | /Forum/MarkReplyAsAnswer/{e}/{f}/
 POST | [[ModerateGroupPost|ModerateGroupPost]] | /Forum/Post/{f}/GroupModerate/
 POST | [[ModeratePost|ModeratePost]] | /Forum/Post/{f}/Moderate/
@@ -243,7 +245,7 @@ POST | [[InviteToJoinAlliance|InviteToJoinAlliance]] | /Group/{groupId}/Allies/I
 POST | [[JoinClanForGroup|JoinClanForGroup]] | /Group/{groupId}/Clans/Join/{clanMembershipType}/
 POST | [[KickMember|KickMember]] | /Group/{groupId}/Members/{membershipId}/Kick/
 POST | [[LeaveClanForGroup|LeaveClanForGroup]] | /Group/{groupId}/Clans/Leave/{clanMembershipType}/
-POST | [[Migrate|Migrate]] | /Group/{f}/Migrate/{e}/
+POST | [[Migrate|Migrate]] | /Group/{g}/Migrate/{e}/{f}/
 POST | [[OverrideFounderAdmin|OverrideFounderAdmin]] | /Group/{groupId}/Admin/FounderOverride/{membershipType}/
 POST | [[RefreshClanSettingsInDestiny|RefreshClanSettingsInDestiny]] | /Group/MyClans/Refresh/{clanMembershipType}/
 POST | [[RequestGroupMembership|RequestGroupMembership]] | /Group/{groupId}/Members/Apply/

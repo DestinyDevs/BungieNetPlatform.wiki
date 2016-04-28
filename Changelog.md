@@ -3,6 +3,24 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## April 28, 2016
+
+Endpoints (Added):
+* POST [[ForumService/GetRecruitmentThreadSummaries|GetRecruitmentThreadSummaries]]
+* POST [[ForumService/LeaveFireteamThread|LeaveFireteamThread]]
+
+Endpoints (Changed):
+* POST [[GroupService/Migrate|Migrate]]
+
+Enums:
+* NotificationType.RECRUIT_THREAD_KICKED = 35
+* NotificationType.RECRUIT_THREAD_CANCELED = 36
+* RealTimeEventType.RecruitThreadUpdate = 7
+
+Definitions:
+* [[InventoryItemDefinition]]: 6548 entries | 64 > 63 classified
+* [[RewardSourceDefinition]]: 48 > 49 entries (+1)
+
 ## April 21, 2016
 
 Historical Stats:
