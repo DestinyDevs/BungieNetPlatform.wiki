@@ -3,8 +3,8 @@
 ## Info
 
 ## Stats
-* **Entries:** 6548
-* **Classified:** 63
+* **Entries:** 6549
+* **Classified:** 61
 
 ## Structure
 ```javascript

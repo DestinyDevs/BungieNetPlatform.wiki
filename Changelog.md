@@ -3,6 +3,13 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## May 13, 2016
+
+Definitions:
+* [[ActivityDefinition]]: added "isMatchmade" property
+* [[InventoryItemDefinition]]: 6548 > 6549 entries (+1) | 63 > 61 classified
+* [[UnlockFlagDefinition]]: 5990 > 5991 entries (+1)
+
 ## April 28, 2016
 
 Endpoints (Added):
