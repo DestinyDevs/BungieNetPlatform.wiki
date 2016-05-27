@@ -3,29 +3,34 @@
 ## Info
 
 ## Stats
-* **Entries:** 7
+* **Entries:** 6
 
 ## Structure
 ```javascript
 {
-    "eventHash": 1,
-    "eventIdentifier": "SPECIAL_EVENT_QUEEN",
-    "backgroundImageWeb": "TEST.JPG",
-    "title": "Queen's Wrath",
+    "eventHash": 2,
+    "eventIdentifier": "SPECIAL_EVENT_IRON_BANNER",
+    "backgroundImageWeb": "\/img\/theme\/destiny\/bgs\/advisors\/IronBanner.jpg",
+    "title": "Iron Banner",
     "subtitle": "LIMITED TIME EVENT",
     "description": "",
-    "link": "",
-    "icon": "",
+    "link": "http:\/\/www.bungie.net\/en\/Event\/IronBanner",
+    "icon": "\/img\/destiny_content\/events\/ib_icon.png",
     "showNagMessage": true,
-    "returnInActivityAdvisor": false,
-    "progressionHash": 452808717,
-    "vendorHash": 3039124256,
-    "factionHash": 807090922,
+    "returnInActivityAdvisor": true,
+    "progressionHash": 2161005788,
+    "vendorHash": 242140165,
+    "factionHash": 2161005788,
+    "backgroundImageMobile": "\/img\/destiny_content\/events\/ib_mobile.jpg",
     "activeUnlockValueHash": 0,
     "bountyHashes": [],
     "questHashes": [],
-    "friendlyIdentifier": "queenswrath",
-    "hash": 1,
+    "friendlyIdentifier": "ironbanner",
+    "recruitmentIds": [
+        "IronBanner"
+    ],
+    "playlistActivityHash": 86749741,
+    "hash": 2,
     "index": 0
 }
 ```

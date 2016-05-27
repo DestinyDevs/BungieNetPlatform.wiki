@@ -9,6 +9,7 @@ Definitions are the static representations of data used in Destiny. They can be 
   * [[DestinyGearAssetsDefinition|GearAssetsDefinition-(Gear)]]
 * world
   * [[DestinyActivityBundleDefinition|ActivityBundleDefinition]]
+  * [[DestinyActivityCategoryDefinition|ActivityCategoryDefinition]]
   * [[DestinyActivityDefinition|ActivityDefinition]]
   * [[DestinyActivityTypeDefinition|ActivityTypeDefinition]]
   * [[DestinyBondDefinition|BondDefinition]]

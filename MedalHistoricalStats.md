@@ -88,7 +88,6 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m6f1b07d32eb09ae45b9a44da40d45a62.png) | We Ran out of Medals<br/>medalsKillSpreeAbsurd | Defeat 25 opposing Guardians without dying.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mab1a465b2c8fc80b5f867f2486db4f81.png) | Phantom<br/>medalsKillSpreeNoDamage | Defeat 7 opposing Guardians while taking no damage.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mf41a75c0811f5592673f77d1a888b3e8.png) | Perfect Runner<br/>medalsActivityCompleteSingularityPerfectRunner | Complete a Rift match with 2 or more carries and a 100% capture rate.
-![](https://www.bungie.net/common/destiny_content/icons/icon_m6ce460f071bd845b703bda41d4cda83c.png) | Armed and Dangerous<br/>medalsArtifactKillSpree | Defeat 5 opposing Guardians in a single Armament run.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m749cc44215ecc39fe3d0a5493d78e34a.png) | Denied<br/>medalsSingularityFlagHolderKilledClose | Defeat an enemy Spark Runner near the Rift.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mdb8d7a333bf5e55553107cfaa643c77e.png) | The Cycle<br/>medalsActivityCompleteCycle | Complete a round with at least a Primary, Special, Heavy, Grenade, Melee, and Super kill.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mf3d36ba306e3709cde0c33a241997412.png) | Wild Hunt<br/>medalsAbilityVoidBowKillMulti | Rapidly defeat 3 opposing Guardians with Shadowshot.
@@ -98,7 +97,6 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m02a734da81d66414c55e3f267658b47c.png) | Immovable Object<br/>medalsSingularityFlagHolderKilledMulti | Defeat an opposing Spark Runner 3 times in a single match.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m9f8ac92b23f11d46419cb82935682b79.png) | Sword at a Gun Fight<br/>medalsWeaponSwordKillSpree | Rapidly defeat 3 enemies with a Heavy Sword.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m7a1ba4190b056693e497d1ac1e05d6b2.png) | ...And Stay Down!<br/>medalsRadianceShutdown | Defeat a Warlock within 3 seconds of their self-reviving with Radiance.
-![](https://www.bungie.net/common/destiny_content/icons/icon_me9f4d46fdb3f511e9b0ee04afdcdc37a.png) | The Heist<br/>medalsArtifactHeist | Take the Armament after defeating its previous carrier.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m36ae16c5a210ed1a3d377f38f94540a1.png) | Clear a Path<br/>medalsSingularityRunnerDefenseMulti | In a single Spark run, defeat 2 enemies who damage your team's Runner.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m8f1fe9c611ec24e7a1c4f58cb840555d.png) | Automatic<br/>medalsWeaponAutoRifleKillSpree | In a single life, defeat 5 opposing Guardians with an Auto Rifle.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mb1919d9fa1432844e7c0735855e8d5d9.png) | Finger on the Pulse<br/>medalsWeaponPulseRifleKillSpree | In a single life, defeat 5 opposing Guardians with a Pulse Rifle.

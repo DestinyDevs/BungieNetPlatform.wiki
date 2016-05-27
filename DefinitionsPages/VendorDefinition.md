@@ -13,7 +13,7 @@ The vendorDefinition holds static information about each vendor found within Des
         "vendorHash": 2244880194,
         "vendorName": "Ship Collection",
         "vendorDescription": "Ships",
-        "vendorIcon": "\/common\/destiny_content\/icons\/7cf0f3230fab5834595848604f2c0fc6.png",
+        "vendorIcon": "\/common\/destiny_content\/icons\/d7e15da0134083e262d011bce5c115ed.png",
         "vendorOrder": 31,
         "factionHash": 0,
         "resetIntervalMinutes": 0,
