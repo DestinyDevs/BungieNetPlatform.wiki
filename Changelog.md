@@ -9,7 +9,7 @@ Definitions:
 * [[HistoricalStatsDefinition]]: 1733 > 1731 entries (-2), Armed and Dangerous (medalsArtifactKillSpree) and The Heist (medalsArtifactHeist) removed.
 * [[InventoryItemDefinition]]: 61 > 60 classified
 * [[RecordBookDefinition]]: each record now has a "spotlight" property and there's also a "displayStyle" property for each map
-* [[SpecialEventDefinitions]]: 7 > 6 entries (-1), new properties; backgroundImageMobile, recruitmentIds, playlistActivityHash
+* [[SpecialEventDefinition]]: 7 > 6 entries (-1), new properties; backgroundImageMobile, recruitmentIds, playlistActivityHash
 
 ## May 13, 2016
 
