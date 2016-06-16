@@ -3,6 +3,25 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## June 16, 2016
+Definitions:
+* [[ActivityDefinition]]: 337 > 338 entries (+1)
+* [[InventoryItemDefinition]]: 6549 > 6557 entries (+12) | 60 > 70 classified
+* [[ObjectiveDefinition]]: 971 > 976 entries (+5)
+* [[ProgressionDefinition]]: 245 > 246 entries (+1) | 1 > 2 classified
+* [[RecordBookDefinition]]: Looks like it has been re-purposed for Moments of Triumph challenges.
+* [[RecordDefinition]] 16 > 28 entries (+12)
+* [[SandboxPerkDefinition]]: 973 > 977 entries (+5)
+* [[TalentGridDefinition]]: 1134 > 1135 entries (+1)
+* [[UnlockFlagDefinition]]: 5991 > 6028 entries (+37)
+
+Endpoints (Added):
+* GET [[DestinyService/GetPublicAdvisorsV2|GetPublicAdvisorsV2]]
+* GET [[DestinyService/GetAdvisorsForCharacterV2|GetAdvisorsForCharacterV2]]
+* GET [[DestinyService/GetAdvisorsForCurrentCharacterV2|GetAdvisorsForCurrentCharacterV2]]
+
+These were added in the previous release but were not included in the platform.lib.min.js file.
+
 ## May 27, 2016
 Definitions:
 * [[ActivityCategoryDefinition]]: new definition type
@@ -10,6 +29,14 @@ Definitions:
 * [[InventoryItemDefinition]]: 61 > 60 classified
 * [[RecordBookDefinition]]: each record now has a "spotlight" property and there's also a "displayStyle" property for each map
 * [[SpecialEventDefinition]]: 7 > 6 entries (-1), new properties; backgroundImageMobile, recruitmentIds, playlistActivityHash
+
+Update #1:
+Manually added V2 Advisor Endpoints that were left out of the current platform.lib.min.js build.
+
+Endpoints (Added):
+* GET [[DestinyService/GetPublicAdvisorsV2|GetPublicAdvisorsV2]]
+* GET [[DestinyService/GetAdvisorsForCharacterV2|GetAdvisorsForCharacterV2]]
+* GET [[DestinyService/GetAdvisorsForCurrentCharacterV2|GetAdvisorsForCurrentCharacterV2]]
 
 ## May 13, 2016
 

@@ -410,7 +410,7 @@ The directorBookDefinition represents the structure used to feed the home screen
                 "stepOperator": 1,
                 "flagHash": 2617018872,
                 "valueHash": 0,
-                "value": 3844
+                "value": 3848
             }
         ]
     },

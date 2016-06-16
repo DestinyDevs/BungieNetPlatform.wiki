@@ -3,8 +3,8 @@
 ## Info
 
 ## Stats
-* **Entries:** 6549
-* **Classified:** 60
+* **Entries:** 6557
+* **Classified:** 70
 
 ## Structure
 ```javascript
@@ -65,7 +65,7 @@
                     "stepOperator": 1,
                     "flagHash": 1680320212,
                     "valueHash": 0,
-                    "value": 2312
+                    "value": 2313
                 }
             ]
         },

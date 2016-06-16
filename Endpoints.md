@@ -315,7 +315,7 @@ GET | [[RAFGetNewPlayerBondDetails|RAFGetNewPlayerBondDetails]] | /Tokens/RAF/Ge
 GET | [[RAFGetVeteranBondDetails|RAFGetVeteranBondDetails]] | /Tokens/RAF/GetVeteranBondDetails/
 POST | [[VerifyAge|VerifyAge]] | /Tokens/VerifyAge/
 
-## <a name="DestinyService"></a>DestinyService (58 Endpoints)
+## <a name="DestinyService"></a>DestinyService (61 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[BuyItem|BuyItem]] | /Destiny/BuyItem/
@@ -326,7 +326,9 @@ GET | [[GetAccountSummary|GetAccountSummary]] | /Destiny/{membershipType}/Accoun
 GET | [[GetActivityBlob|GetActivityBlob]] | /Destiny/Stats/ActivityBlob/{e}/
 GET | [[GetActivityHistory|GetActivityHistory]] | /Destiny/Stats/ActivityHistory/{membershipType}/{destinyMembershipId}/{characterId}/
 GET | [[GetAdvisorsForCharacter|GetAdvisorsForCharacter]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/
+GET | [[GetAdvisorsForCharacterV2|GetAdvisorsForCharacterV2]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/V2/
 GET | [[GetAdvisorsForCurrentCharacter|GetAdvisorsForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Advisors/
+GET | [[GetAdvisorsForCurrentCharacterV2|GetAdvisorsForCurrentCharacterV2]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Advisors/V2/
 GET | [[GetAllItemsSummary|GetAllItemsSummary]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Items/
 GET | [[GetAllVendorsForCurrentCharacter|GetAllVendorsForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/
 GET | [[GetBondAdvisors|GetBondAdvisors]] | /Destiny/{membershipType}/MyAccount/Advisors/Bonds/
@@ -358,6 +360,7 @@ GET | [[GetMembershipIdByDisplayName|GetMembershipIdByDisplayName]] | /Destiny/{
 GET | [[GetMyGrimoire|GetMyGrimoire]] | /Destiny/Vanguard/Grimoire/{membershipType}/
 GET | [[GetPostGameCarnageReport|GetPostGameCarnageReport]] | /Destiny/Stats/PostGameCarnageReport/{activityInstanceId}/
 GET | [[GetPublicAdvisors|GetPublicAdvisors]] | /Destiny/Advisors/
+GET | [[GetPublicAdvisorsV2|GetPublicAdvisorsV2]] | /Destiny/Advisors/V2/
 GET | [[GetPublicVendor|GetPublicVendor]] | /Destiny/Vendors/{vendorId}/
 GET | [[GetPublicVendorWithMetadata|GetPublicVendorWithMetadata]] | /Destiny/Vendors/{vendorId}/Metadata/
 GET | [[GetPublicXurVendor|GetPublicXurVendor]] | /Destiny/Advisors/Xur/
