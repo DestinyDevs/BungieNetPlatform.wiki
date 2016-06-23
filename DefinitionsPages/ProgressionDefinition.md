@@ -16,19 +16,24 @@ The progressionDefinition represents static progression information for a given 
     "repeatLastStep": false,
     "steps": [
         {
-            "progressTotal": 1
+            "progressTotal": 1,
+            "rewardItems": []
         },
         {
-            "progressTotal": 1
+            "progressTotal": 1,
+            "rewardItems": []
         },
         {
-            "progressTotal": 1
+            "progressTotal": 1,
+            "rewardItems": []
         },
         {
-            "progressTotal": 1
+            "progressTotal": 1,
+            "rewardItems": []
         },
         {
-            "progressTotal": 1
+            "progressTotal": 1,
+            "rewardItems": []
         }
     ],
     "visible": true,

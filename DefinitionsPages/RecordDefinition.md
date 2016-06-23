@@ -4,6 +4,7 @@
 
 ## Stats
 * **Entries:** 28
+* **Classified:** 12
 
 ## Structure
 ```javascript
@@ -14,13 +15,11 @@
     "icon": "\/img\/destiny_content\/records\/mars_points_earned.png",
     "rewards": [
         {
-            "rewardSiteHash": 0,
             "uiItemHash": 1001251649,
             "uiItemQuantity": 1,
             "levelRewarded": 0
         },
         {
-            "rewardSiteHash": 0,
             "uiItemHash": 1475579175,
             "uiItemQuantity": 0,
             "levelRewarded": 0

@@ -177,7 +177,7 @@ GET | [[GetUsersFollowedByCurrentUser|GetUsersFollowedByCurrentUser]] | /Activit
 POST | [[UnfollowTag|UnfollowTag]] | /Activity/Tag/Unfollow/
 POST | [[UnfollowUser|UnfollowUser]] | /Activity/User/{g}/Unfollow/
 
-## <a name="GroupService"></a>GroupService (79 Endpoints)
+## <a name="GroupService"></a>GroupService (78 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApproveAllPending|ApproveAllPending]] | /Group/{groupId}/Members/ApproveAll/
@@ -194,7 +194,6 @@ POST | [[DenyAllPending|DenyAllPending]] | /Group/{groupId}/Members/DenyAll/
 POST | [[DenyGroupMembership|DenyGroupMembership]] | /Group/{groupId}/Members/{membershipId}/Deny/
 POST | [[DenyGroupMembershipV2|DenyGroupMembershipV2]] | /Group/{groupId}/Members/{membershipId}/DenyV2/
 POST | [[DenyPendingForList|DenyPendingForList]] | /Group/{groupId}/Members/DenyList/
-POST | [[DesignateClanFounderForMigration|DesignateClanFounderForMigration]] | /Group/{groupId}/DesignateClanFounderForMigration/{membershipId}/{clanMembershipType}/
 POST | [[DisableClanForGroup|DisableClanForGroup]] | /Group/{groupId}/Clans/Disable/{clanMembershipType}/
 POST | [[DisbandAlliance|DisbandAlliance]] | /Group/{groupId}/BreakAllAlliances/
 POST | [[EditGroup|EditGroup]] | /Group/{groupId}/Edit/
@@ -277,7 +276,7 @@ Method | Name | Endpoint
 GET | [[GetPlayerGamesById|GetPlayerGamesById]] | /Game/GetPlayerGamesById/{e}/
 POST | [[ReachModelSneakerNet|ReachModelSneakerNet]] | /Game/ReachModelSneakerNet/{g}/
 
-## <a name="AdminService"></a>AdminService (16 Endpoints)
+## <a name="AdminService"></a>AdminService (17 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[AdminUserSearch|AdminUserSearch]] | /Admin/Member/Search/
@@ -293,6 +292,7 @@ GET | [[GetUserWebClientIpHistory|GetUserWebClientIpHistory]] | /Admin/Member/{e
 POST | [[GloballyIgnoreItem|GloballyIgnoreItem]] | /Admin/Ignores/GloballyIgnore/
 POST | [[OverrideBanOnUser|OverrideBanOnUser]] | /Admin/Member/{e}/SetBan/
 POST | [[OverrideGlobalIgnore|OverrideGlobalIgnore]] | /Admin/Ignores/OverrideGlobalIgnore/
+POST | [[OverrideGroupWallBanOnUser|OverrideGroupWallBanOnUser]] | /Admin/Member/{e}/SetGroupWallBan/
 POST | [[OverrideMsgBanOnUser|OverrideMsgBanOnUser]] | /Admin/Member/{e}/SetMsgBan/
 POST | [[OverturnReport|OverturnReport]] | /Admin/Reports/Overturn/
 POST | [[ResolveReport|ResolveReport]] | /Admin/Assigned/Resolve/
@@ -315,7 +315,7 @@ GET | [[RAFGetNewPlayerBondDetails|RAFGetNewPlayerBondDetails]] | /Tokens/RAF/Ge
 GET | [[RAFGetVeteranBondDetails|RAFGetVeteranBondDetails]] | /Tokens/RAF/GetVeteranBondDetails/
 POST | [[VerifyAge|VerifyAge]] | /Tokens/VerifyAge/
 
-## <a name="DestinyService"></a>DestinyService (61 Endpoints)
+## <a name="DestinyService"></a>DestinyService (60 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[BuyItem|BuyItem]] | /Destiny/BuyItem/
@@ -328,7 +328,6 @@ GET | [[GetActivityHistory|GetActivityHistory]] | /Destiny/Stats/ActivityHistory
 GET | [[GetAdvisorsForCharacter|GetAdvisorsForCharacter]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/
 GET | [[GetAdvisorsForCharacterV2|GetAdvisorsForCharacterV2]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/V2/
 GET | [[GetAdvisorsForCurrentCharacter|GetAdvisorsForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Advisors/
-GET | [[GetAdvisorsForCurrentCharacterV2|GetAdvisorsForCurrentCharacterV2]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Advisors/V2/
 GET | [[GetAllItemsSummary|GetAllItemsSummary]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Items/
 GET | [[GetAllVendorsForCurrentCharacter|GetAllVendorsForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/
 GET | [[GetBondAdvisors|GetBondAdvisors]] | /Destiny/{membershipType}/MyAccount/Advisors/Bonds/

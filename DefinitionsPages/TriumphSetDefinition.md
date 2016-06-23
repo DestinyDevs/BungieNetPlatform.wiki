@@ -112,6 +112,7 @@
             "maximumProgress": 20
         }
     ],
+    "isRecordBook": false,
     "lockdownUnlockHash": 0,
     "hash": 1,
     "index": 0

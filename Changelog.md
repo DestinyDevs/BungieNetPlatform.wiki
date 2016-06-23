@@ -3,6 +3,83 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## June 23, 2016
+This update broke my code :'(
+
+Definitions:
+* [[ProgressionDefinition]]: added "rewardItems" to "steps" property.
+* [[RecordBookDefinition]]: 0 > 1 classified (Year Two triumphs are now hidden)
+* [[RecordDefinition]]: 0 > 12 classified (Year Two triumphs are now hidden)
+* [[SpecialEventDefinition]]: added "unlockEventHash" property.
+* [[TriumphSetDefinition]]: added "isRecordBook" property.
+
+Endpoints (added):
+* POST [[AdminService/OverrideGroupWallBanOnUser|OverrideGroupWallBanOnUser]]
+
+Endpoints (removed):
+* POST [[GroupService/DesignateClanFounderMigration|DesignateClanFounderMigration]]
+* GET [[DestinyService/GetAdvisorsForCurrentCharacterV2|GetAdvisorsForCurrentCharacterV2]]
+
+Enums (Holy crap!! Where do I start?):
+* "ActivityAggregationType" removed
+* "ActivityItemOrigin" removed
+* "ActivityQueryFilter" removed
+* "ActivityStatus" removed
+* "ActivityOutputFormat" added
+* "AdminHistoryItemFlags" added
+* "AdminHistoryMembershipFlags" added
+* "AdminHistoryType" added
+* "BucketScope" added
+* "Capabilities" added
+* "ChatSecuritySetting" added
+* "ContentPropertyDataType" added
+* "CredentialType" added
+* "DestinyActivityDifficultyTier" added
+* "DestinyCardRarity" added
+* "DestinyExcellenceBadgeTier" added
+* "DestinyExplorerOrderDirection" added
+* "DestinyGameVersions" added
+* "DestinyRecordBookPageDisplayStyle" added
+* "DestinyRewardSourceCategory" added
+* "DestinyStatsCategoryType" added
+* "DestinyStatsMergeMethod" added
+* "DestinyTalentNodeStepDamageTypes" added
+* "DestinyTalentNodeStepGuardianAttributes" added
+* "DestinyTalentNodeStepImpactEffects" added
+* "DestinyTalentNodeStepLightAbilities" added
+* "DestinyTalentNodeStepWeaponPerformances" added
+* "DestinyUnlockFlagOperator" added
+* "DestinyUnlockValueUIStyle" added
+* "DestinyVendorItemRefundPolicy" added
+* "DirectorNodeState" added
+* "DirectorNodeUIModifier" added
+* "DirectorTransitionType" added
+* "EventConversationType" added
+* "ForumPostCategory" changed to "ForumPostCategorys"
+* "GameServiceStatus" added
+* "GlobalAcknowledgementItem" added
+* "GlobalAlertLevel" added
+* "GroupAllianceStatus" added
+* "GroupApplicationResolveState" added
+* "GroupAttributeType" added
+* "GroupMemberSortBy" added
+* "GroupMemberType" added
+* "GroupPostPublicity" added
+* "GroupRelationshipResult" added
+* "GroupTypeSearchFilter" removed
+* "GroupType" added
+* "GroupForMemberFilter" added
+* "IgnoreLength" added "GroupWallPost" (8) and "PrivateMessage" (9)
+* "InvitationType" added
+* "ItemState" added
+* "MigrationMode" added
+* "NotificationType" added "GROUP_WALL_BANNED" (37)
+* "PlatformErrorCodes" added
+* "RAFEligibility" added
+* "SpecialItemType" added
+* "TemplateFormat" added
+* "TransferStatuses" added
+
 ## June 16, 2016
 Definitions:
 * [[ActivityDefinition]]: 337 > 338 entries (+1)
