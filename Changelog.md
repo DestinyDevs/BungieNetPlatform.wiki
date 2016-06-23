@@ -17,7 +17,7 @@ Endpoints (added):
 * POST [[AdminService/OverrideGroupWallBanOnUser|OverrideGroupWallBanOnUser]]
 
 Endpoints (removed):
-* POST [[GroupService/DesignateClanFounderMigration|DesignateClanFounderMigration]]
+* POST [[GroupService/DesignateClanFounderForMigration|DesignateClanFounderForMigration]]
 * GET [[DestinyService/GetAdvisorsForCurrentCharacterV2|GetAdvisorsForCurrentCharacterV2]]
 
 Enums (Holy crap!! Where do I start?):
