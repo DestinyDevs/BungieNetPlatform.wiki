@@ -24,19 +24,19 @@ Enums:
 * "DestinyAccountTransferState" added
 * "DestinyRecordCompletionStatus" added
 * "NotificationType" added
-** "BANNED_PERMANENT"
-** "USER_PROFILE_BANNED_PERMANENT"
-** "USER_MESSAGE_BANNED_PERMANENT"
-** "GROUP_WALL_BANNED_PERMANENT"
+ * "BANNED_PERMANENT"
+ * "USER_PROFILE_BANNED_PERMANENT"
+ * "USER_MESSAGE_BANNED_PERMANENT"
+ * "GROUP_WALL_BANNED_PERMANENT"
 * "PlatformErrorCodes" added
-** 593 "ForumUserBannedFromThisTopic"
-** 594 "ForumRecruitmentFireteamMembersOnly"
-** 2038 "NoAvailableDiscountCode"
-** 2039 "DiscountAlreadyClaimed"
-** 2040 "DiscountClaimFailure"
-** 2041 "DiscountConfigurationFailure"
-** 2042 "DiscountGenerationFailure"
-** 2043 "DiscountAlreadyExists"
+ * 593 "ForumUserBannedFromThisTopic"
+ * 594 "ForumRecruitmentFireteamMembersOnly"
+ * 2038 "NoAvailableDiscountCode"
+ * 2039 "DiscountAlreadyClaimed"
+ * 2040 "DiscountClaimFailure"
+ * 2041 "DiscountConfigurationFailure"
+ * 2042 "DiscountGenerationFailure"
+ * 2043 "DiscountAlreadyExists"
 
 ## June 23, 2016
 This update broke my code :'(
