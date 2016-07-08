@@ -328,7 +328,7 @@ GET | [[GetAccount|GetAccount]] | /Destiny/{membershipType}/Account/{destinyMemb
 GET | [[GetAccountSummary|GetAccountSummary]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Summary/
 GET | [[GetActivityBlob|GetActivityBlob]] | /Destiny/Stats/ActivityBlob/{e}/
 GET | [[GetActivityHistory|GetActivityHistory]] | /Destiny/Stats/ActivityHistory/{membershipType}/{destinyMembershipId}/{characterId}/
-GET | [[GetAdvisorsForAccount|GetAdvisorsForAccount]] | /Destiny/{f}/Account/{d}/Advisors/
+GET | [[GetAdvisorsForAccount|GetAdvisorsForAccount]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Advisors/
 GET | [[GetAdvisorsForCharacter|GetAdvisorsForCharacter]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/
 GET | [[GetAdvisorsForCharacterV2|GetAdvisorsForCharacterV2]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/V2/
 GET | [[GetAdvisorsForCurrentCharacter|GetAdvisorsForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Advisors/
@@ -367,7 +367,7 @@ GET | [[GetPublicAdvisorsV2|GetPublicAdvisorsV2]] | /Destiny/Advisors/V2/
 GET | [[GetPublicVendor|GetPublicVendor]] | /Destiny/Vendors/{vendorId}/
 GET | [[GetPublicVendorWithMetadata|GetPublicVendorWithMetadata]] | /Destiny/Vendors/{vendorId}/Metadata/
 GET | [[GetPublicXurVendor|GetPublicXurVendor]] | /Destiny/Advisors/Xur/
-GET | [[GetRecordBookCompletionStatus|GetRecordBookCompletionStatus]] | /Destiny/{e}/MyAccount/RecordBooks/{f}/Completion/
+GET | [[GetRecordBookCompletionStatus|GetRecordBookCompletionStatus]] | /Destiny/{membershipType}/MyAccount/RecordBooks/{recordBookHash}/Completion/
 GET | [[GetSpecialEventAdvisors|GetSpecialEventAdvisors]] | /Destiny/Events/
 GET | [[GetTriumphs|GetTriumphs]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Triumphs/
 GET | [[GetUniqueWeaponHistory|GetUniqueWeaponHistory]] | /Destiny/Stats/UniqueWeapons/{membershipType}/{destinyMembershipId}/{characterId}/

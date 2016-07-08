@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Destiny/{f}/Account/{d}/Advisors/|https://www.bungie.net/Platform/Destiny/{f}/Account/{d}/Advisors/]]
+* **URI:** [[/Destiny/{membershipType}/Account/{destinyMembershipId}/Advisors/|https://www.bungie.net/Platform/Destiny/{membershipType}/Account/{destinyMembershipId}/Advisors/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-d | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+destinyMembershipId | A valid destinyMembershipId.
 
 ### Query String Parameters
 Name | Description

@@ -2,17 +2,17 @@
 
 ## Info
 
-* **URI:** [[/Destiny/{e}/MyAccount/RecordBooks/{f}/Completion/|https://www.bungie.net/Platform/Destiny/{e}/MyAccount/RecordBooks/{f}/Completion/]]
+* **URI:** [[/Destiny/{membershipType}/MyAccount/RecordBooks/{recordBookHash}/Completion/|https://www.bungie.net/Platform/Destiny/{membershipType}/MyAccount/RecordBooks/{recordBookHash}/Completion/]]
 * **Method:** GET
-* **Accessibility:**
+* **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
 
 ## Parameters
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-f | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
+recordBookHash | 
 
 ### Query String Parameters
 Name | Description
