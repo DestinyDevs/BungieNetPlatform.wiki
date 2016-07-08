@@ -32,6 +32,7 @@ BNextAdminHistory | 23
 BNextPrivateUserDataReader | 24
 BNextDiagnosticsDataReader | 25
 BNextOverrideLinkPrivacy | 26
+BNextDiscountSupport | 27
 
 ## <a name="ActivityOutputFormat"></a>ActivityOutputFormat
 Name | Value
@@ -291,6 +292,15 @@ Thermal | 3
 Void | 4
 Raid | 5
 
+## <a name="DestinyAccountTransferState"></a>DestinyAccountTransferState
+Name | Value
+---- | -----
+Unknown | 0
+NoTransfer | 1
+BackTransfer | 2
+V1Active | 3
+AccountsSplit | 4
+
 ## <a name="DestinyActivityDifficultyTier"></a>DestinyActivityDifficultyTier
 Name | Value
 ---- | -----
@@ -481,6 +491,13 @@ Name | Value
 ---- | -----
 RecordPage | 0
 SummaryPage | 1
+
+## <a name="DestinyRecordCompletionStatus"></a>DestinyRecordCompletionStatus
+Name | Value
+---- | -----
+Incomplete | 0
+Complete | 1
+Redeemed | 2
 
 ## <a name="DestinyRewardSourceCategory"></a>DestinyRewardSourceCategory
 Name | Value
@@ -1122,6 +1139,10 @@ RECRUIT_THREAD_READY | 34
 RECRUIT_THREAD_KICKED | 35
 RECRUIT_THREAD_CANCELED | 36
 GROUP_WALL_BANNED | 37
+BANNED_PERMANENT | 38
+USER_PROFILE_BANNED_PERMANENT | 39
+USER_MESSAGE_BANNED_PERMANENT | 40
+GROUP_WALL_BANNED_PERMANENT | 41
 
 ## <a name="OfferRedeemMode"></a>OfferRedeemMode
 Name | Value
@@ -1414,6 +1435,8 @@ ForumRecruitmentTopicRequirementsNotMet | 589
 ForumRecruitmentTopicNoPlayers | 590
 ForumRecruitmentApproveFailMessageBan | 591
 ForumRecruitmentGlobalBan | 592
+ForumUserBannedFromThisTopic | 593
+ForumRecruitmentFireteamMembersOnly | 594
 GroupMembershipApplicationAlreadyResolved | 601
 GroupMembershipAlreadyApplied | 602
 GroupMembershipInsufficientPrivileges | 603
@@ -1709,6 +1732,12 @@ RAFGenerateThrottled | 2034
 RAFUnableToCreateBondVersionMismatch | 2035
 RAFUnableToRemoveBondVersionMismatch | 2036
 RAFRedeemThrottled | 2037
+NoAvailableDiscountCode | 2038
+DiscountAlreadyClaimed | 2039
+DiscountClaimFailure | 2040
+DiscountConfigurationFailure | 2041
+DiscountGenerationFailure | 2042
+DiscountAlreadyExists | 2043
 ApiExceededMaxKeys | 2100
 ApiInvalidOrExpiredKey | 2101
 ApiKeyMissingFromRequest | 2102

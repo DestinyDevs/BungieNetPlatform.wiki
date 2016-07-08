@@ -3,6 +3,41 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## July 8, 2016
+The one after Bungie Day.
+
+Definitions:
+* [[InventoryItemDefinition]]: 70 > 60 classified
+* [[ProgressionDefinition]]: 2 > 1 classified
+* [[RecordBookDefinition]]: 1 > 0 classified
+* [[RecordDefinition]]: 12 > 0 classified
+
+Endpoints (added):
+* GET [[GroupService/GetAllFoundedGroupsForMember|GetAllFoundedGroupsForMember]]
+* GET [[GroupSerivce/GetMyClanMemberships|GetMyClanMemberships]]
+* GET [[IgnoreService/GetReportContext|GetReportContext]]
+* GET [[DestinyService/GetAdvisorsForAccount|GetAdvisorsForAccount]]
+* GET [[DestinyService/GetRecordBookCompletionStatus|GetRecordBookCompletionStatus]]
+
+Enums:
+* "Acl" added "BNextDiscountSupport"
+* "DestinyAccountTransferState" added
+* "DestinyRecordCompletionStatus" added
+* "NotificationType" added
+** "BANNED_PERMANENT"
+** "USER_PROFILE_BANNED_PERMANENT"
+** "USER_MESSAGE_BANNED_PERMANENT"
+** "GROUP_WALL_BANNED_PERMANENT"
+* "PlatformErrorCodes" added
+** 593 "ForumUserBannedFromThisTopic"
+** 594 "ForumRecruitmentFireteamMembersOnly"
+** 2038 "NoAvailableDiscountCode"
+** 2039 "DiscountAlreadyClaimed"
+** 2040 "DiscountClaimFailure"
+** 2041 "DiscountConfigurationFailure"
+** 2042 "DiscountGenerationFailure"
+** 2043 "DiscountAlreadyExists"
+
 ## June 23, 2016
 This update broke my code :'(
 

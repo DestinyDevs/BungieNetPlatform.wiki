@@ -5,7 +5,7 @@ The progressionDefinition represents static progression information for a given 
 
 ## Stats
 * **Entries:** 246
-* **Classified:** 2
+* **Classified:** 1
 
 ## Structure
 ```javascript

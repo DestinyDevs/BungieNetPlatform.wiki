@@ -4,7 +4,6 @@
 
 ## Stats
 * **Entries:** 28
-* **Classified:** 12
 
 ## Structure
 ```javascript

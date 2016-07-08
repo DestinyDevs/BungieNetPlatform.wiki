@@ -177,7 +177,7 @@ GET | [[GetUsersFollowedByCurrentUser|GetUsersFollowedByCurrentUser]] | /Activit
 POST | [[UnfollowTag|UnfollowTag]] | /Activity/Tag/Unfollow/
 POST | [[UnfollowUser|UnfollowUser]] | /Activity/User/{g}/Unfollow/
 
-## <a name="GroupService"></a>GroupService (78 Endpoints)
+## <a name="GroupService"></a>GroupService (80 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApproveAllPending|ApproveAllPending]] | /Group/{groupId}/Members/ApproveAll/
@@ -204,6 +204,7 @@ POST | [[FollowGroupsWithGroup|FollowGroupsWithGroup]] | /Group/{groupId}/Follow
 POST | [[FollowGroupWithGroup|FollowGroupWithGroup]] | /Group/{groupId}/Follow/{followGroupId}/
 GET | [[GetAdminsOfGroup|GetAdminsOfGroup]] | /Group/{groupId}/Admins/
 GET | [[GetAdminsOfGroupV2|GetAdminsOfGroupV2]] | /Group/{groupId}/AdminsV2/
+GET | [[GetAllFoundedGroupsForMember|GetAllFoundedGroupsForMember]] | /Group/User/{e}/Founded/All/
 GET | [[GetAllGroupsForCurrentMember|GetAllGroupsForCurrentMember]] | /Group/MyGroups/All/
 GET | [[GetAllGroupsForMember|GetAllGroupsForMember]] | /Group/User/{membershipId}/All/
 GET | [[GetAlliedGroups|GetAlliedGroups]] | /Group/{groupId}/Allies/
@@ -228,6 +229,7 @@ GET | [[GetMembersOfClan|GetMembersOfClan]] | /Group/{groupId}/ClanMembers/
 GET | [[GetMembersOfGroup|GetMembersOfGroup]] | /Group/{groupId}/Members/
 GET | [[GetMembersOfGroupV2|GetMembersOfGroupV2]] | /Group/{groupId}/MembersV2/
 GET | [[GetMembersOfGroupV3|GetMembersOfGroupV3]] | /Group/{groupId}/MembersV3/
+GET | [[GetMyClanMemberships|GetMyClanMemberships]] | /Group/MyClans/
 GET | [[GetPendingClanMemberships|GetPendingClanMemberships]] | /Group/{groupId}/Clan/{clanMembershipType}/Pending/{currentPage}/
 GET | [[GetPendingGroupsForCurrentMember|GetPendingGroupsForCurrentMember]] | /Group/MyPendingGroups/
 GET | [[GetPendingGroupsForCurrentMemberV2|GetPendingGroupsForCurrentMemberV2]] | /Group/MyPendingGroups/V2/{currentPage}/
@@ -259,13 +261,14 @@ POST | [[UnfollowAllGroupsWithGroup|UnfollowAllGroupsWithGroup]] | /Group/{group
 POST | [[UnfollowGroupsWithGroup|UnfollowGroupsWithGroup]] | /Group/{groupId}/UnfollowList/
 POST | [[UnfollowGroupWithGroup|UnfollowGroupWithGroup]] | /Group/{groupId}/Unfollow/{followGroupId}/
 
-## <a name="IgnoreService"></a>IgnoreService (7 Endpoints)
+## <a name="IgnoreService"></a>IgnoreService (8 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[FlagItem|FlagItem]] | /Ignore/Flag/
 POST | [[GetIgnoresForUser|GetIgnoresForUser]] | /Ignore/MyIgnores/
 GET | [[GetIgnoreStatusForPost|GetIgnoreStatusForPost]] | /Ignore/MyIgnores/Posts/{f}/
 GET | [[GetIgnoreStatusForUser|GetIgnoreStatusForUser]] | /Ignore/MyIgnores/Users/{e}/
+GET | [[GetReportContext|GetReportContext]] | /Ignore/ReportContext/{e}/
 POST | [[IgnoreItem|IgnoreItem]] | /Ignore/Ignore/
 GET | [[MyLastReport|MyLastReport]] | /Ignore/MyLastReport/
 POST | [[UnignoreItem|UnignoreItem]] | /Ignore/Unignore/
@@ -315,7 +318,7 @@ GET | [[RAFGetNewPlayerBondDetails|RAFGetNewPlayerBondDetails]] | /Tokens/RAF/Ge
 GET | [[RAFGetVeteranBondDetails|RAFGetVeteranBondDetails]] | /Tokens/RAF/GetVeteranBondDetails/
 POST | [[VerifyAge|VerifyAge]] | /Tokens/VerifyAge/
 
-## <a name="DestinyService"></a>DestinyService (60 Endpoints)
+## <a name="DestinyService"></a>DestinyService (62 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[BuyItem|BuyItem]] | /Destiny/BuyItem/
@@ -325,6 +328,7 @@ GET | [[GetAccount|GetAccount]] | /Destiny/{membershipType}/Account/{destinyMemb
 GET | [[GetAccountSummary|GetAccountSummary]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Summary/
 GET | [[GetActivityBlob|GetActivityBlob]] | /Destiny/Stats/ActivityBlob/{e}/
 GET | [[GetActivityHistory|GetActivityHistory]] | /Destiny/Stats/ActivityHistory/{membershipType}/{destinyMembershipId}/{characterId}/
+GET | [[GetAdvisorsForAccount|GetAdvisorsForAccount]] | /Destiny/{f}/Account/{d}/Advisors/
 GET | [[GetAdvisorsForCharacter|GetAdvisorsForCharacter]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/
 GET | [[GetAdvisorsForCharacterV2|GetAdvisorsForCharacterV2]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Advisors/V2/
 GET | [[GetAdvisorsForCurrentCharacter|GetAdvisorsForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Advisors/
@@ -363,6 +367,7 @@ GET | [[GetPublicAdvisorsV2|GetPublicAdvisorsV2]] | /Destiny/Advisors/V2/
 GET | [[GetPublicVendor|GetPublicVendor]] | /Destiny/Vendors/{vendorId}/
 GET | [[GetPublicVendorWithMetadata|GetPublicVendorWithMetadata]] | /Destiny/Vendors/{vendorId}/Metadata/
 GET | [[GetPublicXurVendor|GetPublicXurVendor]] | /Destiny/Advisors/Xur/
+GET | [[GetRecordBookCompletionStatus|GetRecordBookCompletionStatus]] | /Destiny/{e}/MyAccount/RecordBooks/{f}/Completion/
 GET | [[GetSpecialEventAdvisors|GetSpecialEventAdvisors]] | /Destiny/Events/
 GET | [[GetTriumphs|GetTriumphs]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/Triumphs/
 GET | [[GetUniqueWeaponHistory|GetUniqueWeaponHistory]] | /Destiny/Stats/UniqueWeapons/{membershipType}/{destinyMembershipId}/{characterId}/
