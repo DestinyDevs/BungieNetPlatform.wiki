@@ -424,6 +424,7 @@ Code | Status | Description
 1650 | DestinyValidAccountTicketRequired | 
 1651 | DestinyShardRelayClientTimeout | 
 1652 | DestinyShardRelayProxyTimeout | 
+1653 | DestinyPGCRNotFound | The activity you were looking for was not found.
 1800 | FbInvalidRequest | 
 1801 | FbRedirectMismatch | 
 1802 | FbAccessDenied | 
