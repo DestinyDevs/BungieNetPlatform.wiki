@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[//Status/{h}/|https://www.bungie.net/Platform//Status/{h}/]]
+* **URI:** [[//Status/{param1}/|https://www.bungie.net/Platform//Status/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[CoreService|Endpoints#CoreService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 None

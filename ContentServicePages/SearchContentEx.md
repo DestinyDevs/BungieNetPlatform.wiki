@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/SearchEx/{f}/|https://www.bungie.net/Platform/Content/SearchEx/{f}/]]
+* **URI:** [[/Content/SearchEx/{param1}/|https://www.bungie.net/Platform/Content/SearchEx/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 Name | Description

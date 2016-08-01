@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/Search/{j}/|https://www.bungie.net/Platform/Content/Search/{j}/]]
+* **URI:** [[/Content/Search/{param1}/|https://www.bungie.net/Platform/Content/Search/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-j | 
+param1 | 
 
 ### Query String Parameters
 Name | Description

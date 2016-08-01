@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/User/SearchUsersPaged/{searchTerm}/{page}/{h}/|https://www.bungie.net/Platform/User/SearchUsersPaged/{searchTerm}/{page}/{h}/]]
+* **URI:** [[/User/SearchUsersPaged/{searchTerm}/{page}/{param3}/|https://www.bungie.net/Platform/User/SearchUsersPaged/{searchTerm}/{page}/{param3}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 searchTerm | 
 page | The current page to return. Starts at 1.
-h | 
+param3 | 
 
 ### Query String Parameters
 None

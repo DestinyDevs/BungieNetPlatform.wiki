@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Activity/User/{i}/Activities/LikeShareAndForum/|https://www.bungie.net/Platform/Activity/User/{i}/Activities/LikeShareAndForum/]]
+* **URI:** [[/Activity/User/{param1}/Activities/LikeShareAndForum/|https://www.bungie.net/Platform/Activity/User/{param1}/Activities/LikeShareAndForum/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-i | 
+param1 | 
 
 ### Query String Parameters
 Name | Description

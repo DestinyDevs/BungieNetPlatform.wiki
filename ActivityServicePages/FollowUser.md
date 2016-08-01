@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Activity/User/{g}/Follow/|https://www.bungie.net/Platform/Activity/User/{g}/Follow/]]
+* **URI:** [[/Activity/User/{param1}/Follow/|https://www.bungie.net/Platform/Activity/User/{param1}/Follow/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
+param1 | 
 
 ### Query String Parameters
 None

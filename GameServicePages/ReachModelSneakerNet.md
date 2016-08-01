@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Game/ReachModelSneakerNet/{g}/|https://www.bungie.net/Platform/Game/ReachModelSneakerNet/{g}/]]
+* **URI:** [[/Game/ReachModelSneakerNet/{param1}/|https://www.bungie.net/Platform/Game/ReachModelSneakerNet/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[GameService|Endpoints#GameService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
+param1 | 
 
 ### Query String Parameters
 None

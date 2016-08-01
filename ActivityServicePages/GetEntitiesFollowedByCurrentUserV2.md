@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Activity/Following/V2/{f}/{e}/|https://www.bungie.net/Platform/Activity/Following/V2/{f}/{e}/]]
+* **URI:** [[/Activity/Following/V2/{param1}/{param2}/|https://www.bungie.net/Platform/Activity/Following/V2/{param1}/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-e | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

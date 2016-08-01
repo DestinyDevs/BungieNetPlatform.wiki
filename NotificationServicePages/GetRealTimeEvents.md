@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Notification/Events/{h}/{i}/|https://www.bungie.net/Platform/Notification/Events/{h}/{i}/]]
+* **URI:** [[/Notification/Events/{param1}/{param2}/|https://www.bungie.net/Platform/Notification/Events/{param1}/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[NotificationService|Endpoints#NotificationService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
-i | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 Name | Description

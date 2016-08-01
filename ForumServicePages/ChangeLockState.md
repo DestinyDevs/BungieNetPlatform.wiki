@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/ChangeLockState/{g}/{e}/|https://www.bungie.net/Platform/Forum/ChangeLockState/{g}/{e}/]]
+* **URI:** [[/Forum/ChangeLockState/{param1}/{param2}/|https://www.bungie.net/Platform/Forum/ChangeLockState/{param1}/{param2}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
-e | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

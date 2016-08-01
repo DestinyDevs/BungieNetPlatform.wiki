@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/CommunityContent/AlterApprovalState/{e}/|https://www.bungie.net/Platform/CommunityContent/AlterApprovalState/{e}/]]
+* **URI:** [[/CommunityContent/AlterApprovalState/{param1}/|https://www.bungie.net/Platform/CommunityContent/AlterApprovalState/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

@@ -3,6 +3,40 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## July 27, 2017
+The one that broke my code (again).
+
+Definitions:
+* [[UnlockFlagDefinition]]: 6028 > 6029
+
+Endpoints (changed):
+* GET [[DestinyService/GetDestinyExplorerItems|GetDestinyExplorerItems]] "page" query parameter changed to "tpage"
+
+Endpoints (added):
+* POST [[UserService/UpdateDestinyEmblemAvatar|UpdateDestinyEmblemAvatar]]
+* New "ApplicationService" (likely still in development)
+* POST [[ApplicationService/ApplicationSearch|ApplicationSearch]]
+* POST [[ApplicationService/ChangeApiKeyStatus|ChangeApiKeyStatus]]
+* POST [[ApplicationService/CreateApiKey|CreateApiKey]]
+* POST [[ApplicationService/CreateApplication|CreateApplication]]
+* POST [[ApplicationService/EditApplication|EditApplication]]
+* POST [[ApplicationService/GetAccessTokensFromCode|GetAccessTokensFromCode]]
+* POST [[ApplicationService/GetAccessTokensFromRefreshToken|GetAccessTokensFromRefreshToken]]
+* GET [[ApplicationService/GetApplication|GetApplication]]
+* GET [[ApplicationService/GetApplicationApiKeys|GetApplicationApiKeys]]
+* GET [[ApplicationService/GetAuthorizations|GetAuthorizations]]
+* POST [[ApplicationService/PrivateApplicationSearch|PrivateApplicationSearch]]
+* POST [[ApplicationService/RevokeAuthorization|RevokeAuthorization]]
+
+Note: Converted undocumented url parameters to output as "param1", "param2" instead of using the minified names which change frequently.
+
+Enums:
+A lot of enums seemed to have changed to the point where simply checking the repo changelog is not practical.
+From what I could see at a glance, multiple enums have been significantly simplified or changed entirely as I'm guessing the new system aims to cut away a lot of the clutter that has piled up over the months/years.
+Some enums that are still being used by Destiny (such as more than half of the DestinyStatGroupType enums) are gone, which totally broke my Historical Stats section for the Wiki.
+
+Apparently there are also some Error Codes missing as well such as "DestinyPGCRNotFound".
+
 ## July 8, 2016
 The one after Bungie Day.
 

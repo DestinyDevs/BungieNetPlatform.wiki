@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Destiny/{f}/Account/{d}/Character/{h}/ItemReference/{i}/|https://www.bungie.net/Platform/Destiny/{f}/Account/{d}/Character/{h}/ItemReference/{i}/]]
+* **URI:** [[/Destiny/{param1}/Account/{param2}/Character/{param3}/ItemReference/{param4}/|https://www.bungie.net/Platform/Destiny/{param1}/Account/{param2}/Character/{param3}/ItemReference/{param4}/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,10 +11,10 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-d | 
-h | 
-i | 
+param1 | 
+param2 | 
+param3 | 
+param4 | 
 
 ### Query String Parameters
 Name | Description

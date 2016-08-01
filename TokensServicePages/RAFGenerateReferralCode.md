@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Tokens/RAF/GenerateReferralCode/{e}/|https://www.bungie.net/Platform/Tokens/RAF/GenerateReferralCode/{e}/]]
+* **URI:** [[/Tokens/RAF/GenerateReferralCode/{param1}/|https://www.bungie.net/Platform/Tokens/RAF/GenerateReferralCode/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/CommunityContent/Edit/{f}/|https://www.bungie.net/Platform/CommunityContent/Edit/{f}/]]
+* **URI:** [[/CommunityContent/Edit/{param1}/|https://www.bungie.net/Platform/CommunityContent/Edit/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

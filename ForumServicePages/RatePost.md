@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/RatePost/{f}/{g}/|https://www.bungie.net/Platform/Forum/RatePost/{f}/{g}/]]
+* **URI:** [[/Forum/RatePost/{param1}/{param2}/|https://www.bungie.net/Platform/Forum/RatePost/{param1}/{param2}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-g | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

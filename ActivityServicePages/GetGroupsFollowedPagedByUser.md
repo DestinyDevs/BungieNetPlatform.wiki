@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Activity/User/{e}/Following/Groups/Paged/{f}/|https://www.bungie.net/Platform/Activity/User/{e}/Following/Groups/Paged/{f}/]]
+* **URI:** [[/Activity/User/{param1}/Following/Groups/Paged/{param2}/|https://www.bungie.net/Platform/Activity/User/{param1}/Following/Groups/Paged/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-f | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

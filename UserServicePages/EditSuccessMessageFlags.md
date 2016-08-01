@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/User/MessageFlags/Success/Update/{g}/|https://www.bungie.net/Platform/User/MessageFlags/Success/Update/{g}/]]
+* **URI:** [[/User/MessageFlags/Success/Update/{param1}/|https://www.bungie.net/Platform/User/MessageFlags/Success/Update/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
+param1 | 
 
 ### Query String Parameters
 None

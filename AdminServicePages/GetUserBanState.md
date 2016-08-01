@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Admin/Member/{e}/GetBanState/|https://www.bungie.net/Platform/Admin/Member/{e}/GetBanState/]]
+* **URI:** [[/Admin/Member/{param1}/GetBanState/|https://www.bungie.net/Platform/Admin/Member/{param1}/GetBanState/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

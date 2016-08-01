@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Destiny/Stats/ClanLeaderboards/{e}/|https://www.bungie.net/Platform/Destiny/Stats/ClanLeaderboards/{e}/]]
+* **URI:** [[/Destiny/Stats/ClanLeaderboards/{param1}/|https://www.bungie.net/Platform/Destiny/Stats/ClanLeaderboards/{param1}/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 Name | Description

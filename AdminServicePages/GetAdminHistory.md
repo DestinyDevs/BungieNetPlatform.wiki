@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Admin/GlobalHistory/{f}/{k}/|https://www.bungie.net/Platform/Admin/GlobalHistory/{f}/{k}/]]
+* **URI:** [[/Admin/GlobalHistory/{param1}/{param2}/|https://www.bungie.net/Platform/Admin/GlobalHistory/{param1}/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-k | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 Name | Description

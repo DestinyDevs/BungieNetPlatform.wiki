@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/User/UnregisterMobileAppPair/{e}/|https://www.bungie.net/Platform/User/UnregisterMobileAppPair/{e}/]]
+* **URI:** [[/User/UnregisterMobileAppPair/{param1}/|https://www.bungie.net/Platform/User/UnregisterMobileAppPair/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

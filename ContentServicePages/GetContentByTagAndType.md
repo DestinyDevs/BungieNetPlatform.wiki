@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/GetContentByTagAndType/{l}/{k}/{h}/|https://www.bungie.net/Platform/Content/GetContentByTagAndType/{l}/{k}/{h}/]]
+* **URI:** [[/Content/GetContentByTagAndType/{param1}/{param2}/{param3}/|https://www.bungie.net/Platform/Content/GetContentByTagAndType/{param1}/{param2}/{param3}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,9 +11,9 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-l | 
-k | 
-h | 
+param1 | 
+param2 | 
+param3 | 
 
 ### Query String Parameters
 Name | Description

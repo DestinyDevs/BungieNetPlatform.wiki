@@ -14,7 +14,7 @@ None
 ### Query String Parameters
 Name | Description
 ---- | -----------
-page | The current page to return. Starts at 1.
+tpage | 
 count | The number of results to return. Default is 10.
 name | Filter by name.
 [[order|Enums#DestinyExplorerOrderBy]] | Order results.

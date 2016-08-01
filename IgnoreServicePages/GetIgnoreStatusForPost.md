@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Ignore/MyIgnores/Posts/{f}/|https://www.bungie.net/Platform/Ignore/MyIgnores/Posts/{f}/]]
+* **URI:** [[/Ignore/MyIgnores/Posts/{param1}/|https://www.bungie.net/Platform/Ignore/MyIgnores/Posts/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[IgnoreService|Endpoints#IgnoreService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

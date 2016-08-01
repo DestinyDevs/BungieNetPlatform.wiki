@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Activity/User/{j}/Activities/Forums/|https://www.bungie.net/Platform/Activity/User/{j}/Activities/Forums/]]
+* **URI:** [[/Activity/User/{param1}/Activities/Forums/|https://www.bungie.net/Platform/Activity/User/{param1}/Activities/Forums/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-j | 
+param1 | 
 
 ### Query String Parameters
 Name | Description

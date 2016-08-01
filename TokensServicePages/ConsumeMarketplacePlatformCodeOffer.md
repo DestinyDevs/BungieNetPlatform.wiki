@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Tokens/ConsumeMarketplacePlatformCodeOffer/{f}/{e}/{g}/|https://www.bungie.net/Platform/Tokens/ConsumeMarketplacePlatformCodeOffer/{f}/{e}/{g}/]]
+* **URI:** [[/Tokens/ConsumeMarketplacePlatformCodeOffer/{param1}/{param2}/{param3}/|https://www.bungie.net/Platform/Tokens/ConsumeMarketplacePlatformCodeOffer/{param1}/{param2}/{param3}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
@@ -11,9 +11,9 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-e | 
-g | 
+param1 | 
+param2 | 
+param3 | 
 
 ### Query String Parameters
 None

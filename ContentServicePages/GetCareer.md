@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/Careers/{h}/|https://www.bungie.net/Platform/Content/Careers/{h}/]]
+* **URI:** [[/Content/Careers/{param1}/|https://www.bungie.net/Platform/Content/Careers/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 None

@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Tokens/ApplyOfferToCurrentDestinyMembership/{e}/{h}/|https://www.bungie.net/Platform/Tokens/ApplyOfferToCurrentDestinyMembership/{e}/{h}/]]
+* **URI:** [[/Tokens/ApplyOfferToCurrentDestinyMembership/{param1}/{param2}/|https://www.bungie.net/Platform/Tokens/ApplyOfferToCurrentDestinyMembership/{param1}/{param2}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[TokensService|Endpoints#TokensService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-h | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

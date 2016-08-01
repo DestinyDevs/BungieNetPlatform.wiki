@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/Invitations/{f}/{g}/{e}/|https://www.bungie.net/Platform/Message/Invitations/{f}/{g}/{e}/]]
+* **URI:** [[/Message/Invitations/{param1}/{param2}/{param3}/|https://www.bungie.net/Platform/Message/Invitations/{param1}/{param2}/{param3}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,9 +11,9 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-g | 
-e | 
+param1 | 
+param2 | 
+param3 | 
 
 ### Query String Parameters
 None

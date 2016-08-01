@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/AllianceInvitations/InvitationsToJoinAnotherGroup/{e}/{h}/|https://www.bungie.net/Platform/Message/AllianceInvitations/InvitationsToJoinAnotherGroup/{e}/{h}/]]
+* **URI:** [[/Message/AllianceInvitations/InvitationsToJoinAnotherGroup/{param1}/{param2}/|https://www.bungie.net/Platform/Message/AllianceInvitations/InvitationsToJoinAnotherGroup/{param1}/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-h | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

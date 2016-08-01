@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Admin/Member/{e}/SetGroupWallBan/|https://www.bungie.net/Platform/Admin/Member/{e}/SetGroupWallBan/]]
+* **URI:** [[/Admin/Member/{param1}/SetGroupWallBan/|https://www.bungie.net/Platform/Admin/Member/{param1}/SetGroupWallBan/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

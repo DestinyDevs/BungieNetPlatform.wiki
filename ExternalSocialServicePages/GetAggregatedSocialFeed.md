@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/ExternalSocial/GetAggregatedSocialFeed/{j}/|https://www.bungie.net/Platform/ExternalSocial/GetAggregatedSocialFeed/{j}/]]
+* **URI:** [[/ExternalSocial/GetAggregatedSocialFeed/{param1}/|https://www.bungie.net/Platform/ExternalSocial/GetAggregatedSocialFeed/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ExternalSocialService|Endpoints#ExternalSocialService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-j | 
+param1 | 
 
 ### Query String Parameters
 Name | Description

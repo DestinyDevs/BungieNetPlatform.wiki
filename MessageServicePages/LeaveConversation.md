@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/LeaveConversation/{e}/|https://www.bungie.net/Platform/Message/LeaveConversation/{e}/]]
+* **URI:** [[/Message/LeaveConversation/{param1}/|https://www.bungie.net/Platform/Message/LeaveConversation/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

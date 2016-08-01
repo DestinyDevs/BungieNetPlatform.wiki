@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/GetConversationThreadV3/{e}/{k}/|https://www.bungie.net/Platform/Message/GetConversationThreadV3/{e}/{k}/]]
+* **URI:** [[/Message/GetConversationThreadV3/{param1}/{param2}/|https://www.bungie.net/Platform/Message/GetConversationThreadV3/{param1}/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-k | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 Name | Description

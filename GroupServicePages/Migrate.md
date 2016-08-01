@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Group/{g}/Migrate/{e}/{f}/|https://www.bungie.net/Platform/Group/{g}/Migrate/{e}/{f}/]]
+* **URI:** [[/Group/{param1}/Migrate/{param2}/{param3}/|https://www.bungie.net/Platform/Group/{param1}/Migrate/{param2}/{param3}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
@@ -11,9 +11,9 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-g | 
-e | 
-f | 
+param1 | 
+param2 | 
+param3 | 
 
 ### Query String Parameters
 None

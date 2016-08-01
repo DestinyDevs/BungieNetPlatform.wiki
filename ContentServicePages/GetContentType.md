@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/GetContentType/{i}/|https://www.bungie.net/Platform/Content/GetContentType/{i}/]]
+* **URI:** [[/Content/GetContentType/{param1}/|https://www.bungie.net/Platform/Content/GetContentType/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-i | 
+param1 | 
 
 ### Query String Parameters
 None

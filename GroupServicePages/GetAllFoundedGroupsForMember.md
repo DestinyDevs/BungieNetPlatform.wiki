@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Group/User/{e}/Founded/All/|https://www.bungie.net/Platform/Group/User/{e}/Founded/All/]]
+* **URI:** [[/Group/User/{param1}/Founded/All/|https://www.bungie.net/Platform/Group/User/{param1}/Founded/All/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[GroupService|Endpoints#GroupService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

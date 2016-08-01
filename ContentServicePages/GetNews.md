@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/Site/News/{j}/{k}/|https://www.bungie.net/Platform/Content/Site/News/{j}/{k}/]]
+* **URI:** [[/Content/Site/News/{param1}/{param2}/|https://www.bungie.net/Platform/Content/Site/News/{param1}/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-j | 
-k | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 Name | Description

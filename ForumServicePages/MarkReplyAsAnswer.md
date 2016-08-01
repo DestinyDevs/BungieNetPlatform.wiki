@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/MarkReplyAsAnswer/{e}/{f}/|https://www.bungie.net/Platform/Forum/MarkReplyAsAnswer/{e}/{f}/]]
+* **URI:** [[/Forum/MarkReplyAsAnswer/{param1}/{param2}/|https://www.bungie.net/Platform/Forum/MarkReplyAsAnswer/{param1}/{param2}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-f | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

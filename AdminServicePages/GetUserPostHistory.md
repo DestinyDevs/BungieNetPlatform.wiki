@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Admin/Member/{e}/PostHistory/{h}/|https://www.bungie.net/Platform/Admin/Member/{e}/PostHistory/{h}/]]
+* **URI:** [[/Admin/Member/{param1}/PostHistory/{param2}/|https://www.bungie.net/Platform/Admin/Member/{param1}/PostHistory/{param2}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[AdminService|Endpoints#AdminService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
-h | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/GetCoreTopicsPaged/{i}/{j}/{f}/{e}/|https://www.bungie.net/Platform/Forum/GetCoreTopicsPaged/{i}/{j}/{f}/{e}/]]
+* **URI:** [[/Forum/GetCoreTopicsPaged/{param1}/{param2}/{param3}/{param4}/|https://www.bungie.net/Platform/Forum/GetCoreTopicsPaged/{param1}/{param2}/{param3}/{param4}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,10 +11,10 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-i | 
-j | 
-f | 
-e | 
+param1 | 
+param2 | 
+param3 | 
+param4 | 
 
 ### Query String Parameters
 None

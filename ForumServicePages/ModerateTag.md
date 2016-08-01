@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/Tags/{f}/Moderate/|https://www.bungie.net/Platform/Forum/Tags/{f}/Moderate/]]
+* **URI:** [[/Forum/Tags/{param1}/Moderate/|https://www.bungie.net/Platform/Forum/Tags/{param1}/Moderate/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

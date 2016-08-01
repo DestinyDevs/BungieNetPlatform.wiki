@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/ModerateGroupWall/{f}/{e}/|https://www.bungie.net/Platform/Message/ModerateGroupWall/{f}/{e}/]]
+* **URI:** [[/Message/ModerateGroupWall/{param1}/{param2}/|https://www.bungie.net/Platform/Message/ModerateGroupWall/{param1}/{param2}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
-e | 
+param1 | 
+param2 | 
 
 ### Query String Parameters
 None

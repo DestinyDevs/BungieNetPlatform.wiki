@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Game/GetPlayerGamesById/{e}/|https://www.bungie.net/Platform/Game/GetPlayerGamesById/{e}/]]
+* **URI:** [[/Game/GetPlayerGamesById/{param1}/|https://www.bungie.net/Platform/Game/GetPlayerGamesById/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[GameService|Endpoints#GameService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

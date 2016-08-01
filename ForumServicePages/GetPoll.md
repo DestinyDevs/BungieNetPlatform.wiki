@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/Poll/{f}/|https://www.bungie.net/Platform/Forum/Poll/{f}/]]
+* **URI:** [[/Forum/Poll/{param1}/|https://www.bungie.net/Platform/Forum/Poll/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

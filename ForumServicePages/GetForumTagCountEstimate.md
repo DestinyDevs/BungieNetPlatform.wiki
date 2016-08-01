@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/GetForumTagCountEstimate/{h}/|https://www.bungie.net/Platform/Forum/GetForumTagCountEstimate/{h}/]]
+* **URI:** [[/Forum/GetForumTagCountEstimate/{param1}/|https://www.bungie.net/Platform/Forum/GetForumTagCountEstimate/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 None

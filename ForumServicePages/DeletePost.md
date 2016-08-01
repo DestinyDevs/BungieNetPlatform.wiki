@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/DeletePost/{f}/|https://www.bungie.net/Platform/Forum/DeletePost/{f}/]]
+* **URI:** [[/Forum/DeletePost/{param1}/|https://www.bungie.net/Platform/Forum/DeletePost/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

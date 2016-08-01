@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/Invitations/ReviewListDirect/{e}/|https://www.bungie.net/Platform/Message/Invitations/ReviewListDirect/{e}/]]
+* **URI:** [[/Message/Invitations/ReviewListDirect/{param1}/|https://www.bungie.net/Platform/Message/Invitations/ReviewListDirect/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

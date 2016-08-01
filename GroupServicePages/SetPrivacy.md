@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Group/{groupId}/Privacy/{e}/|https://www.bungie.net/Platform/Group/{groupId}/Privacy/{e}/]]
+* **URI:** [[/Group/{groupId}/Privacy/{param2}/|https://www.bungie.net/Platform/Group/{groupId}/Privacy/{param2}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[GroupService|Endpoints#GroupService]]
@@ -12,7 +12,7 @@
 Name | Description
 ---- | -----------
 groupId | A valid groupId.
-e | 
+param2 | 
 
 ### Query String Parameters
 None

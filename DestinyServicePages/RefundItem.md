@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Destiny/{e}/RefundItem/|https://www.bungie.net/Platform/Destiny/{e}/RefundItem/]]
+* **URI:** [[/Destiny/{param1}/RefundItem/|https://www.bungie.net/Platform/Destiny/{param1}/RefundItem/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[DestinyService|Endpoints#DestinyService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

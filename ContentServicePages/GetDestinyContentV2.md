@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/Site/Destiny/V2/{h}/|https://www.bungie.net/Platform/Content/Site/Destiny/V2/{h}/]]
+* **URI:** [[/Content/Site/Destiny/V2/{param1}/|https://www.bungie.net/Platform/Content/Site/Destiny/V2/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 None

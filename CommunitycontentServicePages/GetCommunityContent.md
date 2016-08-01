@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/CommunityContent/Get/{k}/{h}/{j}/|https://www.bungie.net/Platform/CommunityContent/Get/{k}/{h}/{j}/]]
+* **URI:** [[/CommunityContent/Get/{param1}/{param2}/{param3}/|https://www.bungie.net/Platform/CommunityContent/Get/{param1}/{param2}/{param3}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
@@ -11,9 +11,9 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-k | 
-h | 
-j | 
+param1 | 
+param2 | 
+param3 | 
 
 ### Query String Parameters
 None

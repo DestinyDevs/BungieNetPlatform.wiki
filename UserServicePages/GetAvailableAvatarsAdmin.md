@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/User/GetAvailableAvatarsAdmin/{h}/|https://www.bungie.net/Platform/User/GetAvailableAvatarsAdmin/{h}/]]
+* **URI:** [[/User/GetAvailableAvatarsAdmin/{param1}/|https://www.bungie.net/Platform/User/GetAvailableAvatarsAdmin/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 None

@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/Recruit/Leave/{f}/|https://www.bungie.net/Platform/Forum/Recruit/Leave/{f}/]]
+* **URI:** [[/Forum/Recruit/Leave/{param1}/|https://www.bungie.net/Platform/Forum/Recruit/Leave/{param1}/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

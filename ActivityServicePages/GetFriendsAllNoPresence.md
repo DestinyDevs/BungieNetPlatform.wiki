@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Activity/Friends/AllNoPresence/{e}/|https://www.bungie.net/Platform/Activity/Friends/AllNoPresence/{e}/]]
+* **URI:** [[/Activity/Friends/AllNoPresence/{param1}/|https://www.bungie.net/Platform/Activity/Friends/AllNoPresence/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ActivityService|Endpoints#ActivityService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

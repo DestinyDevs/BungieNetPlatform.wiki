@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Forum/Post/{f}/GroupModerate/|https://www.bungie.net/Platform/Forum/Post/{f}/GroupModerate/]]
+* **URI:** [[/Forum/Post/{param1}/GroupModerate/|https://www.bungie.net/Platform/Forum/Post/{param1}/GroupModerate/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[ForumService|Endpoints#ForumService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-f | 
+param1 | 
 
 ### Query String Parameters
 None

@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Admin/Member/{e}/Reports/|https://www.bungie.net/Platform/Admin/Member/{e}/Reports/]]
+* **URI:** [[/Admin/Member/{param1}/Reports/|https://www.bungie.net/Platform/Admin/Member/{param1}/Reports/]]
 * **Method:** POST
 * **Accessibility:** Private
 * **Service:** [[AdminService|Endpoints#AdminService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-e | 
+param1 | 
 
 ### Query String Parameters
 None

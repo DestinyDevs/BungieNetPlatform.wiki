@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Content/Site/Publications/{h}/|https://www.bungie.net/Platform/Content/Site/Publications/{h}/]]
+* **URI:** [[/Content/Site/Publications/{param1}/|https://www.bungie.net/Platform/Content/Site/Publications/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[ContentService|Endpoints#ContentService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 None

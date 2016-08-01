@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/Message/GetConversationsV4/{h}/|https://www.bungie.net/Platform/Message/GetConversationsV4/{h}/]]
+* **URI:** [[/Message/GetConversationsV4/{param1}/|https://www.bungie.net/Platform/Message/GetConversationsV4/{param1}/]]
 * **Method:** GET
 * **Accessibility:** 
 * **Service:** [[MessageService|Endpoints#MessageService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-h | 
+param1 | 
 
 ### Query String Parameters
 Name | Description
