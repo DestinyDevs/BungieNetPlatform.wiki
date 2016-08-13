@@ -7,7 +7,7 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 The one that got redacted.
 
 Definitions:
-A "redacted" boolean was added to several definition types, which I assume is used to represent when it has be classified so no special logic is required to detect missing information.
+A "redacted" boolean was added to several definition types, which I assume is used to represent when it has been classified, so no special logic is required to detect missing information.
 
 This includes...
 * [[ActivityBundleDefinition]]
