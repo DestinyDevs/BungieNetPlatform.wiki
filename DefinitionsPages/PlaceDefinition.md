@@ -13,6 +13,7 @@
     "placeDescription": "",
     "icon": "\/img\/misc\/missing_icon.png",
     "hash": 2512485647,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

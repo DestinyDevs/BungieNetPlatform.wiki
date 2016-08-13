@@ -15,6 +15,7 @@
     "raceNameFemale": "Awoken Female",
     "raceDescription": "The Awoken survived the Collapse in deep space. But they were forever changed.",
     "hash": 2803282938,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

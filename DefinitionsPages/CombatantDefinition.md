@@ -11,6 +11,7 @@
     "combatantHash": 2154553484,
     "icon": "\/img\/misc\/missing_icon.png",
     "hash": 2154553484,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

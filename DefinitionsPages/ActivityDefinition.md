@@ -12,7 +12,7 @@
     "activityHash": 2151413729,
     "activityName": "Tower",
     "activityDescription": "Home of the Guardians, where you can regroup, rearm, and form new alliances before venturing beyond.",
-    "icon": "\/common\/destiny_content\/icons\/0e710894449dc663a9a6b223df5a457b.png",
+    "icon": "\/common\/destiny_content\/icons\/4cbdf020c412d4425aae660b8385f5f5.png",
     "releaseIcon": "\/img\/misc\/missing_icon.png",
     "releaseTime": 0,
     "activityLevel": 1,
@@ -31,6 +31,7 @@
     "isPlaylist": false,
     "isMatchmade": true,
     "hash": 2151413729,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

@@ -19,6 +19,7 @@
         }
     ],
     "hash": 2181119109,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

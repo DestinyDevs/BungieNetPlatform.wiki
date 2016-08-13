@@ -21,6 +21,7 @@
         2151413729
     ],
     "hash": 2151413729,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

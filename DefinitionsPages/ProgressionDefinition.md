@@ -38,6 +38,7 @@ The progressionDefinition represents static progression information for a given 
     ],
     "visible": true,
     "hash": 2158037182,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

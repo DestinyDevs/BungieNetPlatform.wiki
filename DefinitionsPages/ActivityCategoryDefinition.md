@@ -26,6 +26,7 @@
     "hasHelpContent": false,
     "resetIdentifier": "DailyReset",
     "hash": 2902063273,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

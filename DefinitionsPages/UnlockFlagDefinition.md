@@ -12,6 +12,7 @@
     "isOffer": false,
     "unlockType": 0,
     "hash": 2148607104,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

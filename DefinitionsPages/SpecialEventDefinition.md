@@ -32,6 +32,7 @@
     "playlistActivityHash": 86749741,
     "unlockEventHash": 0,
     "hash": 2,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

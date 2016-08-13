@@ -14,6 +14,7 @@
     "mobileBannerPath": "",
     "identifier": "VENDOR_CATEGORY_BLACK_MARKET",
     "hash": 1,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

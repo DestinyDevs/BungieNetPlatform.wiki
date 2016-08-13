@@ -15,6 +15,7 @@ The enemyRaceDefinition represents enemies (and guardians) that are found within
     "description": "Ancient creatures of bone and nightmare.",
     "iconPath": "\/img\/destiny_content\/enemy_races\/hive.jpg",
     "hash": 3265589059,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

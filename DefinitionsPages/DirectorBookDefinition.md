@@ -416,6 +416,7 @@ The directorBookDefinition represents the structure used to feed the home screen
     },
     "destinationHash": 0,
     "hash": 2149902399,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

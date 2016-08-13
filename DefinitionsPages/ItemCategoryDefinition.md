@@ -18,6 +18,7 @@
     "grantDestinySubType": 0,
     "grantDestinyClass": 0,
     "hash": 1,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

@@ -16,6 +16,7 @@
     "classIdentifier": "CLASS_WARLOCK",
     "mentorVendorIdentifier": "VENDOR_WARLOCK_MENTOR",
     "hash": 2271682572,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

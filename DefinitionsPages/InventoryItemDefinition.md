@@ -111,6 +111,7 @@
     "uniquenessHash": 2166136261,
     "showActiveNodesInTooltip": false,
     "hash": 2147998056,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

@@ -13,6 +13,7 @@
     "providedUnlockValueHash": 0,
     "showInAdvisor": false,
     "hash": 3584036198,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

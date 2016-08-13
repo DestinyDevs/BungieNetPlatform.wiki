@@ -3,7 +3,51 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
-## July 27, 2017
+## August 10, 2016
+The one that got redacted.
+
+Definitions:
+A "redacted" boolean was added to several definition types, which I assume is used to represent when it has be classified so no special logic is required to detect missing information.
+
+This includes...
+* [[ActivityBundleDefinition]]
+* [[ActivityCategoryDefinition]]
+* [[ActivityDefinition]]
+* [[ActivityTypeDefinition]]
+* [[BondDefinition]]
+* [[ClassDefinition]]
+* [[CombatantDefinition]]
+* [[DamageTypeDefinition]]
+* [[DestinationDefinition]]
+* [[DirectorBookDefinition]]
+* [[EnemyRaceDefinition]]
+* [[FactionDefinition]]
+* [[GenderDefinition]]
+* [[InventoryBucketDefinition]]
+* [[InventoryItemDefinition]]
+* [[ItemCategoryDefinition]]
+* [[LocationDefinition]]
+* [[ObjectiveDefinition]]
+* [[PlaceDefinition]]
+* [[ProgressionDefinition]]
+* [[RaceDefinition]]
+* [[RecordBookDefinition]]
+* [[RecordDefinition]]
+* [[RewardSourceDefinition]]
+* [[SandboxPerkDefinition]]
+* [[ScriptedSkullDefinition]]
+* [[SpecialEventDefinition]]
+* [[StatDefinition]]
+* [[StatGroupDefinition]]
+* [[TalentGridDefinition]]
+* [[TriumphSetDefinition]]
+* [[UnlockFlagDefinition]]
+* [[VendorCategoryDefinition]]
+* [[VendorDefinition]]
+
+You should probably try and account for all these definitions as possibly having classified entries at some point, but it's mainly the ones related to activties and items where it is typically used.
+
+## July 27, 2016
 The one that broke my code (again).
 
 Definitions:

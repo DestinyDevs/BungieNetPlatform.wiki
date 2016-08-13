@@ -13,6 +13,7 @@
     "genderName": "Female",
     "genderDescription": "",
     "hash": 2204441813,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

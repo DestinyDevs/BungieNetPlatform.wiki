@@ -18,6 +18,7 @@
     "exclusiveSets": [],
     "independentNodeIndexes": [],
     "hash": 2150016469,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

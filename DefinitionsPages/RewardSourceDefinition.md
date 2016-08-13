@@ -15,6 +15,7 @@
     "description": "This item is acquired from Tess Everis, the Eververse merchant, in the Tower.",
     "icon": "\/img\/destiny_content\/sources\/109060_sm.png",
     "hash": 2155337848,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

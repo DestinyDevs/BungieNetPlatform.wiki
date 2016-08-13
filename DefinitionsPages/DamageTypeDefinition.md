@@ -16,6 +16,7 @@
     "showIcon": true,
     "enumValue": 2,
     "hash": 2303181850,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

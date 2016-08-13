@@ -20,6 +20,7 @@
     "isCountingDownward": false,
     "valueStyle": 0,
     "hash": 2149114975,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```

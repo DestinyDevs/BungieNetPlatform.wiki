@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-This listing is based on [platform.lib.js](https://www.bungie.net/Scripts/platform.lib.min.js) file used by [Bungie.net](https://www.bungie.net).
+This listing is based on [platform library](https://www.bungie.net/sharedbundle/platformlib) file used by [Bungie.net](https://www.bungie.net).
 
 ## <a name="AclEnum"></a>AclEnum
 Name | Value
@@ -486,16 +486,16 @@ Milliseconds | 12
 ## <a name="DestinyStatsGroupType"></a>DestinyStatsGroupType
 Name | Value
 ---- | -----
-None | 0
-Daily | 1
-Monthly | 2
-AllTime | 3
-Activity | 102
+General | 1
+Weapons | 2
+Medals | 3
 Enemies | 4
 ReservedGroups | 100
 Leaderboard | 101
+Activity | 102
 UniqueWeapon | 103
 Internal | 104
+Unknown | 105
 
 ## <a name="DestinyStatsMergeMethod"></a>DestinyStatsMergeMethod
 Name | Value

@@ -20,6 +20,7 @@
     "hasTransferDestination": false,
     "enabled": true,
     "hash": 2197472680,
-    "index": 0
+    "index": 0,
+    "redacted": false
 }
 ```
