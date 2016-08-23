@@ -3,7 +3,7 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
-## Auguest 17, 2016
+## August 17, 2016
 The one during Gamescom.
 
 Endpoints (added):
@@ -14,6 +14,9 @@ Endpoints (changed):
 
 Enums:
 It appears that the Enum code being generated in the platformlib is broken (and has been for several weeks now), so I am holding of pushing any updates to it until I hear back from the devs as to what is going on with it.
+
+Update:
+There was an issue with the Enum export script that was generating errors. A fix has been applied and the correct Enum values should be coming through now.
 
 ## August 10, 2016
 The one that got redacted.
