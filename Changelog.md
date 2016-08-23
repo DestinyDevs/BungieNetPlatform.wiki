@@ -15,11 +15,6 @@ Endpoints (changed):
 Enums:
 It appears that the Enum code being generated in the platformlib is broken (and has been for several weeks now), so I am holding of pushing any updates to it until I hear back from the devs as to what is going on with it.
 
-Changes include:
-* ReportResolutionStatus
-* StatFeedbackState - It's pulling Character Classes...definitely something wrong here
-*
-
 ## August 10, 2016
 The one that got redacted.
 
