@@ -23,7 +23,7 @@ GET | [[GetAuthorizations|GetAuthorizations]] | /App/Authorizations/{param1}/
 POST | [[PrivateApplicationSearch|PrivateApplicationSearch]] | /App/PrivateSearch/
 POST | [[RevokeAuthorization|RevokeAuthorization]] | /App/RevokeAuthorization/{param1}/{param2}/
 
-## <a name="UserService"></a>UserService (30 Endpoints)
+## <a name="UserService"></a>UserService (31 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[CreateUser|CreateUser]] | /User/CreateUser/
@@ -36,6 +36,7 @@ GET | [[GetBungieNetUserById|GetBungieNetUserById]] | /User/GetBungieNetUserById
 GET | [[GetCountsForCurrentUser|GetCountsForCurrentUser]] | /User/GetCounts/
 GET | [[GetCredentialTypesForAccount|GetCredentialTypesForAccount]] | /User/GetCredentialTypesForAccount/
 GET | [[GetCurrentBungieAccount|GetCurrentBungieAccount]] | /User/GetCurrentBungieAccount/
+GET | [[GetCurrentBungieNetUser|GetCurrentBungieNetUser]] | /User/GetCurrentBungieNetUser/
 GET | [[GetCurrentUser (User)|GetCurrentUser-(User)]] | /User/GetBungieNetUser/
 GET | [[GetMobileAppPairings|GetMobileAppPairings]] | /User/GetMobileAppPairings/
 GET | [[GetMobileAppPairingsUncached|GetMobileAppPairingsUncached]] | /User/GetMobileAppPairingsUncached/

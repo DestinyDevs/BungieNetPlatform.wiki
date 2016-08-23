@@ -12,7 +12,9 @@ Returns current alerts issues by Bungie regarding Destiny, Bungie.net, etc... Th
 None
 
 ### Query String Parameters
-None
+Name | Description
+---- | -----------
+includestreaming | 
 
 ### JSON POST Parameters
 None
