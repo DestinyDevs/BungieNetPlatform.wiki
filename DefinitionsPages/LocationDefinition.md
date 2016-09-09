@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 133
+* **Entries:** 134
 
 ## Structure
 ```javascript
@@ -14,7 +14,7 @@
             "destinationHash": 4072959335,
             "activityHash": 0,
             "directorBookHash": 499756083,
-            "activityGraphHash": 499756083,
+            "activityGraphHash": 0,
             "activityGraphNodeHash": 0
         }
     ],

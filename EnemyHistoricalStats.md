@@ -186,7 +186,7 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S1StrikeMars2Major2]] | Val Ma'aurg | Cabal | CabalMajorCenturionA | 4
 [[R1S1StrikeMars2Ultra0]] | Valus Ta'aurc | Cabal | CabalUltraGladiatorA | 4
 [[R1S1StrikeMoon2Major0]] | Mormu, Xol Spawn | Hive | HiveMajorWizardA | 4
-[[R1S1StrikeMoon2Ultra0]] | Phogoth, the Untamed | Hive | HiveUltraOgreA | 4
+[[R1S1StrikeMoon2Ultra0]] | Hive Abomination | Hive | HiveUltraOgreA | 4
 [[R1S1StrikeVenus1Ultra0]] | Sekrion, Nexus Mind | Vex | UltraHydraA | 4
 [[R1S1StrikeVenus2Ultra0]] | Aksor, Archon Priest | Fallen | FallenUltraCaptainA | 4
 [[R1S2BountyCosmoMajor0]] | [Blade of Crota]<br/>###R1S2BountyCosmoMajor0### | Hive | HiveMajorKnightACleaver | 4
@@ -233,7 +233,7 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S2StoryCosmo6Ultra0]] | ###R1S2StoryCosmo6Ultra0### | &nbsp; | &nbsp; | 4
 [[R1S2StoryMoon7Major0]] | [Watcher of Crota]<br/>###R1S2StoryMoon7Major0### | Hive | HiveMajorWizardA | 4
 [[R1S2StoryMoon7Major1]] | ###R1S2StoryMoon7Major1### | &nbsp; | &nbsp; | 4
-[[R1S2StrikeCosmo1Major0]] | Omnigul, the Will of Crota | Hive | HiveWizard | 4
+[[R1S2StrikeCosmo1Major0]] | Omnigul, Will of Crota | Hive | HiveWizard | 4
 [[R1S2StrikeCosmo1Major1]] | ###R1S2StrikeCosmo1Major1### | &nbsp; | &nbsp; | 4
 [[R1S2StrikeCosmo2Major0]] | [Phyksin, King Baron]<br/>###R1S2StrikeCosmo2Major0### | Fallen | FallenCaptain | 4
 [[R1S2StrikeCosmo2Major1]] | ###R1S2StrikeCosmo2Major1### | &nbsp; | &nbsp; | 4

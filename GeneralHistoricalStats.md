@@ -79,3 +79,9 @@ carrierKills | Carrier Kills
 raceCompletionSeconds | Race Completion Time
 gatesHit | Gates Hit
 raceCompletionMilliseconds | Race Completion Time
+tagCaptures | Crests Captured
+capturedYourOwnKill | Captures From Your Own Kills
+recoveredTeammateTags | Crests Denied
+lostTagToOpponent | Crest Losses
+recoveredOwnDeadTag | Self Crest Recoveries
+tagsCapturedPerTagLost | Crests Captured Per Crest Lost

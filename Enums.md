@@ -68,7 +68,7 @@ TitleUnlocked | 20
 GroupTopicCreate | 21
 GroupReplyCreate | 22
 Reply | 23
-ChangeClanName | 24
+ChangeGroupName | 24
 GroupAllianceRejected | 26
 GroupAllianceApproved | 27
 GroupAllianceBroken | 28
@@ -312,15 +312,6 @@ Thermal | 3
 Void | 4
 Raid | 5
 
-## <a name="DestinyAccountTransferState"></a>DestinyAccountTransferState
-Name | Value
----- | -----
-Unknown | 0
-NoTransfer | 1
-BackTransfer | 2
-V1Active | 3
-AccountsSplit | 4
-
 ## <a name="DestinyActivityDifficultyTier"></a>DestinyActivityDifficultyTier
 Name | Value
 ---- | -----
@@ -366,6 +357,8 @@ MayhemRumble | 27
 ZoneControl | 28
 Racing | 29
 ArenaElderChallenge | 30
+Supremacy | 31
+PrivateMatchesAll | 32
 
 ## <a name="DestinyCardRarity"></a>DestinyCardRarity
 Name | Value
@@ -446,6 +439,7 @@ Destiny1 | 1
 TheDarkBelow | 2
 HouseOfWolves | 4
 Comet | 8
+RiseOfIron | 16
 
 ## <a name="DestinyGender"></a>DestinyGender
 Name | Value
@@ -518,6 +512,15 @@ Name | Value
 Incomplete | 0
 Complete | 1
 Redeemed | 2
+
+## <a name="DestinyRecordUIStyle"></a>DestinyRecordUIStyle
+Name | Value
+---- | -----
+Integer | 0
+Percentage | 1
+TimeInMilliseconds | 2
+Boolean | 3
+NumberWithTwoDecimalPlaces | 4
 
 ## <a name="DestinyRewardSourceCategory"></a>DestinyRewardSourceCategory
 Name | Value
@@ -1189,6 +1192,12 @@ Marketing | 4
 UserResearch | 8
 CustomerService | 16
 
+## <a name="PartnershipType"></a>PartnershipType
+Name | Value
+---- | -----
+None | 0
+Twitch | 1
+
 ## <a name="PeriodType"></a>PeriodType
 Name | Value
 ---- | -----
@@ -1782,6 +1791,14 @@ OriginHeaderDoesNotMatchKey | 2107
 AccessNotPermittedByApplicationScope | 2108
 ApplicationNameIsTaken | 2109
 RefreshTokenNotYetValid | 2110
+PartnershipInvalidType | 2200
+PartnershipValidationError | 2201
+PartnershipValidationTimeout | 2202
+PartnershipAccessFailure | 2203
+PartnershipAccountInvalid | 2204
+PartnershipGetAccountInfoFailure | 2205
+PartnershipDisabled | 2206
+PartnershipAlreadyExists | 2207
 
 ## <a name="RAFBondState"></a>RAFBondState
 Name | Value

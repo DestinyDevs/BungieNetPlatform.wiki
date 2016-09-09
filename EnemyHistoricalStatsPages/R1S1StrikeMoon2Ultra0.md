@@ -1,10 +1,10 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## Phogoth, the Untamed
+## Hive Abomination
 ### Info
 * **enemyId:** R1S1StrikeMoon2Ultra0
-* **enemyName:** Phogoth, the Untamed
-* **cardId:** 601060
+* **enemyName:** Hive Abomination
+* **cardId:** 201140
 * **enemyTier:** Ultra
 * **raceName:** Hive
 * **raceClass:** HiveUltraOgreA

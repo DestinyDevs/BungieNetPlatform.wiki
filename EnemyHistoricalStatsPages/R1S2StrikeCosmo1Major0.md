@@ -1,9 +1,9 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## Omnigul, the Will of Crota
+## Omnigul, Will of Crota
 ### Info
 * **enemyId:** R1S2StrikeCosmo1Major0
-* **enemyName:** Omnigul, the Will of Crota
+* **enemyName:** Omnigul, Will of Crota
 * **cardId:** 601071
 * **enemyTier:** Major
 * **raceName:** Hive

@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 28
+* **Entries:** 24
 
 ## Structure
 ```javascript
@@ -12,6 +12,7 @@
     "description": "Earn SRL Event Standing in SRL races. Placing higher earns more standing.",
     "recordValueUIStyle": "_investment_record_value_ui_style_integer",
     "icon": "\/img\/destiny_content\/records\/mars_points_earned.png",
+    "style": 0,
     "rewards": [
         {
             "uiItemHash": 1001251649,

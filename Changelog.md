@@ -3,6 +3,63 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## September 9, 2016
+The "pre-load" before Rise of Iron.
+
+Endpoints (added):
+* GET [[UserService/GetPartnerships|GetPartnerships]]
+* POST [[UserService/RemovePartnership|RemovePartnership]]
+* GET [[ActivityService/GetApplicationActivityForUser|GetApplicationActivityForUser]]
+
+Endpoints (removed):
+* GET [[ActivityService/GetAggregatedActivitiesForCurrentUser|GetAggregatedActivitiesForCurrentUser]] - replaced with GetApplicationActivityForUser?
+
+Enums:
+* ActivityType
+ * 24 "ChangeClanName" renamed to "ChangeGroupName"
+* DestinyAccountTransferState - removed
+* DestinyActivityModeType
+ * 31 "Supremacy"
+ * 32 "PrivateMatchesAll"
+* DestinyGameVersions
+ * 16 "RiseOfIron"
+* DestinyRecordUIStyle - added
+* PartnershipType - added
+* PlatformErrorCodes
+ * 2200 "PartnershipInvalidType"
+ * 2201 "PartnershipValidationError"
+ * 2202 "PartnershipValidationTimeout"
+ * 2203 "PartnershipAccessFailure"
+ * 2204 "PartnershipAccountInvalid"
+ * 2205 "PartnershipGetAccountInfoFailure"
+ * 2206 "PartnershipDisabled"
+ * 2207 "PartnershipAlreadyExists"
+
+Definitions:
+* [[ActivityBundleDefinition]]: 224 > 225 entries (-1)
+* [[ActivityDefinition]]: 338 > 337 entries (-1)
+* [[DestinationDefinition]]: 22 > 23 entries (+1)
+* [[HistoricalStatsDefinition]]: 1731 > 1737 entries (+6)
+* [[InventoryItemDefinition]]: 6557 > 6643 entries (+86) | 60 > 176 classified (+116)
+* [[LocationDefinition]]: 133 > 134 entries (+1)
+* [[ObjectiveDefinition]]: 976 > 929 entries (-47)
+* [[RecordDefinition]]: 28 > 24 entries (-4)
+* [[TalentGridDefinition]]: 1135 > 1145 entries (+10)
+* [[UnlockFlagDefinition]]: 6029 > 6774 entries (+745) | 0 > 788 classified (+788)
+
+EnemyHistoricalStats:
+* R1S1StrikeMoon2Ultra0 - "Phogoth, the Untamed" renamed to "Hive Abomination" - RIP Phogoth...
+* R1S2StrikeCosmo1Major0 - "Omnigul, the Will of Crota" renamed to "Omnigul, Will of Crota"
+
+GeneralHistoricalStats:
+* tagCaptures - "Crests Captured"
+* capturedYourOwnKill "Captures From Your Own Kills"
+* recoveredTeammateTags "Crests Denied"
+* lostTagToOpponent "Crest Losses"
+* recoveredOwnDeadTag "Self Crest Recoveries"
+* tagsCapturedPerTagLost "Crests Captured Per Crest Lost"
+
+
 ## August 17, 2016
 The one during Gamescom.
 

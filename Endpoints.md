@@ -23,7 +23,7 @@ GET | [[GetAuthorizations|GetAuthorizations]] | /App/Authorizations/{param1}/
 POST | [[PrivateApplicationSearch|PrivateApplicationSearch]] | /App/PrivateSearch/
 POST | [[RevokeAuthorization|RevokeAuthorization]] | /App/RevokeAuthorization/{param1}/{param2}/
 
-## <a name="UserService"></a>UserService (31 Endpoints)
+## <a name="UserService"></a>UserService (33 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[CreateUser|CreateUser]] | /User/CreateUser/
@@ -41,12 +41,14 @@ GET | [[GetCurrentUser (User)|GetCurrentUser-(User)]] | /User/GetBungieNetUser/
 GET | [[GetMobileAppPairings|GetMobileAppPairings]] | /User/GetMobileAppPairings/
 GET | [[GetMobileAppPairingsUncached|GetMobileAppPairingsUncached]] | /User/GetMobileAppPairingsUncached/
 GET | [[GetNotificationSettings|GetNotificationSettings]] | /User/GetNotificationSettings/
+GET | [[GetPartnerships|GetPartnerships]] | /User/{param1}/Partnerships/
 GET | [[GetPlatformApiKeysForUser|GetPlatformApiKeysForUser]] | /User/GetPlatformApiKeysForUser/
 GET | [[GetSignOutUrl|GetSignOutUrl]] | /User/GetSignOutUrl/
 GET | [[GetUserAliases|GetUserAliases]] | /User/GetUserAliases/{membershipId}/
 GET | [[GetUserMembershipIds|GetUserMembershipIds]] | /User/GetMembershipIds/
 POST | [[LinkOverride|LinkOverride]] | /User/LinkOverride/
 POST | [[RegisterMobileAppPair|RegisterMobileAppPair]] | /User/RegisterMobileAppPair/
+POST | [[RemovePartnership|RemovePartnership]] | /User/Partnerships/{param1}/Remove/
 GET | [[SearchUsers|SearchUsers]] | /User/SearchUsers/
 GET | [[SearchUsersPaged|SearchUsersPaged]] | /User/SearchUsersPaged/{searchTerm}/{page}/
 GET | [[SearchUsersPagedV2|SearchUsersPagedV2]] | /User/SearchUsersPaged/{searchTerm}/{page}/{param3}/
@@ -172,7 +174,7 @@ Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[FollowTag|FollowTag]] | /Activity/Tag/Follow/
 POST | [[FollowUser|FollowUser]] | /Activity/User/{param1}/Follow/
-GET | [[GetAggregatedActivitiesForCurrentUser|GetAggregatedActivitiesForCurrentUser]] | /Activity/Aggregation/
+GET | [[GetApplicationActivityForUser|GetApplicationActivityForUser]] | /Activity/User/{param1}/Activities/Application/{param2}/
 GET | [[GetEntitiesFollowedByCurrentUser|GetEntitiesFollowedByCurrentUser]] | /Activity/Following/
 GET | [[GetEntitiesFollowedByCurrentUserV2|GetEntitiesFollowedByCurrentUserV2]] | /Activity/Following/V2/{param1}/{param2}/
 GET | [[GetEntitiesFollowedByUser|GetEntitiesFollowedByUser]] | /Activity/User/{param1}/Following/
