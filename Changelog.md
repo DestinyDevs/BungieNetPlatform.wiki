@@ -37,7 +37,7 @@ Enums
 Definitions:
  * [[ActivityBundleDefinition]]: 224 > 300 entries (+6)
  * [[ActivityDefinition]]: 337 > 539 entries (+202)
- * [[ActivityType]]: 56 > 61 entries (+5)
+ * [[ActivityTypeDefinition]]: 56 > 61 entries (+5)
  * [[GrimoireCardDefinition]]: 675 > 808 entries (+133)
  * [[HistoricalStatsDefinition]]: 1737 > 1788 entries (+51)
  * [[InventoryBucketDefinition]]: 37 > 40 entries (+3)
