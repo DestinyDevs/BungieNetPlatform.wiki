@@ -3,6 +3,72 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## September 20, 2016
+The last minute push before the world ends.
+
+Endpoints (added):
+* POST [[CommunitycontentService/AdminSetCommunityLiveMemberBanStatus|AdminSetCommunityLiveMemberBanStatus]]
+* POST [[CommunitycontentService/AdminSetCommunityLiveMemberFeatureStatus|AdminSetCommunityLiveMemberFeatureStatus]]
+* GET [[CommunitycontentService/GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]]
+* GET [[CommunitycontentService/GetCommunityLiveStatuses|GetCommunityLiveStatuses]]
+* GET [[CommunitycontentService/GetCommunityLiveStatusesForClanmates|GetCommunityLiveStatusesForClanmates]]
+* GET [[CommunitycontentService/GetCommunityLiveStatusesForFriends|GetCommunityLiveStatusesForFriends]]
+* GET [[CommunitycontentService/GetFeaturedCommunityLiveStatuses|GetFeaturedCommunityLiveStatuses]]
+
+Enums
+* ActivityType
+ * 1 "TransferFromVault"
+ * 1001 "TransferToVault"
+ * 1002 "TrackQuest"
+ * 1003 "UntrackQuest"
+ * 1004 "EquipItem"
+ * 1005 "BuyItem"
+ * 1008 "LockItem"
+ * 1009 "UnlockItem"
+ * 1010 "RefundItem"
+* AffectedItemType
+ * 6 "Destiny"
+* CommunityStatusSort (added)
+ * 0 "Viewers"
+ * 1 "Trending"
+ * 2 "OverallViewers"
+ * 3 "Followers"
+
+Definitions:
+ * [[ActivityBundleDefinition]]: 224 > 300 entries (+6)
+ * [[ActivityDefinition]]: 337 > 539 entries (+202)
+ * [[ActivityType]]: 56 > 61 entries (+5)
+ * [[GrimoireCardDefinition]]: 675 > 808 entries (+133)
+ * [[HistoricalStatsDefinition]]: 1737 > 1788 entries (+51)
+ * [[InventoryBucketDefinition]]: 37 > 40 entries (+3)
+ * [[InventoryItemDefinition]]: 6643 > 7485 entries (+842) | 176 > 164 classified (-12)
+ * [[ItemCategoryDefinition]]: 55 > 56 entries (+1)
+ * [[LocationDefinition]]: 134 > 149 entries (+15)
+ * [[ObjectiveDefinition]]: 929 > 1101 entries (+172)
+ * [[ProgressionDefinition]]: 246 > 247 entries (+1)
+ * [[RecordBookDefinition]]: 2 > 3 entries (+1)
+ * [[RecordDefinition]]: 24 > 48 entries (+24)
+ * [[RewardSourceDefinition]]: 49 > 58 entries (+9)
+ * [[SandboxPerkDefinition]]: 977 > 1043 entries (+66)
+ * [[TalentGridDefinition]]: 1145 > 1285 entries (+140)
+ * [[UnlockFlagDefinition]]: 6774 > 6795 entries (+21) | 788 > 0 classified (-788)
+ * [[VendorCategoryDefinition]]: 12 > 13 entries (+1)
+ * [[VendorDefinition]]: 48 > 77 entries (+29)
+
+EnemyHistoricalStats (added)
+* AiExpUltraTakenTitanArenaChallengeReef - A Taken Titan in the Challenge of Elders...what??
+* AiIronLord - An Iron Lord boss??
+* R1S5RaidPromiseSeraphUltraCaptain
+* R1S5RaidPromiseWelderUltraCaptain
+* R1S5StrikeOathUltraCaptain
+* R1S5StrikeStarfishUltraServitor
+* Siva
+* SivaCaptain
+* SivaDreg
+* SivaServitor
+* SivaShank
+* SivaVandal
+
 ## September 9, 2016
 The "pre-load" before Rise of Iron.
 

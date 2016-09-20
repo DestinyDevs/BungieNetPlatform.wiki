@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 49
+* **Entries:** 58
 
 ## Structure
 ```javascript

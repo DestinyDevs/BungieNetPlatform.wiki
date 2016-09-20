@@ -404,13 +404,20 @@ POST | [[SetItemLockState|SetItemLockState]] | /Destiny/SetLockState/
 POST | [[SetQuestTrackedState|SetQuestTrackedState]] | /Destiny/SetQuestTrackedState/
 POST | [[TransferItem|TransferItem]] | /Destiny/TransferItem/
 
-## <a name="CommunitycontentService"></a>CommunitycontentService (5 Endpoints)
+## <a name="CommunitycontentService"></a>CommunitycontentService (12 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
+POST | [[AdminSetCommunityLiveMemberBanStatus|AdminSetCommunityLiveMemberBanStatus]] | /CommunityContent/Live/Partnerships/{param1}/{param2}/Ban/{param3}/
+POST | [[AdminSetCommunityLiveMemberFeatureStatus|AdminSetCommunityLiveMemberFeatureStatus]] | /CommunityContent/Live/Partnerships/{param1}/{param2}/Feature/{param3}/
 POST | [[AlterApprovalState|AlterApprovalState]] | /CommunityContent/AlterApprovalState/{param1}/
 POST | [[EditContent|EditContent]] | /CommunityContent/Edit/{param1}/
+GET | [[GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]] | /CommunityContent/Live/Admin/{param1}/{param2}/
 GET | [[GetApprovalQueue|GetApprovalQueue]] | /CommunityContent/Queue/{param1}/{param2}/{param3}/
 GET | [[GetCommunityContent|GetCommunityContent]] | /CommunityContent/Get/{param1}/{param2}/{param3}/
+GET | [[GetCommunityLiveStatuses|GetCommunityLiveStatuses]] | /CommunityContent/Live/All/{param1}/{param2}/{param3}/
+GET | [[GetCommunityLiveStatusesForClanmates|GetCommunityLiveStatusesForClanmates]] | /CommunityContent/Live/Clan/{param1}/{param2}/{param3}/
+GET | [[GetCommunityLiveStatusesForFriends|GetCommunityLiveStatusesForFriends]] | /CommunityContent/Live/Friends/{param1}/{param2}/{param3}/
+GET | [[GetFeaturedCommunityLiveStatuses|GetFeaturedCommunityLiveStatuses]] | /CommunityContent/Live/Featured/{param1}/{param2}/{param3}/
 POST | [[SubmitContent|SubmitContent]] | /CommunityContent/Submit/
 
 ## <a name="CoreService"></a>CoreService (5 Endpoints)

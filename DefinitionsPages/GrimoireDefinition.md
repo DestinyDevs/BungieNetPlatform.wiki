@@ -184,6 +184,11 @@
                             "cardId": 101110,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800400,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -407,6 +412,11 @@
                         },
                         {
                             "cardId": 103100,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800100,
                             "points": 5,
                             "totalPoints": 5
                         }
@@ -1299,6 +1309,76 @@
                             "cardId": 700300,
                             "points": 0,
                             "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800402,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800300,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800301,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800302,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800303,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800304,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800305,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800306,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800307,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800308,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800309,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800310,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800311,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800312,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -1484,6 +1564,11 @@
                             "cardId": 303220,
                             "points": 0,
                             "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800403,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -1607,6 +1692,16 @@
                         },
                         {
                             "cardId": 700292,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800404,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800452,
                             "points": 0,
                             "totalPoints": 0
                         }
@@ -1973,12 +2068,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -1988,12 +2083,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2020,12 +2115,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2063,12 +2158,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2078,12 +2173,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2110,12 +2205,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2229,6 +2324,31 @@
                             "cardId": 109130,
                             "points": 0,
                             "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800405,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800406,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800407,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800408,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800409,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -2243,12 +2363,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2258,12 +2378,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2290,12 +2410,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2348,12 +2468,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2363,12 +2483,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2395,12 +2515,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2428,17 +2548,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 0,
-                                "y": 419,
+                                "x": 1292,
+                                "y": 0,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2448,12 +2568,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2480,12 +2600,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2558,17 +2678,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 323,
+                                "x": 0,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2578,12 +2698,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2610,12 +2730,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2649,6 +2769,11 @@
                             "cardId": 700350,
                             "points": 15,
                             "totalPoints": 15
+                        },
+                        {
+                            "cardId": 800101,
+                            "points": 5,
+                            "totalPoints": 5
                         }
                     ]
                 },
@@ -2658,17 +2783,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 646,
+                                "x": 323,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2678,12 +2803,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2710,12 +2835,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2748,17 +2873,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 969,
+                                "x": 646,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_1695af14eb667c6308d2cb5e5ea7b5e0.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 838,
-                                "width": 1292
+                                "width": 1615
                             }
                         },
                         "smallImage": {
@@ -2768,12 +2893,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_19004d2a5f10a0dda4874e3891f7c4d5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 664
+                                "width": 747
                             }
                         }
                     },
@@ -2800,12 +2925,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_aab100ce3a682fd22901d93cd09d598e.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -2879,6 +3004,131 @@
                             "cardId": 790030,
                             "points": 10,
                             "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800102,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800103,
+                            "points": 5,
+                            "totalPoints": 5
+                        }
+                    ]
+                },
+                {
+                    "pageId": "IronLords",
+                    "pageName": "Iron Lords",
+                    "normalResolution": {
+                        "image": {
+                            "rect": {
+                                "x": 969,
+                                "y": 419,
+                                "height": 419,
+                                "width": 323
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites_2cc3922d6ecb1afe1072d5ae0b38d0a3.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 838,
+                                "width": 1615
+                            }
+                        },
+                        "smallImage": {
+                            "rect": {
+                                "x": 664,
+                                "y": 0,
+                                "height": 83,
+                                "width": 83
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Allies-psprites-sm_a38bc5cce84ee2bb9f53e32e2291f7a2.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 83,
+                                "width": 747
+                            }
+                        }
+                    },
+                    "highResolution": {
+                        "image": {
+                            "rect": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 728,
+                                "width": 560
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/iron-lords_c86daf309f0238559e2573aee32b5f34.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 728,
+                                "width": 560
+                            }
+                        },
+                        "smallImage": {
+                            "rect": {
+                                "x": 1160,
+                                "y": 0,
+                                "height": 145,
+                                "width": 145
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Allies-psprites-sm_097cff5b975145455eb918032c2bb676.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 145,
+                                "width": 1305
+                            }
+                        }
+                    },
+                    "cardBriefs": [
+                        {
+                            "cardId": 800410,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800411,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800412,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800413,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800414,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800415,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800416,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800417,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800418,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 }
@@ -2963,12 +3213,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -2978,12 +3228,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3010,12 +3260,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -3094,6 +3344,21 @@
                             "cardId": 207038,
                             "points": 10,
                             "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800104,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800420,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800421,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -3108,12 +3373,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -3123,12 +3388,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3155,12 +3420,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -3229,6 +3494,21 @@
                             "cardId": 208116,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800422,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800423,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800424,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -3243,12 +3523,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -3258,12 +3538,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3290,12 +3570,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -3374,6 +3654,26 @@
                             "cardId": 700410,
                             "points": 15,
                             "totalPoints": 15
+                        },
+                        {
+                            "cardId": 800425,
+                            "points": 15,
+                            "totalPoints": 15
+                        },
+                        {
+                            "cardId": 800426,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800427,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800428,
+                            "points": 10,
+                            "totalPoints": 10
                         }
                     ]
                 },
@@ -3388,12 +3688,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -3403,12 +3703,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3435,12 +3735,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -3583,12 +3883,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -3598,12 +3898,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3630,12 +3930,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -3718,17 +4018,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 0,
-                                "y": 419,
+                                "x": 1615,
+                                "y": 0,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -3738,12 +4038,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3770,12 +4070,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -3818,17 +4118,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 323,
+                                "x": 0,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -3838,12 +4138,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -3870,12 +4170,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4063,17 +4363,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 646,
+                                "x": 323,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4083,12 +4383,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4115,12 +4415,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4218,17 +4518,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 969,
+                                "x": 646,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4238,12 +4538,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4265,17 +4565,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 0,
-                                "y": 145,
+                                "x": 1160,
+                                "y": 0,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4313,17 +4613,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 1292,
+                                "x": 969,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4333,12 +4633,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4360,17 +4660,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 145,
+                                "x": 0,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4438,17 +4738,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 0,
-                                "y": 838,
+                                "x": 1292,
+                                "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4458,12 +4758,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4485,17 +4785,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 290,
+                                "x": 145,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4588,17 +4888,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 323,
-                                "y": 838,
+                                "x": 1615,
+                                "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4608,12 +4908,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4635,17 +4935,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 435,
+                                "x": 290,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4693,17 +4993,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 646,
+                                "x": 0,
                                 "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4713,12 +5013,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4740,17 +5040,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 580,
+                                "x": 435,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4808,17 +5108,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 969,
+                                "x": 323,
                                 "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4828,12 +5128,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4855,17 +5155,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 725,
+                                "x": 580,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -4913,17 +5213,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 1292,
+                                "x": 646,
                                 "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -4933,12 +5233,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -4960,17 +5260,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 870,
+                                "x": 725,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -5233,17 +5533,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 0,
-                                "y": 1257,
+                                "x": 969,
+                                "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_517cd75bdcf9b62de90740cbaae8bf4d.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 1676,
-                                "width": 1615
+                                "height": 1257,
+                                "width": 1938
                             }
                         },
                         "smallImage": {
@@ -5253,12 +5553,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_f687ec25966f5ecc302852e5260c522c.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 1328
+                                "width": 1411
                             }
                         }
                     },
@@ -5280,17 +5580,17 @@
                         },
                         "smallImage": {
                             "rect": {
-                                "x": 1015,
+                                "x": 870,
                                 "y": 145,
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_ff05e75e7a2cb37da558066596b75174.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 290,
-                                "width": 1160
+                                "width": 1305
                             }
                         }
                     },
@@ -5419,6 +5719,231 @@
                             "cardId": 790080,
                             "points": 5,
                             "totalPoints": 5
+                        }
+                    ]
+                },
+                {
+                    "pageId": "Siva",
+                    "pageName": "SIVA",
+                    "normalResolution": {
+                        "image": {
+                            "rect": {
+                                "x": 1292,
+                                "y": 838,
+                                "height": 419,
+                                "width": 323
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites_09248de77edb5edbdf33af1738c28799.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 1257,
+                                "width": 1938
+                            }
+                        },
+                        "smallImage": {
+                            "rect": {
+                                "x": 1328,
+                                "y": 0,
+                                "height": 83,
+                                "width": 83
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Enemies-psprites-sm_d07450389ba9027f0bcec2f2389ae4b0.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 83,
+                                "width": 1411
+                            }
+                        }
+                    },
+                    "highResolution": {
+                        "image": {
+                            "rect": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 728,
+                                "width": 560
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/siva_fef827c97ca5d1efa39ae8b120955e57.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 728,
+                                "width": 560
+                            }
+                        },
+                        "smallImage": {
+                            "rect": {
+                                "x": 1015,
+                                "y": 145,
+                                "height": 145,
+                                "width": 145
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Enemies-psprites-sm_a84ea9383b6dd600f85e9fcb7e64ca55.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 290,
+                                "width": 1305
+                            }
+                        }
+                    },
+                    "cardBriefs": [
+                        {
+                            "cardId": 800201,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800202,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800203,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800204,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800205,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800206,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800207,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800208,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800209,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800210,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800211,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800212,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800213,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800214,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800215,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800216,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800217,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800218,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800219,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800220,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800221,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800222,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800223,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800224,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800225,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800226,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800227,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800228,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800229,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800230,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800419,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 }
@@ -5765,6 +6290,31 @@
                             "cardId": 701380,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800105,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800429,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800430,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800431,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800432,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -5890,6 +6440,11 @@
                             "cardId": 403110,
                             "points": 10,
                             "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800106,
+                            "points": 5,
+                            "totalPoints": 5
                         }
                     ]
                 },
@@ -6093,6 +6648,11 @@
                         },
                         {
                             "cardId": 701410,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800107,
                             "points": 5,
                             "totalPoints": 5
                         }
@@ -6449,12 +7009,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -6464,12 +7024,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -6496,12 +7056,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -6549,12 +7109,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -6564,12 +7124,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -6596,12 +7156,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -6644,12 +7204,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -6659,12 +7219,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -6691,12 +7251,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -6739,12 +7299,12 @@
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -6754,12 +7314,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -6786,12 +7346,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -6829,17 +7389,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 1292,
-                                "y": 0,
+                                "x": 0,
+                                "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -6849,12 +7409,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -6881,12 +7441,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -6929,17 +7489,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 1615,
-                                "y": 0,
+                                "x": 323,
+                                "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -6949,12 +7509,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -6981,12 +7541,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7049,17 +7609,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 0,
+                                "x": 646,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -7069,12 +7629,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -7101,12 +7661,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7219,17 +7779,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 323,
+                                "x": 969,
                                 "y": 419,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -7239,12 +7799,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -7271,12 +7831,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7360,6 +7920,21 @@
                             "cardId": 770020,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800440,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800441,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800442,
+                            "points": 10,
+                            "totalPoints": 10
                         }
                     ]
                 },
@@ -7369,17 +7944,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 646,
-                                "y": 419,
+                                "x": 0,
+                                "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -7389,12 +7964,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -7421,12 +7996,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7469,17 +8044,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 969,
-                                "y": 419,
+                                "x": 323,
+                                "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -7489,12 +8064,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -7521,12 +8096,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7610,6 +8185,11 @@
                             "cardId": 701690,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800444,
+                            "points": 5,
+                            "totalPoints": 5
                         }
                     ]
                 },
@@ -7619,17 +8199,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 1292,
-                                "y": 419,
+                                "x": 646,
+                                "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -7639,12 +8219,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -7671,12 +8251,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7815,6 +8395,186 @@
                             "cardId": 750030,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800445,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800446,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800447,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800448,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800449,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800108,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800109,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800110,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800111,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800112,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800113,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800114,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800115,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800116,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800117,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800118,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800119,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800120,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800121,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800122,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800123,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800124,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800125,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800126,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800127,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800128,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800129,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800130,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800131,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800132,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800133,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800134,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800135,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800136,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800137,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800138,
+                            "points": 5,
+                            "totalPoints": 5
                         }
                     ]
                 },
@@ -7824,17 +8584,17 @@
                     "normalResolution": {
                         "image": {
                             "rect": {
-                                "x": 1615,
-                                "y": 419,
+                                "x": 969,
+                                "y": 838,
                                 "height": 419,
                                 "width": 323
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_e5590530be2a61d05940be957d15c968.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
-                                "height": 838,
-                                "width": 1938
+                                "height": 1676,
+                                "width": 1292
                             }
                         },
                         "smallImage": {
@@ -7844,12 +8604,12 @@
                                 "height": 83,
                                 "width": 83
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_03cce83bf3162c6063795e3df8c62831.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 83,
-                                "width": 996
+                                "width": 1079
                             }
                         }
                     },
@@ -7876,12 +8636,12 @@
                                 "height": 145,
                                 "width": 145
                             },
-                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_1b1950164a84b5e13831c459db3f74e5.jpg",
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
                             "sheetSize": {
                                 "x": 0,
                                 "y": 0,
                                 "height": 145,
-                                "width": 1740
+                                "width": 1885
                             }
                         }
                     },
@@ -7928,6 +8688,121 @@
                         },
                         {
                             "cardId": 770070,
+                            "points": 5,
+                            "totalPoints": 5
+                        }
+                    ]
+                },
+                {
+                    "pageId": "RiseofIron",
+                    "pageName": "Rise of Iron",
+                    "normalResolution": {
+                        "image": {
+                            "rect": {
+                                "x": 0,
+                                "y": 1257,
+                                "height": 419,
+                                "width": 323
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites_1d5da8ba92a2ba4e1b9100fea7cc238a.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 1676,
+                                "width": 1292
+                            }
+                        },
+                        "smallImage": {
+                            "rect": {
+                                "x": 996,
+                                "y": 0,
+                                "height": 83,
+                                "width": 83
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Activities-psprites-sm_7f3d3682b24b005bbc2f73a0f3004582.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 83,
+                                "width": 1079
+                            }
+                        }
+                    },
+                    "highResolution": {
+                        "image": {
+                            "rect": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 728,
+                                "width": 560
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/rise-of-iron_acfd9acc9e0884ba62dd6b6ec290a6c8.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 728,
+                                "width": 560
+                            }
+                        },
+                        "smallImage": {
+                            "rect": {
+                                "x": 1740,
+                                "y": 0,
+                                "height": 145,
+                                "width": 145
+                            },
+                            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Activities-psprites-sm_48d5c5b406c9ef9cf18c52aaa63e0509.jpg",
+                            "sheetSize": {
+                                "x": 0,
+                                "y": 0,
+                                "height": 145,
+                                "width": 1885
+                            }
+                        }
+                    },
+                    "cardBriefs": [
+                        {
+                            "cardId": 800433,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800434,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800435,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800436,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800437,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 800438,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 800439,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800450,
+                            "points": 5,
+                            "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800451,
                             "points": 5,
                             "totalPoints": 5
                         }

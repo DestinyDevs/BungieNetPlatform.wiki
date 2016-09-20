@@ -39,7 +39,6 @@ Name | Value
 ---- | -----
 BNet | 0
 Plain | 1
-Custom | 2
 
 ## <a name="ActivityType"></a>ActivityType
 Name | Value
@@ -72,6 +71,15 @@ ChangeGroupName | 24
 GroupAllianceRejected | 26
 GroupAllianceApproved | 27
 GroupAllianceBroken | 28
+TransferFromVault | 1
+TransferToVault | 1001
+TrackQuest | 1002
+UntrackQuest | 1003
+EquipItem | 1004
+BuyItem | 1005
+LockItem | 1008
+UnlockItem | 1009
+RefundItem | 1010
 None | -1
 
 ## <a name="AdminHistoryItemFlags"></a>AdminHistoryItemFlags
@@ -135,6 +143,7 @@ Topic | 2
 Group | 3
 Tag | 4
 CommunityContent | 5
+Destiny | 6
 None | -1
 
 ## <a name="ApiKeyStatus"></a>ApiKeyStatus
@@ -258,6 +267,14 @@ Name | Value
 Trending | 0
 Latest | 1
 HighestRated | 2
+
+## <a name="CommunityStatusSort"></a>CommunityStatusSort
+Name | Value
+---- | -----
+Viewers | 0
+Trending | 1
+OverallViewers | 2
+Followers | 3
 
 ## <a name="ContentDateRange"></a>ContentDateRange
 Name | Value

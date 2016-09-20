@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 675
+* **Entries:** 808
 
 ## Structure
 ```javascript
@@ -24,12 +24,12 @@
                 "height": 419,
                 "width": 323
             },
-            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Classes-csprites_822c4fc68ac586483a5043e56efe6906.jpg",
+            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Classes-csprites_392e94b4f228a88909974a9d1bab5745.jpg",
             "sheetSize": {
                 "x": 0,
                 "y": 0,
                 "height": 838,
-                "width": 1292
+                "width": 1615
             }
         },
         "smallImage": {
@@ -39,12 +39,12 @@
                 "height": 83,
                 "width": 83
             },
-            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Classes-csprites-sm_3f668cdc7f41f59f26967a08924c945e.jpg",
+            "sheetPath": "\/common\/destiny_content\/grimoire\/images\/Classes-csprites-sm_33911889deebbf4aa1a43ff527f8b4b4.jpg",
             "sheetSize": {
                 "x": 0,
                 "y": 0,
                 "height": 83,
-                "width": 664
+                "width": 747
             }
         }
     },
@@ -56,7 +56,7 @@
                 "height": 728,
                 "width": 560
             },
-            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/101005_3db02361396224f06355f9537a5271bd.jpg",
+            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/101005_46698e51966d5873d36be7694fea30b2.jpg",
             "sheetSize": {
                 "x": 0,
                 "y": 0,
@@ -71,12 +71,12 @@
                 "height": 145,
                 "width": 145
             },
-            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Classes-csprites-sm_17a999b276c74ab4740382ba9917dc23.jpg",
+            "sheetPath": "\/common\/destiny_content\/grimoire\/hr_images\/Classes-csprites-sm_c059780978aa505c0d05a57d72f8e2fe.jpg",
             "sheetSize": {
                 "x": 0,
                 "y": 0,
                 "height": 145,
-                "width": 1160
+                "width": 1305
             }
         }
     }
