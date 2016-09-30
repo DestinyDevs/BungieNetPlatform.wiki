@@ -3,6 +3,13 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## September 30, 2016
+The one about the raid Exotic.
+
+Definitions:
+ * [[GrimoireCardDefinition]]: 808 > 810 entries (+2)
+ * [[InventoryItemDefinition]]: 164 > 163 classified (-1)
+
 ## September 20, 2016
 The last minute push before the world ends.
 

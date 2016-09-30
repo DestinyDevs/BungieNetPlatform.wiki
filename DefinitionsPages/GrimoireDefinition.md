@@ -1311,6 +1311,11 @@
                             "totalPoints": 0
                         },
                         {
+                            "cardId": 800401,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
                             "cardId": 800402,
                             "points": 0,
                             "totalPoints": 0
@@ -8035,6 +8040,11 @@
                             "cardId": 701660,
                             "points": 5,
                             "totalPoints": 5
+                        },
+                        {
+                            "cardId": 800443,
+                            "points": 10,
+                            "totalPoints": 10
                         }
                     ]
                 },
