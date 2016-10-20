@@ -11,6 +11,7 @@ Definitions are the static representations of data used in Destiny. They can be 
   * [[DestinyActivityBundleDefinition|ActivityBundleDefinition]]
   * [[DestinyActivityCategoryDefinition|ActivityCategoryDefinition]]
   * [[DestinyActivityDefinition|ActivityDefinition]]
+  * [[DestinyActivityModeDefinition|ActivityModeDefinition]]
   * [[DestinyActivityTypeDefinition|ActivityTypeDefinition]]
   * [[DestinyBondDefinition|BondDefinition]]
   * [[DestinyClassDefinition|ClassDefinition]]

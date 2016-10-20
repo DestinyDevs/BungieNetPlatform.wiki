@@ -19,7 +19,7 @@
     "showNagMessage": true,
     "returnInActivityAdvisor": true,
     "progressionHash": 2161005788,
-    "vendorHash": 242140165,
+    "vendorHash": 2610555297,
     "factionHash": 2161005788,
     "backgroundImageMobile": "\/img\/destiny_content\/events\/ib_mobile.jpg",
     "activeUnlockValueHash": 0,
@@ -31,6 +31,7 @@
     ],
     "playlistActivityHash": 86749741,
     "unlockEventHash": 0,
+    "activityMode": 19,
     "hash": 2,
     "index": 0,
     "redacted": false

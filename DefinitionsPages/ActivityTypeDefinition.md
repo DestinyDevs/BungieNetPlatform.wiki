@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 61
+* **Entries:** 62
 
 ## Structure
 ```javascript
@@ -12,7 +12,7 @@
     "identifier": "CREDITS",
     "activityTypeName": "Story",
     "activityTypeDescription": "Embark on adventures alone or with a fireteam to push back the Darkness and reclaim our lost worlds.",
-    "icon": "\/common\/destiny_content\/icons\/3386921f681f1937757774db29135d79.png",
+    "icon": "\/common\/destiny_content\/icons\/7c4f402bf938fe8489496448cadf6900.png",
     "activeBackgroundVirtualPath": "\/img\/destiny_content\/ActivityTypeBackground\/Active\/ministory.png",
     "completedBackgroundVirtualPath": "\/img\/destiny_content\/ActivityTypeBackground\/Completed\/ministory.png",
     "hiddenOverrideVirtualPath": "\/img\/destiny_content\/ActivityTypeBackground\/Hidden\/ministory.png",

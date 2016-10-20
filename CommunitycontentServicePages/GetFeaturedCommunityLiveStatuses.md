@@ -16,7 +16,9 @@ param2 |
 param3 | 
 
 ### Query String Parameters
-None
+Name | Description
+---- | -----------
+streamLocale | 
 
 ### JSON POST Parameters
 None

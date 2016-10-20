@@ -7,7 +7,7 @@ Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetCurrentUser|GetCurrentUser]] | /JSONP/GetBungieNetUser/
 
-## <a name="ApplicationService"></a>ApplicationService (12 Endpoints)
+## <a name="ApplicationService"></a>ApplicationService (13 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApplicationSearch|ApplicationSearch]] | /App/Search/
@@ -19,6 +19,7 @@ POST | [[GetAccessTokensFromCode|GetAccessTokensFromCode]] | /App/GetAccessToken
 POST | [[GetAccessTokensFromRefreshToken|GetAccessTokensFromRefreshToken]] | /App/GetAccessTokensFromRefreshToken/
 GET | [[GetApplication|GetApplication]] | /App/Application/{param1}/
 GET | [[GetApplicationApiKeys|GetApplicationApiKeys]] | /App/ApplicationApiKeys/{param1}/
+GET | [[GetAuthorizationForUserAndApplication|GetAuthorizationForUserAndApplication]] | /App/Authorization/{param1}/{param2}/
 GET | [[GetAuthorizations|GetAuthorizations]] | /App/Authorizations/{param1}/
 POST | [[PrivateApplicationSearch|PrivateApplicationSearch]] | /App/PrivateSearch/
 POST | [[RevokeAuthorization|RevokeAuthorization]] | /App/RevokeAuthorization/{param1}/{param2}/
@@ -404,7 +405,7 @@ POST | [[SetItemLockState|SetItemLockState]] | /Destiny/SetLockState/
 POST | [[SetQuestTrackedState|SetQuestTrackedState]] | /Destiny/SetQuestTrackedState/
 POST | [[TransferItem|TransferItem]] | /Destiny/TransferItem/
 
-## <a name="CommunitycontentService"></a>CommunitycontentService (12 Endpoints)
+## <a name="CommunitycontentService"></a>CommunitycontentService (13 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[AdminSetCommunityLiveMemberBanStatus|AdminSetCommunityLiveMemberBanStatus]] | /CommunityContent/Live/Partnerships/{param1}/{param2}/Ban/{param3}/
@@ -414,6 +415,7 @@ POST | [[EditContent|EditContent]] | /CommunityContent/Edit/{param1}/
 GET | [[GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]] | /CommunityContent/Live/Admin/{param1}/{param2}/
 GET | [[GetApprovalQueue|GetApprovalQueue]] | /CommunityContent/Queue/{param1}/{param2}/{param3}/
 GET | [[GetCommunityContent|GetCommunityContent]] | /CommunityContent/Get/{param1}/{param2}/{param3}/
+GET | [[GetCommunityFeaturedActivityModes|GetCommunityFeaturedActivityModes]] | /CommunityContent/Live/ActivityModes/Featured/
 GET | [[GetCommunityLiveStatuses|GetCommunityLiveStatuses]] | /CommunityContent/Live/All/{param1}/{param2}/{param3}/
 GET | [[GetCommunityLiveStatusesForClanmates|GetCommunityLiveStatusesForClanmates]] | /CommunityContent/Live/Clan/{param1}/{param2}/{param3}/
 GET | [[GetCommunityLiveStatusesForFriends|GetCommunityLiveStatusesForFriends]] | /CommunityContent/Live/Friends/{param1}/{param2}/{param3}/

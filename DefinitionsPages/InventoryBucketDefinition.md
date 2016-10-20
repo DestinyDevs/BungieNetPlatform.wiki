@@ -19,6 +19,7 @@
     "location": 1,
     "hasTransferDestination": false,
     "enabled": true,
+    "fifo": false,
     "hash": 2197472680,
     "index": 0,
     "redacted": false

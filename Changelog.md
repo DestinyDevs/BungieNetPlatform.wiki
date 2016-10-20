@@ -3,6 +3,41 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## October 20, 2016
+The one before the festival.
+
+Definitions:
+* [[ActivityBundleDefinition]]: 300 > 305 entries (+5)
+* [[ActivityDefinition]]: 539 > 546 entries (+7)
+* [[ActivityModeDefinition]]: new (+32 entries)
+* [[ActivityTypeDefinition]]: 61 > 62 (+1 entries)
+* [[InventoryBucketDefinition]]: added "fifo" boolean
+* [[InventoryItemDefinition]]: 7485 > 7544 (+59 entries) | 163 > 162 (-1 classified)
+* [[LocationDefinition]]: 149 > 150 (+1 entry)
+* [[ObjectiveDefinition]]: 1101 > 1144 (+43 entries)
+* [[RecordDefinition]]: 48 > 56 (+8 entries)
+* [[RewardSourceDefinition]]: 58 > 59 (+1 entry)
+* [[SandboxPerkDefinition]]: 1043 > 1049 (+6 entries)
+* [[StatDefinition]]: added "aggregationType" int and "hasComputedBlock" boolean
+* [[TalentGridDefinition]]: added "maximumRandomMaterialRequirements" int
+* [[UnlockFlagDefinition]]: 6795 > 6944 (+149 entries)
+* [[VendorDefinition]]: 77 > 79 (+2 entries) plus a bunch of new properties under "sales" and "categoryIndex" added to "categories"
+
+Endpoints (added):
+* GET [[ApplicationService/GetAuthorizationForUserAndApplication|GetAuthorizationForUserAndApplication]]
+* GET [[CommunitycontentService/GetCommunityFeaturedActivityModes|GetCommunityFeaturedActivityModes]]
+
+Enums
+* ActivityType
+ * 2 "Authorize"
+ * 2001 "Revoke"
+* AffectedItemType
+ * 7 "Application"
+* EntityType
+ * 9 "Application"
+* NotificationType
+ * 42 "APPLICATION_AUTHORIZED"
+
 ## September 30, 2016
 The one about the raid Exotic.
 

@@ -4,7 +4,7 @@
 The vendorDefinition holds static information about each vendor found within Destiny. This includes kiosks and the vault.
 
 ## Stats
-* **Entries:** 77
+* **Entries:** 79
 
 ## Structure
 ```javascript
@@ -13,7 +13,7 @@ The vendorDefinition holds static information about each vendor found within Des
         "vendorHash": 2187745808,
         "vendorName": "New Monarchy Package",
         "vendorDescription": "\"You have helped to defend the Last City. It is only right that you be rewarded.\" \u2014Executor Hideo\nContains 1 Guaranteed Item and may contain up to 2 Possible Items.",
-        "vendorIcon": "\/common\/destiny_content\/icons\/b8ca687142a8ec8642b9d378bdab8150.png",
+        "vendorIcon": "\/common\/destiny_content\/icons\/2e438dca0403d324759a8e43ba32ab6a.png",
         "vendorOrder": -1,
         "factionHash": 0,
         "resetIntervalMinutes": 0,
@@ -42,6 +42,7 @@ The vendorDefinition holds static information about each vendor found within Des
     "categories": [
         {
             "categoryHash": 765804473,
+            "categoryIndex": 0,
             "displayTitle": "Guaranteed Item (1)",
             "overlayCurrencyItemHash": 0,
             "quantityAvailable": 0,
@@ -56,6 +57,7 @@ The vendorDefinition holds static information about each vendor found within Des
         },
         {
             "categoryHash": 1158809411,
+            "categoryIndex": 0,
             "displayTitle": "Possible Items",
             "overlayCurrencyItemHash": 0,
             "quantityAvailable": 0,
@@ -88,7 +90,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -104,7 +114,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -120,7 +138,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -136,7 +162,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -152,7 +186,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -168,7 +210,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -184,7 +234,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -200,7 +258,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -216,7 +282,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -232,7 +306,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -248,7 +330,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -264,7 +354,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -280,7 +378,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -296,7 +402,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -312,7 +426,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -328,7 +450,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -344,7 +474,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -360,7 +498,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -376,7 +522,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -392,7 +546,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -408,7 +570,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -424,7 +594,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -440,7 +618,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -456,7 +642,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -472,7 +666,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -488,7 +690,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -504,7 +714,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -520,7 +738,15 @@ The vendorDefinition holds static information about each vendor found within Des
             "hasCurrency": false,
             "failureIndexes": [],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 40,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -538,7 +764,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -556,7 +790,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -574,7 +816,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -592,7 +842,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -610,7 +868,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -628,7 +894,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -646,7 +920,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -664,7 +946,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -682,7 +972,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -700,7 +998,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -718,7 +1024,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -736,7 +1050,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -754,7 +1076,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 0
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         },
         {
             "priceOverride": false,
@@ -773,7 +1103,15 @@ The vendorDefinition holds static information about each vendor found within Des
                 1
             ],
             "refundPolicy": 0,
-            "refundLimit": 15
+            "refundLimit": 15,
+            "seedOverride": 0,
+            "weight": 0,
+            "requiredLevel": 0,
+            "creationLevel": 0,
+            "saleItemIndex": 0,
+            "originalCategoryIndex": 0,
+            "minimumLevel": 0,
+            "maximumLevel": 0
         }
     ],
     "unlockValueHash": 0,

@@ -3,8 +3,8 @@
 ## Info
 
 ## Stats
-* **Entries:** 7485
-* **Classified:** 163
+* **Entries:** 7544
+* **Classified:** 162
 
 ## Structure
 ```javascript
@@ -75,7 +75,8 @@
                 "classHash": 0,
                 "gearArtArrangementIndex": 906
             }
-        ]
+        ],
+        "equipmentSlotHash": 3448274439
     },
     "hasGeometry": true,
     "statGroupHash": 1116828683,

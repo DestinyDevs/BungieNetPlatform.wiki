@@ -80,6 +80,8 @@ BuyItem | 1005
 LockItem | 1008
 UnlockItem | 1009
 RefundItem | 1010
+Authorize | 2
+Revoke | 2001
 None | -1
 
 ## <a name="AdminHistoryItemFlags"></a>AdminHistoryItemFlags
@@ -144,6 +146,7 @@ Group | 3
 Tag | 4
 CommunityContent | 5
 Destiny | 6
+Application | 7
 None | -1
 
 ## <a name="ApiKeyStatus"></a>ApiKeyStatus
@@ -756,6 +759,7 @@ Report | 5
 Activity | 6
 Conversation | 7
 Tag | 8
+Application | 9
 
 ## <a name="EquipFailureReason"></a>EquipFailureReason
 Name | Value
@@ -1190,6 +1194,7 @@ BANNED_PERMANENT | 38
 USER_PROFILE_BANNED_PERMANENT | 39
 USER_MESSAGE_BANNED_PERMANENT | 40
 GROUP_WALL_BANNED_PERMANENT | 41
+APPLICATION_AUTHORIZED | 42
 
 ## <a name="OfferRedeemMode"></a>OfferRedeemMode
 Name | Value
