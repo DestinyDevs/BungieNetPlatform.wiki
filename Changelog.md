@@ -3,6 +3,20 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## November 9, 2016
+The one that came with less Silver Dust.
+
+Definitions:
+* [[HistoricalStatsDefinition]]: 1788 > 1797 entries (+9)
+* [[RewardSourceDefinition]]: 59 > 60 entries (+1)
+
+## October 26, 2016
+The one that was forgotten.
+
+Definitions:
+* [[ActivityModeDefinition]]: 32 > 36 entries (+4)
+* [[GrimoireCardDefinition]]: 810 > 812 entries (+2)
+
 ## October 20, 2016
 The one before the festival.
 

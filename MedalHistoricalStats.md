@@ -105,3 +105,12 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_me39f3c3f3ed3565184b9fb666b22f8b3.png) | B-Line<br/>medalsZoneCapturedBInitial | In a Control match, capture Zone B first.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mbc31aa22e2fd55d1e79a77274f39eb65.png) | Payback<br/>medalsPaybackKill | Defeat the opposing Guardian who killed you last.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m324a5681ecdd1ff57498932167c794b3.png) | Avenger<br/>medalsAvenger | Avenge a defeated teammate.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m533e615efb9d77d16bd03c2c8ff98722.png) | I'll Do It Myself<br/>medalsSupremacyMostSelfConfirms | Complete a Supremacy match with the highest number of crests seized from opponents you personally defeat.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m39cf6e388909f0dd8bfb690275690f25.png) | And For a Few Crests More<br/>medalsSupremacyConfirmStreakLarge | In a single life, seize 7 opponents' Crests.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m1412fe7eb73af38880eb84762a8d6494.png) | Pick Up the Pieces<br/>medalsSupremacyMulti | Rapidly seize 3 opponents' Crests.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m64691916be6002f23440d091e573ef06.png) | Honor Guard<br/>medalsSupremacyDenyMulti | Recover 3 crests from allied Guardians in rapid succession.
+![](https://www.bungie.net/common/destiny_content/icons/icon_mf9a1198df6b7ed5e54f130a796a00abe.png) | Mine! All Mine!<br/>medalsSupremacyMostConfirms | Complete a Supremacy match with the highest number of crests seized.
+![](https://www.bungie.net/common/destiny_content/icons/icon_mcbbfc2197c1e434eb8e6437a8843f4a9.png) | Hands Off<br/>medalsSupremacyMostDenies | Complete a Supremacy match with the most allied crests recovered.
+![](https://www.bungie.net/common/destiny_content/icons/icon_mef38ae2990a2b7b089cf6a5eaeb98fc5.png) | A Fistful of Crests…<br/>medalsSupremacy | In a single life, seize 3 crests from opposing Guardians.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m7ed9265ba017d386719608c5f87a64ef.png) | Never Mind, Found It<br/>medalsSupremacySelfDeny | Recover your own crest in a Supremacy match.
+![](https://www.bungie.net/common/destiny_content/icons/icon_md98c9a033d6f285bdc29f0e9908aefb3.png) | Never Gonna Get It<br/>medalsSupremacyNeverCollected | Complete a Supremacy match without losing your crest to an opponent.

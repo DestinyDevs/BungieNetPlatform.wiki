@@ -4,7 +4,7 @@
 The historicalStatsDefinition holds static information about activity stats that are aggregated over time.
 
 ## Stats
-* **Entries:** 1788
+* **Entries:** 1797
 
 ## Structure
 ```javascript

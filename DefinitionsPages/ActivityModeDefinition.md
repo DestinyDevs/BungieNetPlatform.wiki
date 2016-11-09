@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 32
+* **Entries:** 36
 
 ## Structure
 ```javascript
@@ -11,6 +11,7 @@
     "modeName": "Sparrow Racing League",
     "description": "Stats for the Sparrow Racing League.  Bring those blue sparks.",
     "icon": "\/img\/theme\/destiny\/icons\/game_modes\/crucible_srl.png",
+    "pgcrImage": "\/img\/theme\/destiny\/bgs\/stats\/banner_crucible_1.jpg",
     "modeType": 29,
     "activityModeCategory": 2,
     "tier": 0,
