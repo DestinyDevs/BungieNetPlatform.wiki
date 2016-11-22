@@ -33,6 +33,7 @@ BNextPrivateUserDataReader | 24
 BNextDiagnosticsDataReader | 25
 BNextOverrideLinkPrivacy | 26
 BNextDiscountSupport | 27
+BNextApplicationSupervision | 28
 
 ## <a name="ActivityOutputFormat"></a>ActivityOutputFormat
 Name | Value
@@ -193,6 +194,7 @@ Default | 0
 ShowDestinyInventory | 1
 HideDestinyActivityHistoryFeed | 2
 HideDestinyAdvisors | 4
+HideFollowers | 8
 
 ## <a name="BucketCategory"></a>BucketCategory
 Name | Value
@@ -379,6 +381,10 @@ Racing | 29
 ArenaElderChallenge | 30
 Supremacy | 31
 PrivateMatchesAll | 32
+SupremacyRumble | 33
+SupremacyClash | 34
+SupremacyInferno | 35
+SupremacyMayhem | 36
 
 ## <a name="DestinyCardRarity"></a>DestinyCardRarity
 Name | Value
@@ -549,6 +555,13 @@ None | 0
 Activity | 1
 Vendor | 2
 Aggregate | 3
+
+## <a name="DestinyStatAggregationType"></a>DestinyStatAggregationType
+Name | Value
+---- | -----
+CharacterAverage | 0
+Character | 1
+Item | 2
 
 ## <a name="DestinyStatsCategoryType"></a>DestinyStatsCategoryType
 Name | Value

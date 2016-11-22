@@ -3,6 +3,27 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## November 22, 2016
+The one for Supremacy.
+
+Definitions:
+* [[InventoryItemDefinition]]: 162 > 160 (-2 classified)
+
+Enums:
+* AclEnum
+ * 28 "BNextApplicationSupervision"
+* BNetAccountPrivacy
+ * 8 "HideFollowers"
+* DestinyActivityModeType
+ * 33 "SupremacyRumble"
+ * 34 "SupremacyClash"
+ * 35 "SupremacyInferno"
+ * 36 "SupremacyMayhem"
+* DestinyStatAggregationType
+ * 0 "CharacterAverage"
+ * 1 "Character"
+ * 2 "Item"
+
 ## November 9, 2016
 The one that came with less Silver Dust.
 
