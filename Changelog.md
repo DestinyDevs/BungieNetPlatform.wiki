@@ -3,7 +3,23 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
-## November 22, 2016
+## December 8, 2016
+The one that was finally sanctioned.
+
+User Authentication is now live and then [[Authentication]] page has been updated with the newly "sanctioned" method of accessing private endpoints. Also due to an error with my Wiki script, there's a bunch of Enums and ErrorCodes related to the new ApplicationService which I haven't mentioned in any of my changelogs. Enums include ApiKeyStatus, ApplicationScopes, ApplicationStatus, AuthorizationStatus.
+
+Enums:
+* ApplicationScopes
+ * "64" ReadPrivateDestinyData renamed to ReadDestinyInventoryAndVault
+ * "512" ReadDestinyVendorsAndAdvisors
+* PlatformErrorCodes
+ * "2111" AccessTokenHasExpired
+ * "2208" TwitchNotLinked
+ * "2209" TwitchAccountNotFound
+ * "2210" TwitchCouldNotLoadDestinyInfo
+ * "2230" CommunityStreamingUnavailable
+
+## November 16, 2016
 The one for Supremacy.
 
 Definitions:
