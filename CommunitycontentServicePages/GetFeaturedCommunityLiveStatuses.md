@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-partnershipType | 
-communityStatusSort | 
+[[partnershipType|Enums#PartnershipType]] | The type of partnership. 0=None, 1=Twitch
+[[communityStatusSort|Enums#CommunityStatusSort]] | Sort by status.
 page | The current page to return. Starts at 1.
 
 ### Query String Parameters
