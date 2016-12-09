@@ -416,10 +416,10 @@ GET | [[GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]] | /Communi
 GET | [[GetApprovalQueue|GetApprovalQueue]] | /CommunityContent/Queue/{param1}/{param2}/{param3}/
 GET | [[GetCommunityContent|GetCommunityContent]] | /CommunityContent/Get/{param1}/{param2}/{param3}/
 GET | [[GetCommunityFeaturedActivityModes|GetCommunityFeaturedActivityModes]] | /CommunityContent/Live/ActivityModes/Featured/
-GET | [[GetCommunityLiveStatuses|GetCommunityLiveStatuses]] | /CommunityContent/Live/All/{param1}/{param2}/{param3}/
-GET | [[GetCommunityLiveStatusesForClanmates|GetCommunityLiveStatusesForClanmates]] | /CommunityContent/Live/Clan/{param1}/{param2}/{param3}/
-GET | [[GetCommunityLiveStatusesForFriends|GetCommunityLiveStatusesForFriends]] | /CommunityContent/Live/Friends/{param1}/{param2}/{param3}/
-GET | [[GetFeaturedCommunityLiveStatuses|GetFeaturedCommunityLiveStatuses]] | /CommunityContent/Live/Featured/{param1}/{param2}/{param3}/
+GET | [[GetCommunityLiveStatuses|GetCommunityLiveStatuses]] | /CommunityContent/Live/All/{partnershipType}/{communityStatusSort}/{page}/
+GET | [[GetCommunityLiveStatusesForClanmates|GetCommunityLiveStatusesForClanmates]] | /CommunityContent/Live/Clan/{partnershipType}/{communityStatusSort}/{page}/
+GET | [[GetCommunityLiveStatusesForFriends|GetCommunityLiveStatusesForFriends]] | /CommunityContent/Live/Friends/{partnershipType}/{communityStatusSort}/{page}/
+GET | [[GetFeaturedCommunityLiveStatuses|GetFeaturedCommunityLiveStatuses]] | /CommunityContent/Live/Featured/{partnershipType}/{communityStatusSort}/{page}/
 POST | [[SubmitContent|SubmitContent]] | /CommunityContent/Submit/
 
 ## <a name="CoreService"></a>CoreService (5 Endpoints)

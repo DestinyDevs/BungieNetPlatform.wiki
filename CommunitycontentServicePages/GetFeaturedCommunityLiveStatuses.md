@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/CommunityContent/Live/Featured/{param1}/{param2}/{param3}/|https://www.bungie.net/Platform/CommunityContent/Live/Featured/{param1}/{param2}/{param3}/]]
+* **URI:** [[/CommunityContent/Live/Featured/{partnershipType}/{communityStatusSort}/{page}/|https://www.bungie.net/Platform/CommunityContent/Live/Featured/{partnershipType}/{communityStatusSort}/{page}/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
@@ -11,9 +11,9 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-param1 | 
-param2 | 
-param3 | 
+partnershipType | 
+communityStatusSort | 
+page | The current page to return. Starts at 1.
 
 ### Query String Parameters
 Name | Description
