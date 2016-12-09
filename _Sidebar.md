@@ -5,6 +5,7 @@
   * [[API Details|API-Details]]
   * [[Manifest]]
   * [[Authentication]]
+  * [[Past Authentication|Past-Authentication]]
 * [[References]]
   * [[Error Codes|Error-Codes]]
   * [[Enums]]
