@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/User/{param1}/Partnerships/|https://www.bungie.net/Platform/User/{param1}/Partnerships/]]
+* **URI:** [[/User/{membershipId}/Partnerships/|https://www.bungie.net/Platform/User/{membershipId}/Partnerships/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -11,7 +11,7 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-param1 | 
+membershipId | 
 
 ### Query String Parameters
 None

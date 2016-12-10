@@ -42,7 +42,7 @@ GET | [[GetCurrentUser (User)|GetCurrentUser-(User)]] | /User/GetBungieNetUser/
 GET | [[GetMobileAppPairings|GetMobileAppPairings]] | /User/GetMobileAppPairings/
 GET | [[GetMobileAppPairingsUncached|GetMobileAppPairingsUncached]] | /User/GetMobileAppPairingsUncached/
 GET | [[GetNotificationSettings|GetNotificationSettings]] | /User/GetNotificationSettings/
-GET | [[GetPartnerships|GetPartnerships]] | /User/{param1}/Partnerships/
+GET | [[GetPartnerships|GetPartnerships]] | /User/{membershipId}/Partnerships/
 GET | [[GetPlatformApiKeysForUser|GetPlatformApiKeysForUser]] | /User/GetPlatformApiKeysForUser/
 GET | [[GetSignOutUrl|GetSignOutUrl]] | /User/GetSignOutUrl/
 GET | [[GetUserAliases|GetUserAliases]] | /User/GetUserAliases/{membershipId}/
@@ -405,7 +405,7 @@ POST | [[SetItemLockState|SetItemLockState]] | /Destiny/SetLockState/
 POST | [[SetQuestTrackedState|SetQuestTrackedState]] | /Destiny/SetQuestTrackedState/
 POST | [[TransferItem|TransferItem]] | /Destiny/TransferItem/
 
-## <a name="CommunitycontentService"></a>CommunitycontentService (13 Endpoints)
+## <a name="CommunitycontentService"></a>CommunitycontentService (14 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[AdminSetCommunityLiveMemberBanStatus|AdminSetCommunityLiveMemberBanStatus]] | /CommunityContent/Live/Partnerships/{param1}/{param2}/Ban/{param3}/
@@ -420,6 +420,7 @@ GET | [[GetCommunityLiveStatuses|GetCommunityLiveStatuses]] | /CommunityContent/
 GET | [[GetCommunityLiveStatusesForClanmates|GetCommunityLiveStatusesForClanmates]] | /CommunityContent/Live/Clan/{partnershipType}/{communityStatusSort}/{page}/
 GET | [[GetCommunityLiveStatusesForFriends|GetCommunityLiveStatusesForFriends]] | /CommunityContent/Live/Friends/{partnershipType}/{communityStatusSort}/{page}/
 GET | [[GetFeaturedCommunityLiveStatuses|GetFeaturedCommunityLiveStatuses]] | /CommunityContent/Live/Featured/{partnershipType}/{communityStatusSort}/{page}/
+GET | [[GetStreamingStatusForMember|GetStreamingStatusForMember]] | /CommunityContent/Live/Users/{partnershipType}/{membershipType}/{membershipId}/
 POST | [[SubmitContent|SubmitContent]] | /CommunityContent/Submit/
 
 ## <a name="CoreService"></a>CoreService (5 Endpoints)
