@@ -19,6 +19,9 @@ Enums:
  * "2210" TwitchCouldNotLoadDestinyInfo
  * "2230" CommunityStreamingUnavailable
 
+Update:
+It turns out there was an extra CommunitycontentService endpoint that wasn't added to the platform-lib in recent changes. It is called "GetStreamingStatusForMember" and it allows you to query information about a specific stream for a given user.
+
 ## November 16, 2016
 The one for Supremacy.
 
