@@ -9,7 +9,42 @@ https://lowlidev.com.au/destiny/authentication
 ## Code Examples
 Below is a working list of implementations for various languages provided by members of the community.
 
-No code examples as of yet :(
+### PHP Authentication (by [projectxmatt](https://www.bungie.net/en/User/Profile/5434199))
+```php
+<?php
+
+$apikey = 'YOUR-API-KEY-HERE';
+
+$code = htmlspecialchars($_GET['code']);
+
+// Exchange code for Token
+$ch = curl_init();
+curl_setopt($ch, CURLOPT_URL,'https://www.bungie.net/Platform/App/GetAccessTokensFromCode/');
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_POST, true);
+curl_setopt($ch, CURLOPT_HTTPHEADER, array('X-API-KEY: '.$apikey));
+curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode(array('code' => $code)));
+
+$response = curl_exec($ch);
+$response = json_decode($response);
+curl_close($ch);
+
+// Using access token to get user's bungie account
+$accesstoken = $response->Response->accessToken->value;
+$ch = curl_init();
+
+curl_setopt($ch, CURLOPT_URL,'https://www.bungie.net/Platform/User/GetCurrentBungieAccount/');
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_HTTPHEADER, array(
+        'X-API-KEY: '.$apikey,
+        'Authorization: Bearer '.$accesstoken
+));
+
+$userinfo = curl_exec($ch);
+$userinfo = json_decode($userinfo);
+
+curl_close($ch);
+```
 
 ## References
 1. https://www.bungie.net/en/Help/Article/45481
