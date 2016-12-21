@@ -1709,6 +1709,16 @@
                             "cardId": 800452,
                             "points": 0,
                             "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801030,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801031,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -1874,6 +1884,11 @@
                             "cardId": 311010,
                             "points": 10,
                             "totalPoints": 10
+                        },
+                        {
+                            "cardId": 801032,
+                            "points": 0,
+                            "totalPoints": 0
                         }
                     ]
                 },
@@ -7940,6 +7955,26 @@
                             "cardId": 800442,
                             "points": 10,
                             "totalPoints": 10
+                        },
+                        {
+                            "cardId": 801002,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801020,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 801021,
+                            "points": 10,
+                            "totalPoints": 10
+                        },
+                        {
+                            "cardId": 801022,
+                            "points": 10,
+                            "totalPoints": 10
                         }
                     ]
                 },
@@ -8708,6 +8743,26 @@
                         },
                         {
                             "cardId": 800454,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801000,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801001,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801010,
+                            "points": 0,
+                            "totalPoints": 0
+                        },
+                        {
+                            "cardId": 801011,
                             "points": 0,
                             "totalPoints": 0
                         }

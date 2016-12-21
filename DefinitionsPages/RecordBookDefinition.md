@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 3
+* **Entries:** 4
 
 ## Structure
 ```javascript
@@ -100,7 +100,7 @@
     ],
     "displayName": "Moments of Triumph",
     "displayDescription": "Year Two",
-    "icon": "\/common\/destiny_content\/icons\/8532d236dd7ca3bb355594e1ce2f7adc.png",
+    "icon": "\/common\/destiny_content\/icons\/0906dd93187b2fec97156969e2dc87d6.png",
     "unavailableReason": "This Event is Inactive",
     "progressionHash": 2175864601,
     "recordCount": 8,

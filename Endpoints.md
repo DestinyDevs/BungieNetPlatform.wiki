@@ -339,10 +339,9 @@ GET | [[RAFGetNewPlayerBondDetails|RAFGetNewPlayerBondDetails]] | /Tokens/RAF/Ge
 GET | [[RAFGetVeteranBondDetails|RAFGetVeteranBondDetails]] | /Tokens/RAF/GetVeteranBondDetails/
 POST | [[VerifyAge|VerifyAge]] | /Tokens/VerifyAge/
 
-## <a name="DestinyService"></a>DestinyService (62 Endpoints)
+## <a name="DestinyService"></a>DestinyService (60 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
-POST | [[BuyItem|BuyItem]] | /Destiny/BuyItem/
 POST | [[EquipItem|EquipItem]] | /Destiny/EquipItem/
 POST | [[EquipItems|EquipItems]] | /Destiny/EquipItems/
 GET | [[GetAccount|GetAccount]] | /Destiny/{membershipType}/Account/{destinyMembershipId}/
@@ -399,7 +398,6 @@ GET | [[GetVendorForCurrentCharacterWithMetadata|GetVendorForCurrentCharacterWit
 GET | [[GetVendorItemDetailForCurrentCharacter|GetVendorItemDetailForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendor/{vendorId}/Item/{itemId}/
 GET | [[GetVendorItemDetailForCurrentCharacterWithMetadata|GetVendorItemDetailForCurrentCharacterWithMetadata]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendor/{vendorId}/Item/{itemId}/Metadata/
 GET | [[GetVendorSummariesForCurrentCharacter|GetVendorSummariesForCurrentCharacter]] | /Destiny/{membershipType}/MyAccount/Character/{characterId}/Vendors/Summaries/
-POST | [[RefundItem|RefundItem]] | /Destiny/{param1}/RefundItem/
 GET | [[SearchDestinyPlayer|SearchDestinyPlayer]] | /Destiny/SearchDestinyPlayer/{membershipType}/{displayName}/
 POST | [[SetItemLockState|SetItemLockState]] | /Destiny/SetLockState/
 POST | [[SetQuestTrackedState|SetQuestTrackedState]] | /Destiny/SetQuestTrackedState/
@@ -412,7 +410,7 @@ POST | [[AdminSetCommunityLiveMemberBanStatus|AdminSetCommunityLiveMemberBanStat
 POST | [[AdminSetCommunityLiveMemberFeatureStatus|AdminSetCommunityLiveMemberFeatureStatus]] | /CommunityContent/Live/Partnerships/{param1}/{param2}/Feature/{param3}/
 POST | [[AlterApprovalState|AlterApprovalState]] | /CommunityContent/AlterApprovalState/{param1}/
 POST | [[EditContent|EditContent]] | /CommunityContent/Edit/{param1}/
-GET | [[GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]] | /CommunityContent/Live/Admin/{param1}/{param2}/
+GET | [[GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]] | /CommunityContent/Live/Admin/{param1}/{param2}/{param3}/
 GET | [[GetApprovalQueue|GetApprovalQueue]] | /CommunityContent/Queue/{param1}/{param2}/{param3}/
 GET | [[GetCommunityContent|GetCommunityContent]] | /CommunityContent/Get/{param1}/{param2}/{param3}/
 GET | [[GetCommunityFeaturedActivityModes|GetCommunityFeaturedActivityModes]] | /CommunityContent/Live/ActivityModes/Featured/

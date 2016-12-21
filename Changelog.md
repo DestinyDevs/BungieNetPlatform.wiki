@@ -3,6 +3,34 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## December 13, 2016
+The one before The Dawning.
+
+Definitions:
+* [[MedalTierDefinition]]: New definition for Strike Scoring Medals | 11 entries
+* [[ActivityBundleDefinition]]: 305 > 312 entries (+7)
+* [[ActivityDefinition]]: 546 > 568 entries (+22)
+* [[ActivityTypeDefinition]]: 62 > 66 entries (+4)
+* [[GrimoireCardDefinition]]: 812 > 823 entries (+11)
+* [[HistoricalStatsDefinition]]: 1797 > 1835 entries (+38)
+* [[InventoryItemDefinition]]: 7544 > 7840 entries (+296) | 160 > 257 (+97 classified)
+* [[ObjectiveDefinition]]: 1144 > 1231 entries (+87)
+* [[ProgressionDefinition]]: 247 > 248 entries (+1)
+* [[RecordBookDefinition]]: 3 > 4 entries (+1)
+* [[RecordDefinition]]: 56 > 72 entries (+16)
+* [[RewardSourceDefinition]]: 60 > 62 entries (+2)
+* [[SandboxPerkDefinition]]: 1049 > 1052 entries (+3)
+* [[TalentGridDefinition]]: 1285 > 1297 entries (+12)
+* [[UnlockFlagDefinition]]: 6944 > 7276 entries (+332)
+* [[VendorDefinition]]: 79 > 81 entries (+2)
+
+Endpoints (removed):
+* POST [[DestinyService/BuyItem|BuyItem]]
+* POST [[DestinyService/RefundItem|RefundItem]]
+
+Endpoints (updated):
+* GET [[CommunitycontentService/GetAdminCommunityLiveStatuses|GetAdminCommunityLiveStatuses]]: now takes 3 parameters instead of 2
+
 ## December 8, 2016
 The one that was finally sanctioned.
 

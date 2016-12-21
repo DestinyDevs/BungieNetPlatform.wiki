@@ -29,6 +29,7 @@ Definitions are the static representations of data used in Destiny. They can be 
   * [[DestinyInventoryItemDefinition|InventoryItemDefinition]]
   * [[DestinyItemCategoryDefinition|ItemCategoryDefinition]]
   * [[DestinyLocationDefinition|LocationDefinition]]
+  * [[DestinyMedalTierDefinition|MedalTierDefinition]]
   * [[DestinyObjectiveDefinition|ObjectiveDefinition]]
   * [[DestinyPlaceDefinition|PlaceDefinition]]
   * [[DestinyProgressionDefinition|ProgressionDefinition]]

@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/CommunityContent/Live/Admin/{param1}/{param2}/|https://www.bungie.net/Platform/CommunityContent/Live/Admin/{param1}/{param2}/]]
+* **URI:** [[/CommunityContent/Live/Admin/{param1}/{param2}/{param3}/|https://www.bungie.net/Platform/CommunityContent/Live/Admin/{param1}/{param2}/{param3}/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[CommunitycontentService|Endpoints#CommunitycontentService]]
@@ -13,6 +13,7 @@ Name | Description
 ---- | -----------
 param1 | 
 param2 | 
+param3 | 
 
 ### Query String Parameters
 Name | Description
