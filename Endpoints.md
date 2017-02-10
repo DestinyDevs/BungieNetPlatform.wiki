@@ -127,10 +127,11 @@ GET | [[SearchContentByTagAndType|SearchContentByTagAndType]] | /Content/SearchC
 POST | [[SearchContentEx|SearchContentEx]] | /Content/SearchEx/{param1}/
 GET | [[SearchContentWithText|SearchContentWithText]] | /Content/Search/{param1}/
 
-## <a name="ExternalSocialService"></a>ExternalSocialService (1 Endpoint)
+## <a name="ExternalSocialService"></a>ExternalSocialService (2 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetAggregatedSocialFeed|GetAggregatedSocialFeed]] | /ExternalSocial/GetAggregatedSocialFeed/{param1}/
+GET | [[GetPentathlonScores|GetPentathlonScores]] | /ExternalSocial/Pentathlon/
 
 ## <a name="SurveyService"></a>SurveyService (1 Endpoint)
 Method | Name | Endpoint

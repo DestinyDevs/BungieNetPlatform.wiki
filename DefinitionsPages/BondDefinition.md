@@ -9,11 +9,15 @@
 ```javascript
 {
     "displayIcon": "",
-    "providedUnlockHash": 0,
+    "questItemHashes": [
+        1241856781
+    ],
+    "providedUnlockHash": 3923613635,
     "providedUnlockValueHash": 0,
-    "showInAdvisor": false,
+    "showInAdvisor": true,
     "hash": 3584036198,
-    "index": 0,
+    "index": 3,
+    "contentIdentifier": "r1_s4_refer_a_friend",
     "redacted": false
 }
 ```

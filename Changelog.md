@@ -3,6 +3,22 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## February 10, 2016
+The one that was forgotten (again).
+
+Endpoints (added):
+* GET [[ExternalSocialService/GetPentathlonScores|GetPentathlonScores]]
+
+Definitions:
+* [[InventoryItemDefinition]]: 257 > 207 (-50 classified)
+
+Definition Structure Changes:
+* [[BondDefinition]] - "questItemHashes", "providedUnlockHash", "contentIdentifier"
+* [[LocationDefinition]] - "uiLocationType", "contentIdentifier", plus changes to "locationReleases"
+* [[ObjectiveDefinition]] - "contentIdentifier"
+* [[RecordBookDefinition]] - "bookAvailableUnlockExpression", "activeRanges", "webmasterCampaignSystem", "contentIdentifier", plus changes to "pages"
+* [[RecordDefinition]] - "actualRewards" array
+
 ## December 13, 2016
 The one before The Dawning.
 

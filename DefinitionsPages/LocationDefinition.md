@@ -9,8 +9,12 @@
 ```javascript
 {
     "locationHash": 2181119109,
+    "uiLocationType": "NULL",
     "locationReleases": [
         {
+            "activeUnlockExpression": {
+                "steps": []
+            },
             "destinationHash": 4072959335,
             "activityHash": 0,
             "directorBookHash": 499756083,
@@ -19,7 +23,8 @@
         }
     ],
     "hash": 2181119109,
-    "index": 0,
+    "index": 86,
+    "contentIdentifier": "r1_s4_locations_activities_strikes.mars2_cerberus_vae",
     "redacted": false
 }
 ```

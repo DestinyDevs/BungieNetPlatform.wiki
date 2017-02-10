@@ -8,6 +8,22 @@
 ## Structure
 ```javascript
 {
+    "bookAvailableUnlockExpression": {
+        "steps": [
+            {
+                "stepOperator": 1,
+                "flagHash": 361852057,
+                "valueHash": 0,
+                "value": 0
+            }
+        ]
+    },
+    "activeRanges": [
+        {
+            "start": "2017-02-01T20:19:26.818Z",
+            "end": "2016-09-20T17:00:00Z"
+        }
+    ],
     "pages": [
         {
             "displayName": "Destiny: Year Two",
@@ -18,32 +34,36 @@
                 {
                     "visible": true,
                     "itemHash": 139252900,
+                    "requirementUnlockExpressions": [],
                     "requirementProgressionLevel": 2,
-                    "claimedUnlockHash": 0,
+                    "claimedUnlockHash": 1127966124,
                     "canReclaim": true,
                     "quantity": 1
                 },
                 {
                     "visible": true,
                     "itemHash": 2596665930,
+                    "requirementUnlockExpressions": [],
                     "requirementProgressionLevel": 3,
-                    "claimedUnlockHash": 0,
+                    "claimedUnlockHash": 3400131603,
                     "canReclaim": true,
                     "quantity": 1
                 },
                 {
                     "visible": true,
                     "itemHash": 139252901,
+                    "requirementUnlockExpressions": [],
                     "requirementProgressionLevel": 4,
-                    "claimedUnlockHash": 0,
+                    "claimedUnlockHash": 881423758,
                     "canReclaim": true,
                     "quantity": 1
                 },
                 {
                     "visible": true,
                     "itemHash": 2596665931,
+                    "requirementUnlockExpressions": [],
                     "requirementProgressionLevel": 5,
-                    "claimedUnlockHash": 0,
+                    "claimedUnlockHash": 2940506877,
                     "canReclaim": true,
                     "quantity": 1
                 }
@@ -100,16 +120,18 @@
     ],
     "displayName": "Moments of Triumph",
     "displayDescription": "Year Two",
-    "icon": "\/common\/destiny_content\/icons\/692a5c8ad3a607d90f698eb4124ad7e2.png",
+    "icon": "\/common\/destiny_content\/icons\/1bb4fa5e7b6d2cde5f48480066a3e210.png",
     "unavailableReason": "This Event is Inactive",
     "progressionHash": 2175864601,
     "recordCount": 8,
+    "webmasterCampaignSystem": "Triumphs2016",
     "bannerImage": "\/img\/theme\/destiny\/bgs\/record_books\/bg_triumphs_year2_banner.jpg",
     "itemHash": 4128744703,
     "rewardImage": "\/img\/theme\/destiny\/bgs\/triumphs_shirt_front.png",
     "promoEndDate": "2016-10-05T00:00:00Z",
     "hash": 2175864601,
-    "index": 0,
+    "index": 1,
+    "contentIdentifier": "d15.summer.record_books.triumph0",
     "redacted": false
 }
 ```
