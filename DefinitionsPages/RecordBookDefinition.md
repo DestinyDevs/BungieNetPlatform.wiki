@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 4
+* **Entries:** 5
 
 ## Structure
 ```javascript
@@ -20,7 +20,7 @@
     },
     "activeRanges": [
         {
-            "start": "2017-02-01T20:19:26.818Z",
+            "start": "2017-03-24T23:19:44.219Z",
             "end": "2016-09-20T17:00:00Z"
         }
     ],
@@ -120,7 +120,7 @@
     ],
     "displayName": "Moments of Triumph",
     "displayDescription": "Year Two",
-    "icon": "\/common\/destiny_content\/icons\/1bb4fa5e7b6d2cde5f48480066a3e210.png",
+    "icon": "\/common\/destiny_content\/icons\/9e57d23f3f250d786b2eb039268521f3.png",
     "unavailableReason": "This Event is Inactive",
     "progressionHash": 2175864601,
     "recordCount": 8,

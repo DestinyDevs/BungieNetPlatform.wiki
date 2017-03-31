@@ -4,7 +4,7 @@
 The vendorDefinition holds static information about each vendor found within Destiny. This includes kiosks and the vault.
 
 ## Stats
-* **Entries:** 81
+* **Entries:** 95
 
 ## Structure
 ```javascript
@@ -13,7 +13,7 @@ The vendorDefinition holds static information about each vendor found within Des
         "vendorHash": 2187745808,
         "vendorName": "New Monarchy Package",
         "vendorDescription": "\"You have helped to defend the Last City. It is only right that you be rewarded.\" \u2014Executor Hideo\nContains 1 Guaranteed Item and may contain up to 2 Possible Items.",
-        "vendorIcon": "\/common\/destiny_content\/icons\/897c7b03298c6ca10a6c886ef2b915eb.png",
+        "vendorIcon": "\/common\/destiny_content\/icons\/248081cb66af7411879cc65393429da3.png",
         "vendorOrder": 9001,
         "factionHash": 0,
         "resetIntervalMinutes": 0,

@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 1231
+* **Entries:** 1388
 
 ## Structure
 ```javascript
@@ -20,7 +20,7 @@
     "isCountingDownward": false,
     "valueStyle": 0,
     "hash": 2149114975,
-    "index": 1033,
+    "index": 1167,
     "contentIdentifier": "r1_s4_quests_halloween.candy_bag_intro_y15.talk_to_people.visit_cayde",
     "redacted": false
 }

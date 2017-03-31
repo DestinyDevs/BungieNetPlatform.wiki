@@ -123,32 +123,32 @@ Icon | Name | Description
 ![](https://www.bungie.net/common/destiny_content/icons/icon_me1320a242e3daccbd85d8c3c6706e40b.png) | Primary Rampage<br/>medalsStrikePrimaryRampage | Rapidly kill 9 enemies with a Primary Weapon.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m9926f409bd54b141e51af41b6c7a9ed6.png) | Special Rampage<br/>medalsStrikeSpecialRampage | Rapidly kill 9 enemies with a Special Weapon.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m0a1cda03eb056d654d98ef9ce4235b2f.png) | Heavy Rampage<br/>medalsStrikeHeavyRampage | Rapidly kill 9 enemies with a Heavy Weapon.
-![](https://www.bungie.net/common/destiny_content/icons/icon_m8961cd42f91ffc3594d7b0982f5dce35.png) | Rainbow<br/>medalsStrikeRainbow | Earn a Primary, Special and Heavy Streak Medal in quick succession.
-&nbsp; | Fireteam Streak<br/>medalsStrikeFireteamStreak | &nbsp;
-![](https://www.bungie.net/common/destiny_content/icons/icon_ma2a19aa7c79f4b1f189888ae11b20cf3.png) | Explosive<br/>medalsStrikeExplosive | Kill an enemy with a grenade.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m8961cd42f91ffc3594d7b0982f5dce35.png) | Rainbow<br/>medalsStrikeRainbow | Earn a Primary, Special, and Heavy Streak Medal in quick succession.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m52f4f2dafbf38cd17b95933c8587015c.png) | Fireteam Streak<br/>medalsStrikeFireteamStreak | Rapidly kill 30 enemies.
+![](https://www.bungie.net/common/destiny_content/icons/icon_ma2a19aa7c79f4b1f189888ae11b20cf3.png) | Explosive<br/>medalsStrikeExplosive | Kill 1 enemy with a grenade.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_ma43d1e3f0cbdba0b25d7f48e13a1ef21.png) | Explosive Streak<br/>medalsStrikeExplosiveStreak | Kill 3 enemies with a grenade.
-![](https://www.bungie.net/common/destiny_content/icons/icon_mf90af27b8a3e56349c2f1a53f24fdd52.png) | Takedown<br/>medalsStrikeTakedown | Kill an enemy with a Melee ability.
-&nbsp; | Tactical<br/>medalsStrikeTactical | &nbsp;
+![](https://www.bungie.net/common/destiny_content/icons/icon_mf90af27b8a3e56349c2f1a53f24fdd52.png) | Takedown<br/>medalsStrikeTakedown | Kill 1 enemy with a Melee ability.
+![](https://www.bungie.net/common/destiny_content/icons/icon_me7d11091e13f80be8181dc22d88ebb45.png) | Tactical<br/>medalsStrikeTactical | Kill 2 enemies who nearly killed you.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mc4f61dfb4233f0069626b7c04ac03a17.png) | Concentrated Fire<br/>medalsStrikeConcentratedFire | Rapidly assist with 5 enemy kills.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m187d84f9bf29ce3f0597acfeaa8d4bf8.png) | Cycle of Light<br/>medalsStrikeCycleOfLight | Generate at least 1 Orb of Light.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m58285eda0ee77b63f317abd07f325747.png) | Hot Shot<br/>medalsStrikeHotShot | Kill 3 enemies with a single Golden Gun charge.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m8bb65f9f78385f0f567c2d24edf56c49.png) | Scintillating Steel<br/>medalsStrikeScintillatingSteel | Kill 5 enemies with a single Arc Blade.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_md475f1e82242397e504efa3d46ef7b77.png) | One Shot, One Kill<br/>medalsStrikeOneShotOneKill | Kill an enemy with Shadowshot.
-&nbsp; | Entrapment<br/>medalsStrikeEntrapment | &nbsp;
+![](https://www.bungie.net/common/destiny_content/icons/icon_m3f0e1b0299516581a6f208af648d6a10.png) | Entrapment<br/>medalsStrikeEntrapment | Rapidly kill 5 tethered enemies.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m94cc1470e8e4b60d148a53a40cec9782.png) | Radiant<br/>medalsStrikeFlameTouched | Kill 5 enemies with a single Radiance activation.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_me9a5763289a195798e5714dee0b1f76e.png) | Big Bang<br/>medalsStrikeBigBang | Kill 3 enemies with a single Nova Bomb.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m0c6a020e66ba4401361cac7fefbfb27c.png) | Superconductor<br/>medalsStrikeSuperconductor | Kill 6 enemies with a single Stormtrance.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m861eee6f4c0bb9a714ae5410aa498a27.png) | One Punch<br/>medalsStrikeOnePunch | Kill 3 enemies with a single Fist of Havoc.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m9a872a671706bb84cfd510277ea4b5ba.png) | Forging Fires<br/>medalsStrikeForgingFires | Kill 5 enemies with a single Hammer of Sol activation.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mea53908b56313c1d0b1ce9b3bc695594.png) | Aegis of Light<br/>medalsStrikeAegisOfLight | Deflect damage with Ward of Dawn.
-&nbsp; | Warding Light<br/>medalsStrikeWardingLight | &nbsp;
-&nbsp; | Indestructible<br/>medalsStrikeIndestructible | &nbsp;
+![](https://www.bungie.net/common/destiny_content/icons/icon_m9f869a4607cb9863b37154e3c6ffe663.png) | Warding Light<br/>medalsStrikeWardingLight | Kill 5 enemies while buffed by a single Ward of Dawn activation.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m055e33686453174c491e81a62981d0af.png) | Indestructible<br/>medalsStrikeIndestructible | Complete a Strike without dying.
 &nbsp; | Flawless<br/>medalsStrikeFlawless | &nbsp;
-&nbsp; | Brutal Efficiency<br/>medalsStrikeBrutalEfficiency | &nbsp;
-&nbsp; | Time Bonus<br/>medalsStrikeTimeBonus | &nbsp;
+![](https://www.bungie.net/common/destiny_content/icons/icon_m9bd7bda8dee390ed8c8909968eb45582.png) | Brutal Efficiency<br/>medalsStrikeBrutalEfficiency | Get 150 kills and complete the Strike.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m748adb1eb09a5b64da266525aae00bc0.png) | Time Bonus<br/>medalsStrikeTimeBonus | Complete a Nightfall before the timer expires.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_ma813c6c6fc6bcf093471ffb239d78fef.png) | Bronze Tier Achieved<br/>medalsStrikeBronzeTier | Earn enough points to cross the Bronze score threshold and complete the Strike.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_mf19a59011e02c437be8dc8d7fe0570a9.png) | Silver Tier Achieved<br/>medalsStrikeSilverTier | Earn enough points to cross the Silver score threshold and complete the Strike.
 ![](https://www.bungie.net/common/destiny_content/icons/icon_m70e0a23faaa123010b491c7d0e71ca3e.png) | Gold Tier Achieved<br/>medalsStrikeGoldTier | Earn enough points to cross the Gold score threshold and complete the Strike.
-&nbsp; | Bronze Contender<br/>medalsStrikeBronze | &nbsp;
-&nbsp; | Silver Contender<br/>medalsStrikeSilver | &nbsp;
-&nbsp; | Gold Contender<br/>medalsStrikeGold | &nbsp;
+![](https://www.bungie.net/common/destiny_content/icons/icon_m64348f66084e7b4e4f821e43cf3aa562.png) | Bronze Contender<br/>medalsStrikeBronze | Earn enough points to cross the Bronze score threshold.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m42d62e1ffffc54c2d4d2dfe688302a3b.png) | Silver Contender<br/>medalsStrikeSilver | Earn enough points to cross the Silver score threshold.
+![](https://www.bungie.net/common/destiny_content/icons/icon_m078d5b5c2ceb6911dd8a35c60b8d0067.png) | Gold Contender<br/>medalsStrikeGold | Earn enough points to cross the Gold score threshold.

@@ -4,7 +4,7 @@
 The progressionDefinition represents static progression information for a given object within Destiny such as Bounties, Items, and Activities.
 
 ## Stats
-* **Entries:** 248
+* **Entries:** 252
 * **Classified:** 1
 
 ## Structure

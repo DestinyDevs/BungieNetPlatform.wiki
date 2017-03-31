@@ -3,18 +3,18 @@
 ## Info
 
 ## Stats
-* **Entries:** 62
+* **Entries:** 64
 
 ## Structure
 ```javascript
 {
-    "sourceHash": 2155337848,
+    "sourceHash": 2179714245,
     "category": 2,
-    "identifier": "SOURCE_VENDOR_SPECIAL_ORDERS",
-    "sourceName": "Eververse",
-    "description": "This item is acquired from Tess Everis, the Eververse merchant, in the Tower.",
-    "icon": "\/img\/destiny_content\/sources\/109060_sm.png",
-    "hash": 2155337848,
+    "identifier": "SOURCE_VENDOR_BLACK_MARKET",
+    "sourceName": "X\u00fbr, Agent of the Nine",
+    "description": "X\u00fbr, Agent of the Nine, sometimes sells this item in the Tower.",
+    "icon": "\/img\/destiny_content\/sources\/109050_sm.png",
+    "hash": 2179714245,
     "index": 0,
     "redacted": false
 }
