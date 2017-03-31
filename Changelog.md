@@ -3,7 +3,41 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
-## February 10, 2016
+## March 30, 2017
+The one that followed in hot pursuit.
+
+Definitions:
+* [[ActivityBundleDefinition]]: 309 > 310 (+1)
+* [[ActivityDefinition]]: 652 > 653 (+1)
+* [[UnlockFlagDefinition]]: 7730 > 7731 (+1)
+
+## March 28, 2017
+The one aged with triumphs.
+
+Endpoints (removed):
+* GET [[ExternalSocialService/GetPentathlonScores|GetPentathlonScores]]
+
+Definitions:
+* [[ActivityBundleDefinition]]: 312 > 309 (-3)
+* [[ActivityCategoryDefinition]]: 6 > 7 (+1)
+* [[ActivityDefinition]]: 568 > 652 (+4) | 2 > 1 (-1 classified)
+* [[ActivityTypeDefinition]]: 66 > 67 (+1)
+* [[DestinationDefinition]]: 23 > 24 (+1)
+* [[GrimoireCardDefinition]]: 823 > 834 (+11)
+* [[InventoryItemDefinition]]: 7840 > 8609 (+769) | 207 > 85 (-122 classified)
+* [[ObjectiveDefinition]]: 1231 > 1388 (+157)
+* [[PlaceDefinition]]: 10 > 11 (+1)
+* [[ProgressionDefinition]]: 248 > 252 (+4)
+* [[RecordBookDefinition]]: 4 > 5 (+1)
+* [[RecordDefinition]]: 72 > 168 (+96)
+* [[RewardSourceDefinition]]: 62 > 64 (+2)
+* [[SandboxPerkDefinition]]: 1052 > 1058 (+6)
+* [[SpecialEventDefinition]]: 6 > 3 (-3)
+* [[TalentGridDefinition]]: 1297 > 1405 (+108)
+* [[UnlockFlagDefinition]]: 7276 > 7730 (+454)
+* [[VendorDefinition]]: 81 > 95 (+14)
+
+## February 10, 2017
 The one that was forgotten (again).
 
 Endpoints (added):

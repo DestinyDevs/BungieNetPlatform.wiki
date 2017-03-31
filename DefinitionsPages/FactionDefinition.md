@@ -11,7 +11,7 @@
     "factionHash": 2161005788,
     "factionName": "Iron Banner",
     "factionDescription": "The Iron Banner summons Guardians to prove their worth in the Crucible.\n\nEvent Standing starts anew with every Iron Banner.",
-    "factionIcon": "\/common\/destiny_content\/icons\/6bb63f93bc4e0d43cdf69e7a8fbacabd.png",
+    "factionIcon": "\/common\/destiny_content\/icons\/0f595cf71af9d069c6c6c632e367b624.png",
     "progressionHash": 2161005788,
     "hash": 2161005788,
     "index": 0,

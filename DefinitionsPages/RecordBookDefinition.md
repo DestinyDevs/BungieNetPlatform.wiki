@@ -20,7 +20,7 @@
     },
     "activeRanges": [
         {
-            "start": "2017-03-24T23:19:44.219Z",
+            "start": "2017-03-29T23:12:34.906Z",
             "end": "2016-09-20T17:00:00Z"
         }
     ],
@@ -120,7 +120,7 @@
     ],
     "displayName": "Moments of Triumph",
     "displayDescription": "Year Two",
-    "icon": "\/common\/destiny_content\/icons\/9e57d23f3f250d786b2eb039268521f3.png",
+    "icon": "\/common\/destiny_content\/icons\/09047fa338d18f4a2b2c2d67a6b87875.png",
     "unavailableReason": "This Event is Inactive",
     "progressionHash": 2175864601,
     "recordCount": 8,

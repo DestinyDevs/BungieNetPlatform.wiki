@@ -3,7 +3,7 @@
 ## Info
 
 ## Stats
-* **Entries:** 652
+* **Entries:** 653
 * **Classified:** 1
 
 ## Structure
@@ -12,7 +12,7 @@
     "activityHash": 2151413729,
     "activityName": "Tower",
     "activityDescription": "Home of the Guardians, where you can regroup, rearm, and form new alliances before venturing beyond.",
-    "icon": "\/common\/destiny_content\/icons\/76d69e9f067f2f2a453c66aadc850781.png",
+    "icon": "\/common\/destiny_content\/icons\/20019178c2b03814d910ce03b2ff53ad.png",
     "releaseIcon": "\/img\/misc\/missing_icon.png",
     "releaseTime": 0,
     "activityLevel": 1,
