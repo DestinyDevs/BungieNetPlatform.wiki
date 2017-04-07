@@ -300,7 +300,7 @@ Method | Name | Endpoint
 GET | [[GetPlayerGamesById|GetPlayerGamesById]] | /Game/GetPlayerGamesById/{param1}/
 POST | [[ReachModelSneakerNet|ReachModelSneakerNet]] | /Game/ReachModelSneakerNet/{param1}/
 
-## <a name="AdminService"></a>AdminService (17 Endpoints)
+## <a name="AdminService"></a>AdminService (18 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[AdminUserSearch|AdminUserSearch]] | /Admin/Member/Search/
@@ -320,6 +320,7 @@ POST | [[OverrideGroupWallBanOnUser|OverrideGroupWallBanOnUser]] | /Admin/Member
 POST | [[OverrideMsgBanOnUser|OverrideMsgBanOnUser]] | /Admin/Member/{param1}/SetMsgBan/
 POST | [[OverturnReport|OverturnReport]] | /Admin/Reports/Overturn/
 POST | [[ResolveReport|ResolveReport]] | /Admin/Assigned/Resolve/
+POST | [[ReturnAssignedReports|ReturnAssignedReports]] | /Admin/Assigned/ReturnAll
 
 ## <a name="TokensService"></a>TokensService (14 Endpoints)
 Method | Name | Endpoint

@@ -22,6 +22,7 @@ group | A valid groupId. Use 0 to get all forum posts.
 Name | Description
 ---- | -----------
 tagstring | Filter by tags. Comma separated.
+locales | 
 
 ### JSON POST Parameters
 None

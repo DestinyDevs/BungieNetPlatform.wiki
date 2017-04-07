@@ -3,6 +3,16 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## April 5, 2017
+The one that was lost in time.
+
+Endpoints (added):
+* POST [[AdminService/ReturnAssignedReports|ReturnAssignedReports]]
+
+Endpoints (changed):
+* GET [[ForumService/GetCoreTopicsPaged|GetCoreTopicsPaged]] - added "locales" query parameter
+* GET [[ForumService/GetTopicsPaged|GetTopicsPaged]] - added "locales" query parameter
+
 ## March 30, 2017
 The one that followed in hot pursuit.
 
