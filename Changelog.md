@@ -6,8 +6,8 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 ## April 19, 2017
 The one that was sacrificed to a machine god.
 
-Endpoints (added):
-* GET [[UserService/GetMembershipDataById|GetMembershipDataById]]
+Endpoints (renamed):
+* GET [[UserService/GetMembershipDataById|GetMembershipDataById]] was "GetMembershipById"
 
 ## April 5, 2017
 The one that was lost in time.
