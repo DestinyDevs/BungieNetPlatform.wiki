@@ -13,7 +13,7 @@ The vendorDefinition holds static information about each vendor found within Des
         "vendorHash": 2187745808,
         "vendorName": "New Monarchy Package",
         "vendorDescription": "\"You have helped to defend the Last City. It is only right that you be rewarded.\" \u2014Executor Hideo\nContains 1 Guaranteed Item and may contain up to 2 Possible Items.",
-        "vendorIcon": "\/common\/destiny_content\/icons\/cefa89971f7f4840cb5ebf59637b3781.png",
+        "vendorIcon": "\/common\/destiny_content\/icons\/d6d0d5efcc6d99742e7e2b3623520d9d.png",
         "vendorOrder": 9001,
         "factionHash": 0,
         "resetIntervalMinutes": 0,

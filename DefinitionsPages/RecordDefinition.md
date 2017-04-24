@@ -11,7 +11,7 @@
     "displayName": "A Burst of Light",
     "description": "Generate Orbs of Light as a Warlock.",
     "recordValueUIStyle": "_investment_record_value_ui_style_integer",
-    "icon": "\/common\/destiny_content\/icons\/98dfa21aca8cbc5b67645f21d5989d26.png",
+    "icon": "\/common\/destiny_content\/icons\/905b827d43e87d8d76b87fec579601ac.png",
     "style": 0,
     "rewards": [
         {
