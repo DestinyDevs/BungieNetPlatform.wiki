@@ -2,7 +2,7 @@
 
 ## Info
 
-* **URI:** [[/User/GetMembershipsById/{param1}/{param2}/|https://www.bungie.net/Platform/User/GetMembershipsById/{param1}/{param2}/]]
+* **URI:** [[/User/GetMembershipsById/{membershipId}/{membershipType}/|https://www.bungie.net/Platform/User/GetMembershipsById/{membershipId}/{membershipType}/]]
 * **Method:** GET
 * **Accessibility:**
 * **Service:** [[UserService|Endpoints#UserService]]
@@ -11,8 +11,8 @@
 ### Path Parameters
 Name | Description
 ---- | -----------
-param1 | 
-param2 | 
+membershipId | 
+[[membershipType|Enums#BungieMembershipType]] | A valid Bungie.net membershipType.
 
 ### Query String Parameters
 None

@@ -3,6 +3,15 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## May 11, 2017
+The one that needed documenting.
+
+Endpoints:
+* GET [[UserService/GetMembershipDataById|GetMembershipDataById]] changed param1 and param2 to the correct param names.
+
+Pages:
+* [[Manifest]] - Fixed an error with the PHP implementation, added code samples for Python 3.X support.
+
 ## April 19, 2017
 The one that was sacrificed to a machine god.
 

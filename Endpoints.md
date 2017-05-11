@@ -39,7 +39,7 @@ GET | [[GetCredentialTypesForAccount|GetCredentialTypesForAccount]] | /User/GetC
 GET | [[GetCurrentBungieAccount|GetCurrentBungieAccount]] | /User/GetCurrentBungieAccount/
 GET | [[GetCurrentBungieNetUser|GetCurrentBungieNetUser]] | /User/GetCurrentBungieNetUser/
 GET | [[GetCurrentUser (User)|GetCurrentUser-(User)]] | /User/GetBungieNetUser/
-GET | [[GetMembershipDataById|GetMembershipDataById]] | /User/GetMembershipsById/{param1}/{param2}/
+GET | [[GetMembershipDataById|GetMembershipDataById]] | /User/GetMembershipsById/{membershipId}/{membershipType}/
 GET | [[GetMobileAppPairings|GetMobileAppPairings]] | /User/GetMobileAppPairings/
 GET | [[GetMobileAppPairingsUncached|GetMobileAppPairingsUncached]] | /User/GetMobileAppPairingsUncached/
 GET | [[GetNotificationSettings|GetNotificationSettings]] | /User/GetNotificationSettings/
