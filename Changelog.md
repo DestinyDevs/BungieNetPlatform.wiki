@@ -6,6 +6,8 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 ## May 31, 2017
 The one bearing tokens.
 
+Updated the [[User Authentication|Authentication]] page with information about the new OAuth 2.0 implementation.
+
 Endpoints (added):
 * POST [[App/GetOAuthAccessToken|GetOAuthAccessToken]]
 
