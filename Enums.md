@@ -171,6 +171,7 @@ ReadDestinyInventoryAndVault | 64
 ReadUserData | 128
 EditUserData | 256
 ReadDestinyVendorsAndAdvisors | 512
+ReadAndApplyTokens | 1024
 
 ## <a name="ApplicationStatus"></a>ApplicationStatus
 Name | Value
@@ -1210,6 +1211,13 @@ USER_MESSAGE_BANNED_PERMANENT | 40
 GROUP_WALL_BANNED_PERMANENT | 41
 APPLICATION_AUTHORIZED | 42
 
+## <a name="OAuthApplicationType"></a>OAuthApplicationType
+Name | Value
+---- | -----
+None | 0
+Confidential | 1
+Public | 2
+
 ## <a name="OfferRedeemMode"></a>OfferRedeemMode
 Name | Value
 ---- | -----
@@ -1384,6 +1392,7 @@ ContentIllegalBNetMembershipId | 171
 ContentLocaleDidNotMatchExpected | 172
 ContentBabelCallFailed | 173
 ContentEnglishPostLiveForbidden | 174
+ContentLocaleEditPermissionDenied | 175
 UserNonUniqueName | 200
 UserManualLinkingStepRequired | 201
 UserCreateUnknownSqlResult | 202
@@ -1828,6 +1837,7 @@ AccessNotPermittedByApplicationScope | 2108
 ApplicationNameIsTaken | 2109
 RefreshTokenNotYetValid | 2110
 AccessTokenHasExpired | 2111
+ApplicationTokenFormatNotValid | 2112
 PartnershipInvalidType | 2200
 PartnershipValidationError | 2201
 PartnershipValidationTimeout | 2202

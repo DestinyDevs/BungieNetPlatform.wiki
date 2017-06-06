@@ -3,6 +3,23 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## May 31, 2017
+The one bearing tokens.
+
+Endpoints (added):
+* POST [[App/GetOAuthAccessToken|GetOAuthAccessToken]]
+
+Enums:
+* ApplicationScopes
+ * "1024" ReadAndApplyTokens
+* OAuthApplicationType
+ * "0" None
+ * "1" Confidential
+ * "2" Public
+* PlatformErrorCodes
+ * "175" ContentLocaleEditPermissionDenied
+ * "2112" ApplicationTokenFormatNotValid
+
 ## May 11, 2017
 The one that needed documenting.
 

@@ -7,7 +7,7 @@ Method | Name | Endpoint
 ------ | ---- | --------
 GET | [[GetCurrentUser|GetCurrentUser]] | /JSONP/GetBungieNetUser/
 
-## <a name="ApplicationService"></a>ApplicationService (13 Endpoints)
+## <a name="ApplicationService"></a>ApplicationService (14 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApplicationSearch|ApplicationSearch]] | /App/Search/
@@ -21,6 +21,7 @@ GET | [[GetApplication|GetApplication]] | /App/Application/{param1}/
 GET | [[GetApplicationApiKeys|GetApplicationApiKeys]] | /App/ApplicationApiKeys/{param1}/
 GET | [[GetAuthorizationForUserAndApplication|GetAuthorizationForUserAndApplication]] | /App/Authorization/{param1}/{param2}/
 GET | [[GetAuthorizations|GetAuthorizations]] | /App/Authorizations/{param1}/
+POST | [[GetOAuthAccessToken|GetOAuthAccessToken]] | /App/oauth/token/
 POST | [[PrivateApplicationSearch|PrivateApplicationSearch]] | /App/PrivateSearch/
 POST | [[RevokeAuthorization|RevokeAuthorization]] | /App/RevokeAuthorization/{param1}/{param2}/
 
