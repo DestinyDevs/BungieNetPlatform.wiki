@@ -3,6 +3,43 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## June 14, 2017
+The one that brought on a Blizzard.
+
+Endpoints (added):
+* GET [[UserService/GetMembershipDataForCurrentUser|GetMembershipDataForCurrentUser]]
+* GET [[TrendingService/GetTrendingCategories|GetTrendingCategories]]
+* GET [[TrendingService/GetTrendingCategory|GetTrendingCategory]]
+* GET [[TrendingService/GetTrendingEntryDetail|GetTrendingEntryDetail]]
+
+Endpoints (changed):
+* POST [[App/GetOAuthTokens|GetOAuthTokens]] - renamed, was GetOAuthAccessToken
+
+Enums (added):
+* BungieCredentialType
+ * "14" BattleNetId
+* BungieMembershipType
+ * "4" TigerBlizzard
+* PlatformErrorCodes
+ * "2113" ApplicationNotConfiguredForBungieAuth
+ * "2114" ApplicationNotConfiguredForOAuth
+ * "2115" OAuthAccessTokenExpired
+* TrendingEntryType
+ * "0" News
+ * "1" DestinyItem
+ * "2" DestinyActivity
+ * "3" DestinyEvent
+ * "4" SupportArticle
+ * "5" Creation
+ * "6" Stream
+ * "7" Update
+ * "8" Link
+
+Enums (changed):
+* MigrationMode
+ * "1" DeleteClan - renamed from SplitClan
+
+
 ## May 31, 2017
 The one bearing tokens.
 

@@ -225,6 +225,7 @@ Facebook | 5
 Google | 8
 Windows | 9
 DemonId | 10
+BattleNetId | 14
 
 ## <a name="BungieMembershipType"></a>BungieMembershipType
 Name | Value
@@ -232,6 +233,7 @@ Name | Value
 None | 0
 TigerXbox | 1
 TigerPsn | 2
+TigerBlizzard | 4
 TigerDemon | 10
 BungieNext | 254
 All | -1
@@ -1145,7 +1147,7 @@ Closed | 2
 Name | Value
 ---- | -----
 ConvertToClan | 0
-SplitClan | 1
+DeleteClan | 1
 
 ## <a name="ModeratorRequestedPunishment"></a>ModeratorRequestedPunishment
 Name | Value
@@ -1838,6 +1840,9 @@ ApplicationNameIsTaken | 2109
 RefreshTokenNotYetValid | 2110
 AccessTokenHasExpired | 2111
 ApplicationTokenFormatNotValid | 2112
+ApplicationNotConfiguredForBungieAuth | 2113
+ApplicationNotConfiguredForOAuth | 2114
+OAuthAccessTokenExpired | 2115
 PartnershipInvalidType | 2200
 PartnershipValidationError | 2201
 PartnershipValidationTimeout | 2202
@@ -1974,6 +1979,19 @@ CanTransfer | 0
 ItemIsEquipped | 1
 NotTransferrable | 2
 NoRoomInDestination | 4
+
+## <a name="TrendingEntryType"></a>TrendingEntryType
+Name | Value
+---- | -----
+News | 0
+DestinyItem | 1
+DestinyActivity | 2
+DestinyEvent | 3
+SupportArticle | 4
+Creation | 5
+Stream | 6
+Update | 7
+Link | 8
 
 ## <a name="UnitType"></a>UnitType
 Name | Value

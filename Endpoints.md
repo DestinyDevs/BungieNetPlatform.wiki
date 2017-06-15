@@ -21,11 +21,11 @@ GET | [[GetApplication|GetApplication]] | /App/Application/{param1}/
 GET | [[GetApplicationApiKeys|GetApplicationApiKeys]] | /App/ApplicationApiKeys/{param1}/
 GET | [[GetAuthorizationForUserAndApplication|GetAuthorizationForUserAndApplication]] | /App/Authorization/{param1}/{param2}/
 GET | [[GetAuthorizations|GetAuthorizations]] | /App/Authorizations/{param1}/
-POST | [[GetOAuthAccessToken|GetOAuthAccessToken]] | /App/oauth/token/
+POST | [[GetOAuthTokens|GetOAuthTokens]] | /App/oauth/token/
 POST | [[PrivateApplicationSearch|PrivateApplicationSearch]] | /App/PrivateSearch/
 POST | [[RevokeAuthorization|RevokeAuthorization]] | /App/RevokeAuthorization/{param1}/{param2}/
 
-## <a name="UserService"></a>UserService (34 Endpoints)
+## <a name="UserService"></a>UserService (35 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[CreateUser|CreateUser]] | /User/CreateUser/
@@ -41,6 +41,7 @@ GET | [[GetCurrentBungieAccount|GetCurrentBungieAccount]] | /User/GetCurrentBung
 GET | [[GetCurrentBungieNetUser|GetCurrentBungieNetUser]] | /User/GetCurrentBungieNetUser/
 GET | [[GetCurrentUser (User)|GetCurrentUser-(User)]] | /User/GetBungieNetUser/
 GET | [[GetMembershipDataById|GetMembershipDataById]] | /User/GetMembershipsById/{membershipId}/{membershipType}/
+GET | [[GetMembershipDataForCurrentUser|GetMembershipDataForCurrentUser]] | /User/GetMembershipsForCurrentUser/
 GET | [[GetMobileAppPairings|GetMobileAppPairings]] | /User/GetMobileAppPairings/
 GET | [[GetMobileAppPairingsUncached|GetMobileAppPairingsUncached]] | /User/GetMobileAppPairingsUncached/
 GET | [[GetNotificationSettings|GetNotificationSettings]] | /User/GetNotificationSettings/
@@ -323,6 +324,13 @@ POST | [[OverrideMsgBanOnUser|OverrideMsgBanOnUser]] | /Admin/Member/{param1}/Se
 POST | [[OverturnReport|OverturnReport]] | /Admin/Reports/Overturn/
 POST | [[ResolveReport|ResolveReport]] | /Admin/Assigned/Resolve/
 POST | [[ReturnAssignedReports|ReturnAssignedReports]] | /Admin/Assigned/ReturnAll
+
+## <a name="TrendingService"></a>TrendingService (3 Endpoints)
+Method | Name | Endpoint
+------ | ---- | --------
+GET | [[GetTrendingCategories|GetTrendingCategories]] | /Trending/Categories/
+GET | [[GetTrendingCategory|GetTrendingCategory]] | /Trending/Categories/{param1}/{param2}/
+GET | [[GetTrendingEntryDetail|GetTrendingEntryDetail]] | /Trending/Details/{param1}/{param2}/
 
 ## <a name="TokensService"></a>TokensService (14 Endpoints)
 Method | Name | Endpoint
