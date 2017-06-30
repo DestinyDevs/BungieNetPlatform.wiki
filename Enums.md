@@ -1143,11 +1143,13 @@ Reviewed | 0
 Open | 1
 Closed | 2
 
-## <a name="MigrationMode"></a>MigrationMode
+## <a name="MigrationSelection"></a>MigrationSelection
 Name | Value
 ---- | -----
-ConvertToClan | 0
+None | 0
 DeleteClan | 1
+ConvertToClanKeepContent | 2
+ConvertToClanNoContent | 3
 
 ## <a name="ModeratorRequestedPunishment"></a>ModeratorRequestedPunishment
 Name | Value

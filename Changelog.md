@@ -3,6 +3,24 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## June 29, 2017
+The one that prepares for the migration.
+
+Endpoints (changed):
+* POST [[GroupService/DesignateClanFounder|DesignateClanFounder]] - renamed, was Migrate
+
+Endpoints (added):
+* POST [[GroupService/SaveMigrationSelection|SaveMigrationSelection]]
+
+Enums (changes):
+* MigrationSelection - renamed, was MigrationMode
+ * "0" None - renamed, was CovertToClan
+
+Enums (added):
+* MigrationSelection
+ * "2" ConvertToClanKeepContent
+ * "3" ConvertToClanNoContent
+
 ## June 14, 2017
 The one that brought on a Blizzard.
 

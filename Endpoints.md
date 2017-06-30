@@ -201,7 +201,7 @@ GET | [[GetUsersFollowedByCurrentUser|GetUsersFollowedByCurrentUser]] | /Activit
 POST | [[UnfollowTag|UnfollowTag]] | /Activity/Tag/Unfollow/
 POST | [[UnfollowUser|UnfollowUser]] | /Activity/User/{param1}/Unfollow/
 
-## <a name="GroupService"></a>GroupService (80 Endpoints)
+## <a name="GroupService"></a>GroupService (81 Endpoints)
 Method | Name | Endpoint
 ------ | ---- | --------
 POST | [[ApproveAllPending|ApproveAllPending]] | /Group/{groupId}/Members/ApproveAll/
@@ -218,6 +218,7 @@ POST | [[DenyAllPending|DenyAllPending]] | /Group/{groupId}/Members/DenyAll/
 POST | [[DenyGroupMembership|DenyGroupMembership]] | /Group/{groupId}/Members/{membershipId}/Deny/
 POST | [[DenyGroupMembershipV2|DenyGroupMembershipV2]] | /Group/{groupId}/Members/{membershipId}/DenyV2/
 POST | [[DenyPendingForList|DenyPendingForList]] | /Group/{groupId}/Members/DenyList/
+POST | [[DesignateClanFounder|DesignateClanFounder]] | /Group/{param1}/DesignateClanFounder/{param2}/{param3}/
 POST | [[DisableClanForGroup|DisableClanForGroup]] | /Group/{groupId}/Clans/Disable/{clanMembershipType}/
 POST | [[DisbandAlliance|DisbandAlliance]] | /Group/{groupId}/BreakAllAlliances/
 POST | [[EditGroup|EditGroup]] | /Group/{groupId}/Edit/
@@ -270,13 +271,13 @@ POST | [[InviteToJoinAlliance|InviteToJoinAlliance]] | /Group/{groupId}/Allies/I
 POST | [[JoinClanForGroup|JoinClanForGroup]] | /Group/{groupId}/Clans/Join/{clanMembershipType}/
 POST | [[KickMember|KickMember]] | /Group/{groupId}/Members/{membershipId}/Kick/
 POST | [[LeaveClanForGroup|LeaveClanForGroup]] | /Group/{groupId}/Clans/Leave/{clanMembershipType}/
-POST | [[Migrate|Migrate]] | /Group/{param1}/Migrate/{param2}/{param3}/
 POST | [[OverrideFounderAdmin|OverrideFounderAdmin]] | /Group/{groupId}/Admin/FounderOverride/{membershipType}/
 POST | [[RefreshClanSettingsInDestiny|RefreshClanSettingsInDestiny]] | /Group/MyClans/Refresh/{clanMembershipType}/
 POST | [[RequestGroupMembership|RequestGroupMembership]] | /Group/{groupId}/Members/Apply/
 POST | [[RequestGroupMembershipV2|RequestGroupMembershipV2]] | /Group/{groupId}/Members/ApplyV2/
 POST | [[RequestToJoinAlliance|RequestToJoinAlliance]] | /Group/{groupId}/Allies/RequestToJoin/{allyGroupId}/
 POST | [[RescindGroupMembership|RescindGroupMembership]] | /Group/{groupId}/Members/Rescind/
+POST | [[SaveMigrationSelection|SaveMigrationSelection]] | /Group/{param1}/MigrationSelection/{param2}/{param3}/
 POST | [[SetGroupAsAlliance|SetGroupAsAlliance]] | /Group/{groupId}/SetAsAlliance/
 POST | [[SetPrivacy|SetPrivacy]] | /Group/{groupId}/Privacy/{param2}/
 POST | [[UnbanMember|UnbanMember]] | /Group/{groupId}/Members/{membershipId}/Unban/
