@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###SivaVandal###
+## SIVA Vandal
 ### Info
 * **enemyId:** SivaVandal
 * **enemyName:** ###SivaVandal###
@@ -10,6 +10,11 @@
 * **raceClass:** FallenVandal
 * **enemyWeapon:** ShockRifle
 * **enemyOtherWeapons:** WireRifle, ShrapnelLauncher
+
+### Overrides
+key | value
+--- | -----
+enemyName | SIVA Vandal
 
 ### Stats
 statType | statId

@@ -6,6 +6,7 @@
 * **enemyName:** ###R1S4StoryCosmoElevatorUltra0###
 * **cardId:** 700450
 * **enemyTier:** Ultra
+* **enemyWeapon:** RageOfOryx
 * **activityType:** Story
 * **activity:** StoryCosmoElevator
 * **destination:** Cosmo

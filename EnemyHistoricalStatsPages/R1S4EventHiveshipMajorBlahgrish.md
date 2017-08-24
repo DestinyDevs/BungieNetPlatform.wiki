@@ -11,6 +11,7 @@
 * **activityType:** Event
 * **activity:** EventHiveship
 * **destination:** Hiveship
+* **location:** HullBreach
 
 ### Stats
 statType | statId

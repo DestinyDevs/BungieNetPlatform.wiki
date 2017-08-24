@@ -1,10 +1,10 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###R1S5RaidPromiseSeraphUltraCaptain###
+## Aksis, Archon Prime
 ### Info
 * **enemyId:** R1S5RaidPromiseSeraphUltraCaptain
 * **enemyName:** ###R1S5RaidPromiseSeraphUltraCaptain###
-* **cardId:** 207100
+* **cardId:** 800425
 * **enemyTier:** Ultra
 * **raceName:** Fallen
 * **raceClass:** FallenCaptain
@@ -13,6 +13,12 @@
 * **enemyOtherWeapons:** ShockRifle
 * **activityType:** Raid
 * **activity:** RaidPromiseSeraph
+
+### Overrides
+key | value
+--- | -----
+enemyName | Aksis, Archon Prime
+raceClass | FallenUltraCaptainA
 
 ### Stats
 statType | statId

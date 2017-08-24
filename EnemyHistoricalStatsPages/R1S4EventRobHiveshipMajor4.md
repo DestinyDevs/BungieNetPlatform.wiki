@@ -8,7 +8,7 @@
 * **enemyTier:** Major
 * **raceName:** Taken
 * **raceClass:** TakenKnight
-* **enemyWeapon:** Boomer
+* **enemyWeapon:** TakenBoomer
 * **enemyOtherWeapons:** Shredder
 * **activityType:** Event
 * **activity:** EventRobHiveship

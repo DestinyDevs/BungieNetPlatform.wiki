@@ -13,6 +13,7 @@
 * **activityType:** Strike
 * **activity:** StrikeMars1
 * **destination:** Mars
+* **location:** Overwatch
 
 ### Stats
 statType | statId

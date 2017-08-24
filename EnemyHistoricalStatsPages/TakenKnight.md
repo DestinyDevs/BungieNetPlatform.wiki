@@ -8,7 +8,7 @@
 * **enemyTier:** Minor
 * **raceName:** Taken
 * **raceClass:** HiveKnight
-* **enemyWeapon:** Boomer
+* **enemyWeapon:** TakenBoomer
 * **enemyOtherWeapons:** Shredder
 
 ### Overrides

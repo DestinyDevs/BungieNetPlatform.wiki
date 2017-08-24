@@ -1,15 +1,21 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###R1S5StrikeStarfishUltraServitor###
+## Sepiks Perfected
 ### Info
 * **enemyId:** R1S5StrikeStarfishUltraServitor
 * **enemyName:** ###R1S5StrikeStarfishUltraServitor###
-* **cardId:** 207140
+* **cardId:** 800428
 * **enemyTier:** Ultra
 * **raceName:** Fallen
 * **raceClass:** FallenServitor
 * **activityType:** Strike
 * **activity:** StrikeStarfish
+
+### Overrides
+key | value
+--- | -----
+enemyName | Sepiks Perfected
+raceClass | FallenUltraServitorA
 
 ### Stats
 statType | statId

@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###SivaCaptain###
+## SIVA Captain
 ### Info
 * **enemyId:** SivaCaptain
 * **enemyName:** ###SivaCaptain###
@@ -11,6 +11,11 @@
 * **enemyWeapon:** ShrapnelLauncher
 * **enemyShield:** ArcShield
 * **enemyOtherWeapons:** ShockRifle
+
+### Overrides
+key | value
+--- | -----
+enemyName | SIVA Captain
 
 ### Stats
 statType | statId

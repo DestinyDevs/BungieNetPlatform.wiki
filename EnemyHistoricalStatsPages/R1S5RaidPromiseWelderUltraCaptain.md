@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###R1S5RaidPromiseWelderUltraCaptain###
+## Vosik, The Archepriest
 ### Info
 * **enemyId:** R1S5RaidPromiseWelderUltraCaptain
 * **enemyName:** ###R1S5RaidPromiseWelderUltraCaptain###
@@ -8,11 +8,17 @@
 * **enemyTier:** Ultra
 * **raceName:** Fallen
 * **raceClass:** FallenCaptain
-* **enemyWeapon:** ShrapnelLauncher
+* **enemyWeapon:** ScorchCannon
 * **enemyShield:** ArcShield
 * **enemyOtherWeapons:** ShockRifle
 * **activityType:** Raid
 * **activity:** RaidPromiseWelder
+
+### Overrides
+key | value
+--- | -----
+enemyName | Vosik, The Archepriest
+raceClass | FallenUltraCaptainA
 
 ### Stats
 statType | statId

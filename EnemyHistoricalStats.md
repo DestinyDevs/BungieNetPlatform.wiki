@@ -4,7 +4,7 @@
 Enemy ID | Name | Race | Class | Stats
 -------- | ---- | ---- | ----- | -----
 [[AiExpUltraTakenTitanArenaChallengeReef]] | ###AiExpUltraTakenTitanArenaChallengeReef### | Player | PlayerTitan | 4
-[[AiIronLord]] | ###AiIronLord### | &nbsp; | &nbsp; | 4
+[[AiIronLord]] | [Iron Lords]<br/>###AiIronLord### | &nbsp; | &nbsp; | 4
 [[AiMajorCaptainSpearLauncherHouseOfWolves]] | [Scorch Captain]<br/>###AiMajorCaptainSpearLauncherHouseOfWolves### | Fallen | FallenCaptain | 4
 [[AiMajorShankShockTurret]] | [Repeater Shank]<br/>###AiMajorShankShockTurret### | Fallen | FallenShank | 4
 [[AiShankExploder]] | [Exploder Shank]<br/>###AiShankExploder### | Fallen | FallenShank | 4
@@ -328,18 +328,18 @@ Enemy ID | Name | Race | Class | Stats
 [[R1S4StrikeHiveshipOverlordUltra1]] | [Valus Mau'ual]<br/>###R1S4StrikeHiveshipOverlordUltra1### | Cabal | CabalUltraCenturionA | 4
 [[R1S4StrikeHiveshipPandoraUltra0]] | [Alak-Hul, The Darkblade]<br/>###R1S4StrikeHiveshipPandoraUltra0### | Hive | HiveUltraKnightA | 4
 [[R1S4StrikeVenusTrackerUltra0]] | [Theosyion, The Restorative Mind]<br/>###R1S4StrikeVenusTrackerUltra0### | Vex | UltraHydraA | 4
-[[R1S5RaidPromiseSeraphUltraCaptain]] | ###R1S5RaidPromiseSeraphUltraCaptain### | Fallen | FallenCaptain | 5
-[[R1S5RaidPromiseWelderUltraCaptain]] | ###R1S5RaidPromiseWelderUltraCaptain### | Fallen | FallenCaptain | 5
-[[R1S5StrikeOathUltraCaptain]] | ###R1S5StrikeOathUltraCaptain### | Fallen | FallenCaptain | 5
-[[R1S5StrikeStarfishUltraServitor]] | ###R1S5StrikeStarfishUltraServitor### | Fallen | FallenServitor | 5
+[[R1S5RaidPromiseSeraphUltraCaptain]] | [Aksis, Archon Prime]<br/>###R1S5RaidPromiseSeraphUltraCaptain### | Fallen | FallenCaptain | 5
+[[R1S5RaidPromiseWelderUltraCaptain]] | [Vosik, The Archepriest]<br/>###R1S5RaidPromiseWelderUltraCaptain### | Fallen | FallenCaptain | 5
+[[R1S5StrikeOathUltraCaptain]] | [Kovik, Splicer Priest]<br/>###R1S5StrikeOathUltraCaptain### | Fallen | FallenCaptain | 5
+[[R1S5StrikeStarfishUltraServitor]] | [Sepiks Perfected]<br/>###R1S5StrikeStarfishUltraServitor### | Fallen | FallenServitor | 5
 [[RaidBosses]] | Raid Bosses | &nbsp; | &nbsp; | 1
 [[EliteShankA]] | [Noble Shank]<br/>###EliteShankA### | Fallen | FallenShank | 4
 [[Siva]] | ###Siva### | &nbsp; | &nbsp; | 3
-[[SivaCaptain]] | ###SivaCaptain### | Fallen | FallenCaptain | 4
-[[SivaDreg]] | ###SivaDreg### | Fallen | FallenDreg | 4
-[[SivaServitor]] | ###SivaServitor### | Fallen | FallenServitor | 4
-[[SivaShank]] | ###SivaShank### | Fallen | FallenShank | 4
-[[SivaVandal]] | ###SivaVandal### | Fallen | FallenVandal | 4
+[[SivaCaptain]] | [SIVA Captain]<br/>###SivaCaptain### | Fallen | FallenCaptain | 4
+[[SivaDreg]] | [SIVA Dreg]<br/>###SivaDreg### | Fallen | FallenDreg | 4
+[[SivaServitor]] | [SIVA Servitor]<br/>###SivaServitor### | Fallen | FallenServitor | 4
+[[SivaShank]] | [SIVA Shank]<br/>###SivaShank### | Fallen | FallenShank | 4
+[[SivaVandal]] | [SIVA Vandal]<br/>###SivaVandal### | Fallen | FallenVandal | 4
 [[SolProgeny]] | [Sol Progeny]<br/>Primeval Mind | Vex | VexUltraMinotaurA | 2
 [[SwarmPrinces]] | Swarm Princes | Hive | HiveMajorKnightACleaver | 2
 [[Taken]] | [Taken]<br/>###Taken### | Taken | &nbsp; | 3

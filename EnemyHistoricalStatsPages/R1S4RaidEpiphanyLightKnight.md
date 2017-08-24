@@ -8,7 +8,7 @@
 * **enemyTier:** Minor
 * **raceName:** Hive
 * **raceClass:** HiveKnight
-* **enemyWeapon:** Boomer
+* **enemyWeapon:** Cleaver
 * **enemyOtherWeapons:** Shredder
 * **activityType:** Raid
 * **activity:** RaidEpiphanyLightKnight

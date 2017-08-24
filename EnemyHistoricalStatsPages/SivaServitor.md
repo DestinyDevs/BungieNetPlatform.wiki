@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###SivaServitor###
+## SIVA Servitor
 ### Info
 * **enemyId:** SivaServitor
 * **enemyName:** ###SivaServitor###
@@ -8,6 +8,11 @@
 * **enemyTier:** Minor
 * **raceName:** Fallen
 * **raceClass:** FallenServitor
+
+### Overrides
+key | value
+--- | -----
+enemyName | SIVA Servitor
 
 ### Stats
 statType | statId

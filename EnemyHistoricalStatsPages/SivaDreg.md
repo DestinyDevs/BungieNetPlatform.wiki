@@ -1,6 +1,6 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
-## ###SivaDreg###
+## SIVA Dreg
 ### Info
 * **enemyId:** SivaDreg
 * **enemyName:** ###SivaDreg###
@@ -10,6 +10,11 @@
 * **raceClass:** FallenDreg
 * **enemyWeapon:** ShockPistol
 * **enemyOtherWeapons:** ShrapnelLauncher
+
+### Overrides
+key | value
+--- | -----
+enemyName | SIVA Dreg
 
 ### Stats
 statType | statId
