@@ -395,45 +395,45 @@ Name | Type | Description
 ## <a name="Responses"></a>Responses
 Name | Response Type | Type | Description
 ---- | ------------- | ---- | -----------
-[#/components/responses/User.GeneralUser] | application/json | object | 
-[#/components/responses/List<User.Models.UserAlias>] | application/json | object | 
-[#/components/responses/List<User.GeneralUser>] | application/json | object | 
-[#/components/responses/List<Config.UserTheme>] | application/json | object | 
-[#/components/responses/User.UserMembershipData] | application/json | object | 
-[#/components/responses/CEList<Partnerships.PublicPartnershipDetail>] | application/json | object | 
-[#/components/responses/Forum.PostSearchResponse] | application/json | object | 
-[#/components/responses/int64] | application/json | object | 
-[#/components/responses/List<Tags.Models.Contracts.TagResponse>] | application/json | object | 
-[#/components/responses/Forum.ForumRecruitmentDetail] | application/json | object | 
-[#/components/responses/Messages.Responses.SaveMessageResult] | application/json | object | 
-[#/components/responses/CEList<Forum.ForumRecruitmentDetail>] | application/json | object | 
-[#/components/responses/Destiny.Config.DestinyManifest] | application/json | object | DestinyManifest is the external-facing contract for just the properties needed by those calling the Destiny Platform.
-[#/components/responses/IEnumerable<User.UserInfoCard>] | application/json | object | 
-[#/components/responses/Destiny.Responses.DestinyProfileResponse] | application/json | object | The response for GetDestinyProfile, with components for character and item-level data.
-[#/components/responses/Destiny.Responses.DestinyCharacterResponse] | application/json | object | The response contract for GetDestinyCharacter, with components that can be returned for character (truncated)
-[#/components/responses/Destiny.Milestones.DestinyMilestone] | application/json | object | Represents a runtime instance of a user's milestone status. (truncated)
-[#/components/responses/Destiny.Responses.DestinyItemResponse] | application/json | object | The response object for retrieving an individual instanced item.  None of these components are relevant (truncated)
-[#/components/responses/List<Destiny.Responses.DestinyVendorResponse>] | application/json | object | 
-[#/components/responses/Destiny.Responses.DestinyVendorResponse] | application/json | object | A response containing all of the components for a vendor.
-[#/components/responses/int32] | application/json | object | 
-[#/components/responses/Destiny.DestinyEquipItemResults] | application/json | object | The results of a bulk Equipping operation performed through the Destiny API.
-[#/components/responses/Destiny.HistoricalStats.DestinyPostGameCarnageReportData] | application/json | object | 
-[#/components/responses/ReadOnlyDictionary<string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition>] | application/json | object | 
-[#/components/responses/Destiny.HistoricalStats.DestinyLeaderboardResults] | application/json | object | 
-[#/components/responses/List<Destiny.HistoricalStats.DestinyClanAggregateStat>] | application/json | object | 
-[#/components/responses/Destiny.Definitions.DestinyEntitySearchResult] | application/json | object | The results of a search for Destiny content.  This will be improved on over time, (truncated)
-[#/components/responses/Destiny.HistoricalStats.DestinyHistoricalStatsResults] | application/json | object | 
-[#/components/responses/Destiny.HistoricalStats.DestinyHistoricalStatsAccountResult] | application/json | object | 
-[#/components/responses/Destiny.HistoricalStats.DestinyActivityHistoryResults] | application/json | object | 
-[#/components/responses/Destiny.HistoricalStats.DestinyHistoricalWeaponStatsData] | application/json | object | 
-[#/components/responses/Destiny.HistoricalStats.DestinyAggregateActivityResults] | application/json | object | 
-[#/components/responses/Destiny.Milestones.DestinyMilestoneContent] | application/json | object | Represents localized, extended content related to Milestones. (truncated)
-[#/components/responses/Dictionary<uint32,Destiny.Milestones.DestinyPublicMilestone>] | application/json | object | 
-[#/components/responses/SearchResult<Community.CommunityLiveStatus>] | application/json | object | 
-[#/components/responses/Community.CommunityLiveStatus] | application/json | object | 
-[#/components/responses/Trending.TrendingCategories] | application/json | object | 
-[#/components/responses/SearchResult<Trending.TrendingEntry>] | application/json | object | 
-[#/components/responses/Trending.TrendingDetail] | application/json | object | 
+[[User.GeneralUser|User-GeneralUser]] | application/json | object | 
+[[List&lt;User.Models.UserAlias&gt;|List-User-Models-UserAlias-]] | application/json | object | 
+[[List&lt;User.GeneralUser&gt;|List-User-GeneralUser-]] | application/json | object | 
+[[List&lt;Config.UserTheme&gt;|List-Config-UserTheme-]] | application/json | object | 
+[[User.UserMembershipData|User-UserMembershipData]] | application/json | object | 
+[[CEList&lt;Partnerships.PublicPartnershipDetail&gt;|CEList-Partnerships-PublicPartnershipDetail-]] | application/json | object | 
+[[Forum.PostSearchResponse|Forum-PostSearchResponse]] | application/json | object | 
+[[int64|int64]] | application/json | object | 
+[[List&lt;Tags.Models.Contracts.TagResponse&gt;|List-Tags-Models-Contracts-TagResponse-]] | application/json | object | 
+[[Forum.ForumRecruitmentDetail|Forum-ForumRecruitmentDetail]] | application/json | object | 
+[[Messages.Responses.SaveMessageResult|Messages-Responses-SaveMessageResult]] | application/json | object | 
+[[CEList&lt;Forum.ForumRecruitmentDetail&gt;|CEList-Forum-ForumRecruitmentDetail-]] | application/json | object | 
+[[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]] | application/json | object | DestinyManifest is the external-facing contract for just the properties needed by those calling the Destiny Platform.
+[[IEnumerable&lt;User.UserInfoCard&gt;|IEnumerable-User-UserInfoCard-]] | application/json | object | 
+[[Destiny.Responses.DestinyProfileResponse|Destiny-Responses-DestinyProfileResponse]] | application/json | object | The response for GetDestinyProfile, with components for character and item-level data.
+[[Destiny.Responses.DestinyCharacterResponse|Destiny-Responses-DestinyCharacterResponse]] | application/json | object | The response contract for GetDestinyCharacter, with components that can be returned for character (truncated)
+[[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]] | application/json | object | Represents a runtime instance of a user's milestone status. (truncated)
+[[Destiny.Responses.DestinyItemResponse|Destiny-Responses-DestinyItemResponse]] | application/json | object | The response object for retrieving an individual instanced item.  None of these components are relevant (truncated)
+[[List&lt;Destiny.Responses.DestinyVendorResponse&gt;|List-Destiny-Responses-DestinyVendorResponse-]] | application/json | object | 
+[[Destiny.Responses.DestinyVendorResponse|Destiny-Responses-DestinyVendorResponse]] | application/json | object | A response containing all of the components for a vendor.
+[[int32|int32]] | application/json | object | 
+[[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]] | application/json | object | The results of a bulk Equipping operation performed through the Destiny API.
+[[Destiny.HistoricalStats.DestinyPostGameCarnageReportData|Destiny-HistoricalStats-DestinyPostGameCarnageReportData]] | application/json | object | 
+[[ReadOnlyDictionary&lt;string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition&gt;|ReadOnlyDictionary-string-Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition-]] | application/json | object | 
+[[Destiny.HistoricalStats.DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]] | application/json | object | 
+[[List&lt;Destiny.HistoricalStats.DestinyClanAggregateStat&gt;|List-Destiny-HistoricalStats-DestinyClanAggregateStat-]] | application/json | object | 
+[[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]] | application/json | object | The results of a search for Destiny content.  This will be improved on over time, (truncated)
+[[Destiny.HistoricalStats.DestinyHistoricalStatsResults|Destiny-HistoricalStats-DestinyHistoricalStatsResults]] | application/json | object | 
+[[Destiny.HistoricalStats.DestinyHistoricalStatsAccountResult|Destiny-HistoricalStats-DestinyHistoricalStatsAccountResult]] | application/json | object | 
+[[Destiny.HistoricalStats.DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]] | application/json | object | 
+[[Destiny.HistoricalStats.DestinyHistoricalWeaponStatsData|Destiny-HistoricalStats-DestinyHistoricalWeaponStatsData]] | application/json | object | 
+[[Destiny.HistoricalStats.DestinyAggregateActivityResults|Destiny-HistoricalStats-DestinyAggregateActivityResults]] | application/json | object | 
+[[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]] | application/json | object | Represents localized, extended content related to Milestones. (truncated)
+[[Dictionary&lt;uint32,Destiny.Milestones.DestinyPublicMilestone&gt;|Dictionary-uint32-Destiny-Milestones-DestinyPublicMilestone-]] | application/json | object | 
+[[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]] | application/json | object | 
+[[Community.CommunityLiveStatus|Community-CommunityLiveStatus]] | application/json | object | 
+[[Trending.TrendingCategories|Trending-TrendingCategories]] | application/json | object | 
+[[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]] | application/json | object | 
+[[Trending.TrendingDetail|Trending-TrendingDetail]] | application/json | object | 
 
 ## <a name="Headers"></a>Headers
 Name | Schema | Required | Description
