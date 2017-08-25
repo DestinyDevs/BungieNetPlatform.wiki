@@ -32,7 +32,7 @@ Name | Type | Description
 [[GroupsV2.GroupPostPublicity|GroupsV2-GroupPostPublicity]] | integer:int32 | 
 [[GroupsV2.GroupFeatures|GroupsV2-GroupFeatures]] | object | 
 [[GroupsV2.Capabilities|GroupsV2-Capabilities]] | integer:int32 | 
-[[BungieMembershipType[]|BungieMembershipType--]] | [[BungieMembershipType|BungieMembershipType]][] | 
+[[BungieMembershipType&#91;&#93;|BungieMembershipType--]] | [[BungieMembershipType|BungieMembershipType]][] | 
 [[GroupsV2.HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]] | integer:int32 | Used for setting the guided game permission level override (admins and founders can always host guided games).
 [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]] | integer:int32 | The member levels used by all V2 Groups API.  Individual group types use their own mappings in their (truncated)
 [[GroupsV2.GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]] | object | The same as GroupV2ClanInfo, but includes any investment data.
@@ -342,8 +342,8 @@ Name | Type | Description
 [[Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportTeamEntry]] | object | 
 [[Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition|Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition]] | object | 
 [[Destiny.HistoricalStats.Definitions.DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]] | integer:int32 | 
-[[Destiny.HistoricalStats.Definitions.PeriodType[]|Destiny-HistoricalStats-Definitions-PeriodType--]] | [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][] | 
-[[Destiny.HistoricalStats.Definitions.DestinyActivityModeType[]|Destiny-HistoricalStats-Definitions-DestinyActivityModeType--]] | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | 
+[[Destiny.HistoricalStats.Definitions.PeriodType&#91;&#93;|Destiny-HistoricalStats-Definitions-PeriodType--]] | [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][] | 
+[[Destiny.HistoricalStats.Definitions.DestinyActivityModeType&#91;&#93;|Destiny-HistoricalStats-Definitions-DestinyActivityModeType--]] | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | 
 [[Destiny.HistoricalStats.Definitions.DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]] | integer:int32 | 
 [[Destiny.HistoricalStats.Definitions.UnitType|Destiny-HistoricalStats-Definitions-UnitType]] | integer:int32 | 
 [[Destiny.HistoricalStats.Definitions.DestinyStatsMergeMethod|Destiny-HistoricalStats-Definitions-DestinyStatsMergeMethod]] | integer:int32 | 
