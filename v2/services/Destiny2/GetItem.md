@@ -36,7 +36,7 @@ PlatformErrorCode: 200
     "Response": {
         // Type: integer:int64:nullable
         "characterId": 0,
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]]
         "item": {
             // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
             "data": {
@@ -62,7 +62,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemInstanceComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
         "instance": {
             // Type: [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
             "data": {
@@ -100,7 +100,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemObjectivesComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
         "objectives": {
             // Type: [[Destiny.Entities.Items.DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]]
             "data": {
@@ -124,7 +124,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemPerksComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemPerksComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]]
         "perks": {
             // Type: [[Destiny.Entities.Items.DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]
             "data": {
@@ -146,7 +146,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemRenderComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]]
         "renderData": {
             // Type: [[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]
             "data": {
@@ -158,7 +158,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemStatsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemStatsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]]
         "stats": {
             // Type: [[Destiny.Entities.Items.DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]
             "data": {
@@ -168,7 +168,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemTalentGridComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
         "talentGrid": {
             // Type: [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
             "data": {
@@ -268,7 +268,7 @@ PlatformErrorCode: 200
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
+        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
         "sockets": {
             // Type: [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
             "data": {

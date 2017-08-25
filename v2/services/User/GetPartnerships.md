@@ -24,7 +24,7 @@ None
 GET https://bungie.net/Platform/User/{membershipId}/Partnerships/
 
 ### Response
-Schema: [[CEList<Partnerships.PublicPartnershipDetail>|CEList-Partnerships-PublicPartnershipDetail-]]
+Schema: [[CEList&lt;Partnerships.PublicPartnershipDetail&gt;|CEList-Partnerships-PublicPartnershipDetail-]]
 PlatformErrorCode: 200
 ```javascript
 {

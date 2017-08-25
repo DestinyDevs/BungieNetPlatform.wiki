@@ -8,24 +8,24 @@ The response for GetDestinyProfile, with components for character and item-level
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-vendorReceipts | [[SingleComponentResponse<Destiny.Entities.Profiles.DestinyVendorReceiptsComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]] | Recent, refundable purchases you have made from vendors.  When will you use it?  Couldn't say...<br/><br/>COMPONENT TYPE: VendorReceipts
-profileInventory | [[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The profile-level inventory of the Destiny Profile.<br/><br/>COMPONENT TYPE: ProfileInventories
-profileCurrencies | [[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The profile-level currencies owned by the Destiny Profile.<br/><br/>COMPONENT TYPE: ProfileCurrencies
-profile | [[SingleComponentResponse<Destiny.Entities.Profiles.DestinyProfileComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]] | The basic information about the Destiny Profile (formerly "Account").<br/><br/>COMPONENT TYPE: Profiles
-profileKiosks | [[SingleComponentResponse<Destiny.Components.Kiosks.DestinyKiosksComponent>|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | Items available from Kiosks that are available Profile-wide (i.e. across all characters)<br/><br/>This component returns information about what Kiosk items are available to you on a *Profile*<br/>level.  It is theoretically possible for Kiosks to have items gated by specific Character as well.<br/>If you ever have those, you will find them on the characterKiosks property.<br/><br/>COMPONENT TYPE: Kiosks
-characters | [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]] | Basic information about each character, keyed by the CharacterId.<br/><br/>COMPONENT TYPE: Characters
-characterInventories | [[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The character-level non-equipped inventory items, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterInventories
-characterProgressions | [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]] | Character-level progression data, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterProgressions
-characterRenderData | [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]] | Character rendering data - a minimal set of info needed to render a character in 3D - keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterRenderData
-characterActivities | [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]] | Character activity data - the activities available to this character and its status, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterActivities
-characterEquipment | [[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The character's equipped items, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterEquipment
-characterKiosks | [[DictionaryComponentResponse<int64,Destiny.Components.Kiosks.DestinyKiosksComponent>|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | Items available from Kiosks that are available to a specific character as opposed to the account as a whole.<br/>It must be combined with data from the profileKiosks property to get a full picture of the character's available<br/>items to check out of a kiosk.<br/><br/>This component returns information about what Kiosk items are available to you on a *Character*<br/>level.  Usually, kiosk items will be earned for the entire Profile (all characters) at once.<br/>To find those, look in the profileKiosks property.<br/><br/>COMPONENT TYPE: Kiosks
-itemComponents | [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-]] | Information about instanced items across all returned characters, keyed by the item's instance ID.<br/><br/>COMPONENT TYPE: [See inside the DestinyItemComponentSet contract for component types.]
+vendorReceipts | [[SingleComponentResponse&lt;Destiny.Entities.Profiles.DestinyVendorReceiptsComponent&gt;|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]] | Recent, refundable purchases you have made from vendors.  When will you use it?  Couldn't say...<br/><br/>COMPONENT TYPE: VendorReceipts
+profileInventory | [[SingleComponentResponse&lt;Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The profile-level inventory of the Destiny Profile.<br/><br/>COMPONENT TYPE: ProfileInventories
+profileCurrencies | [[SingleComponentResponse&lt;Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The profile-level currencies owned by the Destiny Profile.<br/><br/>COMPONENT TYPE: ProfileCurrencies
+profile | [[SingleComponentResponse&lt;Destiny.Entities.Profiles.DestinyProfileComponent&gt;|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]] | The basic information about the Destiny Profile (formerly "Account").<br/><br/>COMPONENT TYPE: Profiles
+profileKiosks | [[SingleComponentResponse&lt;Destiny.Components.Kiosks.DestinyKiosksComponent&gt;|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | Items available from Kiosks that are available Profile-wide (i.e. across all characters)<br/><br/>This component returns information about what Kiosk items are available to you on a *Profile*<br/>level.  It is theoretically possible for Kiosks to have items gated by specific Character as well.<br/>If you ever have those, you will find them on the characterKiosks property.<br/><br/>COMPONENT TYPE: Kiosks
+characters | [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]] | Basic information about each character, keyed by the CharacterId.<br/><br/>COMPONENT TYPE: Characters
+characterInventories | [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The character-level non-equipped inventory items, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterInventories
+characterProgressions | [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]] | Character-level progression data, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterProgressions
+characterRenderData | [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]] | Character rendering data - a minimal set of info needed to render a character in 3D - keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterRenderData
+characterActivities | [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]] | Character activity data - the activities available to this character and its status, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterActivities
+characterEquipment | [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | The character's equipped items, keyed by the Character's Id.<br/><br/>COMPONENT TYPE: CharacterEquipment
+characterKiosks | [[DictionaryComponentResponse&lt;int64,Destiny.Components.Kiosks.DestinyKiosksComponent&gt;|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | Items available from Kiosks that are available to a specific character as opposed to the account as a whole.<br/>It must be combined with data from the profileKiosks property to get a full picture of the character's available<br/>items to check out of a kiosk.<br/><br/>This component returns information about what Kiosk items are available to you on a *Character*<br/>level.  Usually, kiosk items will be earned for the entire Profile (all characters) at once.<br/>To find those, look in the profileKiosks property.<br/><br/>COMPONENT TYPE: Kiosks
+itemComponents | [[DestinyItemComponentSet&lt;int64&gt;|DestinyItemComponentSet-int64-]] | Information about instanced items across all returned characters, keyed by the item's instance ID.<br/><br/>COMPONENT TYPE: [See inside the DestinyItemComponentSet contract for component types.]
 
 ## Example
 ```javascript
 {
-    // Type: [[SingleComponentResponse<Destiny.Entities.Profiles.DestinyVendorReceiptsComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Profiles.DestinyVendorReceiptsComponent&gt;|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]]
     "vendorReceipts": {
         // Type: [[Destiny.Entities.Profiles.DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]]
         "data": {
@@ -72,7 +72,7 @@ itemComponents | [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
     "profileInventory": {
         // Type: [[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]
         "data": {
@@ -104,7 +104,7 @@ itemComponents | [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
     "profileCurrencies": {
         // Type: [[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]
         "data": {
@@ -136,7 +136,7 @@ itemComponents | [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Profiles.DestinyProfileComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Profiles.DestinyProfileComponent&gt;|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]]
     "profile": {
         // Type: [[Destiny.Entities.Profiles.DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]]
         "data": {
@@ -166,7 +166,7 @@ itemComponents | [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Components.Kiosks.DestinyKiosksComponent>|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Components.Kiosks.DestinyKiosksComponent&gt;|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]]
     "profileKiosks": {
         // Type: [[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]
         "data": {
@@ -176,107 +176,107 @@ itemComponents | [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]]
     "characters": {
         // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
     "characterInventories": {
         // Type: Dictionary<integer:int64,[[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]]
     "characterProgressions": {
         // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterProgressionComponent|Destiny-Entities-Characters-DestinyCharacterProgressionComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]]
     "characterRenderData": {
         // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]]
     "characterActivities": {
         // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
     "characterEquipment": {
         // Type: Dictionary<integer:int64,[[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DictionaryComponentResponse<int64,Destiny.Components.Kiosks.DestinyKiosksComponent>|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]]
+    // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Components.Kiosks.DestinyKiosksComponent&gt;|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]]
     "characterKiosks": {
         // Type: Dictionary<integer:int64,[[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]>
         "data": {},
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-]]
+    // Type: [[DestinyItemComponentSet&lt;int64&gt;|DestinyItemComponentSet-int64-]]
     "itemComponents": {
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemInstanceComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
         "instances": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemObjectivesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
         "objectives": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemPerksComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemPerksComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemPerksComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemPerksComponent-]]
         "perks": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemRenderComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemRenderComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemRenderComponent-]]
         "renderData": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemStatsComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemStatsComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemStatsComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemStatsComponent-]]
         "stats": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemSocketsComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
         "sockets": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemTalentGridComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
         "talentGrids": {
             // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]>
             "data": {},
             // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[DictionaryComponentResponse<uint32,Destiny.Components.Items.DestinyItemPlugComponent>|DictionaryComponentResponse-uint32-Destiny-Components-Items-DestinyItemPlugComponent-]]
+        // Type: [[DictionaryComponentResponse&lt;uint32,Destiny.Components.Items.DestinyItemPlugComponent&gt;|DictionaryComponentResponse-uint32-Destiny-Components-Items-DestinyItemPlugComponent-]]
         "plugStates": {
             // Type: Dictionary<integer:uint32,[[Destiny.Components.Items.DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]]>
             "data": {},

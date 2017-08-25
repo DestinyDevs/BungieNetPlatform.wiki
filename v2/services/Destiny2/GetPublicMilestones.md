@@ -22,7 +22,7 @@ None
 GET https://bungie.net/Platform/Destiny2/Milestones/
 
 ### Response
-Schema: [[Dictionary<uint32,Destiny.Milestones.DestinyPublicMilestone>|Dictionary-uint32-Destiny-Milestones-DestinyPublicMilestone-]]
+Schema: [[Dictionary&lt;uint32,Destiny.Milestones.DestinyPublicMilestone&gt;|Dictionary-uint32-Destiny-Milestones-DestinyPublicMilestone-]]
 PlatformErrorCode: 200
 ```javascript
 {

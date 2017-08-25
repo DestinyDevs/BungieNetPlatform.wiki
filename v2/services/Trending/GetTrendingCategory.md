@@ -25,11 +25,11 @@ None
 GET https://bungie.net/Platform/Trending/Categories/{categoryId}/{pageNumber}/
 
 ### Response
-Schema: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
+Schema: [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
+    // Type: [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
     "Response": {
         // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
         "results": [

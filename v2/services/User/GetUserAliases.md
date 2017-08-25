@@ -24,7 +24,7 @@ None
 GET https://bungie.net/Platform/User/GetUserAliases/{id}/
 
 ### Response
-Schema: [[List<User.Models.UserAlias>|List-User-Models-UserAlias-]]
+Schema: [[List&lt;User.Models.UserAlias&gt;|List-User-Models-UserAlias-]]
 PlatformErrorCode: 200
 ```javascript
 {

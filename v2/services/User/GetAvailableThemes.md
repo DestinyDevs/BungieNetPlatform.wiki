@@ -22,7 +22,7 @@ None
 GET https://bungie.net/Platform/User/GetAvailableThemes/
 
 ### Response
-Schema: [[List<Config.UserTheme>|List-Config-UserTheme-]]
+Schema: [[List&lt;Config.UserTheme&gt;|List-Config-UserTheme-]]
 PlatformErrorCode: 200
 ```javascript
 {

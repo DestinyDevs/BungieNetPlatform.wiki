@@ -31,7 +31,7 @@ Schema: integer:int64[]
 ```
 
 ### Response
-Schema: [[CEList<Forum.ForumRecruitmentDetail>|CEList-Forum-ForumRecruitmentDetail-]]
+Schema: [[CEList&lt;Forum.ForumRecruitmentDetail&gt;|CEList-Forum-ForumRecruitmentDetail-]]
 PlatformErrorCode: 200
 ```javascript
 {

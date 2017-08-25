@@ -26,7 +26,7 @@ q | string | No |
 GET https://bungie.net/Platform/User/SearchUsers/
 
 ### Response
-Schema: [[List<User.GeneralUser>|List-User-GeneralUser-]]
+Schema: [[List&lt;User.GeneralUser&gt;|List-User-GeneralUser-]]
 PlatformErrorCode: 200
 ```javascript
 {

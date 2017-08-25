@@ -25,7 +25,7 @@ None
 GET https://bungie.net/Platform/Destiny2/SearchDestinyPlayer/{membershipType}/{displayName}/
 
 ### Response
-Schema: [[IEnumerable<User.UserInfoCard>|IEnumerable-User-UserInfoCard-]]
+Schema: [[IEnumerable&lt;User.UserInfoCard&gt;|IEnumerable-User-UserInfoCard-]]
 PlatformErrorCode: 200
 ```javascript
 {

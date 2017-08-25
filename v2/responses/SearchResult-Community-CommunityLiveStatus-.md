@@ -7,7 +7,7 @@
 ## Example
 ```javascript
 {
-    // Type: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
+    // Type: [[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
     "Response": {
         // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][]
         "results": [

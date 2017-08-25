@@ -10,7 +10,7 @@ I've been doing some experimenting to see what might be useful.
 Name | Type | Description
 ---- | ---- | -----------
 suggestedWords | string[] | A list of suggested words that might make for better search results,<br/>based on the text searched for.
-results | [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | The items found that are matches/near matches for the searched-for term,<br/>sorted by something vaguely resembling "relevance".  Hopefully this will<br/>get better in the future.
+results | [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | The items found that are matches/near matches for the searched-for term,<br/>sorted by something vaguely resembling "relevance".  Hopefully this will<br/>get better in the future.
 
 ## Example
 ```javascript
@@ -20,7 +20,7 @@ results | [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|Sear
        // Type: string
         ""
     ],
-    // Type: [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
+    // Type: [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
     "results": {
         // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
         "results": [

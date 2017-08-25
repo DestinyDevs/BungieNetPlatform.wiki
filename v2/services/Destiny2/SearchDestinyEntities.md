@@ -38,7 +38,7 @@ PlatformErrorCode: 200
            // Type: string
             ""
         ],
-        // Type: [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
+        // Type: [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
         "results": {
             // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
             "results": [

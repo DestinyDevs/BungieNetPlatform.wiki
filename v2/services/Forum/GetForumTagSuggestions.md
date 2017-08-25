@@ -24,7 +24,7 @@ partialtag | string | No | The partial tag input to generate suggestions from.
 GET https://bungie.net/Platform/Forum/GetForumTagSuggestions/
 
 ### Response
-Schema: [[List<Tags.Models.Contracts.TagResponse>|List-Tags-Models-Contracts-TagResponse-]]
+Schema: [[List&lt;Tags.Models.Contracts.TagResponse&gt;|List-Tags-Models-Contracts-TagResponse-]]
 PlatformErrorCode: 200
 ```javascript
 {

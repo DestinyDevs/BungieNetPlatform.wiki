@@ -22,7 +22,7 @@ None
 GET https://bungie.net/Platform/Destiny2/Stats/Definition/
 
 ### Response
-Schema: [[ReadOnlyDictionary<string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition>|ReadOnlyDictionary-string-Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition-]]
+Schema: [[ReadOnlyDictionary&lt;string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition&gt;|ReadOnlyDictionary-string-Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition-]]
 PlatformErrorCode: 200
 ```javascript
 {

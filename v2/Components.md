@@ -206,28 +206,28 @@ Name | Type | Description
 [[Destiny.Responses.DestinyProfileResponse|Destiny-Responses-DestinyProfileResponse]] | object | The response for GetDestinyProfile, with components for character and item-level data.
 [[Destiny.Entities.Profiles.DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]] | object | For now, this isn't used for much: it's a record of the recent refundable purchases (truncated)
 [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]] | object | If a character purchased an item that is refundable, a Vendor Receipt will be created on the user's Destiny Profile. (truncated)
-[[SingleComponentResponse<Destiny.Entities.Profiles.DestinyVendorReceiptsComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Profiles.DestinyVendorReceiptsComponent&gt;|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]] | object | 
 [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | integer:int32 | A set of flags for reason(s) why the component populated (truncated)
 [[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]] | object | A list of minimal information for items in an inventory: be it a character's inventory, or a Profile's inventory. (truncated)
 [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]] | object | The base item component, filled with properties that are generally useful to know in any item request or that (truncated)
 [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]] | integer:int32 | 
 [[Destiny.TransferStatuses|Destiny-TransferStatuses]] | integer:int32 | Whether you can transfer an item, and why not if you can't.
 [[Destiny.ItemState|Destiny-ItemState]] | integer:int32 | 
-[[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | object | 
 [[Destiny.Entities.Profiles.DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]] | object | The most essential summary information about a Profile (in Destiny 1, we called these "Accounts").
 [[Destiny.DestinyGameVersions|Destiny-DestinyGameVersions]] | integer:int32 | A flags enumeration indicating the versions of the game that a given user has purchased.
-[[SingleComponentResponse<Destiny.Entities.Profiles.DestinyProfileComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Profiles.DestinyProfileComponent&gt;|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]] | object | 
 [[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]] | object | A Kiosk is a Vendor (DestinyVendorDefinition) that sells items based on whether you have (truncated)
 [[Destiny.Components.Kiosks.DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]] | object | 
-[[SingleComponentResponse<Destiny.Components.Kiosks.DestinyKiosksComponent>|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Components.Kiosks.DestinyKiosksComponent&gt;|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | object | 
 [[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]] | object | This component contains base properties of the character.  You'll probably want to always request this component, (truncated)
 [[Destiny.DestinyRace|Destiny-DestinyRace]] | integer:int32 | 
 [[Destiny.DestinyGender|Destiny-DestinyGender]] | integer:int32 | 
 [[Destiny.Definitions.DestinyRaceDefinition|Destiny-Definitions-DestinyRaceDefinition]] | object | In Destiny, "Races" are really more like "Species".  Sort of.  I mean, are the Awoken a separate species from (truncated)
 [[Destiny.Definitions.DestinyGenderDefinition|Destiny-Definitions-DestinyGenderDefinition]] | object | Gender is a social construct, and as such we have definitions for Genders.  Right now there happens (truncated)
 [[Destiny.Definitions.DestinyClassDefinition|Destiny-Definitions-DestinyClassDefinition]] | object | Defines a Character Class in Destiny 2.  These are types of characters you can play, like (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]] | object | 
-[[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Inventory.DestinyInventoryComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]] | object | 
 [[Destiny.Entities.Characters.DestinyCharacterProgressionComponent|Destiny-Entities-Characters-DestinyCharacterProgressionComponent]] | object | This component returns anything that could be considered "Progression" on a user: data (truncated)
 [[Destiny.Progression.DestinyFactionProgression|Destiny-Progression-DestinyFactionProgression]] | object | Mostly for historical purposes, we segregate Faction progressions from other progressions. (truncated)
 [[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]] | object | Represents a runtime instance of a user's milestone status. (truncated)
@@ -252,78 +252,78 @@ Name | Type | Description
 [[Destiny.Definitions.Milestones.DestinyMilestoneRewardEntryDefinition|Destiny-Definitions-Milestones-DestinyMilestoneRewardEntryDefinition]] | object | The definition of a specific reward, which may be contained in a category of rewards and (truncated)
 [[Destiny.Definitions.Milestones.DestinyMilestoneVendorDefinition|Destiny-Definitions-Milestones-DestinyMilestoneVendorDefinition]] | object | If the Milestone or a component has vendors whose inventories could/should be displayed that are relevant to it, (truncated)
 [[Destiny.Definitions.Milestones.DestinyMilestoneValueDefinition|Destiny-Definitions-Milestones-DestinyMilestoneValueDefinition]] | object | The definition for information related to a key/value pair that is relevant for a particular Milestone or (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]] | object | 
 [[Destiny.Entities.Characters.DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]] | object | Only really useful if you're attempting to render the character's current appearance in 3D, (truncated)
 [[Destiny.Character.DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]] | object | Raw data about the customization options chosen for a character's face and appearance. (truncated)
 [[Destiny.Character.DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]] | object | A minimal view of a character's equipped items, for the purpose of rendering a summary (truncated)
 [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]] | object | Bare minimum summary information for an item, for the sake of 3D rendering the item.
-[[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]] | object | 
 [[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]] | object | This component holds activity data for a character.  It will tell you about the character's current activity status, (truncated)
 [[Destiny.DestinyActivity|Destiny-DestinyActivity]] | object | Represents the "Live" data that we can obtain about a Character's status with a specific Activity. (truncated)
 [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]] | integer:int32 | An enumeration representing the potential difficulty levels of an activity. (truncated)
 [[Destiny.Definitions.DestinyActivityModeDefinition|Destiny-Definitions-DestinyActivityModeDefinition]] | object | 
 [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | integer:int32 | 
 [[Destiny.DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]] | integer:int32 | Activity Modes are grouped into a few possible broad categories.
-[[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]] | object | 
-[[DictionaryComponentResponse<int64,Destiny.Components.Kiosks.DestinyKiosksComponent>|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | object | 
-[[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Components.Kiosks.DestinyKiosksComponent&gt;|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]] | object | 
+[[DestinyItemComponentSet&lt;int64&gt;|DestinyItemComponentSet-int64-]] | object | 
 [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]] | object | If an item is "instanced", this will contain information about the item's instance that doesn't fit easily (truncated)
 [[Destiny.DestinyStat|Destiny-DestinyStat]] | object | Represents a stat on an item *or* Character (NOT a Historical Stat, but a physical attribute stat like Attack, Defense etc...)
 [[Destiny.EquipFailureReason|Destiny-EquipFailureReason]] | integer:int32 | The reasons why an item cannot be equipped, if any.  Many flags can be set, or "None" if
 [[Destiny.Definitions.DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]] | object | Unlock Flags are small bits (literally, a bit, as in a boolean value) that the game server (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemInstanceComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | object | 
 [[Destiny.Entities.Items.DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]] | object | Items can have objectives and progression.  When you request this block, you will obtain (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemObjectivesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | object | 
 [[Destiny.Entities.Items.DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]] | object | Instanced items can have perks: benefits that the item bestows. (truncated)
 [[Destiny.Perks.DestinyPerkReference|Destiny-Perks-DestinyPerkReference]] | object | The list of perks to display in an item tooltip - and whether or not they have been activated. (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemPerksComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemPerksComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemPerksComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemPerksComponent-]] | object | 
 [[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]] | object | Many items can be rendered in 3D.  When you request this block, you will obtain (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemRenderComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemRenderComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemRenderComponent-]] | object | 
 [[Destiny.Entities.Items.DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]] | object | If you want the stats on an item's instanced data, get this component. (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemStatsComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemStatsComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemStatsComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemStatsComponent-]] | object | 
 [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]] | object | Instanced items can have sockets, which are slots on the item where plugs can be inserted. (truncated)
 [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]] | object | The status of a given item's socket.  (which plug is inserted, if any: whether it is enabled, what "reusable" (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemSocketsComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | object | 
 [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]] | object | Well, we're here in Destiny 2, and Talent Grids are unfortunately still around. (truncated)
 [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]] | object | I see you've come to find out more about Talent Nodes.  I'm so sorry. (truncated)
 [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]] | integer:int32 | 
 [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]] | object | This property has some history.  A talent grid can provide stats on both the item it's related to and (truncated)
-[[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemTalentGridComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int64,Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | object | 
 [[Destiny.Components.Items.DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]] | object | Plugs are non-instanced items that can provide Stat and Perk benefits when socketed into an instanced item. (truncated)
-[[DictionaryComponentResponse<uint32,Destiny.Components.Items.DestinyItemPlugComponent>|DictionaryComponentResponse-uint32-Destiny-Components-Items-DestinyItemPlugComponent-]] | object | 
+[[DictionaryComponentResponse&lt;uint32,Destiny.Components.Items.DestinyItemPlugComponent&gt;|DictionaryComponentResponse-uint32-Destiny-Components-Items-DestinyItemPlugComponent-]] | object | 
 [[Destiny.Responses.DestinyCharacterResponse|Destiny-Responses-DestinyCharacterResponse]] | object | The response contract for GetDestinyCharacter, with components that can be returned for character (truncated)
-[[SingleComponentResponse<Destiny.Entities.Characters.DestinyCharacterComponent>|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Characters.DestinyCharacterProgressionComponent>|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Characters.DestinyCharacterRenderComponent>|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Characters.DestinyCharacterActivitiesComponent>|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Characters.DestinyCharacterComponent&gt;|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Characters.DestinyCharacterProgressionComponent&gt;|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Characters.DestinyCharacterRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Characters.DestinyCharacterActivitiesComponent&gt;|SingleComponentResponse-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]] | object | 
 [[Destiny.Responses.DestinyItemResponse|Destiny-Responses-DestinyItemResponse]] | object | The response object for retrieving an individual instanced item.  None of these components are relevant (truncated)
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemInstanceComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemObjectivesComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemPerksComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemRenderComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemStatsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemTalentGridComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemPerksComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemStatsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | object | 
 [[Destiny.Responses.DestinyVendorResponse|Destiny-Responses-DestinyVendorResponse]] | object | A response containing all of the components for a vendor.
 [[Destiny.Entities.Vendors.DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]] | object | This component contains essential/summary information about the vendor.
 [[User.AckState|User-AckState]] | object | 
-[[SingleComponentResponse<Destiny.Entities.Vendors.DestinyVendorComponent>|SingleComponentResponse-Destiny-Entities-Vendors-DestinyVendorComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Vendors.DestinyVendorComponent&gt;|SingleComponentResponse-Destiny-Entities-Vendors-DestinyVendorComponent-]] | object | 
 [[Destiny.Entities.Vendors.DestinyVendorCategoriesComponent|Destiny-Entities-Vendors-DestinyVendorCategoriesComponent]] | object | A vendor can have many categories of items that they sell.  This component will return the category information (truncated)
 [[Destiny.Entities.Vendors.DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]] | object | Information about the category and items currently sold in that category.
-[[SingleComponentResponse<Destiny.Entities.Vendors.DestinyVendorCategoriesComponent>|SingleComponentResponse-Destiny-Entities-Vendors-DestinyVendorCategoriesComponent-]] | object | 
+[[SingleComponentResponse&lt;Destiny.Entities.Vendors.DestinyVendorCategoriesComponent&gt;|SingleComponentResponse-Destiny-Entities-Vendors-DestinyVendorCategoriesComponent-]] | object | 
 [[Destiny.Entities.Vendors.DestinyVendorSaleItemComponent|Destiny-Entities-Vendors-DestinyVendorSaleItemComponent]] | object | Request this component if you want the details about an item being sold in relation to the character (truncated)
 [[Destiny.VendorItemStatus|Destiny-VendorItemStatus]] | integer:int32 | 
 [[Destiny.DestinyUnlockStatus|Destiny-DestinyUnlockStatus]] | object | Indicates the status of an "Unlock Flag" on a Character or Profile. (truncated)
-[[DictionaryComponentResponse<int32,Destiny.Entities.Vendors.DestinyVendorSaleItemComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Vendors-DestinyVendorSaleItemComponent-]] | object | 
-[[DestinyItemComponentSet<int32>|DestinyItemComponentSet-int32-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemInstanceComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemObjectivesComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemPerksComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemPerksComponent-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemRenderComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemRenderComponent-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemStatsComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemStatsComponent-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemSocketsComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | object | 
-[[DictionaryComponentResponse<int32,Destiny.Entities.Items.DestinyItemTalentGridComponent>|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Vendors.DestinyVendorSaleItemComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Vendors-DestinyVendorSaleItemComponent-]] | object | 
+[[DestinyItemComponentSet&lt;int32&gt;|DestinyItemComponentSet-int32-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemPerksComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemPerksComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemRenderComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemRenderComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemStatsComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemStatsComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | object | 
+[[DictionaryComponentResponse&lt;int32,Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|DictionaryComponentResponse-int32-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | object | 
 [[Destiny.Requests.DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]] | object | 
 [[Destiny.Requests.Actions.DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]] | object | 
 [[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]] | object | The results of a bulk Equipping operation performed through the Destiny API.
@@ -351,7 +351,7 @@ Name | Type | Description
 [[Destiny.HistoricalStats.DestinyClanAggregateStat|Destiny-HistoricalStats-DestinyClanAggregateStat]] | object | 
 [[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]] | object | The results of a search for Destiny content.  This will be improved on over time, (truncated)
 [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]] | object | An individual Destiny Entity returned from the entity search.
-[[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | object | 
+[[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | object | 
 [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]] | integer:int32 | 
 [[Destiny.HistoricalStats.DestinyHistoricalStatsResults|Destiny-HistoricalStats-DestinyHistoricalStatsResults]] | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]> | 
 [[Destiny.HistoricalStats.DestinyHistoricalStatsAccountResult|Destiny-HistoricalStats-DestinyHistoricalStatsAccountResult]] | object | 
@@ -373,12 +373,12 @@ Name | Type | Description
 [[Forum.CommunityContentSortMode|Forum-CommunityContentSortMode]] | integer:byte | 
 [[Community.CommunityStatusSort|Community-CommunityStatusSort]] | integer:int32 | 
 [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]] | object | 
-[[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]] | object | 
+[[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]] | object | 
 [[Trending.TrendingCategories|Trending-TrendingCategories]] | object | 
 [[Trending.TrendingCategory|Trending-TrendingCategory]] | object | 
 [[Trending.TrendingEntry|Trending-TrendingEntry]] | object | The list entry view for trending items.  Returns just enough to show the item on the trending page.
 [[Trending.TrendingEntryType|Trending-TrendingEntryType]] | integer:int32 | The known entity types that you can have returned from Trending.
-[[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]] | object | 
+[[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]] | object | 
 [[Trending.TrendingDetail|Trending-TrendingDetail]] | object | 
 [[Trending.TrendingEntryNews|Trending-TrendingEntryNews]] | object | 
 [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]] | object | 

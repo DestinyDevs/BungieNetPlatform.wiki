@@ -28,11 +28,11 @@ streamLocale | string | No | The locale for streams you'd like to see.  Don't pa
 GET https://bungie.net/Platform/CommunityContent/Live/Featured/{partnershipType}/{sort}/{page}/
 
 ### Response
-Schema: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
+Schema: [[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
+    // Type: [[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
     "Response": {
         // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][]
         "results": [

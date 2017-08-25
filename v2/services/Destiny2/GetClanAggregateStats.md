@@ -25,7 +25,7 @@ None
 GET https://bungie.net/Platform/Destiny2/Stats/AggregateClanStats/{groupId}/
 
 ### Response
-Schema: [[List<Destiny.HistoricalStats.DestinyClanAggregateStat>|List-Destiny-HistoricalStats-DestinyClanAggregateStat-]]
+Schema: [[List&lt;Destiny.HistoricalStats.DestinyClanAggregateStat&gt;|List-Destiny-HistoricalStats-DestinyClanAggregateStat-]]
 PlatformErrorCode: 200
 ```javascript
 {

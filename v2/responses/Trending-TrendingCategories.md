@@ -15,7 +15,7 @@
             {
                 // Type: string
                 "categoryName": "",
-                // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
+                // Type: [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
                 "entries": {
                     // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
                     "results": [

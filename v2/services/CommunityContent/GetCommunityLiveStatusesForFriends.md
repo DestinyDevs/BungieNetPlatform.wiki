@@ -26,11 +26,11 @@ None
 GET https://bungie.net/Platform/CommunityContent/Live/Friends/{partnershipType}/{sort}/{page}/
 
 ### Response
-Schema: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
+Schema: [[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
+    // Type: [[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
     "Response": {
         // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][]
         "results": [

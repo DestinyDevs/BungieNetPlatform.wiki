@@ -8,7 +8,7 @@
 Name | Type | Description
 ---- | ---- | -----------
 categoryName | string | 
-entries | [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]] | 
+entries | [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]] | 
 categoryId | string | 
 
 ## Example
@@ -16,7 +16,7 @@ categoryId | string |
 {
     // Type: string
     "categoryName": "",
-    // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
+    // Type: [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
     "entries": {
         // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
         "results": [

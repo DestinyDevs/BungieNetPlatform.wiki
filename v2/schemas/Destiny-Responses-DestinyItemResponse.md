@@ -10,21 +10,21 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
 Name | Type | Description
 ---- | ---- | -----------
 characterId | integer:int64:nullable | If the item is on a character, this will return the ID of the character that is holding the item.
-item | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]] | Common data for the item relevant to its non-instanced properties.<br/><br/>COMPONENT TYPE: ItemCommonData
-instance | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemInstanceComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | Basic instance data for the item.<br/><br/>COMPONENT TYPE: ItemInstances
-objectives | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemObjectivesComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | Information specifically about the item's objectives.<br/><br/>COMPONENT TYPE: ItemObjectives
-perks | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemPerksComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]] | Information specifically about the perks currently active on the item.<br/><br/>COMPONENT TYPE: ItemPerks
-renderData | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemRenderComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]] | Information about how to render the item in 3D.<br/><br/>COMPONENT TYPE: ItemRenderData
-stats | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemStatsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]] | Information about the computed stats of the item: power, defense, etc...<br/><br/>COMPONENT TYPE: ItemStats
-talentGrid | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemTalentGridComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | Information about the talent grid attached to the item.  Talent nodes can provide a variety of<br/>benefits and abilities, and in Destiny 2 are used almost exclusively for the character's "Builds".<br/><br/>COMPONENT TYPE: ItemTalentGrids
-sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | Information about the sockets of the item: which are currently active, what potential sockets<br/>you could have and the stats/abilities/perks you can gain from them.<br/><br/>COMPONENT TYPE: ItemSockets
+item | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]] | Common data for the item relevant to its non-instanced properties.<br/><br/>COMPONENT TYPE: ItemCommonData
+instance | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]] | Basic instance data for the item.<br/><br/>COMPONENT TYPE: ItemInstances
+objectives | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]] | Information specifically about the item's objectives.<br/><br/>COMPONENT TYPE: ItemObjectives
+perks | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemPerksComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]] | Information specifically about the perks currently active on the item.<br/><br/>COMPONENT TYPE: ItemPerks
+renderData | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]] | Information about how to render the item in 3D.<br/><br/>COMPONENT TYPE: ItemRenderData
+stats | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemStatsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]] | Information about the computed stats of the item: power, defense, etc...<br/><br/>COMPONENT TYPE: ItemStats
+talentGrid | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]] | Information about the talent grid attached to the item.  Talent nodes can provide a variety of<br/>benefits and abilities, and in Destiny 2 are used almost exclusively for the character's "Builds".<br/><br/>COMPONENT TYPE: ItemTalentGrids
+sockets | [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]] | Information about the sockets of the item: which are currently active, what potential sockets<br/>you could have and the stats/abilities/perks you can gain from them.<br/><br/>COMPONENT TYPE: ItemSockets
 
 ## Example
 ```javascript
 {
     // Type: integer:int64:nullable
     "characterId": 0,
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]]
     "item": {
         // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
         "data": {
@@ -50,7 +50,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemInstanceComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
     "instance": {
         // Type: [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
         "data": {
@@ -88,7 +88,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemObjectivesComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
     "objectives": {
         // Type: [[Destiny.Entities.Items.DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]]
         "data": {
@@ -112,7 +112,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemPerksComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemPerksComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]]
     "perks": {
         // Type: [[Destiny.Entities.Items.DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]
         "data": {
@@ -134,7 +134,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemRenderComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]]
     "renderData": {
         // Type: [[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]
         "data": {
@@ -146,7 +146,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemStatsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemStatsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]]
     "stats": {
         // Type: [[Destiny.Entities.Items.DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]
         "data": {
@@ -156,7 +156,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemTalentGridComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
     "talentGrid": {
         // Type: [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
         "data": {
@@ -256,7 +256,7 @@ sockets | [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsCom
         // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
         "privacy": 0
     },
-    // Type: [[SingleComponentResponse<Destiny.Entities.Items.DestinyItemSocketsComponent>|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
+    // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
     "sockets": {
         // Type: [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
         "data": {
