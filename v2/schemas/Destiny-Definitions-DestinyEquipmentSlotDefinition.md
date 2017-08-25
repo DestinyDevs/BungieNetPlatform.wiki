@@ -17,7 +17,7 @@ all inventory buckets must have Equipment Slots.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | 
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
 equipmentCategoryHash | integer:uint32 | These technically point to "Equipment Category Definitions".  But don't get excited.  There's<br/>nothing of significant value in those definitions, so I didn't bother to expose them.  You can use the<br/>hash here to group equipment slots by common functionality, which serves the same purpose as if we had<br/>the Equipment Category definitions exposed.
 bucketTypeHash | integer:uint32 | The inventory bucket that owns this equipment slot.
 applyCustomArtDyes | boolean | If True, equipped items should have their custom art dyes applied when rendering the item.<br/>Otherwise, custom art dyes on an item should be ignored if the item is equipped in this slot.
@@ -28,7 +28,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",

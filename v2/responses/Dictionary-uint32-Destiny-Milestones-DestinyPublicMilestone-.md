@@ -7,9 +7,9 @@
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Milestones.DestinyPublicMilestone]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Milestones.DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]>
     "Response": {},
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

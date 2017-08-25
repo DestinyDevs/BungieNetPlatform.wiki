@@ -7,21 +7,21 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Forum.PostSearchResponse]
+    // Type: [[Forum.PostSearchResponse|Forum-PostSearchResponse]]
     "Response": {
-        // Type: [#/components/schemas/Forum.PostResponse][]
+        // Type: [[Forum.PostResponse|Forum-PostResponse]][]
         "relatedPosts": [
-           // Type: [#/components/schemas/Forum.PostResponse]
+           // Type: [[Forum.PostResponse|Forum-PostResponse]]
             {
                 // Type: string:date-time
                 "lastReplyTimestamp": "",
                 // Type: boolean
                 "IsPinned": false,
-                // Type: [#/components/schemas/Forum.ForumMediaType]
+                // Type: [[Forum.ForumMediaType|Forum-ForumMediaType]]
                 "urlMediaType": 0,
                 // Type: string
                 "thumbnail": "",
-                // Type: [#/components/schemas/Forum.ForumPostPopularity]
+                // Type: [[Forum.ForumPostPopularity|Forum-ForumPostPopularity]]
                 "popularity": 0,
                 // Type: boolean
                 "isActive": false,
@@ -37,20 +37,20 @@
                 "latestReplyPostId": 0,
                 // Type: integer:int64
                 "latestReplyAuthorId": 0,
-                // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 },
                 // Type: string
                 "locale": ""
             }
         ],
-        // Type: [#/components/schemas/User.GeneralUser][]
+        // Type: [[User.GeneralUser|User-GeneralUser]][]
         "authors": [
-           // Type: [#/components/schemas/User.GeneralUser]
+           // Type: [[User.GeneralUser|User-GeneralUser]]
             {
                 // Type: integer:int64
                 "membershipId": 0,
@@ -78,15 +78,15 @@
                 "lastUpdate": "",
                 // Type: integer:int64:nullable
                 "legacyPortalUID": 0,
-                // Type: [#/components/schemas/User.UserToUserContext]
+                // Type: [[User.UserToUserContext|User-UserToUserContext]]
                 "context": {
                     // Type: boolean
                     "isFollowing": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -126,17 +126,17 @@
                 "blizzardDisplayName": ""
             }
         ],
-        // Type: [#/components/schemas/GroupsV2.GroupResponse][]
+        // Type: [[GroupsV2.GroupResponse|GroupsV2-GroupResponse]][]
         "groups": [
-           // Type: [#/components/schemas/GroupsV2.GroupResponse]
+           // Type: [[GroupsV2.GroupResponse|GroupsV2-GroupResponse]]
             {
-                // Type: [#/components/schemas/GroupsV2.GroupV2]
+                // Type: [[GroupsV2.GroupV2|GroupsV2-GroupV2]]
                 "detail": {
                     // Type: integer:int64
                     "groupId": 0,
                     // Type: string
                     "name": "",
-                    // Type: [#/components/schemas/GroupsV2.GroupType]
+                    // Type: [[GroupsV2.GroupType|GroupsV2-GroupType]]
                     "groupType": 0,
                     // Type: integer:int64
                     "membershipIdCreated": 0,
@@ -165,17 +165,17 @@
                     "allowChat": false,
                     // Type: boolean
                     "isDefaultPostPublic": false,
-                    // Type: [#/components/schemas/GroupsV2.ChatSecuritySetting]
+                    // Type: [[GroupsV2.ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
                     "chatSecurity": 0,
                     // Type: string
                     "locale": "",
                     // Type: integer:int32
                     "avatarImageIndex": 0,
-                    // Type: [#/components/schemas/GroupsV2.GroupHomepage]
+                    // Type: [[GroupsV2.GroupHomepage|GroupsV2-GroupHomepage]]
                     "homepage": 0,
-                    // Type: [#/components/schemas/GroupsV2.MembershipOption]
+                    // Type: [[GroupsV2.MembershipOption|GroupsV2-MembershipOption]]
                     "membershipOption": 0,
-                    // Type: [#/components/schemas/GroupsV2.GroupPostPublicity]
+                    // Type: [[GroupsV2.GroupPostPublicity|GroupsV2-GroupPostPublicity]]
                     "defaultPublicity": 0,
                     // Type: string
                     "theme": "",
@@ -191,37 +191,37 @@
                     "enableInvitationMessagingForAdmins": false,
                     // Type: string:date-time:nullable
                     "banExpireDate": "",
-                    // Type: [#/components/schemas/GroupsV2.GroupFeatures]
+                    // Type: [[GroupsV2.GroupFeatures|GroupsV2-GroupFeatures]]
                     "features": {
                         // Type: integer:int32
                         "maximumMembers": 0,
                         // Type: integer:int32
                         "maximumMembershipsOfGroupType": 0,
-                        // Type: [#/components/schemas/GroupsV2.Capabilities]
+                        // Type: [[GroupsV2.Capabilities|GroupsV2-Capabilities]]
                         "capabilities": 0,
-                        // Type: [#/components/schemas/BungieMembershipType][]
+                        // Type: [[BungieMembershipType|BungieMembershipType]][]
                         "membershipTypes": [
-                           // Type: [#/components/schemas/BungieMembershipType]
+                           // Type: [[BungieMembershipType|BungieMembershipType]]
                             0
                         ],
                         // Type: boolean
                         "invitePermissionOverride": false,
                         // Type: boolean
                         "updateCulturePermissionOverride": false,
-                        // Type: [#/components/schemas/GroupsV2.HostGuidedGamesPermissionLevel]
+                        // Type: [[GroupsV2.HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
                         "hostGuidedGamePermissionOverride": 0,
                         // Type: boolean
                         "updateBannerPermissionOverride": false,
-                        // Type: [#/components/schemas/GroupsV2.RuntimeGroupMemberType]
+                        // Type: [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
                         "joinLevel": 0
                     },
-                    // Type: [#/components/schemas/GroupsV2.GroupV2ClanInfoAndInvestment]
+                    // Type: [[GroupsV2.GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
                     "clanInfo": {
-                        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]>
+                        // Type: Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]>
                         "d2ClanProgressions": {},
                         // Type: string
                         "clanCallsign": "",
-                        // Type: [#/components/schemas/GroupsV2.ClanBanner]
+                        // Type: [[GroupsV2.ClanBanner|GroupsV2-ClanBanner]]
                         "clanBannerData": {
                             // Type: integer:uint32
                             "decalId": 0,
@@ -240,34 +240,34 @@
                         }
                     }
                 },
-                // Type: [#/components/schemas/GroupsV2.GroupMember]
+                // Type: [[GroupsV2.GroupMember|GroupsV2-GroupMember]]
                 "founder": {
-                    // Type: [#/components/schemas/GroupsV2.RuntimeGroupMemberType]
+                    // Type: [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
                     "memberType": 0,
                     // Type: boolean
                     "isOnline": false,
                     // Type: integer:int64
                     "groupId": 0,
-                    // Type: [#/components/schemas/User.UserInfoCard]
+                    // Type: [[User.UserInfoCard|User-UserInfoCard]]
                     "destinyUserInfo": {
                         // Type: string
                         "supplementalDisplayName": "",
                         // Type: string
                         "iconPath": "",
-                        // Type: [#/components/schemas/BungieMembershipType]
+                        // Type: [[BungieMembershipType|BungieMembershipType]]
                         "membershipType": 0,
                         // Type: integer:int64
                         "membershipId": 0,
                         // Type: string
                         "displayName": ""
                     },
-                    // Type: [#/components/schemas/User.UserInfoCard]
+                    // Type: [[User.UserInfoCard|User-UserInfoCard]]
                     "bungieNetUserInfo": {
                         // Type: string
                         "supplementalDisplayName": "",
                         // Type: string
                         "iconPath": "",
-                        // Type: [#/components/schemas/BungieMembershipType]
+                        // Type: [[BungieMembershipType|BungieMembershipType]]
                         "membershipType": 0,
                         // Type: integer:int64
                         "membershipId": 0,
@@ -282,13 +282,13 @@
                    // Type: integer:int64
                     0
                 ],
-                // Type: [#/components/schemas/GroupsV2.GroupV2]
+                // Type: [[GroupsV2.GroupV2|GroupsV2-GroupV2]]
                 "parentGroup": {
                     // Type: integer:int64
                     "groupId": 0,
                     // Type: string
                     "name": "",
-                    // Type: [#/components/schemas/GroupsV2.GroupType]
+                    // Type: [[GroupsV2.GroupType|GroupsV2-GroupType]]
                     "groupType": 0,
                     // Type: integer:int64
                     "membershipIdCreated": 0,
@@ -317,17 +317,17 @@
                     "allowChat": false,
                     // Type: boolean
                     "isDefaultPostPublic": false,
-                    // Type: [#/components/schemas/GroupsV2.ChatSecuritySetting]
+                    // Type: [[GroupsV2.ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
                     "chatSecurity": 0,
                     // Type: string
                     "locale": "",
                     // Type: integer:int32
                     "avatarImageIndex": 0,
-                    // Type: [#/components/schemas/GroupsV2.GroupHomepage]
+                    // Type: [[GroupsV2.GroupHomepage|GroupsV2-GroupHomepage]]
                     "homepage": 0,
-                    // Type: [#/components/schemas/GroupsV2.MembershipOption]
+                    // Type: [[GroupsV2.MembershipOption|GroupsV2-MembershipOption]]
                     "membershipOption": 0,
-                    // Type: [#/components/schemas/GroupsV2.GroupPostPublicity]
+                    // Type: [[GroupsV2.GroupPostPublicity|GroupsV2-GroupPostPublicity]]
                     "defaultPublicity": 0,
                     // Type: string
                     "theme": "",
@@ -343,37 +343,37 @@
                     "enableInvitationMessagingForAdmins": false,
                     // Type: string:date-time:nullable
                     "banExpireDate": "",
-                    // Type: [#/components/schemas/GroupsV2.GroupFeatures]
+                    // Type: [[GroupsV2.GroupFeatures|GroupsV2-GroupFeatures]]
                     "features": {
                         // Type: integer:int32
                         "maximumMembers": 0,
                         // Type: integer:int32
                         "maximumMembershipsOfGroupType": 0,
-                        // Type: [#/components/schemas/GroupsV2.Capabilities]
+                        // Type: [[GroupsV2.Capabilities|GroupsV2-Capabilities]]
                         "capabilities": 0,
-                        // Type: [#/components/schemas/BungieMembershipType][]
+                        // Type: [[BungieMembershipType|BungieMembershipType]][]
                         "membershipTypes": [
-                           // Type: [#/components/schemas/BungieMembershipType]
+                           // Type: [[BungieMembershipType|BungieMembershipType]]
                             0
                         ],
                         // Type: boolean
                         "invitePermissionOverride": false,
                         // Type: boolean
                         "updateCulturePermissionOverride": false,
-                        // Type: [#/components/schemas/GroupsV2.HostGuidedGamesPermissionLevel]
+                        // Type: [[GroupsV2.HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
                         "hostGuidedGamePermissionOverride": 0,
                         // Type: boolean
                         "updateBannerPermissionOverride": false,
-                        // Type: [#/components/schemas/GroupsV2.RuntimeGroupMemberType]
+                        // Type: [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
                         "joinLevel": 0
                     },
-                    // Type: [#/components/schemas/GroupsV2.GroupV2ClanInfoAndInvestment]
+                    // Type: [[GroupsV2.GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
                     "clanInfo": {
-                        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]>
+                        // Type: Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]>
                         "d2ClanProgressions": {},
                         // Type: string
                         "clanCallsign": "",
-                        // Type: [#/components/schemas/GroupsV2.ClanBanner]
+                        // Type: [[GroupsV2.ClanBanner|GroupsV2-ClanBanner]]
                         "clanBannerData": {
                             // Type: integer:uint32
                             "decalId": 0,
@@ -392,40 +392,40 @@
                         }
                     }
                 },
-                // Type: [#/components/schemas/GroupsV2.GroupAllianceStatus]
+                // Type: [[GroupsV2.GroupAllianceStatus|GroupsV2-GroupAllianceStatus]]
                 "allianceStatus": 0,
                 // Type: integer:int32
                 "groupJoinInviteCount": 0,
-                // Type: Dictionary<[#/components/schemas/BungieMembershipType],[#/components/schemas/GroupsV2.GroupMember]>
+                // Type: Dictionary<[[BungieMembershipType|BungieMembershipType]],[[GroupsV2.GroupMember|GroupsV2-GroupMember]]>
                 "currentUserMemberMap": {},
-                // Type: Dictionary<[#/components/schemas/BungieMembershipType],[#/components/schemas/GroupsV2.GroupPotentialMember]>
+                // Type: Dictionary<[[BungieMembershipType|BungieMembershipType]],[[GroupsV2.GroupPotentialMember|GroupsV2-GroupPotentialMember]]>
                 "currentUserPotentialMemberMap": {}
             }
         ],
-        // Type: [#/components/schemas/Tags.Models.Contracts.TagResponse][]
+        // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]][]
         "searchedTags": [
-           // Type: [#/components/schemas/Tags.Models.Contracts.TagResponse]
+           // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]]
             {
                 // Type: string
                 "tagText": "",
-                // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 }
             }
         ],
-        // Type: [#/components/schemas/Forum.PollResponse][]
+        // Type: [[Forum.PollResponse|Forum-PollResponse]][]
         "polls": [
-           // Type: [#/components/schemas/Forum.PollResponse]
+           // Type: [[Forum.PollResponse|Forum-PollResponse]]
             {
                 // Type: integer:int64
                 "topicId": 0,
-                // Type: [#/components/schemas/Forum.PollResult][]
+                // Type: [[Forum.PollResult|Forum-PollResult]][]
                 "results": [
-                   // Type: [#/components/schemas/Forum.PollResult]
+                   // Type: [[Forum.PollResult|Forum-PollResult]]
                     {
                         // Type: string
                         "answerText": "",
@@ -443,17 +443,17 @@
                 "totalVotes": 0
             }
         ],
-        // Type: [#/components/schemas/Forum.ForumRecruitmentDetail][]
+        // Type: [[Forum.ForumRecruitmentDetail|Forum-ForumRecruitmentDetail]][]
         "recruitmentDetails": [
-           // Type: [#/components/schemas/Forum.ForumRecruitmentDetail]
+           // Type: [[Forum.ForumRecruitmentDetail|Forum-ForumRecruitmentDetail]]
             {
                 // Type: integer:int64
                 "topicId": 0,
                 // Type: boolean
                 "microphoneRequired": false,
-                // Type: [#/components/schemas/Forum.ForumRecruitmentIntensityLabel]
+                // Type: [[Forum.ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
                 "intensity": 0,
-                // Type: [#/components/schemas/Forum.ForumRecruitmentToneLabel]
+                // Type: [[Forum.ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
                 "tone": 0,
                 // Type: boolean
                 "approved": false,
@@ -463,9 +463,9 @@
                 "playerSlotsTotal": 0,
                 // Type: integer:int32
                 "playerSlotsRemaining": 0,
-                // Type: [#/components/schemas/User.GeneralUser][]
+                // Type: [[User.GeneralUser|User-GeneralUser]][]
                 "Fireteam": [
-                   // Type: [#/components/schemas/User.GeneralUser]
+                   // Type: [[User.GeneralUser|User-GeneralUser]]
                     {
                         // Type: integer:int64
                         "membershipId": 0,
@@ -493,15 +493,15 @@
                         "lastUpdate": "",
                         // Type: integer:int64:nullable
                         "legacyPortalUID": 0,
-                        // Type: [#/components/schemas/User.UserToUserContext]
+                        // Type: [[User.UserToUserContext|User-UserToUserContext]]
                         "context": {
                             // Type: boolean
                             "isFollowing": false,
-                            // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                             "ignoreStatus": {
                                 // Type: boolean
                                 "isIgnored": false,
-                                // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                                 "ignoreFlags": 0
                             },
                             // Type: string:date-time:nullable
@@ -550,19 +550,19 @@
         ],
         // Type: integer:int32:nullable
         "availablePages": 0,
-        // Type: [#/components/schemas/Forum.PostResponse][]
+        // Type: [[Forum.PostResponse|Forum-PostResponse]][]
         "results": [
-           // Type: [#/components/schemas/Forum.PostResponse]
+           // Type: [[Forum.PostResponse|Forum-PostResponse]]
             {
                 // Type: string:date-time
                 "lastReplyTimestamp": "",
                 // Type: boolean
                 "IsPinned": false,
-                // Type: [#/components/schemas/Forum.ForumMediaType]
+                // Type: [[Forum.ForumMediaType|Forum-ForumMediaType]]
                 "urlMediaType": 0,
                 // Type: string
                 "thumbnail": "",
-                // Type: [#/components/schemas/Forum.ForumPostPopularity]
+                // Type: [[Forum.ForumPostPopularity|Forum-ForumPostPopularity]]
                 "popularity": 0,
                 // Type: boolean
                 "isActive": false,
@@ -578,11 +578,11 @@
                 "latestReplyPostId": 0,
                 // Type: integer:int64
                 "latestReplyAuthorId": 0,
-                // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 },
                 // Type: string
@@ -593,7 +593,7 @@
         "totalResults": 0,
         // Type: boolean
         "hasMore": false,
-        // Type: [#/components/schemas/Queries.PagedQuery]
+        // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
         "query": {
             // Type: integer:int32
             "itemsPerPage": 0,
@@ -607,7 +607,7 @@
         // Type: boolean
         "useTotalResults": false
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

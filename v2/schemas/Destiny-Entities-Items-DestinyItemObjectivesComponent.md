@@ -9,14 +9,14 @@ information about any Objectives and progression tied to this item.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objectives | [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][] | If the item has a hard association with objectives, your progress on them<br/>will be defined here.  <br/><br/>Objectives are our standard way to describe a series of tasks that have to be completed for a reward.
+objectives | [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][] | If the item has a hard association with objectives, your progress on them<br/>will be defined here.  <br/><br/>Objectives are our standard way to describe a series of tasks that have to be completed for a reward.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]
+    // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
     "objectives": [
-       // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress]
+       // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
         {
             // Type: integer:uint32
             "objectiveHash": 0,

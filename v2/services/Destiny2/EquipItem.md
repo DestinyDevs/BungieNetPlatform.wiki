@@ -6,7 +6,7 @@ Equip an item.  You must have a valid Destiny Account, and either be in a social
 * **URI:** [[/Destiny2/Actions/Items/EquipItem/|https://bungie.net/Platform/Destiny2/Actions/Items/EquipItem/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** POST
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** MoveEquipDestinyItems
 * **Officially Supported:** Yes
 
@@ -20,28 +20,28 @@ None
 ## Example
 ### Request
 POST https://bungie.net/Platform/Destiny2/Actions/Items/EquipItem/
-Schema: [#/components/schemas/Destiny.Requests.Actions.DestinyItemActionRequest]
+Schema: [[Destiny.Requests.Actions.DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
 ```javascript
 {
     // Type: integer:int64
     "itemId": 0,
     // Type: integer:int64
     "characterId": 0,
-    // Type: [#/components/schemas/BungieMembershipType]
+    // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
-    // Type: [#/components/schemas/Destiny.Requests.Actions.DestinyItemActionRequest]
+    // Type: [[Destiny.Requests.Actions.DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
 }
 
 ```
 
 ### Response
-Schema: [#/components/responses/int32]
+Schema: [[int32|int32]]
 PlatformErrorCode: 200
 ```javascript
 {
     // Type: integer:int32
     "Response": 0,
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

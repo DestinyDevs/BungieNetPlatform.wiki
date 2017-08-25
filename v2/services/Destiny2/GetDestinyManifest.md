@@ -6,7 +6,7 @@ Returns the current version of the manifest as a json object.
 * **URI:** [[/Destiny2/Manifest/|https://bungie.net/Platform/Destiny2/Manifest/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -22,19 +22,19 @@ None
 GET https://bungie.net/Platform/Destiny2/Manifest/
 
 ### Response
-Schema: [#/components/responses/Destiny.Config.DestinyManifest]
+Schema: [[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Config.DestinyManifest]
+    // Type: [[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]]
     "Response": {
         // Type: string
         "version": "",
         // Type: string
         "mobileAssetContentPath": "",
-        // Type: [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition][]
+        // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
         "mobileGearAssetDataBases": [
-           // Type: [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition]
+           // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
             {
                 // Type: integer:int32
                 "version": 0,
@@ -49,7 +49,7 @@ PlatformErrorCode: 200
         // Type: Dictionary<string,string>
         "mobileGearCDN": {}
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

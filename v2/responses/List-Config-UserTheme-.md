@@ -7,9 +7,9 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Config.UserTheme][]
+    // Type: [[Config.UserTheme|Config-UserTheme]][]
     "Response": [
-       // Type: [#/components/schemas/Config.UserTheme]
+       // Type: [[Config.UserTheme|Config-UserTheme]]
         {
             // Type: integer:int32
             "userThemeId": 0,
@@ -19,7 +19,7 @@
             "userThemeDescription": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

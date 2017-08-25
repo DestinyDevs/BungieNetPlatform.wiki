@@ -2,7 +2,7 @@
 
 ## Info
 
-* **Type:** Dictionary<string,Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyLeaderboard]>>
+* **Type:** Dictionary<string,Dictionary<string,[[Destiny.HistoricalStats.DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]>>
 
 ## Properties
 Name | Type | Description

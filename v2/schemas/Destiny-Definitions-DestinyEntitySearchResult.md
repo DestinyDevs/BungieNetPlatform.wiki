@@ -10,7 +10,7 @@ I've been doing some experimenting to see what might be useful.
 Name | Type | Description
 ---- | ---- | -----------
 suggestedWords | string[] | A list of suggested words that might make for better search results,<br/>based on the text searched for.
-results | [#/components/schemas/SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>] | The items found that are matches/near matches for the searched-for term,<br/>sorted by something vaguely resembling "relevance".  Hopefully this will<br/>get better in the future.
+results | [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | The items found that are matches/near matches for the searched-for term,<br/>sorted by something vaguely resembling "relevance".  Hopefully this will<br/>get better in the future.
 
 ## Example
 ```javascript
@@ -20,17 +20,17 @@ results | [#/components/schemas/SearchResult<Destiny.Definitions.DestinyEntitySe
        // Type: string
         ""
     ],
-    // Type: [#/components/schemas/SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>]
+    // Type: [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
     "results": {
-        // Type: [#/components/schemas/Destiny.Definitions.DestinyEntitySearchResultItem][]
+        // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
         "results": [
-           // Type: [#/components/schemas/Destiny.Definitions.DestinyEntitySearchResultItem]
+           // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
             {
                 // Type: integer:uint32
                 "hash": 0,
                 // Type: string
                 "entityType": "",
-                // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+                // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
                 "displayProperties": {
                     // Type: string
                     "description": "",
@@ -49,7 +49,7 @@ results | [#/components/schemas/SearchResult<Destiny.Definitions.DestinyEntitySe
         "totalResults": 0,
         // Type: boolean
         "hasMore": false,
-        // Type: [#/components/schemas/Queries.PagedQuery]
+        // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
         "query": {
             // Type: integer:int32
             "itemsPerPage": 0,

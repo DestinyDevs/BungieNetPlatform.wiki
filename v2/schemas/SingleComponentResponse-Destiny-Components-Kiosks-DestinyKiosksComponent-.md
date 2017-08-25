@@ -7,18 +7,18 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Components.Kiosks.DestinyKiosksComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Components.Kiosks.DestinyKiosksComponent]
+    // Type: [[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]
     "data": {
-        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Components.Kiosks.DestinyKioskItem][]>
+        // Type: Dictionary<integer:uint32,[[Destiny.Components.Kiosks.DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]][]>
         "kioskItems": {}
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

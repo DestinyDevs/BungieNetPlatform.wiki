@@ -8,30 +8,30 @@
 Name | Type | Description
 ---- | ---- | -----------
 statId | string | Unique ID for this stat
-basic | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair] | Basic stat value.
-pga | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair] | Per game average for the statistic, if applicable
-weighted | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair] | Weighted value of the stat if a weight greater than 1 has been assigned.
+basic | [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Basic stat value.
+pga | [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Per game average for the statistic, if applicable
+weighted | [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Weighted value of the stat if a weight greater than 1 has been assigned.
 
 ## Example
 ```javascript
 {
     // Type: string
     "statId": "",
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
     "basic": {
         // Type: number:double
         "value": 0,
         // Type: string
         "displayValue": ""
     },
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
     "pga": {
         // Type: number:double
         "value": 0,
         // Type: string
         "displayValue": ""
     },
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
     "weighted": {
         // Type: number:double
         "value": 0,

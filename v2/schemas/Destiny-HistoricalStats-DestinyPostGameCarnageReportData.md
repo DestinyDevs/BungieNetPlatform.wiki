@@ -8,53 +8,53 @@
 Name | Type | Description
 ---- | ---- | -----------
 period | string:date-time | Date and time for the activity.
-activityDetails | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity] | Details about the activity.
-entries | [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportEntry][] | Collection of players and their data for this activity.
-teams | [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry][] | Collection of stats for the player in this activity.
+activityDetails | [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]] | Details about the activity.
+entries | [[Destiny.HistoricalStats.DestinyPostGameCarnageReportEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportEntry]][] | Collection of players and their data for this activity.
+teams | [[Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportTeamEntry]][] | Collection of stats for the player in this activity.
 
 ## Example
 ```javascript
 {
     // Type: string:date-time
     "period": "",
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
     "activityDetails": {
         // Type: integer:uint32
         "referenceId": 0,
         // Type: integer:int64
         "instanceId": 0,
-        // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+        // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
         "mode": 0,
         // Type: integer:uint32
         "activityTypeHashOverride": 0,
         // Type: boolean
         "isPrivate": false
     },
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportEntry][]
+    // Type: [[Destiny.HistoricalStats.DestinyPostGameCarnageReportEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportEntry]][]
     "entries": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportEntry]
+       // Type: [[Destiny.HistoricalStats.DestinyPostGameCarnageReportEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportEntry]]
         {
             // Type: integer:int32
             "standing": 0,
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]
             "score": {
                 // Type: string
                 "statId": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "basic": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "pga": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "weighted": {
                     // Type: number:double
                     "value": 0,
@@ -62,15 +62,15 @@ teams | [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageRepo
                     "displayValue": ""
                 }
             },
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyPlayer]
+            // Type: [[Destiny.HistoricalStats.DestinyPlayer|Destiny-HistoricalStats-DestinyPlayer]]
             "player": {
-                // Type: [#/components/schemas/User.UserInfoCard]
+                // Type: [[User.UserInfoCard|User-UserInfoCard]]
                 "destinyUserInfo": {
                     // Type: string
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [#/components/schemas/BungieMembershipType]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -83,13 +83,13 @@ teams | [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageRepo
                 "characterLevel": 0,
                 // Type: integer:int32
                 "lightLevel": 0,
-                // Type: [#/components/schemas/User.UserInfoCard]
+                // Type: [[User.UserInfoCard|User-UserInfoCard]]
                 "bungieNetUserInfo": {
                     // Type: string
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [#/components/schemas/BungieMembershipType]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -103,50 +103,50 @@ teams | [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageRepo
             },
             // Type: integer:int64
             "characterId": 0,
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "values": {},
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportExtendedData]
+            // Type: [[Destiny.HistoricalStats.DestinyPostGameCarnageReportExtendedData|Destiny-HistoricalStats-DestinyPostGameCarnageReportExtendedData]]
             "extended": {
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats][]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][]
                 "weapons": [
-                   // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats]
+                   // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
                     {
                         // Type: integer:uint32
                         "referenceId": 0,
-                        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                         "values": {}
                     }
                 ],
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         }
     ],
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry][]
+    // Type: [[Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportTeamEntry]][]
     "teams": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry]
+       // Type: [[Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportTeamEntry]]
         {
             // Type: integer:int32
             "teamId": 0,
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]
             "standing": {
                 // Type: string
                 "statId": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "basic": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "pga": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "weighted": {
                     // Type: number:double
                     "value": 0,
@@ -154,25 +154,25 @@ teams | [#/components/schemas/Destiny.HistoricalStats.DestinyPostGameCarnageRepo
                     "displayValue": ""
                 }
             },
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]
             "score": {
                 // Type: string
                 "statId": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "basic": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "pga": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "weighted": {
                     // Type: number:double
                     "value": 0,

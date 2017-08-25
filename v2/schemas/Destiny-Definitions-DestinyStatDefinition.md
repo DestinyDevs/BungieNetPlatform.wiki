@@ -48,8 +48,8 @@ which is then piped back to the UI for display in-game, but not to BNet.)
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | 
-aggregationType | [#/components/schemas/Destiny.DestinyStatAggregationType] | Stats can exist on a character or an item, and they may potentially be aggregated in different<br/>ways.  The DestinyStatAggregationType enum value indicates the way that this stat is being<br/>aggregated.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+aggregationType | [[Destiny.DestinyStatAggregationType|Destiny-DestinyStatAggregationType]] | Stats can exist on a character or an item, and they may potentially be aggregated in different<br/>ways.  The DestinyStatAggregationType enum value indicates the way that this stat is being<br/>aggregated.
 hasComputedBlock | boolean | True if the stat is computed rather than being delivered as a raw value on items.<br/><br/>For instance, the Light stat in Destiny 1 was a computed stat.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
@@ -58,7 +58,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -69,7 +69,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [#/components/schemas/Destiny.DestinyStatAggregationType]
+    // Type: [[Destiny.DestinyStatAggregationType|Destiny-DestinyStatAggregationType]]
     "aggregationType": 0,
     // Type: boolean
     "hasComputedBlock": false,

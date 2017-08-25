@@ -9,7 +9,7 @@ a given Location.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | Sadly, these don't appear to be populated anymore (ever?)
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | Sadly, these don't appear to be populated anymore (ever?)
 spawnPoint | integer:uint32 | If we had map information, this spawnPoint would be interesting.  But sadly, we don't have that info.
 destinationHash | integer:uint32 | The Destination being pointed to by this location.
 activityHash | integer:uint32 | The Activity being pointed to by this location.
@@ -18,13 +18,13 @@ activityGraphNodeHash | integer:uint32 | The Activity Graph Node being pointed t
 activityBubbleName | integer:uint32 | The Activity Bubble within the Destination.  Look this up in the DestinyDestinationDefinition's<br/>bubbles and bubbleSettings properties.
 activityPathBundle | integer:uint32 | If we had map information, this would tell us something cool about the path this location wants<br/>you to take.  I wish we had map information.
 activityPathDestination | integer:uint32 | If we had map information, this would tell us about path information related to destination<br/>on the map.  Sad.  Maybe you can do something cool with it.  Go to town man.
-navPointType | [#/components/schemas/Destiny.DestinyActivityNavPointType] | The type of Nav Point that this represents.  See the enumeration for more info.
+navPointType | [[Destiny.DestinyActivityNavPointType|Destiny-DestinyActivityNavPointType]] | The type of Nav Point that this represents.  See the enumeration for more info.
 worldPosition | integer:int32[] | Looks like it should be the position on the map, but sadly it does not look populated... yet?
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -51,7 +51,7 @@ worldPosition | integer:int32[] | Looks like it should be the position on the ma
     "activityPathBundle": 0,
     // Type: integer:uint32
     "activityPathDestination": 0,
-    // Type: [#/components/schemas/Destiny.DestinyActivityNavPointType]
+    // Type: [[Destiny.DestinyActivityNavPointType|Destiny-DestinyActivityNavPointType]]
     "navPointType": 0,
     // Type: integer:int32[]
     "worldPosition": [

@@ -13,12 +13,12 @@ Use UnlockExpressionParser to evaluate expressions using an IUnlockContext parse
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-scope | [#/components/schemas/Destiny.DestinyGatingScope] | A shortcut for determining the most restrictive gating that this expression performs.<br/>See the DestinyGatingScope enum's documentation for more details.
+scope | [[Destiny.DestinyGatingScope|Destiny-DestinyGatingScope]] | A shortcut for determining the most restrictive gating that this expression performs.<br/>See the DestinyGatingScope enum's documentation for more details.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DestinyGatingScope]
+    // Type: [[Destiny.DestinyGatingScope|Destiny-DestinyGatingScope]]
     "scope": 0
 }
 

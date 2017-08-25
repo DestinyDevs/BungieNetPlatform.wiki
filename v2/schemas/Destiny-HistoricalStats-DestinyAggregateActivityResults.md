@@ -7,18 +7,18 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activities | [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats][] | List of all activities the player has participated in.
+activities | [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][] | List of all activities the player has participated in.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats][]
+    // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
     "activities": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats]
+       // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
         {
             // Type: integer:uint32
             "activityHash": 0,
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "values": {}
         }
     ]

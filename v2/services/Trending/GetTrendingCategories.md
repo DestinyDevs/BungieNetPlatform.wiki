@@ -6,7 +6,7 @@ Returns trending items for Bungie.net, collapsed into the first page of items pe
 * **URI:** [[/Trending/Categories/|https://bungie.net/Platform/Trending/Categories/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Trending|v2/Endpoints#Trending]]
+* **Service:** [[Trending|Endpoints#Trending]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -22,23 +22,23 @@ None
 GET https://bungie.net/Platform/Trending/Categories/
 
 ### Response
-Schema: [#/components/responses/Trending.TrendingCategories]
+Schema: [[Trending.TrendingCategories|Trending-TrendingCategories]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Trending.TrendingCategories]
+    // Type: [[Trending.TrendingCategories|Trending-TrendingCategories]]
     "Response": {
-        // Type: [#/components/schemas/Trending.TrendingCategory][]
+        // Type: [[Trending.TrendingCategory|Trending-TrendingCategory]][]
         "categories": [
-           // Type: [#/components/schemas/Trending.TrendingCategory]
+           // Type: [[Trending.TrendingCategory|Trending-TrendingCategory]]
             {
                 // Type: string
                 "categoryName": "",
-                // Type: [#/components/schemas/SearchResult<Trending.TrendingEntry>]
+                // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
                 "entries": {
-                    // Type: [#/components/schemas/Trending.TrendingEntry][]
+                    // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
                     "results": [
-                       // Type: [#/components/schemas/Trending.TrendingEntry]
+                       // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]]
                         {
                             // Type: number:double
                             "weight": 0,
@@ -46,7 +46,7 @@ PlatformErrorCode: 200
                             "isFeatured": false,
                             // Type: string
                             "identifier": "",
-                            // Type: [#/components/schemas/Trending.TrendingEntryType]
+                            // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
                             "entityType": 0,
                             // Type: string
                             "displayName": "",
@@ -72,7 +72,7 @@ PlatformErrorCode: 200
                     "totalResults": 0,
                     // Type: boolean
                     "hasMore": false,
-                    // Type: [#/components/schemas/Queries.PagedQuery]
+                    // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
                     "query": {
                         // Type: integer:int32
                         "itemsPerPage": 0,
@@ -91,7 +91,7 @@ PlatformErrorCode: 200
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

@@ -7,17 +7,17 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Entities.Characters.DestinyCharacterComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Characters.DestinyCharacterComponent]
+    // Type: [[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]]
     "data": {
         // Type: integer:int64
         "membershipId": 0,
-        // Type: [#/components/schemas/BungieMembershipType]
+        // Type: [[BungieMembershipType|BungieMembershipType]]
         "membershipType": 0,
         // Type: integer:int64
         "characterId": 0,
@@ -37,11 +37,11 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
         "genderHash": 0,
         // Type: integer:uint32
         "classHash": 0,
-        // Type: [#/components/schemas/Destiny.DestinyRace]
+        // Type: [[Destiny.DestinyRace|Destiny-DestinyRace]]
         "raceType": 0,
-        // Type: [#/components/schemas/Destiny.DestinyClass]
+        // Type: [[Destiny.DestinyClass|Destiny-DestinyClass]]
         "classType": 0,
-        // Type: [#/components/schemas/Destiny.DestinyGender]
+        // Type: [[Destiny.DestinyGender|Destiny-DestinyGender]]
         "genderType": 0,
         // Type: string
         "emblemPath": "",
@@ -49,7 +49,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
         "emblemBackgroundPath": "",
         // Type: integer:uint32
         "emblemHash": 0,
-        // Type: [#/components/schemas/Destiny.DestinyProgression]
+        // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
         "levelProgression": {
             // Type: integer:uint32
             "progressionHash": 0,
@@ -79,7 +79,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
         // Type: number:float
         "percentToNextLevel": 0
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

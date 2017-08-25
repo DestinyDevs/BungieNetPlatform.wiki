@@ -9,9 +9,9 @@ Titan, Warlock, and Hunter.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-classType | [#/components/schemas/Destiny.DestinyClass] | In Destiny 1, we added a convenience Enumeration for referring to classes.  We've kept it,<br/>though mostly for posterity.  This is the enum value for this definition's class.
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | 
-genderedClassNames | Dictionary<[#/components/schemas/Destiny.DestinyGender],string> | A localized string referring to the singular form of the Class's name when referred to in gendered form.<br/>Keyed by the DestinyGender.
+classType | [[Destiny.DestinyClass|Destiny-DestinyClass]] | In Destiny 1, we added a convenience Enumeration for referring to classes.  We've kept it,<br/>though mostly for posterity.  This is the enum value for this definition's class.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+genderedClassNames | Dictionary<[[Destiny.DestinyGender|Destiny-DestinyGender]],string> | A localized string referring to the singular form of the Class's name when referred to in gendered form.<br/>Keyed by the DestinyGender.
 mentorVendorHash | integer:uint32:nullable | If the Class has a Mentor (all classes *should*), this will be the hash identifier for that Vendor if you care.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
@@ -20,9 +20,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DestinyClass]
+    // Type: [[Destiny.DestinyClass|Destiny-DestinyClass]]
     "classType": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -33,7 +33,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: Dictionary<[#/components/schemas/Destiny.DestinyGender],string>
+    // Type: Dictionary<[[Destiny.DestinyGender|Destiny-DestinyGender]],string>
     "genderedClassNames": {},
     // Type: integer:uint32:nullable
     "mentorVendorHash": 0,

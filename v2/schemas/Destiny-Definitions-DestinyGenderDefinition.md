@@ -9,8 +9,8 @@ to only be two, but we'll see what the future holds.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-genderType | [#/components/schemas/Destiny.DestinyGender] | This is a quick reference enumeration for all of the currently defined Genders.  We use the enumeration<br/>for quicker lookups in related data, like DestinyClassDefinition.genderedClassNames.
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | 
+genderType | [[Destiny.DestinyGender|Destiny-DestinyGender]] | This is a quick reference enumeration for all of the currently defined Genders.  We use the enumeration<br/>for quicker lookups in related data, like DestinyClassDefinition.genderedClassNames.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -18,9 +18,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DestinyGender]
+    // Type: [[Destiny.DestinyGender|Destiny-DestinyGender]]
     "genderType": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",

@@ -7,33 +7,33 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyClanAggregateStat][]
+    // Type: [[Destiny.HistoricalStats.DestinyClanAggregateStat|Destiny-HistoricalStats-DestinyClanAggregateStat]][]
     "Response": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyClanAggregateStat]
+       // Type: [[Destiny.HistoricalStats.DestinyClanAggregateStat|Destiny-HistoricalStats-DestinyClanAggregateStat]]
         {
-            // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+            // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
             "mode": 0,
             // Type: string
             "statId": "",
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]
             "value": {
                 // Type: string
                 "statId": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "basic": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "pga": {
                     // Type: number:double
                     "value": 0,
                     // Type: string
                     "displayValue": ""
                 },
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
                 "weighted": {
                     // Type: number:double
                     "value": 0,
@@ -43,7 +43,7 @@
             }
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

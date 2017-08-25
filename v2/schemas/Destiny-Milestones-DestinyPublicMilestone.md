@@ -12,7 +12,7 @@ those who used the Destiny 1 API.
 Name | Type | Description
 ---- | ---- | -----------
 milestoneHash | integer:uint32 | The hash identifier for the milestone.  Use it to look up the DestinyMilestoneDefinition for<br/>static data about the Milestone.
-availableQuests | [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneQuest][] | A milestone not need have even a single quest, but if there are active quests they will be returned here.
+availableQuests | [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][] | A milestone not need have even a single quest, but if there are active quests they will be returned here.
 vendorHashes | integer:uint32[] | Sometimes milestones - or activities active in milestones - will have relevant vendors.<br/>These are the vendors that are currently relevant.
 startDate | string:date-time:nullable | If known, this is the date when the Milestone started/became active.
 endDate | string:date-time:nullable | If known, this is the date when the Milestone will expire/recycle/end.
@@ -22,13 +22,13 @@ endDate | string:date-time:nullable | If known, this is the date when the Milest
 {
     // Type: integer:uint32
     "milestoneHash": 0,
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneQuest][]
+    // Type: [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][]
     "availableQuests": [
-       // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneQuest]
+       // Type: [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]]
         {
             // Type: integer:uint32
             "questItemHash": 0,
-            // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivity]
+            // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
             "activity": {
                 // Type: integer:uint32
                 "activityHash": 0,
@@ -37,18 +37,18 @@ endDate | string:date-time:nullable | If known, this is the date when the Milest
                    // Type: integer:uint32
                     0
                 ],
-                // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivityVariant][]
+                // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
                 "variants": [
-                   // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivityVariant]
+                   // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
                     {
                         // Type: integer:uint32
                         "activityHash": 0
                     }
                 ]
             },
-            // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge][]
+            // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
             "challenges": [
-               // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge]
+               // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
                 {
                     // Type: integer:uint32
                     "objectiveHash": 0,

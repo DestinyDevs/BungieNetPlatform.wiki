@@ -8,10 +8,10 @@ All damage types that are possible in the game are defined here, along with loca
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | The description of the damage type, icon etc...
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | The description of the damage type, icon etc...
 transparentIconPath | string | A variant of the icon that is transparent and colorless.
 showIcon | boolean | If TRUE, the game shows this damage type's icon.  Otherwise, it doesn't.  Whether you show it or not is up to you.
-enumValue | [#/components/schemas/Destiny.DamageType] | We have an enumeration for damage types for quick reference.  This is the current definition's damage type enum value.
+enumValue | [[Destiny.DamageType|Destiny-DamageType]] | We have an enumeration for damage types for quick reference.  This is the current definition's damage type enum value.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -19,7 +19,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -34,7 +34,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     "transparentIconPath": "",
     // Type: boolean
     "showIcon": false,
-    // Type: [#/components/schemas/Destiny.DamageType]
+    // Type: [[Destiny.DamageType|Destiny-DamageType]]
     "enumValue": 0,
     // Type: integer:uint32
     "hash": 0,

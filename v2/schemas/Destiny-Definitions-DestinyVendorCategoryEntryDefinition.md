@@ -18,7 +18,7 @@ hideFromRegularPurchase | boolean | True if this category doesn't allow purchase
 buyStringOverride | string | The localized string for making purchases from this category, if it is different from the vendor's string for purchasing.
 disabledDescription | string | If the category is disabled, this is the localized description to show.
 displayTitle | string | The localized title of the category.
-overlay | [#/components/schemas/Destiny.Definitions.DestinyVendorCategoryEntryDefinition+DestinyVendorCategoryOverlayDefinition] | If this category has an overlay prompt that should appear, this contains the details of that prompt.
+overlay | [[Destiny.Definitions.DestinyVendorCategoryEntryDefinition+DestinyVendorCategoryOverlayDefinition|Destiny-Definitions-DestinyVendorCategoryEntryDefinition+DestinyVendorCategoryOverlayDefinition]] | If this category has an overlay prompt that should appear, this contains the details of that prompt.
 
 ## Example
 ```javascript
@@ -43,7 +43,7 @@ overlay | [#/components/schemas/Destiny.Definitions.DestinyVendorCategoryEntryDe
     "disabledDescription": "",
     // Type: string
     "displayTitle": "",
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyVendorCategoryEntryDefinition+DestinyVendorCategoryOverlayDefinition]
+    // Type: [[Destiny.Definitions.DestinyVendorCategoryEntryDefinition+DestinyVendorCategoryOverlayDefinition|Destiny-Definitions-DestinyVendorCategoryEntryDefinition+DestinyVendorCategoryOverlayDefinition]]
     "overlay": {
         // Type: string
         "choiceDescription": "",

@@ -6,7 +6,7 @@ Returns a user's linked Partnerships.
 * **URI:** [[/User/{membershipId}/Partnerships/|https://bungie.net/Platform/User/{membershipId}/Partnerships/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[User|v2/Endpoints#User]]
+* **Service:** [[User|Endpoints#User]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -24,15 +24,15 @@ None
 GET https://bungie.net/Platform/User/{membershipId}/Partnerships/
 
 ### Response
-Schema: [#/components/responses/CEList<Partnerships.PublicPartnershipDetail>]
+Schema: [[CEList<Partnerships.PublicPartnershipDetail>|CEList-Partnerships-PublicPartnershipDetail-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Partnerships.PublicPartnershipDetail][]
+    // Type: [[Partnerships.PublicPartnershipDetail|Partnerships-PublicPartnershipDetail]][]
     "Response": [
-       // Type: [#/components/schemas/Partnerships.PublicPartnershipDetail]
+       // Type: [[Partnerships.PublicPartnershipDetail|Partnerships-PublicPartnershipDetail]]
         {
-            // Type: [#/components/schemas/Partnerships.PartnershipType]
+            // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
             "partnerType": 0,
             // Type: string
             "identifier": "",
@@ -42,7 +42,7 @@ PlatformErrorCode: 200
             "icon": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

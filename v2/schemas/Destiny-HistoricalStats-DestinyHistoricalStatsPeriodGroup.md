@@ -8,28 +8,28 @@
 Name | Type | Description
 ---- | ---- | -----------
 period | string:date-time | Period for the group.  If the stat periodType is day, then this will have a specific day. If the type is monthly, then<br/>this value will be the first day of the applicable month. This value is not set when the periodType is 'all time'.
-activityDetails | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity] | If the period group is for a specific activity, this property will be set.
-values | Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]> | Collection of stats for the period.
+activityDetails | [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]] | If the period group is for a specific activity, this property will be set.
+values | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]> | Collection of stats for the period.
 
 ## Example
 ```javascript
 {
     // Type: string:date-time
     "period": "",
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
     "activityDetails": {
         // Type: integer:uint32
         "referenceId": 0,
         // Type: integer:int64
         "instanceId": 0,
-        // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+        // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
         "mode": 0,
         // Type: integer:uint32
         "activityTypeHashOverride": 0,
         // Type: boolean
         "isPrivate": false
     },
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
     "values": {}
 }
 

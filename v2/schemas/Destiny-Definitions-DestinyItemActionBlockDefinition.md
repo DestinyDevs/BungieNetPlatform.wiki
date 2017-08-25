@@ -15,8 +15,8 @@ isPositive | boolean | The content has this property, however it's not entirely 
 overlayScreenName | string | If the action has an overlay screen associated with it, this is the name of that screen.<br/>Unfortunately, we cannot return the screen's data itself.
 overlayIcon | string | The icon associated with the overlay screen for the action, if any.
 requiredCooldownSeconds | integer:int32 | The number of seconds to delay before allowing this action to be performed again.
-requiredItems | [#/components/schemas/Destiny.Definitions.DestinyItemActionRequiredItemDefinition][] | If the action requires other items to exist or be destroyed, this is<br/>the list of those items and requirements.
-progressionRewards | [#/components/schemas/Destiny.Definitions.DestinyProgressionRewardDefinition][] | If performing this action earns you Progression, this is the list of progressions and values granted<br/>for those progressions by performing this action.
+requiredItems | [[Destiny.Definitions.DestinyItemActionRequiredItemDefinition|Destiny-Definitions-DestinyItemActionRequiredItemDefinition]][] | If the action requires other items to exist or be destroyed, this is<br/>the list of those items and requirements.
+progressionRewards | [[Destiny.Definitions.DestinyProgressionRewardDefinition|Destiny-Definitions-DestinyProgressionRewardDefinition]][] | If performing this action earns you Progression, this is the list of progressions and values granted<br/>for those progressions by performing this action.
 actionTypeLabel | string | The internal identifier for the action.
 requiredLocation | string | Theoretically, an item could have a localized string for a hint about the location in which<br/>the action should be performed.  In practice, no items yet have this property.
 requiredCooldownHash | integer:uint32 | The identifier hash for the Cooldown associated with this action.  We have not pulled this data yet<br/>for you to have more data to use for cooldowns.
@@ -39,9 +39,9 @@ useOnAcquire | boolean | If true, this action will be performed as soon as you e
     "overlayIcon": "",
     // Type: integer:int32
     "requiredCooldownSeconds": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyItemActionRequiredItemDefinition][]
+    // Type: [[Destiny.Definitions.DestinyItemActionRequiredItemDefinition|Destiny-Definitions-DestinyItemActionRequiredItemDefinition]][]
     "requiredItems": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyItemActionRequiredItemDefinition]
+       // Type: [[Destiny.Definitions.DestinyItemActionRequiredItemDefinition|Destiny-Definitions-DestinyItemActionRequiredItemDefinition]]
         {
             // Type: integer:int32
             "count": 0,
@@ -51,9 +51,9 @@ useOnAcquire | boolean | If true, this action will be performed as soon as you e
             "deleteOnAction": false
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyProgressionRewardDefinition][]
+    // Type: [[Destiny.Definitions.DestinyProgressionRewardDefinition|Destiny-Definitions-DestinyProgressionRewardDefinition]][]
     "progressionRewards": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyProgressionRewardDefinition]
+       // Type: [[Destiny.Definitions.DestinyProgressionRewardDefinition|Destiny-Definitions-DestinyProgressionRewardDefinition]]
         {
             // Type: integer:uint32
             "progressionMappingHash": 0,

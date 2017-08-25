@@ -6,7 +6,7 @@ Gets activity history stats for indicated character.  PREVIEW: This endpoint is 
 * **URI:** [[/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/Activities/|https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/Activities/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -16,13 +16,13 @@ Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 characterId | integer:int64 | Yes | The id of the character to retrieve.
 destinyMembershipId | integer:int64 | Yes | The Destiny membershipId of the user to retrieve.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type.
 
 ### Query String Parameters
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 count | integer:int32 | No | Number of rows to return
-mode | [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType] | No | A filter for the activity mode to be returned. None returns all activities. See the documentation for DestinyActivityModeType for valid values, and pass in string representation.
+mode | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | No | A filter for the activity mode to be returned. None returns all activities. See the documentation for DestinyActivityModeType for valid values, and pass in string representation.
 page | integer:int32 | No | Page number to return, starting with 0.
 
 ## Example
@@ -30,37 +30,37 @@ page | integer:int32 | No | Page number to return, starting with 0.
 GET https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/Activities/
 
 ### Response
-Schema: [#/components/responses/Destiny.HistoricalStats.DestinyActivityHistoryResults]
+Schema: [[Destiny.HistoricalStats.DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyActivityHistoryResults]
+    // Type: [[Destiny.HistoricalStats.DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]]
     "Response": {
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
         "activities": [
-           // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+           // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
             {
                 // Type: string:date-time
                 "period": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                 "activityDetails": {
                     // Type: integer:uint32
                     "referenceId": 0,
                     // Type: integer:int64
                     "instanceId": 0,
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                     "mode": 0,
                     // Type: integer:uint32
                     "activityTypeHashOverride": 0,
                     // Type: boolean
                     "isPrivate": false
                 },
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

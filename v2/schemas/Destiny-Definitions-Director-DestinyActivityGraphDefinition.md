@@ -21,12 +21,12 @@ on us providing that content in this definition.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-nodes | [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeDefinition][] | These represent the visual "nodes" on the map's view.  These are the activities you<br/>can click on in the map.
-artElements | [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphArtElementDefinition][] | Represents one-off/special UI elements that appear on the map.
-connections | [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphConnectionDefinition][] | Represents connections between graph nodes.  However, it lacks context that we'd need to make good use of it.
-displayObjectives | [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphDisplayObjectiveDefinition][] | Objectives can display on maps, and this is supposedly metadata for that.  I have not had the time to<br/>analyze the details of what is useful within however: we could be missing important data to make this work.<br/>Expect this property to be expanded on later if possible.
-displayProgressions | [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphDisplayProgressionDefinition][] | Progressions can also display on maps, but similarly to displayObjectives we appear to lack some required<br/>information and context right now.  We will have to look into it later and add more data if possible.
-linkedGraphs | [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphDefinition][] | Represents links between this Activity Graph and other ones.
+nodes | [[Destiny.Definitions.Director.DestinyActivityGraphNodeDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeDefinition]][] | These represent the visual "nodes" on the map's view.  These are the activities you<br/>can click on in the map.
+artElements | [[Destiny.Definitions.Director.DestinyActivityGraphArtElementDefinition|Destiny-Definitions-Director-DestinyActivityGraphArtElementDefinition]][] | Represents one-off/special UI elements that appear on the map.
+connections | [[Destiny.Definitions.Director.DestinyActivityGraphConnectionDefinition|Destiny-Definitions-Director-DestinyActivityGraphConnectionDefinition]][] | Represents connections between graph nodes.  However, it lacks context that we'd need to make good use of it.
+displayObjectives | [[Destiny.Definitions.Director.DestinyActivityGraphDisplayObjectiveDefinition|Destiny-Definitions-Director-DestinyActivityGraphDisplayObjectiveDefinition]][] | Objectives can display on maps, and this is supposedly metadata for that.  I have not had the time to<br/>analyze the details of what is useful within however: we could be missing important data to make this work.<br/>Expect this property to be expanded on later if possible.
+displayProgressions | [[Destiny.Definitions.Director.DestinyActivityGraphDisplayProgressionDefinition|Destiny-Definitions-Director-DestinyActivityGraphDisplayProgressionDefinition]][] | Progressions can also display on maps, but similarly to displayObjectives we appear to lack some required<br/>information and context right now.  We will have to look into it later and add more data if possible.
+linkedGraphs | [[Destiny.Definitions.Director.DestinyLinkedGraphDefinition|Destiny-Definitions-Director-DestinyLinkedGraphDefinition]][] | Represents links between this Activity Graph and other ones.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -34,13 +34,13 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyActivityGraphNodeDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeDefinition]][]
     "nodes": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyActivityGraphNodeDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeDefinition]]
         {
             // Type: integer:uint32
             "nodeId": 0,
-            // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+            // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
             "overrideDisplay": {
                 // Type: string
                 "description": "",
@@ -51,7 +51,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
                 // Type: boolean
                 "hasIcon": false
             },
-            // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyPositionDefinition]
+            // Type: [[Destiny.Definitions.Common.DestinyPositionDefinition|Destiny-Definitions-Common-DestinyPositionDefinition]]
             "position": {
                 // Type: integer:int32
                 "x": 0,
@@ -60,17 +60,17 @@ redacted | boolean | If this is true, then there is an entity with this identifi
                 // Type: integer:int32
                 "z": 0
             },
-            // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeFeaturingStateDefinition][]
+            // Type: [[Destiny.Definitions.Director.DestinyActivityGraphNodeFeaturingStateDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeFeaturingStateDefinition]][]
             "featuringStates": [
-               // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeFeaturingStateDefinition]
+               // Type: [[Destiny.Definitions.Director.DestinyActivityGraphNodeFeaturingStateDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeFeaturingStateDefinition]]
                 {
-                    // Type: [#/components/schemas/Destiny.ActivityGraphNodeHighlightType]
+                    // Type: [[Destiny.ActivityGraphNodeHighlightType|Destiny-ActivityGraphNodeHighlightType]]
                     "highlightType": 0
                 }
             ],
-            // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeActivityDefinition][]
+            // Type: [[Destiny.Definitions.Director.DestinyActivityGraphNodeActivityDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeActivityDefinition]][]
             "activities": [
-               // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphNodeActivityDefinition]
+               // Type: [[Destiny.Definitions.Director.DestinyActivityGraphNodeActivityDefinition|Destiny-Definitions-Director-DestinyActivityGraphNodeActivityDefinition]]
                 {
                     // Type: integer:uint32
                     "nodeActivityId": 0,
@@ -80,11 +80,11 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             ]
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphArtElementDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyActivityGraphArtElementDefinition|Destiny-Definitions-Director-DestinyActivityGraphArtElementDefinition]][]
     "artElements": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphArtElementDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyActivityGraphArtElementDefinition|Destiny-Definitions-Director-DestinyActivityGraphArtElementDefinition]]
         {
-            // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyPositionDefinition]
+            // Type: [[Destiny.Definitions.Common.DestinyPositionDefinition|Destiny-Definitions-Common-DestinyPositionDefinition]]
             "position": {
                 // Type: integer:int32
                 "x": 0,
@@ -95,9 +95,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             }
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphConnectionDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyActivityGraphConnectionDefinition|Destiny-Definitions-Director-DestinyActivityGraphConnectionDefinition]][]
     "connections": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphConnectionDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyActivityGraphConnectionDefinition|Destiny-Definitions-Director-DestinyActivityGraphConnectionDefinition]]
         {
             // Type: integer:uint32
             "sourceNodeHash": 0,
@@ -105,9 +105,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "destNodeHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphDisplayObjectiveDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyActivityGraphDisplayObjectiveDefinition|Destiny-Definitions-Director-DestinyActivityGraphDisplayObjectiveDefinition]][]
     "displayObjectives": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphDisplayObjectiveDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyActivityGraphDisplayObjectiveDefinition|Destiny-Definitions-Director-DestinyActivityGraphDisplayObjectiveDefinition]]
         {
             // Type: integer:uint32
             "id": 0,
@@ -115,9 +115,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "objectiveHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphDisplayProgressionDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyActivityGraphDisplayProgressionDefinition|Destiny-Definitions-Director-DestinyActivityGraphDisplayProgressionDefinition]][]
     "displayProgressions": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyActivityGraphDisplayProgressionDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyActivityGraphDisplayProgressionDefinition|Destiny-Definitions-Director-DestinyActivityGraphDisplayProgressionDefinition]]
         {
             // Type: integer:uint32
             "id": 0,
@@ -125,24 +125,24 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "progressionHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyLinkedGraphDefinition|Destiny-Definitions-Director-DestinyLinkedGraphDefinition]][]
     "linkedGraphs": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyLinkedGraphDefinition|Destiny-Definitions-Director-DestinyLinkedGraphDefinition]]
         {
             // Type: string
             "description": "",
             // Type: string
             "name": "",
-            // Type: [#/components/schemas/Destiny.Definitions.DestinyUnlockExpressionDefinition]
+            // Type: [[Destiny.Definitions.DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]]
             "unlockExpression": {
-                // Type: [#/components/schemas/Destiny.DestinyGatingScope]
+                // Type: [[Destiny.DestinyGatingScope|Destiny-DestinyGatingScope]]
                 "scope": 0
             },
             // Type: integer:uint32
             "linkedGraphId": 0,
-            // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition][]
+            // Type: [[Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]][]
             "linkedGraphs": [
-               // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition]
+               // Type: [[Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]]
                 {
                     // Type: integer:uint32
                     "activityGraphHash": 0

@@ -7,15 +7,15 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | Dictionary<integer:int32,[#/components/schemas/Destiny.Entities.Items.DestinyItemRenderComponent]> | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | Dictionary<integer:int32,[[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]> | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:int32,[#/components/schemas/Destiny.Entities.Items.DestinyItemRenderComponent]>
+    // Type: Dictionary<integer:int32,[[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]>
     "data": {},
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

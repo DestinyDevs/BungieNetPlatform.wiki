@@ -6,7 +6,7 @@ Returns information on the weekly clan rewards and if the clan has earned them o
 * **URI:** [[/Destiny2/Clan/{groupId}/WeeklyRewardState/|https://bungie.net/Platform/Destiny2/Clan/{groupId}/WeeklyRewardState/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -24,29 +24,29 @@ None
 GET https://bungie.net/Platform/Destiny2/Clan/{groupId}/WeeklyRewardState/
 
 ### Response
-Schema: [#/components/responses/Destiny.Milestones.DestinyMilestone]
+Schema: [[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestone]
+    // Type: [[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]]
     "Response": {
         // Type: integer:uint32
         "milestoneHash": 0,
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneQuest][]
+        // Type: [[Destiny.Milestones.DestinyMilestoneQuest|Destiny-Milestones-DestinyMilestoneQuest]][]
         "availableQuests": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneQuest]
+           // Type: [[Destiny.Milestones.DestinyMilestoneQuest|Destiny-Milestones-DestinyMilestoneQuest]]
             {
                 // Type: integer:uint32
                 "questItemHash": 0,
-                // Type: [#/components/schemas/Destiny.Quests.DestinyQuestStatus]
+                // Type: [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]]
                 "status": {
                     // Type: integer:uint32
                     "questHash": 0,
                     // Type: integer:uint32
                     "stepHash": 0,
-                    // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]
+                    // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
                     "stepObjectives": [
-                       // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress]
+                       // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                         {
                             // Type: integer:uint32
                             "objectiveHash": 0,
@@ -73,7 +73,7 @@ PlatformErrorCode: 200
                     // Type: integer:uint32:nullable
                     "vendorHash": 0
                 },
-                // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivity]
+                // Type: [[Destiny.Milestones.DestinyMilestoneActivity|Destiny-Milestones-DestinyMilestoneActivity]]
                 "activity": {
                     // Type: integer:uint32
                     "activityHash": 0,
@@ -82,19 +82,19 @@ PlatformErrorCode: 200
                        // Type: integer:uint32
                         0
                     ],
-                    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityVariant][]
+                    // Type: [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]][]
                     "variants": [
-                       // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityVariant]
+                       // Type: [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]]
                         {
                             // Type: integer:uint32
                             "activityHash": 0,
-                            // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityCompletionStatus]
+                            // Type: [[Destiny.Milestones.DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]]
                             "completionStatus": {
                                 // Type: boolean
                                 "completed": false,
-                                // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityPhase][]
+                                // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
                                 "phases": [
-                                   // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityPhase]
+                                   // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
                                     {
                                         // Type: boolean
                                         "complete": false
@@ -104,11 +104,11 @@ PlatformErrorCode: 200
                         }
                     ]
                 },
-                // Type: [#/components/schemas/Destiny.Challenges.DestinyChallengeStatus][]
+                // Type: [[Destiny.Challenges.DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]][]
                 "challenges": [
-                   // Type: [#/components/schemas/Destiny.Challenges.DestinyChallengeStatus]
+                   // Type: [[Destiny.Challenges.DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]]
                     {
-                        // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress]
+                        // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                         "objective": {
                             // Type: integer:uint32
                             "objectiveHash": 0,
@@ -132,15 +132,15 @@ PlatformErrorCode: 200
            // Type: integer:uint32
             0
         ],
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardCategory][]
+        // Type: [[Destiny.Milestones.DestinyMilestoneRewardCategory|Destiny-Milestones-DestinyMilestoneRewardCategory]][]
         "rewards": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardCategory]
+           // Type: [[Destiny.Milestones.DestinyMilestoneRewardCategory|Destiny-Milestones-DestinyMilestoneRewardCategory]]
             {
                 // Type: integer:uint32
                 "rewardCategoryHash": 0,
-                // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardEntry][]
+                // Type: [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]][]
                 "entries": [
-                   // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardEntry]
+                   // Type: [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]]
                     {
                         // Type: integer:uint32
                         "rewardEntryHash": 0,
@@ -157,7 +157,7 @@ PlatformErrorCode: 200
         // Type: string:date-time:nullable
         "endDate": ""
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

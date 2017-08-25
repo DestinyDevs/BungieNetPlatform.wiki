@@ -9,20 +9,20 @@ Represents custom data that we know about an individual variant of an activity.
 Name | Type | Description
 ---- | ---- | -----------
 activityHash | integer:uint32 | The hash for the specific variant of the activity related to this milestone.<br/>You can pull more detailed static info from the DestinyActivityDefinition, such as difficulty level.
-completionStatus | [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityCompletionStatus] | An OPTIONAL component: if it makes sense to talk about this activity variant in terms of<br/>whether or not it has been completed or what progress you have made in it, this will be returned.<br/>Otherwise, this will be NULL.
+completionStatus | [[Destiny.Milestones.DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]] | An OPTIONAL component: if it makes sense to talk about this activity variant in terms of<br/>whether or not it has been completed or what progress you have made in it, this will be returned.<br/>Otherwise, this will be NULL.
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "activityHash": 0,
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityCompletionStatus]
+    // Type: [[Destiny.Milestones.DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]]
     "completionStatus": {
         // Type: boolean
         "completed": false,
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityPhase][]
+        // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
         "phases": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityPhase]
+           // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
             {
                 // Type: boolean
                 "complete": false

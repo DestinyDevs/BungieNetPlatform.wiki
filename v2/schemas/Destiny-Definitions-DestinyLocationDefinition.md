@@ -15,7 +15,7 @@ being referred to by the Objective.
 Name | Type | Description
 ---- | ---- | -----------
 vendorHash | integer:uint32 | If the location has a Vendor on it, this is the hash identifier for that Vendor.<br/>Look them up with DestinyVendorDefinition.
-locationReleases | [#/components/schemas/Destiny.Definitions.DestinyLocationReleaseDefinition][] | A Location may refer to different specific spots in the world based on the world's current state.<br/>This is a list of those potential spots, and the data we can use at runtime to determine<br/>which one of the spots is the currently valid one.
+locationReleases | [[Destiny.Definitions.DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]][] | A Location may refer to different specific spots in the world based on the world's current state.<br/>This is a list of those potential spots, and the data we can use at runtime to determine<br/>which one of the spots is the currently valid one.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -25,11 +25,11 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 {
     // Type: integer:uint32
     "vendorHash": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyLocationReleaseDefinition][]
+    // Type: [[Destiny.Definitions.DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]][]
     "locationReleases": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyLocationReleaseDefinition]
+       // Type: [[Destiny.Definitions.DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]]
         {
-            // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+            // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
             "displayProperties": {
                 // Type: string
                 "description": "",
@@ -56,7 +56,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "activityPathBundle": 0,
             // Type: integer:uint32
             "activityPathDestination": 0,
-            // Type: [#/components/schemas/Destiny.DestinyActivityNavPointType]
+            // Type: [[Destiny.DestinyActivityNavPointType|Destiny-DestinyActivityNavPointType]]
             "navPointType": 0,
             // Type: integer:int32[]
             "worldPosition": [

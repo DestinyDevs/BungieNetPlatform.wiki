@@ -26,7 +26,7 @@ for more information.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | The title, subtitle, and icon for the activity.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | The title, subtitle, and icon for the activity.
 releaseIcon | string | If the activity has an icon associated with a specific release (such as a DLC),<br/>this is the path to that release's icon.
 releaseTime | integer:int32 | If the activity will not be visible until a specific and known time, this will be<br/>the seconds since the Epoch when it will become visible.
 activityLevel | integer:int32 | The difficulty level of the activity.
@@ -36,14 +36,14 @@ placeHash | integer:uint32 | The hash identifier for the "Place" on which this A
 activityTypeHash | integer:uint32 | The hash identifier for the Activity Type of this Activity.  You may use it to look up<br/>the DestinyActivityTypeDefinition for human readable info, but be forewarned: Playlists and<br/>many PVP Map Activities will map to generic Activity Types.  You'll have to use your knowledge<br/>of the Activity Mode being played to get more specific information about what the user is playing.
 tier | integer:int32 | The difficulty tier of the activity.
 pgcrImage | string | When Activities are completed, we generate a "Post-Game Carnage Report", or PGCR, with details about<br/>what happened in that activity (how many kills someone got, which team won, etc...)  We use this image<br/>as the background when displaying PGCR information, and often use it when we refer to the Activity in general.
-rewards | [#/components/schemas/Destiny.Definitions.DestinyActivityRewardDefinition][] | The expected possible rewards for the activity.  These rewards may or may not be accessible for an individual player<br/>based on their character state, the account state, and even the game's state overall.  But it is a useful reference<br/>for possible rewards you can earn in the activity.  These match up to rewards displayed when you hover over<br/>the Activity in the in-game Director, and often refer to Placeholder or "Dummy" items: items that tell you <br/>what you can earn in vague terms rather than what you'll specifically be earning (partly because the game<br/>doesn't even know what you'll earn specifically until you roll for it at the end)
-modifiers | [#/components/schemas/Destiny.Definitions.DestinyActivityModifierReferenceDefinition][] | Activities can have Modifiers, as defined in DestinyActivityModifierDefinition.  These are references<br/>to the modifiers that *can* be applied to that activity, along with data that we use to determine if<br/>that modifier is actually active at any given point in time.
+rewards | [[Destiny.Definitions.DestinyActivityRewardDefinition|Destiny-Definitions-DestinyActivityRewardDefinition]][] | The expected possible rewards for the activity.  These rewards may or may not be accessible for an individual player<br/>based on their character state, the account state, and even the game's state overall.  But it is a useful reference<br/>for possible rewards you can earn in the activity.  These match up to rewards displayed when you hover over<br/>the Activity in the in-game Director, and often refer to Placeholder or "Dummy" items: items that tell you <br/>what you can earn in vague terms rather than what you'll specifically be earning (partly because the game<br/>doesn't even know what you'll earn specifically until you roll for it at the end)
+modifiers | [[Destiny.Definitions.DestinyActivityModifierReferenceDefinition|Destiny-Definitions-DestinyActivityModifierReferenceDefinition]][] | Activities can have Modifiers, as defined in DestinyActivityModifierDefinition.  These are references<br/>to the modifiers that *can* be applied to that activity, along with data that we use to determine if<br/>that modifier is actually active at any given point in time.
 isPlaylist | boolean | If True, this Activity is actually a Playlist that refers to multiple possible specific Activities and Activity<br/>Modes.  For instance, a Crucible Playlist may have references to multiple Activities (Maps) with multiple Activity Modes<br/>(specific PvP gameplay modes).  If this is true, refer to the playlistItems property for the specific entries<br/>in the playlist.
-challenges | [#/components/schemas/Destiny.Definitions.DestinyActivityChallengeDefinition][] | An activity can have many Challenges, of which any subset of them may be active for play<br/>at any given period of time.  This gives the information about the challenges and data<br/>that we use to understand when they're active and what rewards they provide.<br/>Sadly, at the moment there's no central definition for challenges: much like "Skulls" were<br/>in Destiny 1, these are defined on individual activities and there can be many duplicates/near duplicates<br/>across the Destiny 2 ecosystem.  I have it in mind to centralize these in a future revision of the API, but<br/>we are out of time.
-optionalUnlockStrings | [#/components/schemas/Destiny.Definitions.DestinyActivityUnlockStringDefinition][] | If there are status strings related to the activity and based on internal state of the game, account, or character,<br/>then this will be the definition of those strings and the states needed in order for the strings to be shown.
-activityGraphList | [#/components/schemas/Destiny.Definitions.DestinyActivityGraphListEntryDefinition][] | Unfortunately, in practice this is almost never populated.  In theory, this is supposed to tell<br/>which Activity Graph to show if you bring up the director while in this activity.
-matchmaking | [#/components/schemas/Destiny.Definitions.DestinyActivityMatchmakingBlockDefinition] | This block of data provides information about the Activity's matchmaking attributes: how many people can join and such.
-guidedGame | [#/components/schemas/Destiny.Definitions.DestinyActivityGuidedBlockDefinition] | This block of data, if it exists, provides information about the guided game experience and restrictions for this<br/>activity.  If it doesn't exist, the game is not able to be played as a guided game.
+challenges | [[Destiny.Definitions.DestinyActivityChallengeDefinition|Destiny-Definitions-DestinyActivityChallengeDefinition]][] | An activity can have many Challenges, of which any subset of them may be active for play<br/>at any given period of time.  This gives the information about the challenges and data<br/>that we use to understand when they're active and what rewards they provide.<br/>Sadly, at the moment there's no central definition for challenges: much like "Skulls" were<br/>in Destiny 1, these are defined on individual activities and there can be many duplicates/near duplicates<br/>across the Destiny 2 ecosystem.  I have it in mind to centralize these in a future revision of the API, but<br/>we are out of time.
+optionalUnlockStrings | [[Destiny.Definitions.DestinyActivityUnlockStringDefinition|Destiny-Definitions-DestinyActivityUnlockStringDefinition]][] | If there are status strings related to the activity and based on internal state of the game, account, or character,<br/>then this will be the definition of those strings and the states needed in order for the strings to be shown.
+activityGraphList | [[Destiny.Definitions.DestinyActivityGraphListEntryDefinition|Destiny-Definitions-DestinyActivityGraphListEntryDefinition]][] | Unfortunately, in practice this is almost never populated.  In theory, this is supposed to tell<br/>which Activity Graph to show if you bring up the director while in this activity.
+matchmaking | [[Destiny.Definitions.DestinyActivityMatchmakingBlockDefinition|Destiny-Definitions-DestinyActivityMatchmakingBlockDefinition]] | This block of data provides information about the Activity's matchmaking attributes: how many people can join and such.
+guidedGame | [[Destiny.Definitions.DestinyActivityGuidedBlockDefinition|Destiny-Definitions-DestinyActivityGuidedBlockDefinition]] | This block of data, if it exists, provides information about the guided game experience and restrictions for this<br/>activity.  If it doesn't exist, the game is not able to be played as a guided game.
 activityModeHash | integer:uint32 | The Activity Mode for this activity.  Note that if this is a playlist, the specific playlist entry chosen<br/>will determine the actual activity mode that ends up being played.
 isPvP | boolean | If true, this activity is a PVP activity or playlist.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
@@ -53,7 +53,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -82,15 +82,15 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     "tier": 0,
     // Type: string
     "pgcrImage": "",
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityRewardDefinition][]
+    // Type: [[Destiny.Definitions.DestinyActivityRewardDefinition|Destiny-Definitions-DestinyActivityRewardDefinition]][]
     "rewards": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityRewardDefinition]
+       // Type: [[Destiny.Definitions.DestinyActivityRewardDefinition|Destiny-Definitions-DestinyActivityRewardDefinition]]
         {
             // Type: string
             "rewardText": "",
-            // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
             "rewardItems": [
-               // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+               // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
                     // Type: integer:uint32
                     "itemHash": 0,
@@ -102,9 +102,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             ]
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityModifierReferenceDefinition][]
+    // Type: [[Destiny.Definitions.DestinyActivityModifierReferenceDefinition|Destiny-Definitions-DestinyActivityModifierReferenceDefinition]][]
     "modifiers": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityModifierReferenceDefinition]
+       // Type: [[Destiny.Definitions.DestinyActivityModifierReferenceDefinition|Destiny-Definitions-DestinyActivityModifierReferenceDefinition]]
         {
             // Type: integer:uint32
             "activityModifierHash": 0
@@ -112,31 +112,31 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     ],
     // Type: boolean
     "isPlaylist": false,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityChallengeDefinition][]
+    // Type: [[Destiny.Definitions.DestinyActivityChallengeDefinition|Destiny-Definitions-DestinyActivityChallengeDefinition]][]
     "challenges": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityChallengeDefinition]
+       // Type: [[Destiny.Definitions.DestinyActivityChallengeDefinition|Destiny-Definitions-DestinyActivityChallengeDefinition]]
         {
             // Type: integer:uint32
             "objectiveHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityUnlockStringDefinition][]
+    // Type: [[Destiny.Definitions.DestinyActivityUnlockStringDefinition|Destiny-Definitions-DestinyActivityUnlockStringDefinition]][]
     "optionalUnlockStrings": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityUnlockStringDefinition]
+       // Type: [[Destiny.Definitions.DestinyActivityUnlockStringDefinition|Destiny-Definitions-DestinyActivityUnlockStringDefinition]]
         {
             // Type: string
             "displayString": ""
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityGraphListEntryDefinition][]
+    // Type: [[Destiny.Definitions.DestinyActivityGraphListEntryDefinition|Destiny-Definitions-DestinyActivityGraphListEntryDefinition]][]
     "activityGraphList": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityGraphListEntryDefinition]
+       // Type: [[Destiny.Definitions.DestinyActivityGraphListEntryDefinition|Destiny-Definitions-DestinyActivityGraphListEntryDefinition]]
         {
             // Type: integer:uint32
             "activityGraphHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityMatchmakingBlockDefinition]
+    // Type: [[Destiny.Definitions.DestinyActivityMatchmakingBlockDefinition|Destiny-Definitions-DestinyActivityMatchmakingBlockDefinition]]
     "matchmaking": {
         // Type: boolean
         "isMatchmade": false,
@@ -149,7 +149,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "requiresGuardianOath": false
     },
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityGuidedBlockDefinition]
+    // Type: [[Destiny.Definitions.DestinyActivityGuidedBlockDefinition|Destiny-Definitions-DestinyActivityGuidedBlockDefinition]]
     "guidedGame": {
         // Type: integer:int32
         "guidedMaxLobbySize": 0,

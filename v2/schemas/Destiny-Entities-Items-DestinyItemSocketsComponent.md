@@ -11,14 +11,14 @@ Sockets are a bit complex: be sure to examine the documentation on the DestinyIn
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-sockets | [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketState][] | The list of all sockets on the item, and their status information.
+sockets | [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][] | The list of all sockets on the item, and their status information.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketState][]
+    // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
     "sockets": [
-       // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketState]
+       // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
         {
             // Type: integer:uint32:nullable
             "plugHash": 0,

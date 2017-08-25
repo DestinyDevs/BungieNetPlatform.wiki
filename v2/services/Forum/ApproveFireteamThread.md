@@ -6,7 +6,7 @@ Allows the owner of a fireteam thread to approve all joined members and start a 
 * **URI:** [[/Forum/Recruit/Approve/{topicId}/|https://bungie.net/Platform/Forum/Recruit/Approve/{topicId}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** POST
-* **Service:** [[Forum|v2/Endpoints#Forum]]
+* **Service:** [[Forum|Endpoints#Forum]]
 * **Permissions:** WriteGroups, BnetWrite
 * **Officially Supported:** Yes
 
@@ -24,18 +24,18 @@ None
 POST https://bungie.net/Platform/Forum/Recruit/Approve/{topicId}/
 
 ### Response
-Schema: [#/components/responses/Messages.Responses.SaveMessageResult]
+Schema: [[Messages.Responses.SaveMessageResult|Messages-Responses-SaveMessageResult]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Messages.Responses.SaveMessageResult]
+    // Type: [[Messages.Responses.SaveMessageResult|Messages-Responses-SaveMessageResult]]
     "Response": {
         // Type: integer:int64
         "conversationId": 0,
         // Type: integer:int64
         "messageId": 0
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

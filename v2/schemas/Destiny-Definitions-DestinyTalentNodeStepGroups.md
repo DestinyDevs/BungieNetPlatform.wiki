@@ -9,24 +9,24 @@ the related enumerations for the type of properties being categorized.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-weaponPerformance | [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances] | 
-impactEffects | [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepImpactEffects] | 
-guardianAttributes | [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes] | 
-lightAbilities | [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepLightAbilities] | 
-damageTypes | [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepDamageTypes] | 
+weaponPerformance | [[Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances|Destiny-Definitions-DestinyTalentNodeStepWeaponPerformances]] | 
+impactEffects | [[Destiny.Definitions.DestinyTalentNodeStepImpactEffects|Destiny-Definitions-DestinyTalentNodeStepImpactEffects]] | 
+guardianAttributes | [[Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes|Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes]] | 
+lightAbilities | [[Destiny.Definitions.DestinyTalentNodeStepLightAbilities|Destiny-Definitions-DestinyTalentNodeStepLightAbilities]] | 
+damageTypes | [[Destiny.Definitions.DestinyTalentNodeStepDamageTypes|Destiny-Definitions-DestinyTalentNodeStepDamageTypes]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances]
+    // Type: [[Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances|Destiny-Definitions-DestinyTalentNodeStepWeaponPerformances]]
     "weaponPerformance": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepImpactEffects]
+    // Type: [[Destiny.Definitions.DestinyTalentNodeStepImpactEffects|Destiny-Definitions-DestinyTalentNodeStepImpactEffects]]
     "impactEffects": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes]
+    // Type: [[Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes|Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes]]
     "guardianAttributes": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepLightAbilities]
+    // Type: [[Destiny.Definitions.DestinyTalentNodeStepLightAbilities|Destiny-Definitions-DestinyTalentNodeStepLightAbilities]]
     "lightAbilities": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepDamageTypes]
+    // Type: [[Destiny.Definitions.DestinyTalentNodeStepDamageTypes|Destiny-Definitions-DestinyTalentNodeStepDamageTypes]]
     "damageTypes": 0
 }
 

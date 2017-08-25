@@ -10,7 +10,7 @@ Name | Type | Description
 state | boolean | 
 itemId | integer:int64 | 
 characterId | integer:int64 | 
-membershipType | [#/components/schemas/BungieMembershipType] | 
+membershipType | [[BungieMembershipType|BungieMembershipType]] | 
 
 ## Example
 ```javascript
@@ -21,7 +21,7 @@ membershipType | [#/components/schemas/BungieMembershipType] |
     "itemId": 0,
     // Type: integer:int64
     "characterId": 0,
-    // Type: [#/components/schemas/BungieMembershipType]
+    // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0
 }
 

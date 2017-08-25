@@ -7,19 +7,19 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Entities.Characters.DestinyCharacterActivitiesComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Characters.DestinyCharacterActivitiesComponent]
+    // Type: [[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]
     "data": {
         // Type: string:date-time
         "dateActivityStarted": "",
-        // Type: [#/components/schemas/Destiny.DestinyActivity][]
+        // Type: [[Destiny.DestinyActivity|Destiny-DestinyActivity]][]
         "availableActivities": [
-           // Type: [#/components/schemas/Destiny.DestinyActivity]
+           // Type: [[Destiny.DestinyActivity|Destiny-DestinyActivity]]
             {
                 // Type: integer:uint32
                 "activityHash": 0,
@@ -37,7 +37,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
                 "displayLevel": 0,
                 // Type: integer:int32:nullable
                 "recommendedLight": 0,
-                // Type: [#/components/schemas/Destiny.DestinyActivityDifficultyTier]
+                // Type: [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
                 "difficultyTier": 0
             }
         ],
@@ -48,7 +48,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
         // Type: integer:uint32
         "lastCompletedStoryHash": 0
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

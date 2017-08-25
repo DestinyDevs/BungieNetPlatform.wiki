@@ -21,14 +21,14 @@ Stat Group.  Other items will still show the default stat's name/description.
 Name | Type | Description
 ---- | ---- | -----------
 statHash | integer:uint32 | The hash identifier of the stat whose display properties are being overridden.
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | The display properties to show instead of the base DestinyStatDefinition display properties.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | The display properties to show instead of the base DestinyStatDefinition display properties.
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "statHash": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",

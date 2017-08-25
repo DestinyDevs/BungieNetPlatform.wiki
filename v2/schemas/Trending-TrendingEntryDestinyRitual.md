@@ -13,8 +13,8 @@ title | string |
 subtitle | string | 
 dateStart | string:date-time:nullable | 
 dateEnd | string:date-time:nullable | 
-milestoneDetails | [#/components/schemas/Destiny.Milestones.DestinyPublicMilestone] | A destiny event does not necessarily have a related Milestone, but if it does the details<br/>will be returned here.
-eventContent | [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent] | A destiny event will not necessarily have milestone "custom content", but if it does<br/>the details will be here.
+milestoneDetails | [[Destiny.Milestones.DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]] | A destiny event does not necessarily have a related Milestone, but if it does the details<br/>will be returned here.
+eventContent | [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]] | A destiny event will not necessarily have milestone "custom content", but if it does<br/>the details will be here.
 
 ## Example
 ```javascript
@@ -31,17 +31,17 @@ eventContent | [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
     "dateStart": "",
     // Type: string:date-time:nullable
     "dateEnd": "",
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestone]
+    // Type: [[Destiny.Milestones.DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]
     "milestoneDetails": {
         // Type: integer:uint32
         "milestoneHash": 0,
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneQuest][]
+        // Type: [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][]
         "availableQuests": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneQuest]
+           // Type: [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]]
             {
                 // Type: integer:uint32
                 "questItemHash": 0,
-                // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivity]
+                // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
                 "activity": {
                     // Type: integer:uint32
                     "activityHash": 0,
@@ -50,18 +50,18 @@ eventContent | [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
                        // Type: integer:uint32
                         0
                     ],
-                    // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivityVariant][]
+                    // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
                     "variants": [
-                       // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivityVariant]
+                       // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
                         {
                             // Type: integer:uint32
                             "activityHash": 0
                         }
                     ]
                 },
-                // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge][]
+                // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
                 "challenges": [
-                   // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge]
+                   // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
                     {
                         // Type: integer:uint32
                         "objectiveHash": 0,
@@ -81,7 +81,7 @@ eventContent | [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
         // Type: string:date-time:nullable
         "endDate": ""
     },
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
+    // Type: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
     "eventContent": {
         // Type: string
         "about": "",
@@ -92,9 +92,9 @@ eventContent | [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
            // Type: string
             ""
         ],
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory][]
+        // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
         "itemCategories": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory]
+           // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
             {
                 // Type: string
                 "title": "",

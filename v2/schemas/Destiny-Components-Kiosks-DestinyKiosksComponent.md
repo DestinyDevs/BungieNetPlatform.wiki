@@ -17,12 +17,12 @@ the latest version of the content manifest databases before using this data.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-kioskItems | Dictionary<integer:uint32,[#/components/schemas/Destiny.Components.Kiosks.DestinyKioskItem][]> | A dictionary keyed by the Kiosk Vendor's hash identifier (use it to look up the DestinyVendorDefinition<br/>for the relevant kiosk vendor), and whose value is a list of all the items that the user can "see" in<br/>the Kiosk, and any other interesting metadata.
+kioskItems | Dictionary<integer:uint32,[[Destiny.Components.Kiosks.DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]][]> | A dictionary keyed by the Kiosk Vendor's hash identifier (use it to look up the DestinyVendorDefinition<br/>for the relevant kiosk vendor), and whose value is a list of all the items that the user can "see" in<br/>the Kiosk, and any other interesting metadata.
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Components.Kiosks.DestinyKioskItem][]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Components.Kiosks.DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]][]>
     "kioskItems": {}
 }
 

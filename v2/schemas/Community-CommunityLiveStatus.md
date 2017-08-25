@@ -10,12 +10,12 @@ Name | Type | Description
 dateStatusUpdated | string:date-time | 
 url | string | 
 partnershipIdentifier | string | 
-partnershipType | [#/components/schemas/Partnerships.PartnershipType] | 
+partnershipType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | 
 thumbnail | string | 
 thumbnailSmall | string | 
 thumbnailLarge | string | 
 destinyCharacterId | integer:int64 | 
-userInfo | [#/components/schemas/User.UserInfoCard] | 
+userInfo | [[User.UserInfoCard|User-UserInfoCard]] | 
 currentActivityHash | integer:uint32 | 
 dateLastPlayed | string:date-time | 
 dateStreamStarted | string:date-time | 
@@ -39,7 +39,7 @@ isSubscribable | boolean |
     "url": "",
     // Type: string
     "partnershipIdentifier": "",
-    // Type: [#/components/schemas/Partnerships.PartnershipType]
+    // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
     "partnershipType": 0,
     // Type: string
     "thumbnail": "",
@@ -49,13 +49,13 @@ isSubscribable | boolean |
     "thumbnailLarge": "",
     // Type: integer:int64
     "destinyCharacterId": 0,
-    // Type: [#/components/schemas/User.UserInfoCard]
+    // Type: [[User.UserInfoCard|User-UserInfoCard]]
     "userInfo": {
         // Type: string
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [#/components/schemas/BungieMembershipType]
+        // Type: [[BungieMembershipType|BungieMembershipType]]
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,

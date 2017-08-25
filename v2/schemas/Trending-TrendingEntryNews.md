@@ -7,12 +7,12 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-article | [#/components/schemas/Content.ContentItemPublicContract] | 
+article | [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Content.ContentItemPublicContract]
+    // Type: [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]]
     "article": {
         // Type: integer:int64
         "contentId": 0,
@@ -32,7 +32,7 @@ article | [#/components/schemas/Content.ContentItemPublicContract] |
         "minimumAge": 0,
         // Type: string
         "ratingImagePath": "",
-        // Type: [#/components/schemas/User.GeneralUser]
+        // Type: [[User.GeneralUser|User-GeneralUser]]
         "author": {
             // Type: integer:int64
             "membershipId": 0,
@@ -60,15 +60,15 @@ article | [#/components/schemas/Content.ContentItemPublicContract] |
             "lastUpdate": "",
             // Type: integer:int64:nullable
             "legacyPortalUID": 0,
-            // Type: [#/components/schemas/User.UserToUserContext]
+            // Type: [[User.UserToUserContext|User-UserToUserContext]]
             "context": {
                 // Type: boolean
                 "isFollowing": false,
-                // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable
@@ -111,9 +111,9 @@ article | [#/components/schemas/Content.ContentItemPublicContract] |
         "autoEnglishPropertyFallback": false,
         // Type: Dictionary<string,object>
         "properties": {},
-        // Type: [#/components/schemas/Content.ContentRepresentation][]
+        // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]][]
         "representations": [
-           // Type: [#/components/schemas/Content.ContentRepresentation]
+           // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]]
             {
                 // Type: string
                 "name": "",
@@ -128,7 +128,7 @@ article | [#/components/schemas/Content.ContentItemPublicContract] |
            // Type: string
             ""
         ],
-        // Type: [#/components/schemas/Content.CommentSummary]
+        // Type: [[Content.CommentSummary|Content-CommentSummary]]
         "commentSummary": {
             // Type: integer:int64
             "topicId": 0,

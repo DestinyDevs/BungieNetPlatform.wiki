@@ -8,14 +8,14 @@
 Name | Type | Description
 ---- | ---- | -----------
 activityHash | integer:uint32 | Hash ID that can be looked up in the DestinyActivityTable.
-values | Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]> | Collection of stats for the player in this activity.
+values | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]> | Collection of stats for the player in this activity.
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "activityHash": 0,
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
     "values": {}
 }
 

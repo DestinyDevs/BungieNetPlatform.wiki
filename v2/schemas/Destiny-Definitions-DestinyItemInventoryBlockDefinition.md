@@ -16,7 +16,7 @@ recoveryBucketTypeHash | integer:uint32 | If the item is picked up by the lost l
 tierTypeHash | integer:uint32 | The hash identifier for the Tier Type of the item, use to look up its DestinyItemTierTypeDefinition<br/>if you need to show localized data for the item's tier.
 isInstanceItem | boolean | If TRUE, this item is instanced.  Otherwise, it is a generic item that merely has a quantity in a stack (like Glimmer).
 tierTypeName | string | The localized name of the tier type, which is a useful shortcut so you don't have to look up the definition every <br/>time.  However, it's mostly a holdover from days before we had a DestinyItemTierTypeDefinition to refer to.
-tierType | [#/components/schemas/Destiny.TierType] | The enumeration matching the tier type of the item to known values, again for convenience sake.
+tierType | [[Destiny.TierType|Destiny-TierType]] | The enumeration matching the tier type of the item to known values, again for convenience sake.
 
 ## Example
 ```javascript
@@ -35,7 +35,7 @@ tierType | [#/components/schemas/Destiny.TierType] | The enumeration matching th
     "isInstanceItem": false,
     // Type: string
     "tierTypeName": "",
-    // Type: [#/components/schemas/Destiny.TierType]
+    // Type: [[Destiny.TierType|Destiny-TierType]]
     "tierType": 0
 }
 

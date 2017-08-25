@@ -10,12 +10,12 @@ exists as a placeholder for when such a pipeline exists (if it ever will)
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-position | [#/components/schemas/Destiny.Definitions.Common.DestinyPositionDefinition] | The position on the map of the art element.
+position | [[Destiny.Definitions.Common.DestinyPositionDefinition|Destiny-Definitions-Common-DestinyPositionDefinition]] | The position on the map of the art element.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyPositionDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyPositionDefinition|Destiny-Definitions-Common-DestinyPositionDefinition]]
     "position": {
         // Type: integer:int32
         "x": 0,

@@ -6,7 +6,7 @@ Gets the Live Streaming status of a particular Account and Membership Type.
 * **URI:** [[/CommunityContent/Live/Users/{partnershipType}/{membershipType}/{membershipId}/|https://bungie.net/Platform/CommunityContent/Live/Users/{partnershipType}/{membershipType}/{membershipId}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[CommunityContent|v2/Endpoints#CommunityContent]]
+* **Service:** [[CommunityContent|Endpoints#CommunityContent]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -15,8 +15,8 @@ Gets the Live Streaming status of a particular Account and Membership Type.
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 membershipId | integer:int64 | Yes | The membershipId related to that type.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | The type of account for which info will be extracted.
-partnershipType | [#/components/schemas/Partnerships.PartnershipType] | Yes | The type of partnership for which info will be extracted.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | The type of account for which info will be extracted.
+partnershipType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | Yes | The type of partnership for which info will be extracted.
 
 ### Query String Parameters
 None
@@ -26,11 +26,11 @@ None
 GET https://bungie.net/Platform/CommunityContent/Live/Users/{partnershipType}/{membershipType}/{membershipId}/
 
 ### Response
-Schema: [#/components/responses/Community.CommunityLiveStatus]
+Schema: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Community.CommunityLiveStatus]
+    // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
     "Response": {
         // Type: string:date-time
         "dateStatusUpdated": "",
@@ -38,7 +38,7 @@ PlatformErrorCode: 200
         "url": "",
         // Type: string
         "partnershipIdentifier": "",
-        // Type: [#/components/schemas/Partnerships.PartnershipType]
+        // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
         "partnershipType": 0,
         // Type: string
         "thumbnail": "",
@@ -48,13 +48,13 @@ PlatformErrorCode: 200
         "thumbnailLarge": "",
         // Type: integer:int64
         "destinyCharacterId": 0,
-        // Type: [#/components/schemas/User.UserInfoCard]
+        // Type: [[User.UserInfoCard|User-UserInfoCard]]
         "userInfo": {
             // Type: string
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [#/components/schemas/BungieMembershipType]
+            // Type: [[BungieMembershipType|BungieMembershipType]]
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -88,7 +88,7 @@ PlatformErrorCode: 200
         // Type: boolean
         "isSubscribable": false
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

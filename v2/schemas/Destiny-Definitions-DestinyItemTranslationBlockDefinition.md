@@ -10,10 +10,10 @@ Name | Type | Description
 ---- | ---- | -----------
 weaponPatternIdentifier | string | 
 weaponPatternHash | integer:uint32 | 
-defaultDyes | [#/components/schemas/Destiny.DyeReference][] | 
-lockedDyes | [#/components/schemas/Destiny.DyeReference][] | 
-customDyes | [#/components/schemas/Destiny.DyeReference][] | 
-arrangements | [#/components/schemas/Destiny.Definitions.DestinyGearArtArrangementReference][] | 
+defaultDyes | [[Destiny.DyeReference|Destiny-DyeReference]][] | 
+lockedDyes | [[Destiny.DyeReference|Destiny-DyeReference]][] | 
+customDyes | [[Destiny.DyeReference|Destiny-DyeReference]][] | 
+arrangements | [[Destiny.Definitions.DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]][] | 
 hasGeometry | boolean | 
 
 ## Example
@@ -23,9 +23,9 @@ hasGeometry | boolean |
     "weaponPatternIdentifier": "",
     // Type: integer:uint32
     "weaponPatternHash": 0,
-    // Type: [#/components/schemas/Destiny.DyeReference][]
+    // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
     "defaultDyes": [
-       // Type: [#/components/schemas/Destiny.DyeReference]
+       // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
         {
             // Type: integer:uint32
             "channelHash": 0,
@@ -33,9 +33,9 @@ hasGeometry | boolean |
             "dyeHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.DyeReference][]
+    // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
     "lockedDyes": [
-       // Type: [#/components/schemas/Destiny.DyeReference]
+       // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
         {
             // Type: integer:uint32
             "channelHash": 0,
@@ -43,9 +43,9 @@ hasGeometry | boolean |
             "dyeHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.DyeReference][]
+    // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
     "customDyes": [
-       // Type: [#/components/schemas/Destiny.DyeReference]
+       // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
         {
             // Type: integer:uint32
             "channelHash": 0,
@@ -53,9 +53,9 @@ hasGeometry | boolean |
             "dyeHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyGearArtArrangementReference][]
+    // Type: [[Destiny.Definitions.DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]][]
     "arrangements": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyGearArtArrangementReference]
+       // Type: [[Destiny.Definitions.DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]]
         {
             // Type: integer:uint32
             "classHash": 0,

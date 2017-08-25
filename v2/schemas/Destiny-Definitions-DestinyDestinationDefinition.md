@@ -13,12 +13,12 @@ For instance, a Place might be Earth where a Destination might be Bellevue, Wash
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | 
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
 placeHash | integer:uint32 | The place that "owns" this Destination.  Use this hash to look up the DestinyPlaceDefinition.
 defaultFreeroamActivityHash | integer:uint32 | If this Destination has a default Free-Roam activity, this is the hash for that Activity.<br/>Use it to look up the DestinyActivityDefintion.
-activityGraphEntries | [#/components/schemas/Destiny.Definitions.DestinyActivityGraphListEntryDefinition][] | If the Destination has default Activity Graphs (i.e. "Map") that should be shown<br/>in the director, this is the list of those Graphs.  At most, only one should be active<br/>at any given time for a Destination: these would represent, for example, different<br/>variants on a Map if the Destination is changing on a macro level based on game state.
-bubbleSettings | [#/components/schemas/Destiny.Definitions.DestinyDestinationBubbleSettingDefinition][] | A Destination may have many "Bubbles" zones with human readable properties.<br/><br/>We don't get as much info as I'd like about them - I'd love to return info like <br/>where on the map they are located - but at least this gives you the name of those bubbles.<br/>bubbleSettings and bubbles both have the identical number of entries, and you should<br/>match up their indexes to provide matching bubble and bubbleSettings data.
-bubbles | [#/components/schemas/Destiny.Definitions.DestinyBubbleDefinition][] | This provides the unique identifiers for every bubble in the destination<br/>(only guaranteed unique within the destination), and any intrinsic properties of the bubble.<br/><br/>bubbleSettings and bubbles both have the identical number of entries, and you should<br/>match up their indexes to provide matching bubble and bubbleSettings data.
+activityGraphEntries | [[Destiny.Definitions.DestinyActivityGraphListEntryDefinition|Destiny-Definitions-DestinyActivityGraphListEntryDefinition]][] | If the Destination has default Activity Graphs (i.e. "Map") that should be shown<br/>in the director, this is the list of those Graphs.  At most, only one should be active<br/>at any given time for a Destination: these would represent, for example, different<br/>variants on a Map if the Destination is changing on a macro level based on game state.
+bubbleSettings | [[Destiny.Definitions.DestinyDestinationBubbleSettingDefinition|Destiny-Definitions-DestinyDestinationBubbleSettingDefinition]][] | A Destination may have many "Bubbles" zones with human readable properties.<br/><br/>We don't get as much info as I'd like about them - I'd love to return info like <br/>where on the map they are located - but at least this gives you the name of those bubbles.<br/>bubbleSettings and bubbles both have the identical number of entries, and you should<br/>match up their indexes to provide matching bubble and bubbleSettings data.
+bubbles | [[Destiny.Definitions.DestinyBubbleDefinition|Destiny-Definitions-DestinyBubbleDefinition]][] | This provides the unique identifiers for every bubble in the destination<br/>(only guaranteed unique within the destination), and any intrinsic properties of the bubble.<br/><br/>bubbleSettings and bubbles both have the identical number of entries, and you should<br/>match up their indexes to provide matching bubble and bubbleSettings data.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -26,7 +26,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -41,19 +41,19 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     "placeHash": 0,
     // Type: integer:uint32
     "defaultFreeroamActivityHash": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityGraphListEntryDefinition][]
+    // Type: [[Destiny.Definitions.DestinyActivityGraphListEntryDefinition|Destiny-Definitions-DestinyActivityGraphListEntryDefinition]][]
     "activityGraphEntries": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyActivityGraphListEntryDefinition]
+       // Type: [[Destiny.Definitions.DestinyActivityGraphListEntryDefinition|Destiny-Definitions-DestinyActivityGraphListEntryDefinition]]
         {
             // Type: integer:uint32
             "activityGraphHash": 0
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyDestinationBubbleSettingDefinition][]
+    // Type: [[Destiny.Definitions.DestinyDestinationBubbleSettingDefinition|Destiny-Definitions-DestinyDestinationBubbleSettingDefinition]][]
     "bubbleSettings": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyDestinationBubbleSettingDefinition]
+       // Type: [[Destiny.Definitions.DestinyDestinationBubbleSettingDefinition|Destiny-Definitions-DestinyDestinationBubbleSettingDefinition]]
         {
-            // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+            // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
             "displayProperties": {
                 // Type: string
                 "description": "",
@@ -66,9 +66,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             }
         }
     ],
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyBubbleDefinition][]
+    // Type: [[Destiny.Definitions.DestinyBubbleDefinition|Destiny-Definitions-DestinyBubbleDefinition]][]
     "bubbles": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyBubbleDefinition]
+       // Type: [[Destiny.Definitions.DestinyBubbleDefinition|Destiny-Definitions-DestinyBubbleDefinition]]
         {
             // Type: integer:uint32
             "hash": 0

@@ -7,11 +7,11 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Partnerships.PublicPartnershipDetail][]
+    // Type: [[Partnerships.PublicPartnershipDetail|Partnerships-PublicPartnershipDetail]][]
     "Response": [
-       // Type: [#/components/schemas/Partnerships.PublicPartnershipDetail]
+       // Type: [[Partnerships.PublicPartnershipDetail|Partnerships-PublicPartnershipDetail]]
         {
-            // Type: [#/components/schemas/Partnerships.PartnershipType]
+            // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
             "partnerType": 0,
             // Type: string
             "identifier": "",
@@ -21,7 +21,7 @@
             "icon": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

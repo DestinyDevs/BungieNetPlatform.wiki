@@ -8,18 +8,18 @@
 Name | Type | Description
 ---- | ---- | -----------
 tagText | string | 
-ignoreStatus | [#/components/schemas/Ignores.IgnoreResponse] | 
+ignoreStatus | [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]] | 
 
 ## Example
 ```javascript
 {
     // Type: string
     "tagText": "",
-    // Type: [#/components/schemas/Ignores.IgnoreResponse]
+    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [#/components/schemas/Ignores.IgnoreStatus]
+        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
         "ignoreFlags": 0
     }
 }

@@ -11,7 +11,7 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
+    // Type: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
     "Response": {
         // Type: string
         "about": "",
@@ -22,9 +22,9 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
            // Type: string
             ""
         ],
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory][]
+        // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
         "itemCategories": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory]
+           // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
             {
                 // Type: string
                 "title": "",
@@ -36,7 +36,7 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

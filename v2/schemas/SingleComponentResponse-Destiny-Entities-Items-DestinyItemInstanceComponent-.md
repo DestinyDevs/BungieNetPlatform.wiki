@@ -7,19 +7,19 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Entities.Items.DestinyItemInstanceComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemInstanceComponent]
+    // Type: [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
     "data": {
-        // Type: [#/components/schemas/Destiny.DamageType]
+        // Type: [[Destiny.DamageType|Destiny-DamageType]]
         "damageType": 0,
         // Type: integer:uint32:nullable
         "damageTypeHash": 0,
-        // Type: [#/components/schemas/Destiny.DestinyStat]
+        // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
         "primaryStat": {
             // Type: integer:uint32
             "statHash": 0,
@@ -43,10 +43,10 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
            // Type: integer:uint32
             0
         ],
-        // Type: [#/components/schemas/Destiny.EquipFailureReason]
+        // Type: [[Destiny.EquipFailureReason|Destiny-EquipFailureReason]]
         "cannotEquipReason": 0
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

@@ -10,7 +10,7 @@ but hey you do you.
 Name | Type | Description
 ---- | ---- | -----------
 membershipId | integer:int64 | Every Destiny Profile has a membershipId.  This is provided on the character as well for convenience.
-membershipType | [#/components/schemas/BungieMembershipType] | membershipType tells you the platform on which the character plays.<br/>Examine the BungieMembershipType enumeration for possible values.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | membershipType tells you the platform on which the character plays.<br/>Examine the BungieMembershipType enumeration for possible values.
 characterId | integer:int64 | The unique identifier for the character.
 dateLastPlayed | string:date-time | The last date that the user played Destiny.
 minutesPlayedThisSession | integer:int64 | If the user is currently playing, this is how long they've been playing.
@@ -20,13 +20,13 @@ stats | Dictionary<integer:uint32,integer:int32> | Your character's stats, such 
 raceHash | integer:uint32 | Use this hash to look up the character's DestinyRaceDefinition.
 genderHash | integer:uint32 | Use this hash to look up the character's DestinyGenderDefinition.
 classHash | integer:uint32 | Use this hash to look up the character's DestinyClassDefinition.
-raceType | [#/components/schemas/Destiny.DestinyRace] | Mostly for historical purposes at this point, this is an enumeration for the character's race.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
-classType | [#/components/schemas/Destiny.DestinyClass] | Mostly for historical purposes at this point, this is an enumeration for the character's class.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
-genderType | [#/components/schemas/Destiny.DestinyGender] | Mostly for historical purposes at this point, this is an enumeration for the character's Gender.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.  And yeah, it's an enumeration and not a boolean.  Fight me.
+raceType | [[Destiny.DestinyRace|Destiny-DestinyRace]] | Mostly for historical purposes at this point, this is an enumeration for the character's race.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
+classType | [[Destiny.DestinyClass|Destiny-DestinyClass]] | Mostly for historical purposes at this point, this is an enumeration for the character's class.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
+genderType | [[Destiny.DestinyGender|Destiny-DestinyGender]] | Mostly for historical purposes at this point, this is an enumeration for the character's Gender.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.  And yeah, it's an enumeration and not a boolean.  Fight me.
 emblemPath | string | A shortcut path to the user's currently equipped emblem image.  If you're just showing summary<br/>info for a user, this is more convenient than examining their equipped emblem and looking up the definition.
 emblemBackgroundPath | string | A shortcut path to the user's currently equipped emblem background image.  If you're just showing summary<br/>info for a user, this is more convenient than examining their equipped emblem and looking up the definition.
 emblemHash | integer:uint32 | The hash of the currently equipped emblem for the user.  Can be used to look up the DestinyInventoryItemDefinition.
-levelProgression | [#/components/schemas/Destiny.DestinyProgression] | The progression that indicates your character's level.  Not their light level, but their<br/>character level: you know, the thing you max out a couple hours in and then ignore for<br/>the sake of light level.
+levelProgression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | The progression that indicates your character's level.  Not their light level, but their<br/>character level: you know, the thing you max out a couple hours in and then ignore for<br/>the sake of light level.
 baseCharacterLevel | integer:int32 | The "base" level of your character, not accounting for any light level.
 percentToNextLevel | number:float | A number between 0 and 100, indicating the whole and fractional % remaining to get to<br/>the next character level.
 
@@ -35,7 +35,7 @@ percentToNextLevel | number:float | A number between 0 and 100, indicating the w
 {
     // Type: integer:int64
     "membershipId": 0,
-    // Type: [#/components/schemas/BungieMembershipType]
+    // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
     // Type: integer:int64
     "characterId": 0,
@@ -55,11 +55,11 @@ percentToNextLevel | number:float | A number between 0 and 100, indicating the w
     "genderHash": 0,
     // Type: integer:uint32
     "classHash": 0,
-    // Type: [#/components/schemas/Destiny.DestinyRace]
+    // Type: [[Destiny.DestinyRace|Destiny-DestinyRace]]
     "raceType": 0,
-    // Type: [#/components/schemas/Destiny.DestinyClass]
+    // Type: [[Destiny.DestinyClass|Destiny-DestinyClass]]
     "classType": 0,
-    // Type: [#/components/schemas/Destiny.DestinyGender]
+    // Type: [[Destiny.DestinyGender|Destiny-DestinyGender]]
     "genderType": 0,
     // Type: string
     "emblemPath": "",
@@ -67,7 +67,7 @@ percentToNextLevel | number:float | A number between 0 and 100, indicating the w
     "emblemBackgroundPath": "",
     // Type: integer:uint32
     "emblemHash": 0,
-    // Type: [#/components/schemas/Destiny.DestinyProgression]
+    // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
     "levelProgression": {
         // Type: integer:uint32
         "progressionHash": 0,

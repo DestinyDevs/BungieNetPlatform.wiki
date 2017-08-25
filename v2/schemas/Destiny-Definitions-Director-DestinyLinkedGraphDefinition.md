@@ -10,9 +10,9 @@ Name | Type | Description
 ---- | ---- | -----------
 description | string | 
 name | string | 
-unlockExpression | [#/components/schemas/Destiny.Definitions.DestinyUnlockExpressionDefinition] | 
+unlockExpression | [[Destiny.Definitions.DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]] | 
 linkedGraphId | integer:uint32 | 
-linkedGraphs | [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition][] | 
+linkedGraphs | [[Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]][] | 
 overview | string | 
 
 ## Example
@@ -22,16 +22,16 @@ overview | string |
     "description": "",
     // Type: string
     "name": "",
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyUnlockExpressionDefinition]
+    // Type: [[Destiny.Definitions.DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]]
     "unlockExpression": {
-        // Type: [#/components/schemas/Destiny.DestinyGatingScope]
+        // Type: [[Destiny.DestinyGatingScope|Destiny-DestinyGatingScope]]
         "scope": 0
     },
     // Type: integer:uint32
     "linkedGraphId": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition][]
+    // Type: [[Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]][]
     "linkedGraphs": [
-       // Type: [#/components/schemas/Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition]
+       // Type: [[Destiny.Definitions.Director.DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]]
         {
             // Type: integer:uint32
             "activityGraphHash": 0

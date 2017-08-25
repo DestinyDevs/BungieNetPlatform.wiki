@@ -7,17 +7,17 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketsComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketsComponent]
+    // Type: [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
     "data": {
-        // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketState][]
+        // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
         "sockets": [
-           // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemSocketState]
+           // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
             {
                 // Type: integer:uint32:nullable
                 "plugHash": 0,
@@ -36,7 +36,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
             }
         ]
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

@@ -10,16 +10,16 @@ specific quest rewards that can be earned.
 Name | Type | Description
 ---- | ---- | -----------
 rewardCategoryHash | integer:uint32 | Look up the relevant DestinyMilestoneDefinition, and then use rewardCategoryHash to look up the<br/>category info in DestinyMilestoneDefinition.rewards.
-entries | [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardEntry][] | The individual reward entries for this category, and their status.
+entries | [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]][] | The individual reward entries for this category, and their status.
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "rewardCategoryHash": 0,
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardEntry][]
+    // Type: [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]][]
     "entries": [
-       // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneRewardEntry]
+       // Type: [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]]
         {
             // Type: integer:uint32
             "rewardEntryHash": 0,

@@ -10,22 +10,22 @@ for caveats).
 Name | Type | Description
 ---- | ---- | -----------
 stepName | string | Very rarely, Progressions will have localized text describing the Level of the progression.<br/>This will be that localized text, if it exists.  Otherwise, the standard appears to be<br/>to simply show the level numerically.
-displayEffectType | [#/components/schemas/Destiny.DestinyProgressionStepDisplayEffect] | This appears to be, when you "level up", whether a visual effect will display and on what entity.<br/>See DestinyProgressionStepDisplayEffect for slightly more info.
+displayEffectType | [[Destiny.DestinyProgressionStepDisplayEffect|Destiny-DestinyProgressionStepDisplayEffect]] | This appears to be, when you "level up", whether a visual effect will display and on what entity.<br/>See DestinyProgressionStepDisplayEffect for slightly more info.
 progressTotal | integer:int32 | The total amount of progression points/"experience" you will need to initially reach this step.<br/>If this is the last step and the progression is repeating indefinitely (DestinyProgressionDefinition.repeatLastStep),<br/>this will also be the progress needed to level it up further by repeating this step again.
-rewardItems | [#/components/schemas/Destiny.DestinyItemQuantity][] | A listing of items rewarded as a result of reaching this level.
+rewardItems | [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][] | A listing of items rewarded as a result of reaching this level.
 
 ## Example
 ```javascript
 {
     // Type: string
     "stepName": "",
-    // Type: [#/components/schemas/Destiny.DestinyProgressionStepDisplayEffect]
+    // Type: [[Destiny.DestinyProgressionStepDisplayEffect|Destiny-DestinyProgressionStepDisplayEffect]]
     "displayEffectType": 0,
     // Type: integer:int32
     "progressTotal": 0,
-    // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+    // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
     "rewardItems": [
-       // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+       // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
         {
             // Type: integer:uint32
             "itemHash": 0,

@@ -7,200 +7,200 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-mergedDeletedCharacters | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged] | 
-mergedAllCharacters | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged] | 
-characters | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPerCharacter][] | 
+mergedDeletedCharacters | [[Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged|Destiny-HistoricalStats-DestinyHistoricalStatsWithMerged]] | 
+mergedAllCharacters | [[Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged|Destiny-HistoricalStats-DestinyHistoricalStatsWithMerged]] | 
+characters | [[Destiny.HistoricalStats.DestinyHistoricalStatsPerCharacter|Destiny-HistoricalStats-DestinyHistoricalStatsPerCharacter]][] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged|Destiny-HistoricalStats-DestinyHistoricalStatsWithMerged]]
     "mergedDeletedCharacters": {
-        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]>
+        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
         "results": {},
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]
         "merged": {
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTime": {},
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTimeTier1": {},
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTimeTier2": {},
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTimeTier3": {},
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
             "daily": [
-               // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+               // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
                 {
                     // Type: string:date-time
                     "period": "",
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                     "activityDetails": {
                         // Type: integer:uint32
                         "referenceId": 0,
                         // Type: integer:int64
                         "instanceId": 0,
-                        // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                        // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                         "mode": 0,
                         // Type: integer:uint32
                         "activityTypeHashOverride": 0,
                         // Type: boolean
                         "isPrivate": false
                     },
-                    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                     "values": {}
                 }
             ],
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
             "monthly": [
-               // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+               // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
                 {
                     // Type: string:date-time
                     "period": "",
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                     "activityDetails": {
                         // Type: integer:uint32
                         "referenceId": 0,
                         // Type: integer:int64
                         "instanceId": 0,
-                        // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                        // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                         "mode": 0,
                         // Type: integer:uint32
                         "activityTypeHashOverride": 0,
                         // Type: boolean
                         "isPrivate": false
                     },
-                    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                     "values": {}
                 }
             ]
         }
     },
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged|Destiny-HistoricalStats-DestinyHistoricalStatsWithMerged]]
     "mergedAllCharacters": {
-        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]>
+        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
         "results": {},
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]
         "merged": {
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTime": {},
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTimeTier1": {},
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTimeTier2": {},
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "allTimeTier3": {},
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
             "daily": [
-               // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+               // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
                 {
                     // Type: string:date-time
                     "period": "",
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                     "activityDetails": {
                         // Type: integer:uint32
                         "referenceId": 0,
                         // Type: integer:int64
                         "instanceId": 0,
-                        // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                        // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                         "mode": 0,
                         // Type: integer:uint32
                         "activityTypeHashOverride": 0,
                         // Type: boolean
                         "isPrivate": false
                     },
-                    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                     "values": {}
                 }
             ],
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
             "monthly": [
-               // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+               // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
                 {
                     // Type: string:date-time
                     "period": "",
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                     "activityDetails": {
                         // Type: integer:uint32
                         "referenceId": 0,
                         // Type: integer:int64
                         "instanceId": 0,
-                        // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                        // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                         "mode": 0,
                         // Type: integer:uint32
                         "activityTypeHashOverride": 0,
                         // Type: boolean
                         "isPrivate": false
                     },
-                    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                     "values": {}
                 }
             ]
         }
     },
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPerCharacter][]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPerCharacter|Destiny-HistoricalStats-DestinyHistoricalStatsPerCharacter]][]
     "characters": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPerCharacter]
+       // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPerCharacter|Destiny-HistoricalStats-DestinyHistoricalStatsPerCharacter]]
         {
             // Type: integer:int64
             "characterId": 0,
             // Type: boolean
             "deleted": false,
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
             "results": {},
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]
             "merged": {
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "allTime": {},
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "allTimeTier1": {},
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "allTimeTier2": {},
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "allTimeTier3": {},
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
                 "daily": [
-                   // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+                   // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
                     {
                         // Type: string:date-time
                         "period": "",
-                        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                         "activityDetails": {
                             // Type: integer:uint32
                             "referenceId": 0,
                             // Type: integer:int64
                             "instanceId": 0,
-                            // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                            // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                             "mode": 0,
                             // Type: integer:uint32
                             "activityTypeHashOverride": 0,
                             // Type: boolean
                             "isPrivate": false
                         },
-                        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                         "values": {}
                     }
                 ],
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
                 "monthly": [
-                   // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+                   // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
                     {
                         // Type: string:date-time
                         "period": "",
-                        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                         "activityDetails": {
                             // Type: integer:uint32
                             "referenceId": 0,
                             // Type: integer:int64
                             "instanceId": 0,
-                            // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                            // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                             "mode": 0,
                             // Type: integer:uint32
                             "activityTypeHashOverride": 0,
                             // Type: boolean
                             "isPrivate": false
                         },
-                        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                         "values": {}
                     }
                 ]

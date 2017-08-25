@@ -6,7 +6,7 @@ Gets leaderboards with the signed in user's friends and the supplied destinyMemb
 * **URI:** [[/Destiny2/Stats/Leaderboards/Clans/{groupId}/|https://bungie.net/Platform/Destiny2/Stats/Leaderboards/Clans/{groupId}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -28,13 +28,13 @@ statid | string | No | ID of stat to return rather than returning all Leaderboar
 GET https://bungie.net/Platform/Destiny2/Stats/Leaderboards/Clans/{groupId}/
 
 ### Response
-Schema: [#/components/responses/Destiny.HistoricalStats.DestinyLeaderboardResults]
+Schema: [[Destiny.HistoricalStats.DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<string,Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyLeaderboard]>>
+    // Type: Dictionary<string,Dictionary<string,[[Destiny.HistoricalStats.DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]>>
     "Response": {},
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

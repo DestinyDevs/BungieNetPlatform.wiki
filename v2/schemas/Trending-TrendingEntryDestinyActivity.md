@@ -8,14 +8,14 @@
 Name | Type | Description
 ---- | ---- | -----------
 activityHash | integer:uint32 | 
-status | [#/components/schemas/Destiny.Activities.DestinyPublicActivityStatus] | 
+status | [[Destiny.Activities.DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]] | 
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "activityHash": 0,
-    // Type: [#/components/schemas/Destiny.Activities.DestinyPublicActivityStatus]
+    // Type: [[Destiny.Activities.DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]]
     "status": {
         // Type: integer:uint32[]
         "challengeObjectiveHashes": [
@@ -27,9 +27,9 @@ status | [#/components/schemas/Destiny.Activities.DestinyPublicActivityStatus] |
            // Type: integer:uint32
             0
         ],
-        // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+        // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
         "rewardTooltipItems": [
-           // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+           // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
             {
                 // Type: integer:uint32
                 "itemHash": 0,

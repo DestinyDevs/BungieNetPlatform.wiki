@@ -25,11 +25,11 @@ in DestinyCharacterProgressionComponent.progressions, so you don't have to worry
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.DestinyProgressionDisplayPropertiesDefinition] | 
-scope | [#/components/schemas/Destiny.DestinyProgressionScope] | The "Scope" of the progression indicates the source of the progression's live data.<br/><br/>See the DestinyProgressionScope enum for more info: but essentially, a Progression can either be<br/>backed by a stored value, or it can be a calculated derivative of other values.
+displayProperties | [[Destiny.Definitions.DestinyProgressionDisplayPropertiesDefinition|Destiny-Definitions-DestinyProgressionDisplayPropertiesDefinition]] | 
+scope | [[Destiny.DestinyProgressionScope|Destiny-DestinyProgressionScope]] | The "Scope" of the progression indicates the source of the progression's live data.<br/><br/>See the DestinyProgressionScope enum for more info: but essentially, a Progression can either be<br/>backed by a stored value, or it can be a calculated derivative of other values.
 repeatLastStep | boolean | If this is True, then the progression doesn't have a maximum level.
 source | string | If there's a description of how to earn this progression in the local config, this will<br/>be that localized description.
-steps | [#/components/schemas/Destiny.Definitions.DestinyProgressionStepDefinition][] | Progressions are divided into Steps, which roughly equate to "Levels" in the traditional<br/>sense of a Progression.  Notably, the last step can be repeated indefinitely if repeatLastStep<br/>is true, meaning that the calculation for your level is not as simple as comparing your current<br/>progress to the max progress of the steps.  <br/><br/>These and more calculations are done for you if<br/>you grab live character progression data, such as in the DestinyCharacterProgressionComponent.
+steps | [[Destiny.Definitions.DestinyProgressionStepDefinition|Destiny-Definitions-DestinyProgressionStepDefinition]][] | Progressions are divided into Steps, which roughly equate to "Levels" in the traditional<br/>sense of a Progression.  Notably, the last step can be repeated indefinitely if repeatLastStep<br/>is true, meaning that the calculation for your level is not as simple as comparing your current<br/>progress to the max progress of the steps.  <br/><br/>These and more calculations are done for you if<br/>you grab live character progression data, such as in the DestinyCharacterProgressionComponent.
 visible | boolean | If true, the Progression is something worth showing to users.<br/><br/>If false, BNet isn't going to show it.  But that doesn't mean you can't.  We're all friends here.
 factionHash | integer:uint32:nullable | If the value exists, this is the hash identifier for the Faction that owns this Progression.<br/><br/>This is purely for convenience, if you're looking at a progression and want to know if and who<br/>it's related to in terms of Faction Reputation.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
@@ -39,7 +39,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyProgressionDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.DestinyProgressionDisplayPropertiesDefinition|Destiny-Definitions-DestinyProgressionDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "displayUnitsName": "",
@@ -52,25 +52,25 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [#/components/schemas/Destiny.DestinyProgressionScope]
+    // Type: [[Destiny.DestinyProgressionScope|Destiny-DestinyProgressionScope]]
     "scope": 0,
     // Type: boolean
     "repeatLastStep": false,
     // Type: string
     "source": "",
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyProgressionStepDefinition][]
+    // Type: [[Destiny.Definitions.DestinyProgressionStepDefinition|Destiny-Definitions-DestinyProgressionStepDefinition]][]
     "steps": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyProgressionStepDefinition]
+       // Type: [[Destiny.Definitions.DestinyProgressionStepDefinition|Destiny-Definitions-DestinyProgressionStepDefinition]]
         {
             // Type: string
             "stepName": "",
-            // Type: [#/components/schemas/Destiny.DestinyProgressionStepDisplayEffect]
+            // Type: [[Destiny.DestinyProgressionStepDisplayEffect|Destiny-DestinyProgressionStepDisplayEffect]]
             "displayEffectType": 0,
             // Type: integer:int32
             "progressTotal": 0,
-            // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
             "rewardItems": [
-               // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+               // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
                     // Type: integer:uint32
                     "itemHash": 0,

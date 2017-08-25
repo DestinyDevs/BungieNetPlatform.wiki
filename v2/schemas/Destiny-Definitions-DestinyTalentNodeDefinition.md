@@ -24,9 +24,9 @@ binaryPairNodeIndex | integer:int32 | At one point, Talent Nodes supported the i
 autoUnlocks | boolean | If true, this node will automatically unlock when the Talent Grid's level reaches<br/>the required level of the current step of this node.
 lastStepRepeats | boolean | At one point, Nodes were going to be able to be activated multiple times, changing<br/>the current step and potentially piling on multiple effects from the previously<br/>activated steps.  This property would indicate if the last step could be activated<br/>multiple times.  <br/><br/>This is not currently used, but it isn't out of the question that<br/>this could end up being used again in a theoretical future.
 isRandom | boolean | If this is true, the node's step is determined randomly rather than<br/>the first step being chosen.
-randomActivationRequirement | [#/components/schemas/Destiny.Definitions.DestinyNodeActivationRequirement] | At one point, you were going to be able to repurchase talent nodes that had random steps,<br/>to "re-roll" the current step of the node (and thus change the properties of your item).<br/>This was to be the activation requirement for performing that re-roll.<br/><br/>The system still exists to do this, as far as I know, so it may yet come back around!
+randomActivationRequirement | [[Destiny.Definitions.DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]] | At one point, you were going to be able to repurchase talent nodes that had random steps,<br/>to "re-roll" the current step of the node (and thus change the properties of your item).<br/>This was to be the activation requirement for performing that re-roll.<br/><br/>The system still exists to do this, as far as I know, so it may yet come back around!
 isRandomRepurchasable | boolean | If this is true, the node can be "re-rolled" to acquire a different random current step.<br/>This is not used, but still exists for a theoretical future of talent grids.
-steps | [#/components/schemas/Destiny.Definitions.DestinyNodeStepDefinition][] | At this point, "steps" have been obfuscated into conceptual entities, aggregating <br/>the underlying notions of "properties" and "true steps".<br/><br/>If you need to know a step as it truly exists - such as when recreating Node logic when processing<br/>Vendor data - you'll have to use the "realSteps" property below.
+steps | [[Destiny.Definitions.DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]][] | At this point, "steps" have been obfuscated into conceptual entities, aggregating <br/>the underlying notions of "properties" and "true steps".<br/><br/>If you need to know a step as it truly exists - such as when recreating Node logic when processing<br/>Vendor data - you'll have to use the "realSteps" property below.
 exclusiveWithNodeHashes | integer:uint32[] | The nodeHash values for nodes that are in an Exclusive Set with this node.<br/><br/>See DestinyTalentGridDefinition.exclusiveSets for more info about exclusive sets.<br/><br/>Again, note that these are nodeHashes and *not* nodeIndexes.
 randomStartProgressionBarAtProgression | integer:int32 | If the node's step is randomly selected, this is the amount of the Talent Grid's progression experience<br/>at which the progression bar for the node should be shown.
 layoutIdentifier | string | A string identifier for a custom visual layout to apply to this talent node.  Unfortunately,<br/>we do not have any data for rendering these custom layouts.  It will be up to you to interpret<br/>these strings and change your UI if you want to have custom UI matching these layouts.
@@ -59,7 +59,7 @@ ignoreForCompletion | boolean | Comes from the talent grid node style: if true, 
     "lastStepRepeats": false,
     // Type: boolean
     "isRandom": false,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyNodeActivationRequirement]
+    // Type: [[Destiny.Definitions.DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]]
     "randomActivationRequirement": {
         // Type: integer:int32
         "gridLevel": 0,
@@ -71,11 +71,11 @@ ignoreForCompletion | boolean | Comes from the talent grid node style: if true, 
     },
     // Type: boolean
     "isRandomRepurchasable": false,
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyNodeStepDefinition][]
+    // Type: [[Destiny.Definitions.DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]][]
     "steps": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyNodeStepDefinition]
+       // Type: [[Destiny.Definitions.DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]]
         {
-            // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+            // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
             "displayProperties": {
                 // Type: string
                 "description": "",
@@ -92,11 +92,11 @@ ignoreForCompletion | boolean | Comes from the talent grid node style: if true, 
             "nodeStepHash": 0,
             // Type: string
             "interactionDescription": "",
-            // Type: [#/components/schemas/Destiny.DamageType]
+            // Type: [[Destiny.DamageType|Destiny-DamageType]]
             "damageType": 0,
             // Type: integer:uint32:nullable
             "damageTypeHash": 0,
-            // Type: [#/components/schemas/Destiny.Definitions.DestinyNodeActivationRequirement]
+            // Type: [[Destiny.Definitions.DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]]
             "activationRequirement": {
                 // Type: integer:int32
                 "gridLevel": 0,
@@ -126,24 +126,24 @@ ignoreForCompletion | boolean | Comes from the talent grid node style: if true, 
             ],
             // Type: boolean
             "affectsQuality": false,
-            // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepGroups]
+            // Type: [[Destiny.Definitions.DestinyTalentNodeStepGroups|Destiny-Definitions-DestinyTalentNodeStepGroups]]
             "stepGroups": {
-                // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances]
+                // Type: [[Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances|Destiny-Definitions-DestinyTalentNodeStepWeaponPerformances]]
                 "weaponPerformance": 0,
-                // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepImpactEffects]
+                // Type: [[Destiny.Definitions.DestinyTalentNodeStepImpactEffects|Destiny-Definitions-DestinyTalentNodeStepImpactEffects]]
                 "impactEffects": 0,
-                // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes]
+                // Type: [[Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes|Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes]]
                 "guardianAttributes": 0,
-                // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepLightAbilities]
+                // Type: [[Destiny.Definitions.DestinyTalentNodeStepLightAbilities|Destiny-Definitions-DestinyTalentNodeStepLightAbilities]]
                 "lightAbilities": 0,
-                // Type: [#/components/schemas/Destiny.Definitions.DestinyTalentNodeStepDamageTypes]
+                // Type: [[Destiny.Definitions.DestinyTalentNodeStepDamageTypes|Destiny-Definitions-DestinyTalentNodeStepDamageTypes]]
                 "damageTypes": 0
             },
             // Type: boolean
             "affectsLevel": false,
-            // Type: [#/components/schemas/Destiny.Definitions.DestinyNodeSocketReplaceResponse][]
+            // Type: [[Destiny.Definitions.DestinyNodeSocketReplaceResponse|Destiny-Definitions-DestinyNodeSocketReplaceResponse]][]
             "socketReplacements": [
-               // Type: [#/components/schemas/Destiny.Definitions.DestinyNodeSocketReplaceResponse]
+               // Type: [[Destiny.Definitions.DestinyNodeSocketReplaceResponse|Destiny-Definitions-DestinyNodeSocketReplaceResponse]]
                 {
                     // Type: integer:uint32
                     "socketTypeHash": 0,

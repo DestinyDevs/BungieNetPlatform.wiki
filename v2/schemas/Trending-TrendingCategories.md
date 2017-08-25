@@ -7,22 +7,22 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-categories | [#/components/schemas/Trending.TrendingCategory][] | 
+categories | [[Trending.TrendingCategory|Trending-TrendingCategory]][] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Trending.TrendingCategory][]
+    // Type: [[Trending.TrendingCategory|Trending-TrendingCategory]][]
     "categories": [
-       // Type: [#/components/schemas/Trending.TrendingCategory]
+       // Type: [[Trending.TrendingCategory|Trending-TrendingCategory]]
         {
             // Type: string
             "categoryName": "",
-            // Type: [#/components/schemas/SearchResult<Trending.TrendingEntry>]
+            // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
             "entries": {
-                // Type: [#/components/schemas/Trending.TrendingEntry][]
+                // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
                 "results": [
-                   // Type: [#/components/schemas/Trending.TrendingEntry]
+                   // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]]
                     {
                         // Type: number:double
                         "weight": 0,
@@ -30,7 +30,7 @@ categories | [#/components/schemas/Trending.TrendingCategory][] |
                         "isFeatured": false,
                         // Type: string
                         "identifier": "",
-                        // Type: [#/components/schemas/Trending.TrendingEntryType]
+                        // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
                         "entityType": 0,
                         // Type: string
                         "displayName": "",
@@ -56,7 +56,7 @@ categories | [#/components/schemas/Trending.TrendingCategory][] |
                 "totalResults": 0,
                 // Type: boolean
                 "hasMore": false,
-                // Type: [#/components/schemas/Queries.PagedQuery]
+                // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
                 "query": {
                     // Type: integer:int32
                     "itemsPerPage": 0,

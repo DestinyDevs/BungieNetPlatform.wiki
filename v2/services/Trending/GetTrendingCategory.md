@@ -6,7 +6,7 @@ Returns paginated lists of trending items for a category.
 * **URI:** [[/Trending/Categories/{categoryId}/{pageNumber}/|https://bungie.net/Platform/Trending/Categories/{categoryId}/{pageNumber}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Trending|v2/Endpoints#Trending]]
+* **Service:** [[Trending|Endpoints#Trending]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -25,15 +25,15 @@ None
 GET https://bungie.net/Platform/Trending/Categories/{categoryId}/{pageNumber}/
 
 ### Response
-Schema: [#/components/responses/SearchResult<Trending.TrendingEntry>]
+Schema: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/SearchResult<Trending.TrendingEntry>]
+    // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
     "Response": {
-        // Type: [#/components/schemas/Trending.TrendingEntry][]
+        // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
         "results": [
-           // Type: [#/components/schemas/Trending.TrendingEntry]
+           // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]]
             {
                 // Type: number:double
                 "weight": 0,
@@ -41,7 +41,7 @@ PlatformErrorCode: 200
                 "isFeatured": false,
                 // Type: string
                 "identifier": "",
-                // Type: [#/components/schemas/Trending.TrendingEntryType]
+                // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
                 "entityType": 0,
                 // Type: string
                 "displayName": "",
@@ -67,7 +67,7 @@ PlatformErrorCode: 200
         "totalResults": 0,
         // Type: boolean
         "hasMore": false,
-        // Type: [#/components/schemas/Queries.PagedQuery]
+        // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
         "query": {
             // Type: integer:int32
             "itemsPerPage": 0,
@@ -81,7 +81,7 @@ PlatformErrorCode: 200
         // Type: boolean
         "useTotalResults": false
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

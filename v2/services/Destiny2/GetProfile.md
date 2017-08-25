@@ -6,7 +6,7 @@ Returns Destiny Profile information for the supplied membership.
 * **URI:** [[/Destiny2/{membershipType}/Profile/{destinyMembershipId}/|https://bungie.net/Platform/Destiny2/{membershipType}/Profile/{destinyMembershipId}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -15,7 +15,7 @@ Returns Destiny Profile information for the supplied membership.
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 destinyMembershipId | integer:int64 | Yes | Destiny membership ID.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type.
 
 ### Query String Parameters
 Name | Schema | Required | Description
@@ -27,23 +27,23 @@ components | string | No | A comma separated list of components to return (as st
 GET https://bungie.net/Platform/Destiny2/{membershipType}/Profile/{destinyMembershipId}/
 
 ### Response
-Schema: [#/components/responses/Destiny.Responses.DestinyProfileResponse]
+Schema: [[Destiny.Responses.DestinyProfileResponse|Destiny-Responses-DestinyProfileResponse]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Responses.DestinyProfileResponse]
+    // Type: [[Destiny.Responses.DestinyProfileResponse|Destiny-Responses-DestinyProfileResponse]]
     "Response": {
-        // Type: [#/components/schemas/SingleComponentResponse<Destiny.Entities.Profiles.DestinyVendorReceiptsComponent>]
+        // Type: [[SingleComponentResponse<Destiny.Entities.Profiles.DestinyVendorReceiptsComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyVendorReceiptsComponent-]]
         "vendorReceipts": {
-            // Type: [#/components/schemas/Destiny.Entities.Profiles.DestinyVendorReceiptsComponent]
+            // Type: [[Destiny.Entities.Profiles.DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]]
             "data": {
-                // Type: [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt][]
+                // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][]
                 "receipts": [
-                   // Type: [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt]
+                   // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]]
                     {
-                        // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+                        // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
                         "currencyPaid": [
-                           // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+                           // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                             {
                                 // Type: integer:uint32
                                 "itemHash": 0,
@@ -53,7 +53,7 @@ PlatformErrorCode: 200
                                 "quantity": 0
                             }
                         ],
-                        // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+                        // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                         "itemReceived": {
                             // Type: integer:uint32
                             "itemHash": 0,
@@ -66,7 +66,7 @@ PlatformErrorCode: 200
                         "licenseUnlockHash": 0,
                         // Type: integer:int64
                         "purchasedByCharacterId": 0,
-                        // Type: [#/components/schemas/Destiny.DestinyVendorItemRefundPolicy]
+                        // Type: [[Destiny.DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
                         "refundPolicy": 0,
                         // Type: integer:int32
                         "sequenceNumber": 0,
@@ -77,16 +77,16 @@ PlatformErrorCode: 200
                     }
                 ]
             },
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>]
+        // Type: [[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
         "profileInventory": {
-            // Type: [#/components/schemas/Destiny.Entities.Inventory.DestinyInventoryComponent]
+            // Type: [[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]
             "data": {
-                // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent][]
+                // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][]
                 "items": [
-                   // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent]
+                   // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
                     {
                         // Type: integer:uint32
                         "itemHash": 0,
@@ -94,31 +94,31 @@ PlatformErrorCode: 200
                         "itemInstanceId": 0,
                         // Type: integer:int32
                         "quantity": 0,
-                        // Type: [#/components/schemas/Destiny.ItemBindStatus]
+                        // Type: [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]]
                         "bindStatus": 0,
-                        // Type: [#/components/schemas/Destiny.ItemLocation]
+                        // Type: [[Destiny.ItemLocation|Destiny-ItemLocation]]
                         "location": 0,
                         // Type: integer:uint32
                         "bucketHash": 0,
-                        // Type: [#/components/schemas/Destiny.TransferStatuses]
+                        // Type: [[Destiny.TransferStatuses|Destiny-TransferStatuses]]
                         "transferStatus": 0,
                         // Type: boolean
                         "lockable": false,
-                        // Type: [#/components/schemas/Destiny.ItemState]
+                        // Type: [[Destiny.ItemState|Destiny-ItemState]]
                         "state": 0
                     }
                 ]
             },
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>]
+        // Type: [[SingleComponentResponse<Destiny.Entities.Inventory.DestinyInventoryComponent>|SingleComponentResponse-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
         "profileCurrencies": {
-            // Type: [#/components/schemas/Destiny.Entities.Inventory.DestinyInventoryComponent]
+            // Type: [[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]
             "data": {
-                // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent][]
+                // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][]
                 "items": [
-                   // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent]
+                   // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
                     {
                         // Type: integer:uint32
                         "itemHash": 0,
@@ -126,35 +126,35 @@ PlatformErrorCode: 200
                         "itemInstanceId": 0,
                         // Type: integer:int32
                         "quantity": 0,
-                        // Type: [#/components/schemas/Destiny.ItemBindStatus]
+                        // Type: [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]]
                         "bindStatus": 0,
-                        // Type: [#/components/schemas/Destiny.ItemLocation]
+                        // Type: [[Destiny.ItemLocation|Destiny-ItemLocation]]
                         "location": 0,
                         // Type: integer:uint32
                         "bucketHash": 0,
-                        // Type: [#/components/schemas/Destiny.TransferStatuses]
+                        // Type: [[Destiny.TransferStatuses|Destiny-TransferStatuses]]
                         "transferStatus": 0,
                         // Type: boolean
                         "lockable": false,
-                        // Type: [#/components/schemas/Destiny.ItemState]
+                        // Type: [[Destiny.ItemState|Destiny-ItemState]]
                         "state": 0
                     }
                 ]
             },
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/SingleComponentResponse<Destiny.Entities.Profiles.DestinyProfileComponent>]
+        // Type: [[SingleComponentResponse<Destiny.Entities.Profiles.DestinyProfileComponent>|SingleComponentResponse-Destiny-Entities-Profiles-DestinyProfileComponent-]]
         "profile": {
-            // Type: [#/components/schemas/Destiny.Entities.Profiles.DestinyProfileComponent]
+            // Type: [[Destiny.Entities.Profiles.DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]]
             "data": {
-                // Type: [#/components/schemas/User.UserInfoCard]
+                // Type: [[User.UserInfoCard|User-UserInfoCard]]
                 "userInfo": {
                     // Type: string
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [#/components/schemas/BungieMembershipType]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -163,7 +163,7 @@ PlatformErrorCode: 200
                 },
                 // Type: string:date-time
                 "dateLastPlayed": "",
-                // Type: [#/components/schemas/Destiny.DestinyGameVersions]
+                // Type: [[Destiny.DestinyGameVersions|Destiny-DestinyGameVersions]]
                 "versionsOwned": 0,
                 // Type: integer:int64[]
                 "characterIds": [
@@ -171,129 +171,129 @@ PlatformErrorCode: 200
                     0
                 ]
             },
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/SingleComponentResponse<Destiny.Components.Kiosks.DestinyKiosksComponent>]
+        // Type: [[SingleComponentResponse<Destiny.Components.Kiosks.DestinyKiosksComponent>|SingleComponentResponse-Destiny-Components-Kiosks-DestinyKiosksComponent-]]
         "profileKiosks": {
-            // Type: [#/components/schemas/Destiny.Components.Kiosks.DestinyKiosksComponent]
+            // Type: [[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]
             "data": {
-                // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Components.Kiosks.DestinyKioskItem][]>
+                // Type: Dictionary<integer:uint32,[[Destiny.Components.Kiosks.DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]][]>
                 "kioskItems": {}
             },
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterComponent-]]
         "characters": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Characters.DestinyCharacterComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
         "characterInventories": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Inventory.DestinyInventoryComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterProgressionComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterProgressionComponent-]]
         "characterProgressions": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Characters.DestinyCharacterProgressionComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterProgressionComponent|Destiny-Entities-Characters-DestinyCharacterProgressionComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterRenderComponent-]]
         "characterRenderData": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Characters.DestinyCharacterRenderComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Characters.DestinyCharacterActivitiesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Characters-DestinyCharacterActivitiesComponent-]]
         "characterActivities": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Characters.DestinyCharacterActivitiesComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Inventory.DestinyInventoryComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Inventory-DestinyInventoryComponent-]]
         "characterEquipment": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Inventory.DestinyInventoryComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Components.Kiosks.DestinyKiosksComponent>]
+        // Type: [[DictionaryComponentResponse<int64,Destiny.Components.Kiosks.DestinyKiosksComponent>|DictionaryComponentResponse-int64-Destiny-Components-Kiosks-DestinyKiosksComponent-]]
         "characterKiosks": {
-            // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Components.Kiosks.DestinyKiosksComponent]>
+            // Type: Dictionary<integer:int64,[[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]>
             "data": {},
-            // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [#/components/schemas/DestinyItemComponentSet<int64>]
+        // Type: [[DestinyItemComponentSet<int64>|DestinyItemComponentSet-int64-]]
         "itemComponents": {
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemInstanceComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemInstanceComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
             "instances": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemInstanceComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemObjectivesComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemObjectivesComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
             "objectives": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemObjectivesComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemPerksComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemPerksComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemPerksComponent-]]
             "perks": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemPerksComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemRenderComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemRenderComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemRenderComponent-]]
             "renderData": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemRenderComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemStatsComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemStatsComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemStatsComponent-]]
             "stats": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemStatsComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemSocketsComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemSocketsComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
             "sockets": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemSocketsComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemTalentGridComponent>]
+            // Type: [[DictionaryComponentResponse<int64,Destiny.Entities.Items.DestinyItemTalentGridComponent>|DictionaryComponentResponse-int64-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
             "talentGrids": {
-                // Type: Dictionary<integer:int64,[#/components/schemas/Destiny.Entities.Items.DestinyItemTalentGridComponent]>
+                // Type: Dictionary<integer:int64,[[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             },
-            // Type: [#/components/schemas/DictionaryComponentResponse<uint32,Destiny.Components.Items.DestinyItemPlugComponent>]
+            // Type: [[DictionaryComponentResponse<uint32,Destiny.Components.Items.DestinyItemPlugComponent>|DictionaryComponentResponse-uint32-Destiny-Components-Items-DestinyItemPlugComponent-]]
             "plugStates": {
-                // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Components.Items.DestinyItemPlugComponent]>
+                // Type: Dictionary<integer:uint32,[[Destiny.Components.Items.DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]]>
                 "data": {},
-                // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+                // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
                 "privacy": 0
             }
         }
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

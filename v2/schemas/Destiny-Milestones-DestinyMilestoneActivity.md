@@ -12,7 +12,7 @@ Name | Type | Description
 ---- | ---- | -----------
 activityHash | integer:uint32 | The hash of an arbitrarily chosen variant of this activity.  We'll go ahead and<br/>call that the "canonical" activity, because if you're using this value you should<br/>only use it for properties that are common across the variants: things like the<br/>name of the activity, it's location, etc...<br/>Use this hash to look up the DestinyActivityDefinition of this activity for rendering data.
 modifierHashes | integer:uint32[] | If the activity has modifiers, this will be the list of modifiers that all variants<br/>have in common.  Perform lookups against<br/>DestinyActivityModifierDefinition which defines the modifier being applied to get<br/>at the modifier data.<br/>Note that, in the DestiyActivityDefinition, you will see many more modifiers than this<br/>being referred to: those are all *possible* modifiers for the activity, not the active ones.<br/>Use only the active ones to match what's really live.
-variants | [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityVariant][] | If you want more than just name/location/etc... you're going to have to dig into<br/>and show the variants of the conceptual activity.  These will differ in seemingly<br/>arbitrary ways, like difficulty level and modifiers applied.  Show it in whatever<br/>way tickles your fancy.
+variants | [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]][] | If you want more than just name/location/etc... you're going to have to dig into<br/>and show the variants of the conceptual activity.  These will differ in seemingly<br/>arbitrary ways, like difficulty level and modifiers applied.  Show it in whatever<br/>way tickles your fancy.
 
 ## Example
 ```javascript
@@ -24,19 +24,19 @@ variants | [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityVari
        // Type: integer:uint32
         0
     ],
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityVariant][]
+    // Type: [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]][]
     "variants": [
-       // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityVariant]
+       // Type: [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]]
         {
             // Type: integer:uint32
             "activityHash": 0,
-            // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityCompletionStatus]
+            // Type: [[Destiny.Milestones.DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]]
             "completionStatus": {
                 // Type: boolean
                 "completed": false,
-                // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityPhase][]
+                // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
                 "phases": [
-                   // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneActivityPhase]
+                   // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
                     {
                         // Type: boolean
                         "complete": false

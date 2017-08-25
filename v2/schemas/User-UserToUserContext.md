@@ -8,7 +8,7 @@
 Name | Type | Description
 ---- | ---- | -----------
 isFollowing | boolean | 
-ignoreStatus | [#/components/schemas/Ignores.IgnoreResponse] | 
+ignoreStatus | [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]] | 
 globalIgnoreEndDate | string:date-time:nullable | 
 
 ## Example
@@ -16,11 +16,11 @@ globalIgnoreEndDate | string:date-time:nullable |
 {
     // Type: boolean
     "isFollowing": false,
-    // Type: [#/components/schemas/Ignores.IgnoreResponse]
+    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [#/components/schemas/Ignores.IgnoreStatus]
+        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
         "ignoreFlags": 0
     },
     // Type: string:date-time:nullable

@@ -8,7 +8,7 @@
 Name | Type | Description
 ---- | ---- | -----------
 topicId | integer:int64 | 
-results | [#/components/schemas/Forum.PollResult][] | 
+results | [[Forum.PollResult|Forum-PollResult]][] | 
 totalVotes | integer:int32 | 
 
 ## Example
@@ -16,9 +16,9 @@ totalVotes | integer:int32 |
 {
     // Type: integer:int64
     "topicId": 0,
-    // Type: [#/components/schemas/Forum.PollResult][]
+    // Type: [[Forum.PollResult|Forum-PollResult]][]
     "results": [
-       // Type: [#/components/schemas/Forum.PollResult]
+       // Type: [[Forum.PollResult|Forum-PollResult]]
         {
             // Type: string
             "answerText": "",

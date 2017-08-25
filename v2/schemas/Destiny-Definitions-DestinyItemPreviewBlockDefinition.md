@@ -13,7 +13,7 @@ Name | Type | Description
 ---- | ---- | -----------
 previewVendorHash | integer:uint32 | If the preview data is derived from a fake "Preview" Vendor, this will<br/>be the hash identifier for the DestinyVendorDefinition of that fake vendor.
 previewActionString | string | If the preview has an associated action (like "Open"), this will be the localized<br/>string for that action.
-derivedItemCategories | [#/components/schemas/Destiny.Definitions.Items.DestinyDerivedItemCategoryDefinition][] | This is a list of the items being previewed, categorized in the same way as they are<br/>in the preview UI.
+derivedItemCategories | [[Destiny.Definitions.Items.DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]][] | This is a list of the items being previewed, categorized in the same way as they are<br/>in the preview UI.
 
 ## Example
 ```javascript
@@ -22,15 +22,15 @@ derivedItemCategories | [#/components/schemas/Destiny.Definitions.Items.DestinyD
     "previewVendorHash": 0,
     // Type: string
     "previewActionString": "",
-    // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyDerivedItemCategoryDefinition][]
+    // Type: [[Destiny.Definitions.Items.DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]][]
     "derivedItemCategories": [
-       // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyDerivedItemCategoryDefinition]
+       // Type: [[Destiny.Definitions.Items.DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]]
         {
             // Type: string
             "categoryDescription": "",
-            // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyDerivedItemDefinition][]
+            // Type: [[Destiny.Definitions.Items.DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]][]
             "items": [
-               // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyDerivedItemDefinition]
+               // Type: [[Destiny.Definitions.Items.DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]]
                 {
                     // Type: integer:uint32:nullable
                     "itemHash": 0,

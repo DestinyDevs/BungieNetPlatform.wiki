@@ -7,23 +7,23 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-weapons | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats][] | List of weapons and their perspective values.
-values | Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]> | Collection of stats for the player in this activity.
+weapons | [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][] | List of weapons and their perspective values.
+values | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]> | Collection of stats for the player in this activity.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats][]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][]
     "weapons": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats]
+       // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
         {
             // Type: integer:uint32
             "referenceId": 0,
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "values": {}
         }
     ],
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
     "values": {}
 }
 

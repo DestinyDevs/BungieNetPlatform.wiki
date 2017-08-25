@@ -7,42 +7,42 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-memberType | [#/components/schemas/GroupsV2.RuntimeGroupMemberType] | 
+memberType | [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]] | 
 isOnline | boolean | 
 groupId | integer:int64 | 
-destinyUserInfo | [#/components/schemas/User.UserInfoCard] | 
-bungieNetUserInfo | [#/components/schemas/User.UserInfoCard] | 
+destinyUserInfo | [[User.UserInfoCard|User-UserInfoCard]] | 
+bungieNetUserInfo | [[User.UserInfoCard|User-UserInfoCard]] | 
 joinDate | string:date-time | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/GroupsV2.RuntimeGroupMemberType]
+    // Type: [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
     "memberType": 0,
     // Type: boolean
     "isOnline": false,
     // Type: integer:int64
     "groupId": 0,
-    // Type: [#/components/schemas/User.UserInfoCard]
+    // Type: [[User.UserInfoCard|User-UserInfoCard]]
     "destinyUserInfo": {
         // Type: string
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [#/components/schemas/BungieMembershipType]
+        // Type: [[BungieMembershipType|BungieMembershipType]]
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,
         // Type: string
         "displayName": ""
     },
-    // Type: [#/components/schemas/User.UserInfoCard]
+    // Type: [[User.UserInfoCard|User-UserInfoCard]]
     "bungieNetUserInfo": {
         // Type: string
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [#/components/schemas/BungieMembershipType]
+        // Type: [[BungieMembershipType|BungieMembershipType]]
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,

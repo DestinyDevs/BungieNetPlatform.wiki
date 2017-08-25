@@ -6,7 +6,7 @@ Gets tag suggestions based on partial text entry, matching them with other tags 
 * **URI:** [[/Forum/GetForumTagSuggestions/|https://bungie.net/Platform/Forum/GetForumTagSuggestions/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Forum|v2/Endpoints#Forum]]
+* **Service:** [[Forum|Endpoints#Forum]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -24,26 +24,26 @@ partialtag | string | No | The partial tag input to generate suggestions from.
 GET https://bungie.net/Platform/Forum/GetForumTagSuggestions/
 
 ### Response
-Schema: [#/components/responses/List<Tags.Models.Contracts.TagResponse>]
+Schema: [[List<Tags.Models.Contracts.TagResponse>|List-Tags-Models-Contracts-TagResponse-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Tags.Models.Contracts.TagResponse][]
+    // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]][]
     "Response": [
-       // Type: [#/components/schemas/Tags.Models.Contracts.TagResponse]
+       // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]]
         {
             // Type: string
             "tagText": "",
-            // Type: [#/components/schemas/Ignores.IgnoreResponse]
+            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                 "ignoreFlags": 0
             }
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

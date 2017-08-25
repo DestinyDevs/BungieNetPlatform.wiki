@@ -2,7 +2,7 @@
 
 ## Info
 
-* **Type:** Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]>
+* **Type:** Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
 
 ## Example
 ```javascript

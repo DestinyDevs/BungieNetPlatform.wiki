@@ -8,7 +8,7 @@
 Name | Type | Description
 ---- | ---- | -----------
 categoryName | string | 
-entries | [#/components/schemas/SearchResult<Trending.TrendingEntry>] | 
+entries | [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]] | 
 categoryId | string | 
 
 ## Example
@@ -16,11 +16,11 @@ categoryId | string |
 {
     // Type: string
     "categoryName": "",
-    // Type: [#/components/schemas/SearchResult<Trending.TrendingEntry>]
+    // Type: [[SearchResult<Trending.TrendingEntry>|SearchResult-Trending-TrendingEntry-]]
     "entries": {
-        // Type: [#/components/schemas/Trending.TrendingEntry][]
+        // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
         "results": [
-           // Type: [#/components/schemas/Trending.TrendingEntry]
+           // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]]
             {
                 // Type: number:double
                 "weight": 0,
@@ -28,7 +28,7 @@ categoryId | string |
                 "isFeatured": false,
                 // Type: string
                 "identifier": "",
-                // Type: [#/components/schemas/Trending.TrendingEntryType]
+                // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
                 "entityType": 0,
                 // Type: string
                 "displayName": "",
@@ -54,7 +54,7 @@ categoryId | string |
         "totalResults": 0,
         // Type: boolean
         "hasMore": false,
-        // Type: [#/components/schemas/Queries.PagedQuery]
+        // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
         "query": {
             // Type: integer:int32
             "itemsPerPage": 0,

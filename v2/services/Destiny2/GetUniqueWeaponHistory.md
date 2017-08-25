@@ -6,7 +6,7 @@ Gets details about unique weapon usage, including all exotic weapons.  PREVIEW: 
 * **URI:** [[/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/UniqueWeapons/|https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/UniqueWeapons/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -16,7 +16,7 @@ Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 characterId | integer:int64 | Yes | The id of the character to retrieve.
 destinyMembershipId | integer:int64 | Yes | The Destiny membershipId of the user to retrieve.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type.
 
 ### Query String Parameters
 None
@@ -26,24 +26,24 @@ None
 GET https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/UniqueWeapons/
 
 ### Response
-Schema: [#/components/responses/Destiny.HistoricalStats.DestinyHistoricalWeaponStatsData]
+Schema: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStatsData|Destiny-HistoricalStats-DestinyHistoricalWeaponStatsData]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStatsData]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStatsData|Destiny-HistoricalStats-DestinyHistoricalWeaponStatsData]]
     "Response": {
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats][]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][]
         "weapons": [
-           // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalWeaponStats]
+           // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
             {
                 // Type: integer:uint32
                 "referenceId": 0,
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

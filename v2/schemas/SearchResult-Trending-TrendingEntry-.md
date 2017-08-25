@@ -7,19 +7,19 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-results | [#/components/schemas/Trending.TrendingEntry][] | 
+results | [[Trending.TrendingEntry|Trending-TrendingEntry]][] | 
 totalResults | integer:int32 | 
 hasMore | boolean | 
-query | [#/components/schemas/Queries.PagedQuery] | 
+query | [[Queries.PagedQuery|Queries-PagedQuery]] | 
 replacementContinuationToken | string | 
 useTotalResults | boolean | If useTotalResults is true, then totalResults represents an accurate count.<br/><br/>If False, it does not, and may be estimated/only the size of the current page.<br/><br/>Either way, you should probably always only trust hasMore.<br/><br/>This is a long-held historical throwback to when we used to do paging with known total results.<br/>Those queries toasted our database, and we were left to hastily alter our endpoints and create backward-<br/>compatible shims, of which useTotalResults is one.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Trending.TrendingEntry][]
+    // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
     "results": [
-       // Type: [#/components/schemas/Trending.TrendingEntry]
+       // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]]
         {
             // Type: number:double
             "weight": 0,
@@ -27,7 +27,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "isFeatured": false,
             // Type: string
             "identifier": "",
-            // Type: [#/components/schemas/Trending.TrendingEntryType]
+            // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
             "entityType": 0,
             // Type: string
             "displayName": "",
@@ -53,7 +53,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
     "totalResults": 0,
     // Type: boolean
     "hasMore": false,
-    // Type: [#/components/schemas/Queries.PagedQuery]
+    // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
     "query": {
         // Type: integer:int32
         "itemsPerPage": 0,

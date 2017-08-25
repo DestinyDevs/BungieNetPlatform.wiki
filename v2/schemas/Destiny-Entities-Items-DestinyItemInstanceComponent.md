@@ -16,25 +16,25 @@ definition.inventory.isInstanceItem property.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-damageType | [#/components/schemas/Destiny.DamageType] | If the item has a damage type, this is the item's current damage type.
+damageType | [[Destiny.DamageType|Destiny-DamageType]] | If the item has a damage type, this is the item's current damage type.
 damageTypeHash | integer:uint32:nullable | The current damage type's hash, so you can look up localized info and icons for it.
-primaryStat | [#/components/schemas/Destiny.DestinyStat] | The item stat that we consider to be "primary" for the item.  For instance, this would be "Attack" for<br/>Weapons or "Defense" for armor.
+primaryStat | [[Destiny.DestinyStat|Destiny-DestinyStat]] | The item stat that we consider to be "primary" for the item.  For instance, this would be "Attack" for<br/>Weapons or "Defense" for armor.
 itemLevel | integer:int32 | The Item's "Level" has the most significant bearing on its stats, such as Light and Power.
 quality | integer:int32 | The "Quality" of the item has a lesser - but still impactful - bearing on stats like Light and Power.
 isEquipped | boolean | Is the item currently equipped on the given character?
 canEquip | boolean | If this is an equippable item, you can check it here.  There are permanent as well as transitory reasons<br/>why an item might not be able to be equipped: check cannotEquipReason for details.
 equipRequiredLevel | integer:int32 | If the item cannot be equipped until you reach a certain level, that level will be reflected here.
 unlockHashesRequiredToEquip | integer:uint32[] | Sometimes, there are limitations to equipping that are represented by character-level flags called "unlocks".<br/><br/>This is a list of flags that they need in order to equip the item that the character has not met.<br/>Use these to look up the descriptions to show in your UI by looking up the relevant DestinyUnlockDefinitions for the hashes.
-cannotEquipReason | [#/components/schemas/Destiny.EquipFailureReason] | If you cannot equip the item, this is a flags enum that enumerates all of the reasons why you couldn't equip<br/>the item.  You may need to refine your UI further by using unlockHashesRequiredToEquip and equipRequiredLevel.
+cannotEquipReason | [[Destiny.EquipFailureReason|Destiny-EquipFailureReason]] | If you cannot equip the item, this is a flags enum that enumerates all of the reasons why you couldn't equip<br/>the item.  You may need to refine your UI further by using unlockHashesRequiredToEquip and equipRequiredLevel.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DamageType]
+    // Type: [[Destiny.DamageType|Destiny-DamageType]]
     "damageType": 0,
     // Type: integer:uint32:nullable
     "damageTypeHash": 0,
-    // Type: [#/components/schemas/Destiny.DestinyStat]
+    // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
     "primaryStat": {
         // Type: integer:uint32
         "statHash": 0,
@@ -58,7 +58,7 @@ cannotEquipReason | [#/components/schemas/Destiny.EquipFailureReason] | If you c
        // Type: integer:uint32
         0
     ],
-    // Type: [#/components/schemas/Destiny.EquipFailureReason]
+    // Type: [[Destiny.EquipFailureReason|Destiny-EquipFailureReason]]
     "cannotEquipReason": 0
 }
 

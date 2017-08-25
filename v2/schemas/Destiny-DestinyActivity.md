@@ -21,7 +21,7 @@ isCompleted | boolean | If true, we both have the ability to know that the user 
 isVisible | boolean | If true, the user should be able to see this activity.
 displayLevel | integer:int32:nullable | The difficulty level of the activity, if applicable.
 recommendedLight | integer:int32:nullable | The recommended light level for the activity, if applicable.
-difficultyTier | [#/components/schemas/Destiny.DestinyActivityDifficultyTier] | A DestinyActivityDifficultyTier enum value indicating the difficulty of the activity.
+difficultyTier | [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]] | A DestinyActivityDifficultyTier enum value indicating the difficulty of the activity.
 
 ## Example
 ```javascript
@@ -42,7 +42,7 @@ difficultyTier | [#/components/schemas/Destiny.DestinyActivityDifficultyTier] | 
     "displayLevel": 0,
     // Type: integer:int32:nullable
     "recommendedLight": 0,
-    // Type: [#/components/schemas/Destiny.DestinyActivityDifficultyTier]
+    // Type: [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
     "difficultyTier": 0
 }
 

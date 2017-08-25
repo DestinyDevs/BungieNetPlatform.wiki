@@ -6,7 +6,7 @@ Loads aliases of a bungienet membership id.
 * **URI:** [[/User/GetUserAliases/{id}/|https://bungie.net/Platform/User/GetUserAliases/{id}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[User|v2/Endpoints#User]]
+* **Service:** [[User|Endpoints#User]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -24,19 +24,19 @@ None
 GET https://bungie.net/Platform/User/GetUserAliases/{id}/
 
 ### Response
-Schema: [#/components/responses/List<User.Models.UserAlias>]
+Schema: [[List<User.Models.UserAlias>|List-User-Models-UserAlias-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/User.Models.UserAlias][]
+    // Type: [[User.Models.UserAlias|User-Models-UserAlias]][]
     "Response": [
-       // Type: [#/components/schemas/User.Models.UserAlias]
+       // Type: [[User.Models.UserAlias|User-Models-UserAlias]]
         {
             // Type: string
             "cachePrefix": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

@@ -6,7 +6,7 @@ Gets public information about currently available Milestones.
 * **URI:** [[/Destiny2/Milestones/|https://bungie.net/Platform/Destiny2/Milestones/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -22,13 +22,13 @@ None
 GET https://bungie.net/Platform/Destiny2/Milestones/
 
 ### Response
-Schema: [#/components/responses/Dictionary<uint32,Destiny.Milestones.DestinyPublicMilestone>]
+Schema: [[Dictionary<uint32,Destiny.Milestones.DestinyPublicMilestone>|Dictionary-uint32-Destiny-Milestones-DestinyPublicMilestone-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Milestones.DestinyPublicMilestone]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Milestones.DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]>
     "Response": {},
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

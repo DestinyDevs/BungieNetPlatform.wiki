@@ -8,8 +8,8 @@
 Name | Type | Description
 ---- | ---- | -----------
 teamId | integer:int32 | Integer ID for the team.
-standing | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue] | Team's standing relative to other teams.
-score | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue] | Score earned by the team
+standing | [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]] | Team's standing relative to other teams.
+score | [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]] | Score earned by the team
 teamName | string | Alpha or Bravo
 
 ## Example
@@ -17,25 +17,25 @@ teamName | string | Alpha or Bravo
 {
     // Type: integer:int32
     "teamId": 0,
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]
     "standing": {
         // Type: string
         "statId": "",
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
         "basic": {
             // Type: number:double
             "value": 0,
             // Type: string
             "displayValue": ""
         },
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
         "pga": {
             // Type: number:double
             "value": 0,
             // Type: string
             "displayValue": ""
         },
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
         "weighted": {
             // Type: number:double
             "value": 0,
@@ -43,25 +43,25 @@ teamName | string | Alpha or Bravo
             "displayValue": ""
         }
     },
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]
     "score": {
         // Type: string
         "statId": "",
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
         "basic": {
             // Type: number:double
             "value": 0,
             // Type: string
             "displayValue": ""
         },
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
         "pga": {
             // Type: number:double
             "value": 0,
             // Type: string
             "displayValue": ""
         },
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValuePair]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
         "weighted": {
             // Type: number:double
             "value": 0,

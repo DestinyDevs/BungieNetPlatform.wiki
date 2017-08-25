@@ -10,7 +10,7 @@ Name | Type | Description
 ---- | ---- | -----------
 hash | integer:uint32 | The hash identifier of the entity.  You will use this to look up the DestinyDefinition<br/>relevant for the entity found.
 entityType | string | The type of entity, returned as a string matching the DestinyDefinition's contract class name.<br/>You'll have to have your own mapping from class names to actually looking up those definitions<br/>in the manifest databases.
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | Basic display properties on the entity, so you don't have to look up the definition to show<br/>basic results for the item.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | Basic display properties on the entity, so you don't have to look up the definition to show<br/>basic results for the item.
 weight | number:double | The ranking value for sorting that we calculated using our relevance formula.  This<br/>will hopefully get better with time and iteration.
 
 ## Example
@@ -20,7 +20,7 @@ weight | number:double | The ranking value for sorting that we calculated using 
     "hash": 0,
     // Type: string
     "entityType": "",
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",

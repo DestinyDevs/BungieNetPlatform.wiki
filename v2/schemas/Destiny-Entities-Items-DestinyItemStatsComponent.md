@@ -14,12 +14,12 @@ in-game for some stats.  I know, it sucks.  I hate it too.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-stats | Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyStat]> | If the item has stats that it provides (damage, defense, etc...), it will be given here.
+stats | Dictionary<integer:uint32,[[Destiny.DestinyStat|Destiny-DestinyStat]]> | If the item has stats that it provides (damage, defense, etc...), it will be given here.
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyStat]>
+    // Type: Dictionary<integer:uint32,[[Destiny.DestinyStat|Destiny-DestinyStat]]>
     "stats": {}
 }
 

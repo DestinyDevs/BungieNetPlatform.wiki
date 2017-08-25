@@ -19,8 +19,8 @@ or as an after-completion reward.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | 
-category | [#/components/schemas/Destiny.Definitions.DestinyRewardSourceCategory] | Sources are grouped into categories: common ways that items are provided.<br/>I hope to see this expand in Destiny 2 once we have time to generate accurate <br/>reward source data.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+category | [[Destiny.Definitions.DestinyRewardSourceCategory|Destiny-Definitions-DestinyRewardSourceCategory]] | Sources are grouped into categories: common ways that items are provided.<br/>I hope to see this expand in Destiny 2 once we have time to generate accurate <br/>reward source data.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -28,7 +28,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -39,7 +39,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyRewardSourceCategory]
+    // Type: [[Destiny.Definitions.DestinyRewardSourceCategory|Destiny-Definitions-DestinyRewardSourceCategory]]
     "category": 0,
     // Type: integer:uint32
     "hash": 0,

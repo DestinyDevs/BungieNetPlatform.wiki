@@ -6,7 +6,7 @@ Transfer an item to/from your vault.  You must have a valid Destiny account.  Yo
 * **URI:** [[/Destiny2/Actions/Items/TransferItem/|https://bungie.net/Platform/Destiny2/Actions/Items/TransferItem/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** POST
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** MoveEquipDestinyItems
 * **Officially Supported:** Yes
 
@@ -20,7 +20,7 @@ None
 ## Example
 ### Request
 POST https://bungie.net/Platform/Destiny2/Actions/Items/TransferItem/
-Schema: [#/components/schemas/Destiny.Requests.DestinyItemTransferRequest]
+Schema: [[Destiny.Requests.DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]]
 ```javascript
 {
     // Type: integer:uint32
@@ -33,21 +33,21 @@ Schema: [#/components/schemas/Destiny.Requests.DestinyItemTransferRequest]
     "itemId": 0,
     // Type: integer:int64
     "characterId": 0,
-    // Type: [#/components/schemas/BungieMembershipType]
+    // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
-    // Type: [#/components/schemas/Destiny.Requests.DestinyItemTransferRequest]
+    // Type: [[Destiny.Requests.DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]]
 }
 
 ```
 
 ### Response
-Schema: [#/components/responses/int32]
+Schema: [[int32|int32]]
 PlatformErrorCode: 200
 ```javascript
 {
     // Type: integer:int32
     "Response": 0,
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

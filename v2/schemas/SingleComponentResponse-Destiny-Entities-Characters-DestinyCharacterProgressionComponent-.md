@@ -7,31 +7,31 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Entities.Characters.DestinyCharacterProgressionComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Entities.Characters.DestinyCharacterProgressionComponent|Destiny-Entities-Characters-DestinyCharacterProgressionComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Characters.DestinyCharacterProgressionComponent]
+    // Type: [[Destiny.Entities.Characters.DestinyCharacterProgressionComponent|Destiny-Entities-Characters-DestinyCharacterProgressionComponent]]
     "data": {
-        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]>
+        // Type: Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]>
         "progressions": {},
-        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Progression.DestinyFactionProgression]>
+        // Type: Dictionary<integer:uint32,[[Destiny.Progression.DestinyFactionProgression|Destiny-Progression-DestinyFactionProgression]]>
         "factions": {},
-        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Milestones.DestinyMilestone]>
+        // Type: Dictionary<integer:uint32,[[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]]>
         "milestones": {},
-        // Type: [#/components/schemas/Destiny.Quests.DestinyQuestStatus][]
+        // Type: [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]][]
         "quests": [
-           // Type: [#/components/schemas/Destiny.Quests.DestinyQuestStatus]
+           // Type: [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]]
             {
                 // Type: integer:uint32
                 "questHash": 0,
                 // Type: integer:uint32
                 "stepHash": 0,
-                // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]
+                // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
                 "stepObjectives": [
-                   // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress]
+                   // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                     {
                         // Type: integer:uint32
                         "objectiveHash": 0,
@@ -59,10 +59,10 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
                 "vendorHash": 0
             }
         ],
-        // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]>
+        // Type: Dictionary<integer:uint32,[[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]>
         "uninstancedItemObjectives": {}
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

@@ -7,15 +7,15 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/User.Models.UserAlias][]
+    // Type: [[User.Models.UserAlias|User-Models-UserAlias]][]
     "Response": [
-       // Type: [#/components/schemas/User.Models.UserAlias]
+       // Type: [[User.Models.UserAlias|User-Models-UserAlias]]
         {
             // Type: string
             "cachePrefix": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

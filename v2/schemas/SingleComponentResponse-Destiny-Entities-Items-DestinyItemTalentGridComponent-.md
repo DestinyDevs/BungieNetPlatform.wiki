@@ -7,33 +7,33 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [#/components/schemas/Destiny.Entities.Items.DestinyItemTalentGridComponent] | 
-privacy | [#/components/schemas/Components.ComponentPrivacySetting] | 
+data | [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]] | 
+privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemTalentGridComponent]
+    // Type: [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
     "data": {
         // Type: integer:uint32
         "talentGridHash": 0,
-        // Type: [#/components/schemas/Destiny.DestinyTalentNode][]
+        // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]][]
         "nodes": [
-           // Type: [#/components/schemas/Destiny.DestinyTalentNode]
+           // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]]
             {
                 // Type: integer:int32
                 "nodeIndex": 0,
                 // Type: integer:uint32
                 "nodeHash": 0,
-                // Type: [#/components/schemas/Destiny.DestinyTalentNodeState]
+                // Type: [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
                 "state": 0,
                 // Type: boolean
                 "isActivated": false,
                 // Type: integer:int32
                 "stepIndex": 0,
-                // Type: [#/components/schemas/Destiny.Definitions.DestinyMaterialRequirement][]
+                // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
                 "materialsToUpgrade": [
-                   // Type: [#/components/schemas/Destiny.Definitions.DestinyMaterialRequirement]
+                   // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
                     {
                         // Type: integer:uint32
                         "itemHash": 0,
@@ -51,11 +51,11 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
                 "progressPercent": 0,
                 // Type: boolean
                 "hidden": false,
-                // Type: [#/components/schemas/Destiny.DestinyTalentNodeStatBlock]
+                // Type: [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
                 "nodeStatsBlock": {
-                    // Type: [#/components/schemas/Destiny.DestinyStat][]
+                    // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
                     "currentStepStats": [
-                       // Type: [#/components/schemas/Destiny.DestinyStat]
+                       // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
                         {
                             // Type: integer:uint32
                             "statHash": 0,
@@ -65,9 +65,9 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
                             "maximumValue": 0
                         }
                     ],
-                    // Type: [#/components/schemas/Destiny.DestinyStat][]
+                    // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
                     "nextStepStats": [
-                       // Type: [#/components/schemas/Destiny.DestinyStat]
+                       // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
                         {
                             // Type: integer:uint32
                             "statHash": 0,
@@ -82,7 +82,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
         ],
         // Type: boolean
         "isGridComplete": false,
-        // Type: [#/components/schemas/Destiny.DestinyProgression]
+        // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
         "gridProgression": {
             // Type: integer:uint32
             "progressionHash": 0,
@@ -108,7 +108,7 @@ privacy | [#/components/schemas/Components.ComponentPrivacySetting] |
             "nextLevelAt": 0
         }
     },
-    // Type: [#/components/schemas/Components.ComponentPrivacySetting]
+    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

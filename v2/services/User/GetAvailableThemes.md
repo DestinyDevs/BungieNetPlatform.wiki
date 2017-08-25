@@ -6,7 +6,7 @@ Returns a list of all available user themes.
 * **URI:** [[/User/GetAvailableThemes/|https://bungie.net/Platform/User/GetAvailableThemes/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[User|v2/Endpoints#User]]
+* **Service:** [[User|Endpoints#User]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -22,13 +22,13 @@ None
 GET https://bungie.net/Platform/User/GetAvailableThemes/
 
 ### Response
-Schema: [#/components/responses/List<Config.UserTheme>]
+Schema: [[List<Config.UserTheme>|List-Config-UserTheme-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Config.UserTheme][]
+    // Type: [[Config.UserTheme|Config-UserTheme]][]
     "Response": [
-       // Type: [#/components/schemas/Config.UserTheme]
+       // Type: [[Config.UserTheme|Config-UserTheme]]
         {
             // Type: integer:int32
             "userThemeId": 0,
@@ -38,7 +38,7 @@ PlatformErrorCode: 200
             "userThemeDescription": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

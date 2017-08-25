@@ -11,9 +11,9 @@ Name | Type | Description
 ---- | ---- | -----------
 rewardEntryHash | integer:uint32 | The identifier for this reward entry.  Runtime data will refer to reward entries<br/>by this hash.  Only guaranteed unique within the specific Milestone.
 rewardEntryIdentifier | string | The string identifier, if you care about it.  Only guaranteed unique within the specific Milestone.
-items | [#/components/schemas/Destiny.DestinyItemQuantity][] | The items you will get as rewards, and how much of it you'll get.
+items | [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][] | The items you will get as rewards, and how much of it you'll get.
 vendorHash | integer:uint32:nullable | If this reward is redeemed at a Vendor, this is the hash of the Vendor to go to in order<br/>to redeem the reward.  Use this hash to look up the DestinyVendorDefinition.
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | For us to bother returning this info, we should be able to return some kind of information<br/>about why these rewards are grouped together.  This is ideally that information.<br/>Look at how confident I am that this will always remain true.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | For us to bother returning this info, we should be able to return some kind of information<br/>about why these rewards are grouped together.  This is ideally that information.<br/>Look at how confident I am that this will always remain true.
 order | integer:int32 | If you want to follow BNet's ordering of these rewards, use this number within a given category<br/>to order the rewards.  Yeah, I know.  I feel dirty too.
 
 ## Example
@@ -23,9 +23,9 @@ order | integer:int32 | If you want to follow BNet's ordering of these rewards, 
     "rewardEntryHash": 0,
     // Type: string
     "rewardEntryIdentifier": "",
-    // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+    // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
     "items": [
-       // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+       // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
         {
             // Type: integer:uint32
             "itemHash": 0,
@@ -37,7 +37,7 @@ order | integer:int32 | If you want to follow BNet's ordering of these rewards, 
     ],
     // Type: integer:uint32:nullable
     "vendorHash": 0,
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",

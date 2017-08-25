@@ -6,7 +6,7 @@ Gets all activities the character has participated in together with aggregate st
 * **URI:** [[/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/AggregateActivityStats/|https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/AggregateActivityStats/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -16,7 +16,7 @@ Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 characterId | integer:int64 | Yes | The specific character whose activities should be returned.
 destinyMembershipId | integer:int64 | Yes | The Destiny membershipId of the user to retrieve.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type.
 
 ### Query String Parameters
 None
@@ -26,24 +26,24 @@ None
 GET https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/AggregateActivityStats/
 
 ### Response
-Schema: [#/components/responses/Destiny.HistoricalStats.DestinyAggregateActivityResults]
+Schema: [[Destiny.HistoricalStats.DestinyAggregateActivityResults|Destiny-HistoricalStats-DestinyAggregateActivityResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityResults]
+    // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityResults|Destiny-HistoricalStats-DestinyAggregateActivityResults]]
     "Response": {
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats][]
+        // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
         "activities": [
-           // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats]
+           // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
             {
                 // Type: integer:uint32
                 "activityHash": 0,
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

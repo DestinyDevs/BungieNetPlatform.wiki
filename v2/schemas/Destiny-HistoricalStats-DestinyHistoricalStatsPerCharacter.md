@@ -9,8 +9,8 @@ Name | Type | Description
 ---- | ---- | -----------
 characterId | integer:int64 | 
 deleted | boolean | 
-results | Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]> | 
-merged | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod] | 
+results | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]> | 
+merged | [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]] | 
 
 ## Example
 ```javascript
@@ -19,61 +19,61 @@ merged | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByP
     "characterId": 0,
     // Type: boolean
     "deleted": false,
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
     "results": {},
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]
     "merged": {
-        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
         "allTime": {},
-        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
         "allTimeTier1": {},
-        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
         "allTimeTier2": {},
-        // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
         "allTimeTier3": {},
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
         "daily": [
-           // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+           // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
             {
                 // Type: string:date-time
                 "period": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                 "activityDetails": {
                     // Type: integer:uint32
                     "referenceId": 0,
                     // Type: integer:int64
                     "instanceId": 0,
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                     "mode": 0,
                     // Type: integer:uint32
                     "activityTypeHashOverride": 0,
                     // Type: boolean
                     "isPrivate": false
                 },
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         ],
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
         "monthly": [
-           // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+           // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
             {
                 // Type: string:date-time
                 "period": "",
-                // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                 "activityDetails": {
                     // Type: integer:uint32
                     "referenceId": 0,
                     // Type: integer:int64
                     "instanceId": 0,
-                    // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                     "mode": 0,
                     // Type: integer:uint32
                     "activityTypeHashOverride": 0,
                     // Type: boolean
                     "isPrivate": false
                 },
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         ]

@@ -6,7 +6,7 @@ Returns a list of possible users based on the search string
 * **URI:** [[/User/SearchUsers/|https://bungie.net/Platform/User/SearchUsers/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[User|v2/Endpoints#User]]
+* **Service:** [[User|Endpoints#User]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -26,13 +26,13 @@ q | string | No |
 GET https://bungie.net/Platform/User/SearchUsers/
 
 ### Response
-Schema: [#/components/responses/List<User.GeneralUser>]
+Schema: [[List<User.GeneralUser>|List-User-GeneralUser-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/User.GeneralUser][]
+    // Type: [[User.GeneralUser|User-GeneralUser]][]
     "Response": [
-       // Type: [#/components/schemas/User.GeneralUser]
+       // Type: [[User.GeneralUser|User-GeneralUser]]
         {
             // Type: integer:int64
             "membershipId": 0,
@@ -60,15 +60,15 @@ PlatformErrorCode: 200
             "lastUpdate": "",
             // Type: integer:int64:nullable
             "legacyPortalUID": 0,
-            // Type: [#/components/schemas/User.UserToUserContext]
+            // Type: [[User.UserToUserContext|User-UserToUserContext]]
             "context": {
                 // Type: boolean
                 "isFollowing": false,
-                // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable
@@ -108,7 +108,7 @@ PlatformErrorCode: 200
             "blizzardDisplayName": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

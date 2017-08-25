@@ -11,7 +11,7 @@ Name | Type | Description
 ---- | ---- | -----------
 challengeObjectiveHashes | integer:uint32[] | Active Challenges for the activity, if any - represented as hashes for DestinyObjectiveDefinitions.
 modifierHashes | integer:uint32[] | The active modifiers on this activity, if any - represented as hashes for DestinyActivityModifierDefinitions.
-rewardTooltipItems | [#/components/schemas/Destiny.DestinyItemQuantity][] | If the activity itself provides any specific "mock" rewards, this will be the items and their quantity.<br/><br/>Why "mock", you ask?  Because these are the rewards as they are represented in the tooltip of the Activity.<br/><br/>These are often pointers to fake items that look good in a tooltip, but represent an abstract concept of <br/>what you will get for a reward rather than the specific items you may obtain.
+rewardTooltipItems | [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][] | If the activity itself provides any specific "mock" rewards, this will be the items and their quantity.<br/><br/>Why "mock", you ask?  Because these are the rewards as they are represented in the tooltip of the Activity.<br/><br/>These are often pointers to fake items that look good in a tooltip, but represent an abstract concept of <br/>what you will get for a reward rather than the specific items you may obtain.
 
 ## Example
 ```javascript
@@ -26,9 +26,9 @@ rewardTooltipItems | [#/components/schemas/Destiny.DestinyItemQuantity][] | If t
        // Type: integer:uint32
         0
     ],
-    // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+    // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
     "rewardTooltipItems": [
-       // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+       // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
         {
             // Type: integer:uint32
             "itemHash": 0,

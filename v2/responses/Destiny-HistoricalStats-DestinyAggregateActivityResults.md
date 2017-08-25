@@ -7,20 +7,20 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityResults]
+    // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityResults|Destiny-HistoricalStats-DestinyAggregateActivityResults]]
     "Response": {
-        // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats][]
+        // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
         "activities": [
-           // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyAggregateActivityStats]
+           // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
             {
                 // Type: integer:uint32
                 "activityHash": 0,
-                // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
                 "values": {}
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

@@ -9,24 +9,24 @@ I've been doing some experimenting to see what might be useful.
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyEntitySearchResult]
+    // Type: [[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
     "Response": {
         // Type: string[]
         "suggestedWords": [
            // Type: string
             ""
         ],
-        // Type: [#/components/schemas/SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>]
+        // Type: [[SearchResult<Destiny.Definitions.DestinyEntitySearchResultItem>|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
         "results": {
-            // Type: [#/components/schemas/Destiny.Definitions.DestinyEntitySearchResultItem][]
+            // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
             "results": [
-               // Type: [#/components/schemas/Destiny.Definitions.DestinyEntitySearchResultItem]
+               // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
                 {
                     // Type: integer:uint32
                     "hash": 0,
                     // Type: string
                     "entityType": "",
-                    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+                    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
                     "displayProperties": {
                         // Type: string
                         "description": "",
@@ -45,7 +45,7 @@ I've been doing some experimenting to see what might be useful.
             "totalResults": 0,
             // Type: boolean
             "hasMore": false,
-            // Type: [#/components/schemas/Queries.PagedQuery]
+            // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
             "query": {
                 // Type: integer:int32
                 "itemsPerPage": 0,
@@ -60,7 +60,7 @@ I've been doing some experimenting to see what might be useful.
             "useTotalResults": false
         }
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

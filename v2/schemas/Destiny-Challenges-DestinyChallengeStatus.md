@@ -12,12 +12,12 @@ provide additional variations on play.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objective | [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress] | The progress - including completion status - of the active challenge.
+objective | [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]] | The progress - including completion status - of the active challenge.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress]
+    // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
     "objective": {
         // Type: integer:uint32
         "objectiveHash": 0,

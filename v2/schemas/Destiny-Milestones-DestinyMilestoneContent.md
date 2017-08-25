@@ -14,7 +14,7 @@ Name | Type | Description
 about | string | The "About this Milestone" text from the Firehose.
 status | string | The Current Status of the Milestone, as driven by the Firehose.
 tips | string[] | A list of tips, provided by the Firehose.
-itemCategories | [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory][] | If DPS has defined items related to this Milestone, they can categorize those items in the Firehose.<br/>That data will then be returned as item categories here.
+itemCategories | [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][] | If DPS has defined items related to this Milestone, they can categorize those items in the Firehose.<br/>That data will then be returned as item categories here.
 
 ## Example
 ```javascript
@@ -28,9 +28,9 @@ itemCategories | [#/components/schemas/Destiny.Milestones.DestinyMilestoneConten
        // Type: string
         ""
     ],
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory][]
+    // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
     "itemCategories": [
-       // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory]
+       // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
         {
             // Type: string
             "title": "",

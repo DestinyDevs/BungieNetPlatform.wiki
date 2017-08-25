@@ -13,14 +13,14 @@ sections of the Vault, the user's inventory slots, etc.  See DestinyInventoryBuc
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-items | [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent][] | The items in this inventory.  If you care to bucket them, use the item's bucketHash property to group<br/>them.
+items | [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][] | The items in this inventory.  If you care to bucket them, use the item's bucketHash property to group<br/>them.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent][]
+    // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][]
     "items": [
-       // Type: [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent]
+       // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
         {
             // Type: integer:uint32
             "itemHash": 0,
@@ -28,17 +28,17 @@ items | [#/components/schemas/Destiny.Entities.Items.DestinyItemComponent][] | T
             "itemInstanceId": 0,
             // Type: integer:int32
             "quantity": 0,
-            // Type: [#/components/schemas/Destiny.ItemBindStatus]
+            // Type: [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]]
             "bindStatus": 0,
-            // Type: [#/components/schemas/Destiny.ItemLocation]
+            // Type: [[Destiny.ItemLocation|Destiny-ItemLocation]]
             "location": 0,
             // Type: integer:uint32
             "bucketHash": 0,
-            // Type: [#/components/schemas/Destiny.TransferStatuses]
+            // Type: [[Destiny.TransferStatuses|Destiny-TransferStatuses]]
             "transferStatus": 0,
             // Type: boolean
             "lockable": false,
-            // Type: [#/components/schemas/Destiny.ItemState]
+            // Type: [[Destiny.ItemState|Destiny-ItemState]]
             "state": 0
         }
     ]

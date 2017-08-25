@@ -9,20 +9,20 @@ screen or showing the character in 3D.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-equipment | [#/components/schemas/Destiny.Character.DestinyItemPeerView][] | 
+equipment | [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Character.DestinyItemPeerView][]
+    // Type: [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][]
     "equipment": [
-       // Type: [#/components/schemas/Destiny.Character.DestinyItemPeerView]
+       // Type: [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
         {
             // Type: integer:uint32
             "itemHash": 0,
-            // Type: [#/components/schemas/Destiny.DyeReference][]
+            // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
             "dyes": [
-               // Type: [#/components/schemas/Destiny.DyeReference]
+               // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
                 {
                     // Type: integer:uint32
                     "channelHash": 0,

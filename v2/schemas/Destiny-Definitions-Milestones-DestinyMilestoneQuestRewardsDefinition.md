@@ -12,14 +12,14 @@ nested inside of their own class?"
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-items | [#/components/schemas/Destiny.Definitions.Milestones.DestinyMilestoneQuestRewardItem][] | The items that represent your reward for completing the quest.<br/><br/>Be warned, these could be "dummy" items: items that are only used to<br/>render a good-looking in-game tooltip, but aren't the actual items themselves.<br/><br/>For instance, when experience is given there's often a dummy item representing "experience",<br/>with quantity being the amount of experience you got.  We don't have a programmatic association<br/>between those and whatever Progression is actually getting that experience... yet.
+items | [[Destiny.Definitions.Milestones.DestinyMilestoneQuestRewardItem|Destiny-Definitions-Milestones-DestinyMilestoneQuestRewardItem]][] | The items that represent your reward for completing the quest.<br/><br/>Be warned, these could be "dummy" items: items that are only used to<br/>render a good-looking in-game tooltip, but aren't the actual items themselves.<br/><br/>For instance, when experience is given there's often a dummy item representing "experience",<br/>with quantity being the amount of experience you got.  We don't have a programmatic association<br/>between those and whatever Progression is actually getting that experience... yet.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.Milestones.DestinyMilestoneQuestRewardItem][]
+    // Type: [[Destiny.Definitions.Milestones.DestinyMilestoneQuestRewardItem|Destiny-Definitions-Milestones-DestinyMilestoneQuestRewardItem]][]
     "items": [
-       // Type: [#/components/schemas/Destiny.Definitions.Milestones.DestinyMilestoneQuestRewardItem]
+       // Type: [[Destiny.Definitions.Milestones.DestinyMilestoneQuestRewardItem|Destiny-Definitions-Milestones-DestinyMilestoneQuestRewardItem]]
         {
             // Type: integer:uint32:nullable
             "vendorHash": 0,

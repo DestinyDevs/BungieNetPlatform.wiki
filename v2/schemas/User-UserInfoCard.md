@@ -13,7 +13,7 @@ Name | Type | Description
 ---- | ---- | -----------
 supplementalDisplayName | string | A platform specific additional display name - ex: psn Real Name, bnet Unique Name, etc.
 iconPath | string | URL the Icon if available.
-membershipType | [#/components/schemas/BungieMembershipType] | Type of the membership.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Type of the membership.
 membershipId | integer:int64 | Membership ID as they user is known in the Accounts service
 displayName | string | Display Name the player has chosen for themselves. Thie display name is optional when<br/>the data type is used as input to a platform API.
 
@@ -24,7 +24,7 @@ displayName | string | Display Name the player has chosen for themselves. Thie d
     "supplementalDisplayName": "",
     // Type: string
     "iconPath": "",
-    // Type: [#/components/schemas/BungieMembershipType]
+    // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
     // Type: integer:int64
     "membershipId": 0,

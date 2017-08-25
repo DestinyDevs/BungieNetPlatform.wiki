@@ -8,14 +8,14 @@
 Name | Type | Description
 ---- | ---- | -----------
 referenceId | integer:uint32 | The hash ID of the item definition that describes the weapon.
-values | Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]> | Collection of stats for the period.
+values | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]> | Collection of stats for the period.
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "referenceId": 0,
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
     "values": {}
 }
 

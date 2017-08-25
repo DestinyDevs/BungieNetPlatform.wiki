@@ -6,7 +6,7 @@ Gets historical stats definitions.
 * **URI:** [[/Destiny2/Stats/Definition/|https://bungie.net/Platform/Destiny2/Stats/Definition/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -22,13 +22,13 @@ None
 GET https://bungie.net/Platform/Destiny2/Stats/Definition/
 
 ### Response
-Schema: [#/components/responses/ReadOnlyDictionary<string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition>]
+Schema: [[ReadOnlyDictionary<string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition>|ReadOnlyDictionary-string-Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition|Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition]]>
     "Response": {},
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

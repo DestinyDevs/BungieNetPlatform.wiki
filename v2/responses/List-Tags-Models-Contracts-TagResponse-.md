@@ -7,22 +7,22 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Tags.Models.Contracts.TagResponse][]
+    // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]][]
     "Response": [
-       // Type: [#/components/schemas/Tags.Models.Contracts.TagResponse]
+       // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]]
         {
             // Type: string
             "tagText": "",
-            // Type: [#/components/schemas/Ignores.IgnoreResponse]
+            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                 "ignoreFlags": 0
             }
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

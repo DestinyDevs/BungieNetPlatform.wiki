@@ -6,7 +6,7 @@ Returns a list of Destiny memberships given a full Gamertag or PSN ID.
 * **URI:** [[/Destiny2/SearchDestinyPlayer/{membershipType}/{displayName}/|https://bungie.net/Platform/Destiny2/SearchDestinyPlayer/{membershipType}/{displayName}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -15,7 +15,7 @@ Returns a list of Destiny memberships given a full Gamertag or PSN ID.
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 displayName | string | Yes | The full gamertag or PSN id of the player. Spaces and case are ignored.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type, or All.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type, or All.
 
 ### Query String Parameters
 None
@@ -25,19 +25,19 @@ None
 GET https://bungie.net/Platform/Destiny2/SearchDestinyPlayer/{membershipType}/{displayName}/
 
 ### Response
-Schema: [#/components/responses/IEnumerable<User.UserInfoCard>]
+Schema: [[IEnumerable<User.UserInfoCard>|IEnumerable-User-UserInfoCard-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/User.UserInfoCard][]
+    // Type: [[User.UserInfoCard|User-UserInfoCard]][]
     "Response": [
-       // Type: [#/components/schemas/User.UserInfoCard]
+       // Type: [[User.UserInfoCard|User-UserInfoCard]]
         {
             // Type: string
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [#/components/schemas/BungieMembershipType]
+            // Type: [[BungieMembershipType|BungieMembershipType]]
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -45,7 +45,7 @@ PlatformErrorCode: 200
             "displayName": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

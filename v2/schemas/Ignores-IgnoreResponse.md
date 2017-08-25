@@ -8,14 +8,14 @@
 Name | Type | Description
 ---- | ---- | -----------
 isIgnored | boolean | 
-ignoreFlags | [#/components/schemas/Ignores.IgnoreStatus] | 
+ignoreFlags | [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]] | 
 
 ## Example
 ```javascript
 {
     // Type: boolean
     "isIgnored": false,
-    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
     "ignoreFlags": 0
 }
 

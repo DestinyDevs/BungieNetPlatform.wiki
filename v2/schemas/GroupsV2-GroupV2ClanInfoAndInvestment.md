@@ -8,18 +8,18 @@ The same as GroupV2ClanInfo, but includes any investment data.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-d2ClanProgressions | Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]> | 
+d2ClanProgressions | Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]> | 
 clanCallsign | string | 
-clanBannerData | [#/components/schemas/GroupsV2.ClanBanner] | 
+clanBannerData | [[GroupsV2.ClanBanner|GroupsV2-ClanBanner]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]>
+    // Type: Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]>
     "d2ClanProgressions": {},
     // Type: string
     "clanCallsign": "",
-    // Type: [#/components/schemas/GroupsV2.ClanBanner]
+    // Type: [[GroupsV2.ClanBanner|GroupsV2-ClanBanner]]
     "clanBannerData": {
         // Type: integer:uint32
         "decalId": 0,

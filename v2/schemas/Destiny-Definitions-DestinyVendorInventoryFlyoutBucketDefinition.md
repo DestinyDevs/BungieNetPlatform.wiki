@@ -10,7 +10,7 @@ Name | Type | Description
 ---- | ---- | -----------
 collapsible | boolean | If true, the inventory bucket should be able to be collapsed visually.
 inventoryBucketHash | integer:uint32 | The inventory bucket whose contents should be shown.
-sortItemsBy | [#/components/schemas/Destiny.DestinyItemSortType] | The methodology to use for sorting items from the flyout.
+sortItemsBy | [[Destiny.DestinyItemSortType|Destiny-DestinyItemSortType]] | The methodology to use for sorting items from the flyout.
 
 ## Example
 ```javascript
@@ -19,7 +19,7 @@ sortItemsBy | [#/components/schemas/Destiny.DestinyItemSortType] | The methodolo
     "collapsible": false,
     // Type: integer:uint32
     "inventoryBucketHash": 0,
-    // Type: [#/components/schemas/Destiny.DestinyItemSortType]
+    // Type: [[Destiny.DestinyItemSortType|Destiny-DestinyItemSortType]]
     "sortItemsBy": 0
 }
 

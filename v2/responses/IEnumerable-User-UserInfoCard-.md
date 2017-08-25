@@ -7,15 +7,15 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/User.UserInfoCard][]
+    // Type: [[User.UserInfoCard|User-UserInfoCard]][]
     "Response": [
-       // Type: [#/components/schemas/User.UserInfoCard]
+       // Type: [[User.UserInfoCard|User-UserInfoCard]]
         {
             // Type: string
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [#/components/schemas/BungieMembershipType]
+            // Type: [[BungieMembershipType|BungieMembershipType]]
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -23,7 +23,7 @@
             "displayName": ""
         }
     ],
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

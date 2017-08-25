@@ -6,7 +6,7 @@ Gets historical stats for indicated character.  PREVIEW: This endpoint is still 
 * **URI:** [[/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/|https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -16,29 +16,29 @@ Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 characterId | integer:int64 | Yes | The id of the character to retrieve. You can omit this character ID or set it to 0 to get aggregate stats across all characters.
 destinyMembershipId | integer:int64 | Yes | The Destiny membershipId of the user to retrieve.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type.
 
 ### Query String Parameters
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 dayend | string:date-time | No | Last day to return when daily stats are requested.  Use the format YYYY-MM-DD.
 daystart | string:date-time | No | First day to return when daily stats are requested. Use the format YYYY-MM-DD
-groups | [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyStatsGroupType][] | No | Group of stats to include, otherwise only general stats are returned. Comma separated list is allowed. Values: General, Weapons, Medals
-modes | [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType][] | No | Game modes to return. See the documentation for DestinyActivityModeType for valid values, and pass in string representation, comma delimited.
-periodType | [#/components/schemas/Destiny.HistoricalStats.Definitions.PeriodType] | No | Indicates a specific period type to return. Optional. May be: Daily, AllTime, or Activity
+groups | [[Destiny.HistoricalStats.Definitions.DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]][] | No | Group of stats to include, otherwise only general stats are returned. Comma separated list is allowed. Values: General, Weapons, Medals
+modes | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | No | Game modes to return. See the documentation for DestinyActivityModeType for valid values, and pass in string representation, comma delimited.
+periodType | [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]] | No | Indicates a specific period type to return. Optional. May be: Daily, AllTime, or Activity
 
 ## Example
 ### Request
 GET https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/
 
 ### Response
-Schema: [#/components/responses/Destiny.HistoricalStats.DestinyHistoricalStatsResults]
+Schema: [[Destiny.HistoricalStats.DestinyHistoricalStatsResults|Destiny-HistoricalStats-DestinyHistoricalStatsResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod]>
+    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
     "Response": {},
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

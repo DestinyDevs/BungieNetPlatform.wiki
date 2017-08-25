@@ -19,15 +19,15 @@ they put arbitrary items and quantities into the item.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemValue | [#/components/schemas/Destiny.DestinyItemQuantity][] | References to the items that make up this item's "value", and the quantity.
+itemValue | [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][] | References to the items that make up this item's "value", and the quantity.
 valueDescription | string | If there's a localized text description of the value provided, this will be said description.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+    // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
     "itemValue": [
-       // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+       // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
         {
             // Type: integer:uint32
             "itemHash": 0,

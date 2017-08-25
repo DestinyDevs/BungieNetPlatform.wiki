@@ -17,7 +17,7 @@ minQuality | integer:int32 | The minimum Quality at which the item spawns for th
 maxQuality | integer:int32 | The maximum quality at which the item spawns for this level.
 minLevelRequired | integer:int32 | The minimum Character Level required for equipping the item when the item spawns at the item level<br/>defined on this DestinyItemSourceDefinition, as far as we saw in our processing.
 maxLevelRequired | integer:int32 | The maximum Character Level required for equipping the item when the item spawns at the item level<br/>defined on this DestinyItemSourceDefinition, as far as we saw in our processing.
-computedStats | Dictionary<integer:uint32,[#/components/schemas/Destiny.Definitions.DestinyInventoryItemStatDefinition]> | The stats computed for this level/quality range.
+computedStats | Dictionary<integer:uint32,[[Destiny.Definitions.DestinyInventoryItemStatDefinition|Destiny-Definitions-DestinyInventoryItemStatDefinition]]> | The stats computed for this level/quality range.
 sourceHashes | integer:uint32[] | The DestinyRewardSourceDefinitions found that can spawn the item at this level.
 
 ## Example
@@ -33,7 +33,7 @@ sourceHashes | integer:uint32[] | The DestinyRewardSourceDefinitions found that 
     "minLevelRequired": 0,
     // Type: integer:int32
     "maxLevelRequired": 0,
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Definitions.DestinyInventoryItemStatDefinition]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Definitions.DestinyInventoryItemStatDefinition|Destiny-Definitions-DestinyInventoryItemStatDefinition]]>
     "computedStats": {},
     // Type: integer:uint32[]
     "sourceHashes": [

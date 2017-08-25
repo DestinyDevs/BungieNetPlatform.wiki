@@ -8,15 +8,15 @@ DestinyManifest is the external-facing contract for just the properties needed b
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Config.DestinyManifest]
+    // Type: [[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]]
     "Response": {
         // Type: string
         "version": "",
         // Type: string
         "mobileAssetContentPath": "",
-        // Type: [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition][]
+        // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
         "mobileGearAssetDataBases": [
-           // Type: [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition]
+           // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
             {
                 // Type: integer:int32
                 "version": 0,
@@ -31,7 +31,7 @@ DestinyManifest is the external-facing contract for just the properties needed b
         // Type: Dictionary<string,string>
         "mobileGearCDN": {}
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

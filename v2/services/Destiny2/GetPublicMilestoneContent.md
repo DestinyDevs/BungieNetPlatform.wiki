@@ -6,7 +6,7 @@ Gets custom localized content for the milestone of the given hash, if it exists.
 * **URI:** [[/Destiny2/Milestones/{milestoneHash}/Content/|https://bungie.net/Platform/Destiny2/Milestones/{milestoneHash}/Content/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -24,11 +24,11 @@ None
 GET https://bungie.net/Platform/Destiny2/Milestones/{milestoneHash}/Content/
 
 ### Response
-Schema: [#/components/responses/Destiny.Milestones.DestinyMilestoneContent]
+Schema: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContent]
+    // Type: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
     "Response": {
         // Type: string
         "about": "",
@@ -39,9 +39,9 @@ PlatformErrorCode: 200
            // Type: string
             ""
         ],
-        // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory][]
+        // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
         "itemCategories": [
-           // Type: [#/components/schemas/Destiny.Milestones.DestinyMilestoneContentItemCategory]
+           // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
             {
                 // Type: string
                 "title": "",
@@ -53,7 +53,7 @@ PlatformErrorCode: 200
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

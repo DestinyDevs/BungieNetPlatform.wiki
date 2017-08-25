@@ -9,12 +9,12 @@ that a node can be in, and the unlock expression condition to determine whether 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-highlightType | [#/components/schemas/Destiny.ActivityGraphNodeHighlightType] | The node can be highlighted in a variety of ways - the game iterates through these and finds<br/>the first FeaturingState that is valid at the present moment given the Game, Account, and Character<br/>state, and renders the node in that state.  See the ActivityGraphNodeHighlightType enum for possible<br/>values.
+highlightType | [[Destiny.ActivityGraphNodeHighlightType|Destiny-ActivityGraphNodeHighlightType]] | The node can be highlighted in a variety of ways - the game iterates through these and finds<br/>the first FeaturingState that is valid at the present moment given the Game, Account, and Character<br/>state, and renders the node in that state.  See the ActivityGraphNodeHighlightType enum for possible<br/>values.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.ActivityGraphNodeHighlightType]
+    // Type: [[Destiny.ActivityGraphNodeHighlightType|Destiny-ActivityGraphNodeHighlightType]]
     "highlightType": 0
 }
 

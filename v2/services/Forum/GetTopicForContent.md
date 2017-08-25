@@ -6,7 +6,7 @@ Gets the post Id for the given content item's comments, if it exists.
 * **URI:** [[/Forum/GetTopicForContent/{contentId}/|https://bungie.net/Platform/Forum/GetTopicForContent/{contentId}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Forum|v2/Endpoints#Forum]]
+* **Service:** [[Forum|Endpoints#Forum]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -24,13 +24,13 @@ None
 GET https://bungie.net/Platform/Forum/GetTopicForContent/{contentId}/
 
 ### Response
-Schema: [#/components/responses/int64]
+Schema: [[int64|int64]]
 PlatformErrorCode: 200
 ```javascript
 {
     // Type: integer:int64
     "Response": 0,
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

@@ -9,7 +9,7 @@ and its various quest steps.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemList | [#/components/schemas/Destiny.Definitions.DestinyItemSetBlockEntryDefinition][] | A collection of hashes of set items, for items such as Quest Metadata items that possess this data.
+itemList | [[Destiny.Definitions.DestinyItemSetBlockEntryDefinition|Destiny-Definitions-DestinyItemSetBlockEntryDefinition]][] | A collection of hashes of set items, for items such as Quest Metadata items that possess this data.
 requireOrderedSetItemAdd | boolean | If true, items in the set can only be added in increasing order, and adding an item will remove any previous item.<br/>For Quests, this is by necessity true.  Only one quest step is present at a time, and previous steps are removed<br/>as you advance in the quest.
 setIsFeatured | boolean | If true, the UI should treat this quest as "featured"
 setType | string | A string identifier we can use to attempt to identify the category of the Quest.
@@ -17,9 +17,9 @@ setType | string | A string identifier we can use to attempt to identify the cat
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Definitions.DestinyItemSetBlockEntryDefinition][]
+    // Type: [[Destiny.Definitions.DestinyItemSetBlockEntryDefinition|Destiny-Definitions-DestinyItemSetBlockEntryDefinition]][]
     "itemList": [
-       // Type: [#/components/schemas/Destiny.Definitions.DestinyItemSetBlockEntryDefinition]
+       // Type: [[Destiny.Definitions.DestinyItemSetBlockEntryDefinition|Destiny-Definitions-DestinyItemSetBlockEntryDefinition]]
         {
             // Type: integer:int32
             "trackingValue": 0,

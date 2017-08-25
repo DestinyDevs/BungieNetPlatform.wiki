@@ -9,13 +9,13 @@ Name | Type | Description
 ---- | ---- | -----------
 topicId | integer:int64 | 
 microphoneRequired | boolean | 
-intensity | [#/components/schemas/Forum.ForumRecruitmentIntensityLabel] | 
-tone | [#/components/schemas/Forum.ForumRecruitmentToneLabel] | 
+intensity | [[Forum.ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]] | 
+tone | [[Forum.ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]] | 
 approved | boolean | 
 conversationId | integer:int64:nullable | 
 playerSlotsTotal | integer:int32 | 
 playerSlotsRemaining | integer:int32 | 
-Fireteam | [#/components/schemas/User.GeneralUser][] | 
+Fireteam | [[User.GeneralUser|User-GeneralUser]][] | 
 kickedPlayerIds | integer:int64[] | 
 
 ## Example
@@ -25,9 +25,9 @@ kickedPlayerIds | integer:int64[] |
     "topicId": 0,
     // Type: boolean
     "microphoneRequired": false,
-    // Type: [#/components/schemas/Forum.ForumRecruitmentIntensityLabel]
+    // Type: [[Forum.ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
     "intensity": 0,
-    // Type: [#/components/schemas/Forum.ForumRecruitmentToneLabel]
+    // Type: [[Forum.ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
     "tone": 0,
     // Type: boolean
     "approved": false,
@@ -37,9 +37,9 @@ kickedPlayerIds | integer:int64[] |
     "playerSlotsTotal": 0,
     // Type: integer:int32
     "playerSlotsRemaining": 0,
-    // Type: [#/components/schemas/User.GeneralUser][]
+    // Type: [[User.GeneralUser|User-GeneralUser]][]
     "Fireteam": [
-       // Type: [#/components/schemas/User.GeneralUser]
+       // Type: [[User.GeneralUser|User-GeneralUser]]
         {
             // Type: integer:int64
             "membershipId": 0,
@@ -67,15 +67,15 @@ kickedPlayerIds | integer:int64[] |
             "lastUpdate": "",
             // Type: integer:int64:nullable
             "legacyPortalUID": 0,
-            // Type: [#/components/schemas/User.UserToUserContext]
+            // Type: [[User.UserToUserContext|User-UserToUserContext]]
             "context": {
                 // Type: boolean
                 "isFollowing": false,
-                // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable

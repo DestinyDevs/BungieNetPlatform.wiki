@@ -7,15 +7,15 @@
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Forum.ForumRecruitmentDetail]
+    // Type: [[Forum.ForumRecruitmentDetail|Forum-ForumRecruitmentDetail]]
     "Response": {
         // Type: integer:int64
         "topicId": 0,
         // Type: boolean
         "microphoneRequired": false,
-        // Type: [#/components/schemas/Forum.ForumRecruitmentIntensityLabel]
+        // Type: [[Forum.ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
         "intensity": 0,
-        // Type: [#/components/schemas/Forum.ForumRecruitmentToneLabel]
+        // Type: [[Forum.ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
         "tone": 0,
         // Type: boolean
         "approved": false,
@@ -25,9 +25,9 @@
         "playerSlotsTotal": 0,
         // Type: integer:int32
         "playerSlotsRemaining": 0,
-        // Type: [#/components/schemas/User.GeneralUser][]
+        // Type: [[User.GeneralUser|User-GeneralUser]][]
         "Fireteam": [
-           // Type: [#/components/schemas/User.GeneralUser]
+           // Type: [[User.GeneralUser|User-GeneralUser]]
             {
                 // Type: integer:int64
                 "membershipId": 0,
@@ -55,15 +55,15 @@
                 "lastUpdate": "",
                 // Type: integer:int64:nullable
                 "legacyPortalUID": 0,
-                // Type: [#/components/schemas/User.UserToUserContext]
+                // Type: [[User.UserToUserContext|User-UserToUserContext]]
                 "context": {
                     // Type: boolean
                     "isFollowing": false,
-                    // Type: [#/components/schemas/Ignores.IgnoreResponse]
+                    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [#/components/schemas/Ignores.IgnoreStatus]
+                        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -109,7 +109,7 @@
             0
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

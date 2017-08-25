@@ -2,7 +2,7 @@
 
 ## Info
 
-* **Type:** [#/components/schemas/BungieMembershipType][]
+* **Type:** [[BungieMembershipType|BungieMembershipType]][]
 
 ## References
 1. https://bungie-net.github.io/multi/schema_BungieMembershipType[].html#schema_BungieMembershipType[]

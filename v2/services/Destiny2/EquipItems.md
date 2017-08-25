@@ -6,7 +6,7 @@ Equip a list of items by itemInstanceIds.  You must have a valid Destiny Account
 * **URI:** [[/Destiny2/Actions/Items/EquipItems/|https://bungie.net/Platform/Destiny2/Actions/Items/EquipItems/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** POST
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** MoveEquipDestinyItems
 * **Officially Supported:** Yes
 
@@ -20,7 +20,7 @@ None
 ## Example
 ### Request
 POST https://bungie.net/Platform/Destiny2/Actions/Items/EquipItems/
-Schema: [#/components/schemas/Destiny.Requests.Actions.DestinyItemSetActionRequest]
+Schema: [[Destiny.Requests.Actions.DestinyItemSetActionRequest|Destiny-Requests-Actions-DestinyItemSetActionRequest]]
 ```javascript
 {
     // Type: integer:int64[]
@@ -30,32 +30,32 @@ Schema: [#/components/schemas/Destiny.Requests.Actions.DestinyItemSetActionReque
     ],
     // Type: integer:int64
     "characterId": 0,
-    // Type: [#/components/schemas/BungieMembershipType]
+    // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
-    // Type: [#/components/schemas/Destiny.Requests.Actions.DestinyItemSetActionRequest]
+    // Type: [[Destiny.Requests.Actions.DestinyItemSetActionRequest|Destiny-Requests-Actions-DestinyItemSetActionRequest]]
 }
 
 ```
 
 ### Response
-Schema: [#/components/responses/Destiny.DestinyEquipItemResults]
+Schema: [[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DestinyEquipItemResults]
+    // Type: [[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
     "Response": {
-        // Type: [#/components/schemas/Destiny.DestinyEquipItemResult][]
+        // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
         "equipResults": [
-           // Type: [#/components/schemas/Destiny.DestinyEquipItemResult]
+           // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
             {
                 // Type: integer:int64
                 "itemInstanceId": 0,
-                // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+                // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
                 "equipStatus": 0
             }
         ]
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

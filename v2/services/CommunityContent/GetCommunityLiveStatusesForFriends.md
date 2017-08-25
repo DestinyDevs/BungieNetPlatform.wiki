@@ -6,7 +6,7 @@ Returns info about community members who are live streaming among your friends.
 * **URI:** [[/CommunityContent/Live/Friends/{partnershipType}/{sort}/{page}/|https://bungie.net/Platform/CommunityContent/Live/Friends/{partnershipType}/{sort}/{page}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[CommunityContent|v2/Endpoints#CommunityContent]]
+* **Service:** [[CommunityContent|Endpoints#CommunityContent]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -15,8 +15,8 @@ Returns info about community members who are live streaming among your friends.
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 page | integer:int32 | Yes | Zero based page.
-partnershipType | [#/components/schemas/Partnerships.PartnershipType] | Yes | The type of partnership for which the status should be returned.
-sort | [#/components/schemas/Community.CommunityStatusSort] | Yes | The sort mode.
+partnershipType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | Yes | The type of partnership for which the status should be returned.
+sort | [[Community.CommunityStatusSort|Community-CommunityStatusSort]] | Yes | The sort mode.
 
 ### Query String Parameters
 None
@@ -26,15 +26,15 @@ None
 GET https://bungie.net/Platform/CommunityContent/Live/Friends/{partnershipType}/{sort}/{page}/
 
 ### Response
-Schema: [#/components/responses/SearchResult<Community.CommunityLiveStatus>]
+Schema: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [#/components/schemas/SearchResult<Community.CommunityLiveStatus>]
+    // Type: [[SearchResult<Community.CommunityLiveStatus>|SearchResult-Community-CommunityLiveStatus-]]
     "Response": {
-        // Type: [#/components/schemas/Community.CommunityLiveStatus][]
+        // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][]
         "results": [
-           // Type: [#/components/schemas/Community.CommunityLiveStatus]
+           // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
             {
                 // Type: string:date-time
                 "dateStatusUpdated": "",
@@ -42,7 +42,7 @@ PlatformErrorCode: 200
                 "url": "",
                 // Type: string
                 "partnershipIdentifier": "",
-                // Type: [#/components/schemas/Partnerships.PartnershipType]
+                // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
                 "partnershipType": 0,
                 // Type: string
                 "thumbnail": "",
@@ -52,13 +52,13 @@ PlatformErrorCode: 200
                 "thumbnailLarge": "",
                 // Type: integer:int64
                 "destinyCharacterId": 0,
-                // Type: [#/components/schemas/User.UserInfoCard]
+                // Type: [[User.UserInfoCard|User-UserInfoCard]]
                 "userInfo": {
                     // Type: string
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [#/components/schemas/BungieMembershipType]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -97,7 +97,7 @@ PlatformErrorCode: 200
         "totalResults": 0,
         // Type: boolean
         "hasMore": false,
-        // Type: [#/components/schemas/Queries.PagedQuery]
+        // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
         "query": {
             // Type: integer:int32
             "itemsPerPage": 0,
@@ -111,7 +111,7 @@ PlatformErrorCode: 200
         // Type: boolean
         "useTotalResults": false
     },
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

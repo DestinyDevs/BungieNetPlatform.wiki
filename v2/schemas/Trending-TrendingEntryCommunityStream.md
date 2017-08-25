@@ -10,7 +10,7 @@ Name | Type | Description
 image | string | 
 title | string | 
 partnershipIdentifier | string | 
-partnershipType | [#/components/schemas/Partnerships.PartnershipType] | 
+partnershipType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | 
 
 ## Example
 ```javascript
@@ -21,7 +21,7 @@ partnershipType | [#/components/schemas/Partnerships.PartnershipType] |
     "title": "",
     // Type: string
     "partnershipIdentifier": "",
-    // Type: [#/components/schemas/Partnerships.PartnershipType]
+    // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
     "partnershipType": 0
 }
 

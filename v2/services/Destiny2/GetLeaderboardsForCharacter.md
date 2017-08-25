@@ -6,7 +6,7 @@ Gets leaderboards with the signed in user's friends and the supplied destinyMemb
 * **URI:** [[/Destiny2/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/{characterId}/|https://bungie.net/Platform/Destiny2/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/{characterId}/]]
 * **Basepath:** https://bungie.net/Platform
 * **Method:** GET
-* **Service:** [[Destiny2|v2/Endpoints#Destiny2]]
+* **Service:** [[Destiny2|Endpoints#Destiny2]]
 * **Permissions:** None
 * **Officially Supported:** Yes
 
@@ -16,7 +16,7 @@ Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 characterId | integer:int64 | Yes | The specific character to build the leaderboard around for the provided Destiny Membership.
 destinyMembershipId | integer:int64 | Yes | The Destiny membershipId of the user to retrieve.
-membershipType | [#/components/schemas/BungieMembershipType] | Yes | A valid non-BungieNet membership type.
+membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid non-BungieNet membership type.
 
 ### Query String Parameters
 Name | Schema | Required | Description
@@ -30,13 +30,13 @@ statid | string | No | ID of stat to return rather than returning all Leaderboar
 GET https://bungie.net/Platform/Destiny2/Stats/Leaderboards/{membershipType}/{destinyMembershipId}/{characterId}/
 
 ### Response
-Schema: [#/components/responses/Destiny.HistoricalStats.DestinyLeaderboardResults]
+Schema: [[Destiny.HistoricalStats.DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<string,Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyLeaderboard]>>
+    // Type: Dictionary<string,Dictionary<string,[[Destiny.HistoricalStats.DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]>>
     "Response": {},
-    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,

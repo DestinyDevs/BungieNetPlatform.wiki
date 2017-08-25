@@ -9,32 +9,32 @@ where the user is gaining levels, reputation, completions, rewards, etc...
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-progressions | Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]> | A Dictionary of all known progressions for the Character, keyed by the Progression's hash.<br/><br/>Not all progressions have user-facing data, but those who do will have that data contained in the DestinyProgressionDefinition.
-factions | Dictionary<integer:uint32,[#/components/schemas/Destiny.Progression.DestinyFactionProgression]> | A dictionary of all known Factions, keyed by the Faction's hash.  It contains data about this character's<br/>status with the faction.
-milestones | Dictionary<integer:uint32,[#/components/schemas/Destiny.Milestones.DestinyMilestone]> | Milestones are related to the simple progressions shown in the game, but return additional and<br/>hopefully helpful information for users about the specifics of the Milestone's status.
-quests | [#/components/schemas/Destiny.Quests.DestinyQuestStatus][] | If the user has any active quests, the quests' statuses will be returned here.<br/><br/>Note that quests have been largely supplanted by Milestones, but that doesn't mean that<br/>they won't make a comeback independent of milestones at some point.
-uninstancedItemObjectives | Dictionary<integer:uint32,[#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]> | Sometimes, you have items in your inventory that don't have instances, but still have<br/>Objective information.  This provides you that objective information for uninstanced<br/>items.  <br/><br/>This dictionary is keyed by the item's hash: which you can use to look up the<br/>name and description for the overall task(s) implied by the objective.<br/>The value is the list of objectives for this item, and their statuses.
+progressions | Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]> | A Dictionary of all known progressions for the Character, keyed by the Progression's hash.<br/><br/>Not all progressions have user-facing data, but those who do will have that data contained in the DestinyProgressionDefinition.
+factions | Dictionary<integer:uint32,[[Destiny.Progression.DestinyFactionProgression|Destiny-Progression-DestinyFactionProgression]]> | A dictionary of all known Factions, keyed by the Faction's hash.  It contains data about this character's<br/>status with the faction.
+milestones | Dictionary<integer:uint32,[[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]]> | Milestones are related to the simple progressions shown in the game, but return additional and<br/>hopefully helpful information for users about the specifics of the Milestone's status.
+quests | [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]][] | If the user has any active quests, the quests' statuses will be returned here.<br/><br/>Note that quests have been largely supplanted by Milestones, but that doesn't mean that<br/>they won't make a comeback independent of milestones at some point.
+uninstancedItemObjectives | Dictionary<integer:uint32,[[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]> | Sometimes, you have items in your inventory that don't have instances, but still have<br/>Objective information.  This provides you that objective information for uninstanced<br/>items.  <br/><br/>This dictionary is keyed by the item's hash: which you can use to look up the<br/>name and description for the overall task(s) implied by the objective.<br/>The value is the list of objectives for this item, and their statuses.
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.DestinyProgression]>
+    // Type: Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]>
     "progressions": {},
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Progression.DestinyFactionProgression]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Progression.DestinyFactionProgression|Destiny-Progression-DestinyFactionProgression]]>
     "factions": {},
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Milestones.DestinyMilestone]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]]>
     "milestones": {},
-    // Type: [#/components/schemas/Destiny.Quests.DestinyQuestStatus][]
+    // Type: [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]][]
     "quests": [
-       // Type: [#/components/schemas/Destiny.Quests.DestinyQuestStatus]
+       // Type: [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]]
         {
             // Type: integer:uint32
             "questHash": 0,
             // Type: integer:uint32
             "stepHash": 0,
-            // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]
+            // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
             "stepObjectives": [
-               // Type: [#/components/schemas/Destiny.Quests.DestinyObjectiveProgress]
+               // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                 {
                     // Type: integer:uint32
                     "objectiveHash": 0,
@@ -62,7 +62,7 @@ uninstancedItemObjectives | Dictionary<integer:uint32,[#/components/schemas/Dest
             "vendorHash": 0
         }
     ],
-    // Type: Dictionary<integer:uint32,[#/components/schemas/Destiny.Quests.DestinyObjectiveProgress][]>
+    // Type: Dictionary<integer:uint32,[[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]>
     "uninstancedItemObjectives": {}
 }
 

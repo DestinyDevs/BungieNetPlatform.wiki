@@ -10,7 +10,7 @@ as well as activities that are available to the user.
 Name | Type | Description
 ---- | ---- | -----------
 dateActivityStarted | string:date-time | The last date that the user started playing an activity.
-availableActivities | [#/components/schemas/Destiny.DestinyActivity][] | The list of activities that the user can play.
+availableActivities | [[Destiny.DestinyActivity|Destiny-DestinyActivity]][] | The list of activities that the user can play.
 currentActivityHash | integer:uint32 | If the user is in an activity, this will be the hash of the Activity being played.<br/>Note that you must combine this info with currentActivityModeHash to get a real picture of what<br/>the user is doing right now.  For instance, PVP "Activities" are just maps: it's the ActivityMode<br/>that determines what type of PVP game they're playing.
 currentActivityModeHash | integer:uint32 | If the user is in an activity, this will be the hash of the activity mode being played.<br/>Combine with currentActivityHash to give a person a full picture of what they're doing right now.
 lastCompletedStoryHash | integer:uint32 | This will have the activity hash of the last completed story/campaign mission, in case you care about that.
@@ -20,9 +20,9 @@ lastCompletedStoryHash | integer:uint32 | This will have the activity hash of th
 {
     // Type: string:date-time
     "dateActivityStarted": "",
-    // Type: [#/components/schemas/Destiny.DestinyActivity][]
+    // Type: [[Destiny.DestinyActivity|Destiny-DestinyActivity]][]
     "availableActivities": [
-       // Type: [#/components/schemas/Destiny.DestinyActivity]
+       // Type: [[Destiny.DestinyActivity|Destiny-DestinyActivity]]
         {
             // Type: integer:uint32
             "activityHash": 0,
@@ -40,7 +40,7 @@ lastCompletedStoryHash | integer:uint32 | This will have the activity hash of th
             "displayLevel": 0,
             // Type: integer:int32:nullable
             "recommendedLight": 0,
-            // Type: [#/components/schemas/Destiny.DestinyActivityDifficultyTier]
+            // Type: [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
             "difficultyTier": 0
         }
     ],

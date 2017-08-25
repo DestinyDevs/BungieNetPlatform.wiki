@@ -14,7 +14,7 @@ Name | Type | Description
 ---- | ---- | -----------
 identifier | string | Mostly just for debug purposes, but if you find it useful you can have it.<br/>This is BNet's manually created identifier for this category.
 isLoreDriven | boolean | If true, we found the localized content in a related DestinyLoreDefinition<br/>instead of local BNet localization files.  This is mostly for ease of my own future investigations.
-displayProperties | [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition] | Will contain at least the "name", which will be the title of the category.<br/>We will likely not have description and an icon yet, but I'm going to keep my options<br/>open.
+displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | Will contain at least the "name", which will be the title of the category.<br/>We will likely not have description and an icon yet, but I'm going to keep my options<br/>open.
 nodeHashes | integer:uint32[] | The set of all hash identifiers for Talent Nodes (DestinyTalentNodeDefinition)<br/>in this Talent Grid that are part of this Category.
 
 ## Example
@@ -24,7 +24,7 @@ nodeHashes | integer:uint32[] | The set of all hash identifiers for Talent Nodes
     "identifier": "",
     // Type: boolean
     "isLoreDriven": false,
-    // Type: [#/components/schemas/Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition]
+    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",

@@ -7,18 +7,18 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemRewardsSelection | [#/components/schemas/Destiny.DestinyVendorInteractionRewardSelection] | 
+itemRewardsSelection | [[Destiny.DestinyVendorInteractionRewardSelection|Destiny-DestinyVendorInteractionRewardSelection]] | 
 reply | string | 
-replyType | [#/components/schemas/Destiny.DestinyVendorReplyType] | 
+replyType | [[Destiny.DestinyVendorReplyType|Destiny-DestinyVendorReplyType]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.DestinyVendorInteractionRewardSelection]
+    // Type: [[Destiny.DestinyVendorInteractionRewardSelection|Destiny-DestinyVendorInteractionRewardSelection]]
     "itemRewardsSelection": 0,
     // Type: string
     "reply": "",
-    // Type: [#/components/schemas/Destiny.DestinyVendorReplyType]
+    // Type: [[Destiny.DestinyVendorReplyType|Destiny-DestinyVendorReplyType]]
     "replyType": 0
 }
 

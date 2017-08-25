@@ -10,18 +10,18 @@ Wouldn't that be fun?
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-receipts | [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt][] | The receipts for refundable purchases made at a vendor.
+receipts | [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][] | The receipts for refundable purchases made at a vendor.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt][]
+    // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][]
     "receipts": [
-       // Type: [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt]
+       // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]]
         {
-            // Type: [#/components/schemas/Destiny.DestinyItemQuantity][]
+            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
             "currencyPaid": [
-               // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+               // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
                     // Type: integer:uint32
                     "itemHash": 0,
@@ -31,7 +31,7 @@ receipts | [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt][] | The r
                     "quantity": 0
                 }
             ],
-            // Type: [#/components/schemas/Destiny.DestinyItemQuantity]
+            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
             "itemReceived": {
                 // Type: integer:uint32
                 "itemHash": 0,
@@ -44,7 +44,7 @@ receipts | [#/components/schemas/Destiny.Vendors.DestinyVendorReceipt][] | The r
             "licenseUnlockHash": 0,
             // Type: integer:int64
             "purchasedByCharacterId": 0,
-            // Type: [#/components/schemas/Destiny.DestinyVendorItemRefundPolicy]
+            // Type: [[Destiny.DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
             "refundPolicy": 0,
             // Type: integer:int32
             "sequenceNumber": 0,

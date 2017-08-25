@@ -10,7 +10,7 @@ Name | Type | Description
 ---- | ---- | -----------
 version | string | 
 mobileAssetContentPath | string | 
-mobileGearAssetDataBases | [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition][] | 
+mobileGearAssetDataBases | [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][] | 
 mobileWorldContentPaths | Dictionary<string,string> | 
 mobileClanBannerDatabasePath | string | 
 mobileGearCDN | Dictionary<string,string> | 
@@ -22,9 +22,9 @@ mobileGearCDN | Dictionary<string,string> |
     "version": "",
     // Type: string
     "mobileAssetContentPath": "",
-    // Type: [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition][]
+    // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
     "mobileGearAssetDataBases": [
-       // Type: [#/components/schemas/Destiny.Config.GearAssetDataBaseDefinition]
+       // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
         {
             // Type: integer:int32
             "version": 0,

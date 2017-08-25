@@ -7,31 +7,31 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activities | [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][] | List of activities, the most recent activity first.
+activities | [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][] | List of activities, the most recent activity first.
 
 ## Example
 ```javascript
 {
-    // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup][]
+    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
     "activities": [
-       // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup]
+       // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
         {
             // Type: string:date-time
             "period": "",
-            // Type: [#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsActivity]
+            // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
             "activityDetails": {
                 // Type: integer:uint32
                 "referenceId": 0,
                 // Type: integer:int64
                 "instanceId": 0,
-                // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+                // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                 "mode": 0,
                 // Type: integer:uint32
                 "activityTypeHashOverride": 0,
                 // Type: boolean
                 "isPrivate": false
             },
-            // Type: Dictionary<string,[#/components/schemas/Destiny.HistoricalStats.DestinyHistoricalStatsValue]>
+            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
             "values": {}
         }
     ]

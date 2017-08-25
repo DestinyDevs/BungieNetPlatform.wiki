@@ -9,18 +9,18 @@ This component contains essential/summary information about the vendor.
 Name | Type | Description
 ---- | ---- | -----------
 vendorHash | integer:uint32 | The unique identifier for the vendor.  Use it to look up their DestinyVendorDefinition.
-ackState | [#/components/schemas/User.AckState] | Long ago, we thought it would be a good idea to have special UI that showed whether or not<br/>you've seen a Vendor's inventory after cycling.  <br/><br/>For now, we don't have that UI anymore.  This property<br/>still exists for historical purposes.  Don't worry about it.
+ackState | [[User.AckState|User-AckState]] | Long ago, we thought it would be a good idea to have special UI that showed whether or not<br/>you've seen a Vendor's inventory after cycling.  <br/><br/>For now, we don't have that UI anymore.  This property<br/>still exists for historical purposes.  Don't worry about it.
 nextRefreshDate | string:date-time | The date when this vendor's inventory will next rotate/refresh.
 enabled | boolean | If True, the Vendor is currently accessible.  <br/><br/>If False, they may not actually be visible in the world at the moment.
 canPurchase | boolean | If True, you can purchase from the Vendor.<br/><br/>Theoretically, Vendors can be restricted from selling items.  In practice, none do that (yet?).
-progression | [#/components/schemas/Destiny.DestinyProgression] | If the Vendor has a related Reputation, this is the Progression data that represents the character's<br/>Reputation level with this Vendor.
+progression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | If the Vendor has a related Reputation, this is the Progression data that represents the character's<br/>Reputation level with this Vendor.
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "vendorHash": 0,
-    // Type: [#/components/schemas/User.AckState]
+    // Type: [[User.AckState|User-AckState]]
     "ackState": {
         // Type: boolean
         "needsAck": false,
@@ -33,7 +33,7 @@ progression | [#/components/schemas/Destiny.DestinyProgression] | If the Vendor 
     "enabled": false,
     // Type: boolean
     "canPurchase": false,
-    // Type: [#/components/schemas/Destiny.DestinyProgression]
+    // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
     "progression": {
         // Type: integer:uint32
         "progressionHash": 0,

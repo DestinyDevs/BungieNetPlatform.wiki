@@ -9,7 +9,7 @@ Name | Type | Description
 ---- | ---- | -----------
 referenceId | integer:uint32 | Hash ID that can be looked up in the DestinyActivityTable.
 instanceId | integer:int64 | This value can be used to get additional data about this activity such as who else was playing.
-mode | [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType] | Indicates the game mode of the activity.
+mode | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | Indicates the game mode of the activity.
 activityTypeHashOverride | integer:uint32 | Hash ID that can be looked up in the DestinyActivityTypeTable. Prefer this value over the <br/>type used by the activity if it is specified.
 isPrivate | boolean | Whether or not the match was a private match.
 
@@ -20,7 +20,7 @@ isPrivate | boolean | Whether or not the match was a private match.
     "referenceId": 0,
     // Type: integer:int64
     "instanceId": 0,
-    // Type: [#/components/schemas/Destiny.HistoricalStats.Definitions.DestinyActivityModeType]
+    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
     "mode": 0,
     // Type: integer:uint32
     "activityTypeHashOverride": 0,
