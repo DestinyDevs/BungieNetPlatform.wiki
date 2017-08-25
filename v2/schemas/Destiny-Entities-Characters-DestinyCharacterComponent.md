@@ -1,0 +1,104 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+This component contains base properties of the character.  You'll probably want to always request this component,
+but hey you do you.
+
+* **Type:** object
+
+## Properties
+Name | Type | Description
+---- | ---- | -----------
+membershipId | integer:int64 | Every Destiny Profile has a membershipId.  This is provided on the character as well for convenience.
+membershipType | [#/components/schemas/BungieMembershipType] | membershipType tells you the platform on which the character plays.<br/>Examine the BungieMembershipType enumeration for possible values.
+characterId | integer:int64 | The unique identifier for the character.
+dateLastPlayed | string:date-time | The last date that the user played Destiny.
+minutesPlayedThisSession | integer:int64 | If the user is currently playing, this is how long they've been playing.
+minutesPlayedTotal | integer:int64 | If this value is 525,600, then they played Destiny for a year.  Or they're a very dedicated Rent fan.<br/>Note that this includes idle time, not just time spent actually in activities shooting things.
+light | integer:int32 | The user's calculated "Light Level".  Light level is an indicator of your power that mostly matters in<br/>the end game, once you've reached the maximum character level: it's a level that's dependent on the average<br/>Attack/Defense power of your items.
+stats | Dictionary<integer:uint32,integer:int32> | Your character's stats, such as Agility, Resilience, etc... *not* historical stats.<br/><br/>You'll have to call a different endpoint for those.
+raceHash | integer:uint32 | Use this hash to look up the character's DestinyRaceDefinition.
+genderHash | integer:uint32 | Use this hash to look up the character's DestinyGenderDefinition.
+classHash | integer:uint32 | Use this hash to look up the character's DestinyClassDefinition.
+raceType | [#/components/schemas/Destiny.DestinyRace] | Mostly for historical purposes at this point, this is an enumeration for the character's race.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
+classType | [#/components/schemas/Destiny.DestinyClass] | Mostly for historical purposes at this point, this is an enumeration for the character's class.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
+genderType | [#/components/schemas/Destiny.DestinyGender] | Mostly for historical purposes at this point, this is an enumeration for the character's Gender.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.  And yeah, it's an enumeration and not a boolean.  Fight me.
+emblemPath | string | A shortcut path to the user's currently equipped emblem image.  If you're just showing summary<br/>info for a user, this is more convenient than examining their equipped emblem and looking up the definition.
+emblemBackgroundPath | string | A shortcut path to the user's currently equipped emblem background image.  If you're just showing summary<br/>info for a user, this is more convenient than examining their equipped emblem and looking up the definition.
+emblemHash | integer:uint32 | The hash of the currently equipped emblem for the user.  Can be used to look up the DestinyInventoryItemDefinition.
+levelProgression | [#/components/schemas/Destiny.DestinyProgression] | The progression that indicates your character's level.  Not their light level, but their<br/>character level: you know, the thing you max out a couple hours in and then ignore for<br/>the sake of light level.
+baseCharacterLevel | integer:int32 | The "base" level of your character, not accounting for any light level.
+percentToNextLevel | number:float | A number between 0 and 100, indicating the whole and fractional % remaining to get to<br/>the next character level.
+
+## Example
+```javascript
+{
+    // Type: integer:int64
+    "membershipId": 0,
+    // Type: [#/components/schemas/BungieMembershipType]
+    "membershipType": 0,
+    // Type: integer:int64
+    "characterId": 0,
+    // Type: string:date-time
+    "dateLastPlayed": "",
+    // Type: integer:int64
+    "minutesPlayedThisSession": 0,
+    // Type: integer:int64
+    "minutesPlayedTotal": 0,
+    // Type: integer:int32
+    "light": 0,
+    // Type: Dictionary<integer:uint32,integer:int32>
+    "stats": {},
+    // Type: integer:uint32
+    "raceHash": 0,
+    // Type: integer:uint32
+    "genderHash": 0,
+    // Type: integer:uint32
+    "classHash": 0,
+    // Type: [#/components/schemas/Destiny.DestinyRace]
+    "raceType": 0,
+    // Type: [#/components/schemas/Destiny.DestinyClass]
+    "classType": 0,
+    // Type: [#/components/schemas/Destiny.DestinyGender]
+    "genderType": 0,
+    // Type: string
+    "emblemPath": "",
+    // Type: string
+    "emblemBackgroundPath": "",
+    // Type: integer:uint32
+    "emblemHash": 0,
+    // Type: [#/components/schemas/Destiny.DestinyProgression]
+    "levelProgression": {
+        // Type: integer:uint32
+        "progressionHash": 0,
+        // Type: integer:int32
+        "dailyProgress": 0,
+        // Type: integer:int32
+        "dailyLimit": 0,
+        // Type: integer:int32
+        "weeklyProgress": 0,
+        // Type: integer:int32
+        "weeklyLimit": 0,
+        // Type: integer:int32
+        "currentProgress": 0,
+        // Type: integer:int32
+        "level": 0,
+        // Type: integer:int32
+        "levelCap": 0,
+        // Type: integer:int32
+        "stepIndex": 0,
+        // Type: integer:int32
+        "progressToNextLevel": 0,
+        // Type: integer:int32
+        "nextLevelAt": 0
+    },
+    // Type: integer:int32
+    "baseCharacterLevel": 0,
+    // Type: number:float
+    "percentToNextLevel": 0
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-Entities-Characters-DestinyCharacterComponent.html#schema_Destiny-Entities-Characters-DestinyCharacterComponent

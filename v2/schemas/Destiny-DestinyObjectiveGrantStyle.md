@@ -1,0 +1,17 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+Some Objectives provide perks, generally as part of providing some kind of interesting modifier
+for a Challenge or Quest.  This indicates when the Perk is granted.
+
+* **Type:** integer:int32
+
+## Enum Values
+Identifier | Value
+---------- | -----
+WhenIncomplete | 0
+WhenComplete | 1
+Always | 2
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-DestinyObjectiveGrantStyle.html#schema_Destiny-DestinyObjectiveGrantStyle

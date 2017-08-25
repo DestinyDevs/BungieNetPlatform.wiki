@@ -1,0 +1,57 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+Returns a list of all available user themes.
+
+* **URI:** [[/User/GetAvailableThemes/|https://bungie.net/Platform/User/GetAvailableThemes/]]
+* **Basepath:** https://bungie.net/Platform
+* **Method:** GET
+* **Service:** [[User|v2/Endpoints#User]]
+* **Permissions:** None
+* **Officially Supported:** Yes
+
+## Parameters
+### Path Parameters
+None
+
+### Query String Parameters
+None
+
+## Example
+### Request
+GET https://bungie.net/Platform/User/GetAvailableThemes/
+
+### Response
+Schema: [#/components/responses/List<Config.UserTheme>]
+PlatformErrorCode: 200
+```javascript
+{
+    // Type: [#/components/schemas/Config.UserTheme][]
+    "Response": [
+       // Type: [#/components/schemas/Config.UserTheme]
+        {
+            // Type: integer:int32
+            "userThemeId": 0,
+            // Type: string
+            "userThemeName": "",
+            // Type: string
+            "userThemeDescription": ""
+        }
+    ],
+    // Type: [#/components/schemas/Exceptions.PlatformErrorCodes]
+    "ErrorCode": 0,
+    // Type: integer:int32
+    "ThrottleSeconds": 0,
+    // Type: string
+    "ErrorStatus": "",
+    // Type: string
+    "Message": "",
+    // Type: Dictionary<string,string>
+    "MessageData": {},
+    // Type: object
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/operation_get_User-GetAvailableThemes.html#operation_get_User-GetAvailableThemes

@@ -1,0 +1,62 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+If an item is a Plug, its DestinyInventoryItemDefinition.plug property will be populated
+with an instance of one of these bad boys.
+
+This gives information about when it can be inserted, what the plug's category
+is (and thus whether it is compatible with a socket... see DestinySocketTypeDefinition
+for information about Plug Categories and socket compatibility), whether it is enabled
+and other Plug info.
+
+* **Type:** object
+
+## Properties
+Name | Type | Description
+---- | ---- | -----------
+insertionRules | [#/components/schemas/Destiny.Definitions.Items.DestinyPlugRuleDefinition][] | The rules around when this plug can be inserted into a socket, aside<br/>from the socket's individual restrictions.<br/><br/>The live data DestinyItemPlugComponent.insertFailIndexes will be an index into<br/>this array, so you can pull out the failure strings appropriate for the user.
+plugCategoryIdentifier | string | The string identifier for the plug's category.  Use the socket's DestinySocketTypeDefinition.plugWhitelist<br/>to determine whether this plug can be inserted into the socket.
+plugCategoryHash | integer:uint32 | The hash for the plugCategoryIdentifier.  You can use this instead if you wish: I put both in the definition<br/>for debugging purposes.
+onActionRecreateSelf | boolean | If you successfully socket the item, this will determine whether or not you get "refunded" on the plug.
+insertionMaterialRequirementHash | integer:uint32 | If inserting this plug requires materials, this is the hash identifier for looking up the<br/>DestinyMaterialRequirementSetDefinition for those requirements.
+previewItemOverrideHash | integer:uint32 | In the game, if you're inspecting a plug item directly, this will be the item shown<br/>with the plug attached.  Look up the DestinyInventoryItemDefinition for this hash for the item.
+enabledMaterialRequirementHash | integer:uint32 | It's not enough for the plug to be inserted.  It has to be enabled as well.<br/>For it to be enabled, it may require materials.<br/>This is the hash identifier for the DestinyMaterialRequirementSetDefinition for those requirements,<br/>if there is one.
+enabledRules | [#/components/schemas/Destiny.Definitions.Items.DestinyPlugRuleDefinition][] | The rules around whether the plug, once inserted, is enabled and providing its benefits.<br/><br/>The live data DestinyItemPlugComponent.enableFailIndexes will be an index into<br/>this array, so you can pull out the failure strings appropriate for the user.
+
+## Example
+```javascript
+{
+    // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyPlugRuleDefinition][]
+    "insertionRules": [
+       // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyPlugRuleDefinition]
+        {
+            // Type: string
+            "failureMessage": ""
+        }
+    ],
+    // Type: string
+    "plugCategoryIdentifier": "",
+    // Type: integer:uint32
+    "plugCategoryHash": 0,
+    // Type: boolean
+    "onActionRecreateSelf": false,
+    // Type: integer:uint32
+    "insertionMaterialRequirementHash": 0,
+    // Type: integer:uint32
+    "previewItemOverrideHash": 0,
+    // Type: integer:uint32
+    "enabledMaterialRequirementHash": 0,
+    // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyPlugRuleDefinition][]
+    "enabledRules": [
+       // Type: [#/components/schemas/Destiny.Definitions.Items.DestinyPlugRuleDefinition]
+        {
+            // Type: string
+            "failureMessage": ""
+        }
+    ]
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-Definitions-Items-DestinyItemPlugDefinition.html#schema_Destiny-Definitions-Items-DestinyItemPlugDefinition

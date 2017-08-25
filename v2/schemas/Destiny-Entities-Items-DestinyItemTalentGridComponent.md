@@ -1,0 +1,136 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+Well, we're here in Destiny 2, and Talent Grids are unfortunately still around.
+
+The good news is that they're pretty much only being used for certain base information
+on items and for Builds/Subclasses.  The bad news is that they still suck.
+If you really want this information, grab this component.
+
+An important note is that talent grids are defined as such:
+
+A Grid has 1:M Nodes, which has 1:M Steps.
+
+Any given node can only have a single step
+active at one time, which represents the actual visual contents and effects of the Node
+(for instance, if you see a "Super Cool Bonus" node, the actual icon and text for the node
+is coming from the current Step of that node).
+
+Nodes can be grouped into exclusivity sets
+*and* as of D2, exclusivity groups (which are collections of exclusivity sets that affect
+each other).
+
+See DestinyTalentGridDefinition for more information.  Brace yourself, the water's cold
+out there in the deep end.
+
+* **Type:** object
+
+## Properties
+Name | Type | Description
+---- | ---- | -----------
+talentGridHash | integer:uint32 | Most items don't have useful talent grids anymore, but Builds in particular still do.<br/><br/>You can use this hash to lookup the DestinyTalentGridDefinition attached to this item,<br/>which will be crucial for understanding the node values on the item.
+nodes | [#/components/schemas/Destiny.DestinyTalentNode][] | Detailed information about the individual nodes in the talent grid.<br/><br/>A node represents a single visual "pip" in the talent grid or Build detail view,<br/>though each node may have multiple "steps" which indicate the actual bonuses<br/>and visual representation of that node.
+isGridComplete | boolean | Indicates whether the talent grid on this item is completed, and thus whether it should have a gold border around it.<br/><br/>Only will be true if the item actually *has* a talent grid, and only then if it is completed (i.e. every exclusive set<br/>has an activated node, and every non-exclusive set node has been activated)
+gridProgression | [#/components/schemas/Destiny.DestinyProgression] | If the item has a progression, it will be detailed here.  A progression<br/>means that the item can gain experience.  Thresholds of experience are what determines<br/>whether and when a talent node can be activated.
+
+## Example
+```javascript
+{
+    // Type: integer:uint32
+    "talentGridHash": 0,
+    // Type: [#/components/schemas/Destiny.DestinyTalentNode][]
+    "nodes": [
+       // Type: [#/components/schemas/Destiny.DestinyTalentNode]
+        {
+            // Type: integer:int32
+            "nodeIndex": 0,
+            // Type: integer:uint32
+            "nodeHash": 0,
+            // Type: [#/components/schemas/Destiny.DestinyTalentNodeState]
+            "state": 0,
+            // Type: boolean
+            "isActivated": false,
+            // Type: integer:int32
+            "stepIndex": 0,
+            // Type: [#/components/schemas/Destiny.Definitions.DestinyMaterialRequirement][]
+            "materialsToUpgrade": [
+               // Type: [#/components/schemas/Destiny.Definitions.DestinyMaterialRequirement]
+                {
+                    // Type: integer:uint32
+                    "itemHash": 0,
+                    // Type: boolean
+                    "deleteOnAction": false,
+                    // Type: integer:int32
+                    "count": 0,
+                    // Type: boolean
+                    "omitFromRequirements": false
+                }
+            ],
+            // Type: integer:int32
+            "activationGridLevel": 0,
+            // Type: number:float
+            "progressPercent": 0,
+            // Type: boolean
+            "hidden": false,
+            // Type: [#/components/schemas/Destiny.DestinyTalentNodeStatBlock]
+            "nodeStatsBlock": {
+                // Type: [#/components/schemas/Destiny.DestinyStat][]
+                "currentStepStats": [
+                   // Type: [#/components/schemas/Destiny.DestinyStat]
+                    {
+                        // Type: integer:uint32
+                        "statHash": 0,
+                        // Type: integer:int32
+                        "value": 0,
+                        // Type: integer:int32
+                        "maximumValue": 0
+                    }
+                ],
+                // Type: [#/components/schemas/Destiny.DestinyStat][]
+                "nextStepStats": [
+                   // Type: [#/components/schemas/Destiny.DestinyStat]
+                    {
+                        // Type: integer:uint32
+                        "statHash": 0,
+                        // Type: integer:int32
+                        "value": 0,
+                        // Type: integer:int32
+                        "maximumValue": 0
+                    }
+                ]
+            }
+        }
+    ],
+    // Type: boolean
+    "isGridComplete": false,
+    // Type: [#/components/schemas/Destiny.DestinyProgression]
+    "gridProgression": {
+        // Type: integer:uint32
+        "progressionHash": 0,
+        // Type: integer:int32
+        "dailyProgress": 0,
+        // Type: integer:int32
+        "dailyLimit": 0,
+        // Type: integer:int32
+        "weeklyProgress": 0,
+        // Type: integer:int32
+        "weeklyLimit": 0,
+        // Type: integer:int32
+        "currentProgress": 0,
+        // Type: integer:int32
+        "level": 0,
+        // Type: integer:int32
+        "levelCap": 0,
+        // Type: integer:int32
+        "stepIndex": 0,
+        // Type: integer:int32
+        "progressToNextLevel": 0,
+        // Type: integer:int32
+        "nextLevelAt": 0
+    }
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-Entities-Items-DestinyItemTalentGridComponent.html#schema_Destiny-Entities-Items-DestinyItemTalentGridComponent

@@ -1,0 +1,58 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+This component holds activity data for a character.  It will tell you about the character's current activity status,
+as well as activities that are available to the user.
+
+* **Type:** object
+
+## Properties
+Name | Type | Description
+---- | ---- | -----------
+dateActivityStarted | string:date-time | The last date that the user started playing an activity.
+availableActivities | [#/components/schemas/Destiny.DestinyActivity][] | The list of activities that the user can play.
+currentActivityHash | integer:uint32 | If the user is in an activity, this will be the hash of the Activity being played.<br/>Note that you must combine this info with currentActivityModeHash to get a real picture of what<br/>the user is doing right now.  For instance, PVP "Activities" are just maps: it's the ActivityMode<br/>that determines what type of PVP game they're playing.
+currentActivityModeHash | integer:uint32 | If the user is in an activity, this will be the hash of the activity mode being played.<br/>Combine with currentActivityHash to give a person a full picture of what they're doing right now.
+lastCompletedStoryHash | integer:uint32 | This will have the activity hash of the last completed story/campaign mission, in case you care about that.
+
+## Example
+```javascript
+{
+    // Type: string:date-time
+    "dateActivityStarted": "",
+    // Type: [#/components/schemas/Destiny.DestinyActivity][]
+    "availableActivities": [
+       // Type: [#/components/schemas/Destiny.DestinyActivity]
+        {
+            // Type: integer:uint32
+            "activityHash": 0,
+            // Type: boolean
+            "isNew": false,
+            // Type: boolean
+            "canLead": false,
+            // Type: boolean
+            "canJoin": false,
+            // Type: boolean
+            "isCompleted": false,
+            // Type: boolean
+            "isVisible": false,
+            // Type: integer:int32:nullable
+            "displayLevel": 0,
+            // Type: integer:int32:nullable
+            "recommendedLight": 0,
+            // Type: [#/components/schemas/Destiny.DestinyActivityDifficultyTier]
+            "difficultyTier": 0
+        }
+    ],
+    // Type: integer:uint32
+    "currentActivityHash": 0,
+    // Type: integer:uint32
+    "currentActivityModeHash": 0,
+    // Type: integer:uint32
+    "lastCompletedStoryHash": 0
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-Entities-Characters-DestinyCharacterActivitiesComponent.html#schema_Destiny-Entities-Characters-DestinyCharacterActivitiesComponent

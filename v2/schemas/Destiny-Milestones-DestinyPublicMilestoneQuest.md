@@ -1,0 +1,52 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+
+* **Type:** object
+
+## Properties
+Name | Type | Description
+---- | ---- | -----------
+questItemHash | integer:uint32 | Quests are defined as Items in content.  As such, this is the hash identifier <br/>of the DestinyInventoryItemDefinition that represents this quest.  It will have pointers to all of the steps<br/>in the quest, and display information for the quest (title, description, icon etc)<br/>Individual steps will be referred to in the Quest item's DestinyInventoryItemDefinition.setData<br/>property, and themselves are Items with their own renderable data.
+activity | [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivity] | A milestone need not have an active activity, but if there is one it will be returned here,<br/>along with any variant and additional information.
+challenges | [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge][] | For the given quest there could be 0-to-Many challenges: mini quests<br/>that you can perform in the course of doing this quest, that may grant you rewards and benefits.
+
+## Example
+```javascript
+{
+    // Type: integer:uint32
+    "questItemHash": 0,
+    // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivity]
+    "activity": {
+        // Type: integer:uint32
+        "activityHash": 0,
+        // Type: integer:uint32[]
+        "modifierHashes": [
+           // Type: integer:uint32
+            0
+        ],
+        // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivityVariant][]
+        "variants": [
+           // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneActivityVariant]
+            {
+                // Type: integer:uint32
+                "activityHash": 0
+            }
+        ]
+    },
+    // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge][]
+    "challenges": [
+       // Type: [#/components/schemas/Destiny.Milestones.DestinyPublicMilestoneChallenge]
+        {
+            // Type: integer:uint32
+            "objectiveHash": 0,
+            // Type: integer:uint32:nullable
+            "activityHash": 0
+        }
+    ]
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-Milestones-DestinyPublicMilestoneQuest.html#schema_Destiny-Milestones-DestinyPublicMilestoneQuest

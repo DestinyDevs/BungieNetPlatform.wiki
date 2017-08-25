@@ -1,0 +1,34 @@
+<span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
+
+## Info
+
+* **Type:** object
+
+## Properties
+Name | Type | Description
+---- | ---- | -----------
+displayUnitsName | string | When progressions show your "experience" gained, that bar has units (i.e. "Experience",<br/>"Bad Dudes Snuffed Out", whatever).  This is the localized string for that unit of measurement.
+description | string | 
+name | string | 
+icon | string | Note that "icon" is sometimes misleading, and should be interpreted in the context of the entity.<br/>For instance, in Destiny 1 the DestinyRecordBookDefinition's icon was a big picture of a book.<br/><br/>But usually, it will be a small square image that you can use as... well, an icon.
+hasIcon | boolean | 
+
+## Example
+```javascript
+{
+    // Type: string
+    "displayUnitsName": "",
+    // Type: string
+    "description": "",
+    // Type: string
+    "name": "",
+    // Type: string
+    "icon": "",
+    // Type: boolean
+    "hasIcon": false
+}
+
+```
+
+## References
+1. https://bungie-net.github.io/multi/schema_Destiny-Definitions-DestinyProgressionDisplayPropertiesDefinition.html#schema_Destiny-Definitions-DestinyProgressionDisplayPropertiesDefinition
