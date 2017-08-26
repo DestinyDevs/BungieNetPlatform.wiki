@@ -24,11 +24,11 @@ None
 GET https://bungie.net/Platform/Destiny2/Milestones/{milestoneHash}/Content/
 
 ### Response
-Schema: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
+Schema: [[DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
+    // Type: [[DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
     "Response": {
         // Type: string
         "about": "",
@@ -39,13 +39,13 @@ PlatformErrorCode: 200
            // Type: string
             ""
         ],
-        // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
+        // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
         "itemCategories": [
-           // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
+           // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
             {
                 // Type: string
                 "title": "",
-                // Type: integer:uint32[]
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
                 "itemHashes": [
                    // Type: integer:uint32
                     0
@@ -53,7 +53,7 @@ PlatformErrorCode: 200
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -61,8 +61,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

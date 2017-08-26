@@ -7,20 +7,22 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]
+    // Type: [[DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]
     "data": {
         // Type: boolean
         "useCustomDyes": false,
-        // Type: Dictionary<integer:int32,integer:int32>
-        "artRegions": {}
+        // Type: Dictionary&lt;integer:int32,integer:int32&gt;
+        "artRegions": {
+            "0": 0
+        }
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

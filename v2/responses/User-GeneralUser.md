@@ -7,7 +7,7 @@
 ## Example
 ```javascript
 {
-    // Type: [[User.GeneralUser|User-GeneralUser]]
+    // Type: [[GeneralUser|User-GeneralUser]]
     "Response": {
         // Type: integer:int64
         "membershipId": 0,
@@ -35,15 +35,15 @@
         "lastUpdate": "",
         // Type: integer:int64:nullable
         "legacyPortalUID": 0,
-        // Type: [[User.UserToUserContext|User-UserToUserContext]]
+        // Type: [[UserToUserContext|User-UserToUserContext]]
         "context": {
             // Type: boolean
             "isFollowing": false,
-            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+            // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                 "ignoreFlags": 0
             },
             // Type: string:date-time:nullable
@@ -82,7 +82,7 @@
         // Type: string
         "blizzardDisplayName": ""
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -90,8 +90,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

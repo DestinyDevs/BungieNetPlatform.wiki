@@ -7,35 +7,35 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
+    // Type: [[DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
     "data": {
-        // Type: integer:uint32
+        // Type: [[DestinyTalentGridDefinition|Destiny-Definitions-DestinyTalentGridDefinition]]:integer:uint32
         "talentGridHash": 0,
-        // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]][]
+        // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]][]
         "nodes": [
-           // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]]
+           // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]]
             {
                 // Type: integer:int32
                 "nodeIndex": 0,
                 // Type: integer:uint32
                 "nodeHash": 0,
-                // Type: [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
+                // Type: [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
                 "state": 0,
                 // Type: boolean
                 "isActivated": false,
                 // Type: integer:int32
                 "stepIndex": 0,
-                // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
+                // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
                 "materialsToUpgrade": [
-                   // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
+                   // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
                     {
-                        // Type: integer:uint32
+                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                         "itemHash": 0,
                         // Type: boolean
                         "deleteOnAction": false,
@@ -51,13 +51,13 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
                 "progressPercent": 0,
                 // Type: boolean
                 "hidden": false,
-                // Type: [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
+                // Type: [[DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
                 "nodeStatsBlock": {
-                    // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+                    // Type: [[DestinyStat|Destiny-DestinyStat]][]
                     "currentStepStats": [
-                       // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                       // Type: [[DestinyStat|Destiny-DestinyStat]]
                         {
-                            // Type: integer:uint32
+                            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                             "statHash": 0,
                             // Type: integer:int32
                             "value": 0,
@@ -65,11 +65,11 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
                             "maximumValue": 0
                         }
                     ],
-                    // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+                    // Type: [[DestinyStat|Destiny-DestinyStat]][]
                     "nextStepStats": [
-                       // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                       // Type: [[DestinyStat|Destiny-DestinyStat]]
                         {
-                            // Type: integer:uint32
+                            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                             "statHash": 0,
                             // Type: integer:int32
                             "value": 0,
@@ -82,9 +82,9 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
         ],
         // Type: boolean
         "isGridComplete": false,
-        // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
+        // Type: [[DestinyProgression|Destiny-DestinyProgression]]
         "gridProgression": {
-            // Type: integer:uint32
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
             "progressionHash": 0,
             // Type: integer:int32
             "dailyProgress": 0,
@@ -108,7 +108,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             "nextLevelAt": 0
         }
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

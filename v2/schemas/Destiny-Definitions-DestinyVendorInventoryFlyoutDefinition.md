@@ -10,8 +10,8 @@ part of an otherwise hidden vendor inventory: like the Vault inventory buckets.
 Name | Type | Description
 ---- | ---- | -----------
 lockedDescription | string | If the flyout is locked, this is the reason why.
-displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | The title and other common properties of the flyout.
-buckets | [[Destiny.Definitions.DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]][] | A list of inventory buckets and other metadata to show on the screen.
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | The title and other common properties of the flyout.
+buckets | [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]][] | A list of inventory buckets and other metadata to show on the screen.
 flyoutId | integer:uint32 | An identifier for the flyout, in case anything else needs to refer to them.
 suppressNewness | boolean | If this is true, don't show any of the glistening "this is a new item" UI elements, like we show on the inventory items<br/>themselves in in-game UI.
 
@@ -20,7 +20,7 @@ suppressNewness | boolean | If this is true, don't show any of the glistening "t
 {
     // Type: string
     "lockedDescription": "",
-    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -31,15 +31,15 @@ suppressNewness | boolean | If this is true, don't show any of the glistening "t
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [[Destiny.Definitions.DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]][]
+    // Type: [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]][]
     "buckets": [
-       // Type: [[Destiny.Definitions.DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]]
+       // Type: [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]]
         {
             // Type: boolean
             "collapsible": false,
-            // Type: integer:uint32
+            // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
             "inventoryBucketHash": 0,
-            // Type: [[Destiny.DestinyItemSortType|Destiny-DestinyItemSortType]]
+            // Type: [[DestinyItemSortType|Destiny-DestinyItemSortType]]
             "sortItemsBy": 0
         }
     ],

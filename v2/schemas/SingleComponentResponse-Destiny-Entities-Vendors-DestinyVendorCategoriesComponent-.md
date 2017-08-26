@@ -7,17 +7,17 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Vendors.DestinyVendorCategoriesComponent|Destiny-Entities-Vendors-DestinyVendorCategoriesComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyVendorCategoriesComponent|Destiny-Entities-Vendors-DestinyVendorCategoriesComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Vendors.DestinyVendorCategoriesComponent|Destiny-Entities-Vendors-DestinyVendorCategoriesComponent]]
+    // Type: [[DestinyVendorCategoriesComponent|Destiny-Entities-Vendors-DestinyVendorCategoriesComponent]]
     "data": {
-        // Type: [[Destiny.Entities.Vendors.DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]][]
+        // Type: [[DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]][]
         "categories": [
-           // Type: [[Destiny.Entities.Vendors.DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]]
+           // Type: [[DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]]
             {
                 // Type: integer:int32
                 "categoryIndex": 0,
@@ -29,7 +29,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             }
         ]
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

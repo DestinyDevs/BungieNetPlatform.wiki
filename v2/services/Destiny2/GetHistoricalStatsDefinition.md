@@ -22,13 +22,48 @@ None
 GET https://bungie.net/Platform/Destiny2/Stats/Definition/
 
 ### Response
-Schema: [[ReadOnlyDictionary&lt;string,Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition&gt;|ReadOnlyDictionary-string-Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition-]]
+Schema: [[DestinyHistoricalStatsDefinition&gt;|ReadOnlyDictionary-string-Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<string,[[Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition|Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition]]>
-    "Response": {},
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: Dictionary&lt;string,[[DestinyHistoricalStatsDefinition|Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition]]&gt;
+    "Response": {
+        "key": {
+            // Type: string
+            "statId": "",
+            // Type: [[DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]]
+            "group": 0,
+            // Type: [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][]
+            "periodTypes": [
+               // Type: [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]]
+                0
+            ],
+            // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][]
+            "modes": [
+               // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+                0
+            ],
+            // Type: [[DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]]
+            "category": 0,
+            // Type: string
+            "statName": "",
+            // Type: string
+            "statDescription": "",
+            // Type: [[UnitType|Destiny-HistoricalStats-Definitions-UnitType]]
+            "unitType": 0,
+            // Type: string
+            "iconImage": "",
+            // Type: integer:int32:nullable
+            "mergeMethod": 0,
+            // Type: string
+            "unitLabel": "",
+            // Type: integer:int32
+            "weight": 0,
+            // Type: integer:uint32:nullable
+            "medalTierHash": 0
+        }
+    },
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -36,8 +71,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

@@ -22,7 +22,7 @@ membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | A valid n
 Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 count | integer:int32 | No | Number of rows to return
-mode | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | No | A filter for the activity mode to be returned. None returns all activities. See the documentation for DestinyActivityModeType for valid values, and pass in string representation.
+mode | [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | No | A filter for the activity mode to be returned. None returns all activities. See the documentation for DestinyActivityModeType for valid values, and pass in string representation.
 page | integer:int32 | No | Page number to return, starting with 0.
 
 ## Example
@@ -30,37 +30,63 @@ page | integer:int32 | No | Page number to return, starting with 0.
 GET https://bungie.net/Platform/Destiny2/{membershipType}/Account/{destinyMembershipId}/Character/{characterId}/Stats/Activities/
 
 ### Response
-Schema: [[Destiny.HistoricalStats.DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]]
+Schema: [[DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Destiny.HistoricalStats.DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]]
+    // Type: [[DestinyActivityHistoryResults|Destiny-HistoricalStats-DestinyActivityHistoryResults]]
     "Response": {
-        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
+        // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
         "activities": [
-           // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
+           // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
             {
                 // Type: string:date-time
                 "period": "",
-                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
+                // Type: [[DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                 "activityDetails": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                     "referenceId": 0,
                     // Type: integer:int64
                     "instanceId": 0,
-                    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+                    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                     "mode": 0,
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:integer:uint32
                     "activityTypeHashOverride": 0,
                     // Type: boolean
                     "isPrivate": false
                 },
-                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-                "values": {}
+                // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+                "values": {
+                    "key": {
+                        // Type: string
+                        "statId": "",
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "basic": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "pga": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "weighted": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        }
+                    }
+                }
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -68,8 +94,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

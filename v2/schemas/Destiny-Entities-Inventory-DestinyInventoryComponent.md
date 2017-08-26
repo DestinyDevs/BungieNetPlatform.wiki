@@ -13,32 +13,32 @@ sections of the Vault, the user's inventory slots, etc.  See DestinyInventoryBuc
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-items | [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][] | The items in this inventory.  If you care to bucket them, use the item's bucketHash property to group<br/>them.
+items | [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][] | The items in this inventory.  If you care to bucket them, use the item's bucketHash property to group<br/>them.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][]
+    // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][]
     "items": [
-       // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
+       // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
             "itemHash": 0,
             // Type: integer:int64:nullable
             "itemInstanceId": 0,
             // Type: integer:int32
             "quantity": 0,
-            // Type: [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]]
+            // Type: [[ItemBindStatus|Destiny-ItemBindStatus]]
             "bindStatus": 0,
-            // Type: [[Destiny.ItemLocation|Destiny-ItemLocation]]
+            // Type: [[ItemLocation|Destiny-ItemLocation]]
             "location": 0,
-            // Type: integer:uint32
+            // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
             "bucketHash": 0,
-            // Type: [[Destiny.TransferStatuses|Destiny-TransferStatuses]]
+            // Type: [[TransferStatuses|Destiny-TransferStatuses]]
             "transferStatus": 0,
             // Type: boolean
             "lockable": false,
-            // Type: [[Destiny.ItemState|Destiny-ItemState]]
+            // Type: [[ItemState|Destiny-ItemState]]
             "state": 0
         }
     ]

@@ -11,14 +11,14 @@ unlock expressions!)
 Name | Type | Description
 ---- | ---- | -----------
 trackingValueMax | integer:int32 | The maximum possible number of items that can be collected.
-itemList | integer:uint32[] | The list of hashes for items in the gearset.  Use them to look up DestinyInventoryItemDefinition entries for<br/>the items in the set.
+itemList | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[] | The list of hashes for items in the gearset.  Use them to look up DestinyInventoryItemDefinition entries for<br/>the items in the set.
 
 ## Example
 ```javascript
 {
     // Type: integer:int32
     "trackingValueMax": 0,
-    // Type: integer:uint32[]
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
     "itemList": [
        // Type: integer:uint32
         0

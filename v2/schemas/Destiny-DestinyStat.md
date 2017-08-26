@@ -8,14 +8,14 @@ Represents a stat on an item *or* Character (NOT a Historical Stat, but a physic
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-statHash | integer:uint32 | The hash identifier for the Stat.  Use it to look up the DestinyStatDefinition for static data about the stat.
+statHash | [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32 | The hash identifier for the Stat.  Use it to look up the DestinyStatDefinition for static data about the stat.
 value | integer:int32 | The current value of the Stat.
 maximumValue | integer:int32 | The highest possible value for the stat, if we were able to compute it.  (I wouldn't necessarily trust this<br/>value right now.  I would like to improve its calculation in later iterations of the API.  Consider this<br/>a placeholder for desired future functionality)
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
     "statHash": 0,
     // Type: integer:int32
     "value": 0,

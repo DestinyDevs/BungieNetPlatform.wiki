@@ -27,28 +27,28 @@ page | integer:int32 | No | Page number to return, starting with 0.
 GET https://bungie.net/Platform/Destiny2/Armory/Search/{type}/{searchTerm}/
 
 ### Response
-Schema: [[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
+Schema: [[DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
+    // Type: [[DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
     "Response": {
         // Type: string[]
         "suggestedWords": [
            // Type: string
             ""
         ],
-        // Type: [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
+        // Type: [[DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
         "results": {
-            // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
+            // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
             "results": [
-               // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
+               // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
                 {
                     // Type: integer:uint32
                     "hash": 0,
                     // Type: string
                     "entityType": "",
-                    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+                    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
                     "displayProperties": {
                         // Type: string
                         "description": "",
@@ -67,7 +67,7 @@ PlatformErrorCode: 200
             "totalResults": 0,
             // Type: boolean
             "hasMore": false,
-            // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
+            // Type: [[PagedQuery|Queries-PagedQuery]]
             "query": {
                 // Type: integer:int32
                 "itemsPerPage": 0,
@@ -82,7 +82,7 @@ PlatformErrorCode: 200
             "useTotalResults": false
         }
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -90,8 +90,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

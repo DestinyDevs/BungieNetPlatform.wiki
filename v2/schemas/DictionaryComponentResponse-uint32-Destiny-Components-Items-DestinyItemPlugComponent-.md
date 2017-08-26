@@ -7,15 +7,28 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | Dictionary<integer:uint32,[[Destiny.Components.Items.DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]]> | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | Dictionary&lt;integer:uint32,[[DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]]&gt; | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[[Destiny.Components.Items.DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]]>
-    "data": {},
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: Dictionary&lt;integer:uint32,[[DestinyItemPlugComponent|Destiny-Components-Items-DestinyItemPlugComponent]]&gt;
+    "data": {
+        "0": {
+            // Type: integer:int32[]
+            "insertFailIndexes": [
+               // Type: integer:int32
+                0
+            ],
+            // Type: integer:int32[]
+            "enableFailIndexes": [
+               // Type: integer:int32
+                0
+            ]
+        }
+    },
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

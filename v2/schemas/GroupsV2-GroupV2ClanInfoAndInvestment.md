@@ -8,18 +8,43 @@ The same as GroupV2ClanInfo, but includes any investment data.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-d2ClanProgressions | Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]> | 
+d2ClanProgressions | Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt; | 
 clanCallsign | string | 
-clanBannerData | [[GroupsV2.ClanBanner|GroupsV2-ClanBanner]] | 
+clanBannerData | [[ClanBanner|GroupsV2-ClanBanner]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[[Destiny.DestinyProgression|Destiny-DestinyProgression]]>
-    "d2ClanProgressions": {},
+    // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
+    "d2ClanProgressions": {
+        "0": {
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+            "progressionHash": 0,
+            // Type: integer:int32
+            "dailyProgress": 0,
+            // Type: integer:int32
+            "dailyLimit": 0,
+            // Type: integer:int32
+            "weeklyProgress": 0,
+            // Type: integer:int32
+            "weeklyLimit": 0,
+            // Type: integer:int32
+            "currentProgress": 0,
+            // Type: integer:int32
+            "level": 0,
+            // Type: integer:int32
+            "levelCap": 0,
+            // Type: integer:int32
+            "stepIndex": 0,
+            // Type: integer:int32
+            "progressToNextLevel": 0,
+            // Type: integer:int32
+            "nextLevelAt": 0
+        }
+    },
     // Type: string
     "clanCallsign": "",
-    // Type: [[GroupsV2.ClanBanner|GroupsV2-ClanBanner]]
+    // Type: [[ClanBanner|GroupsV2-ClanBanner]]
     "clanBannerData": {
         // Type: integer:uint32
         "decalId": 0,

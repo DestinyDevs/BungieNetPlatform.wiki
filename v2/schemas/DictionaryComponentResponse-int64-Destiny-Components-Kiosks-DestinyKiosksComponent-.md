@@ -7,15 +7,35 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | Dictionary<integer:int64,[[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]> | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | Dictionary&lt;integer:int64,[[DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]&gt; | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:int64,[[Destiny.Components.Kiosks.DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]>
-    "data": {},
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: Dictionary&lt;integer:int64,[[DestinyKiosksComponent|Destiny-Components-Kiosks-DestinyKiosksComponent]]&gt;
+    "data": {
+        "0": {
+            // Type: Dictionary&lt;[[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32,[[DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]][]&gt;
+            "kioskItems": {
+                "0": [
+                   // Type: [[DestinyKioskItem|Destiny-Components-Kiosks-DestinyKioskItem]]
+                    {
+                        // Type: integer:int32
+                        "index": 0,
+                        // Type: boolean
+                        "canAcquire": false,
+                        // Type: integer:int32[]
+                        "failureIndexes": [
+                           // Type: integer:int32
+                            0
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

@@ -7,19 +7,19 @@
 ## Example
 ```javascript
 {
-    // Type: [[Trending.TrendingCategories|Trending-TrendingCategories]]
+    // Type: [[TrendingCategories|Trending-TrendingCategories]]
     "Response": {
-        // Type: [[Trending.TrendingCategory|Trending-TrendingCategory]][]
+        // Type: [[TrendingCategory|Trending-TrendingCategory]][]
         "categories": [
-           // Type: [[Trending.TrendingCategory|Trending-TrendingCategory]]
+           // Type: [[TrendingCategory|Trending-TrendingCategory]]
             {
                 // Type: string
                 "categoryName": "",
-                // Type: [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
+                // Type: [[TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
                 "entries": {
-                    // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]][]
+                    // Type: [[TrendingEntry|Trending-TrendingEntry]][]
                     "results": [
-                       // Type: [[Trending.TrendingEntry|Trending-TrendingEntry]]
+                       // Type: [[TrendingEntry|Trending-TrendingEntry]]
                         {
                             // Type: number:double
                             "weight": 0,
@@ -27,7 +27,7 @@
                             "isFeatured": false,
                             // Type: string
                             "identifier": "",
-                            // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
+                            // Type: [[TrendingEntryType|Trending-TrendingEntryType]]
                             "entityType": 0,
                             // Type: string
                             "displayName": "",
@@ -53,7 +53,7 @@
                     "totalResults": 0,
                     // Type: boolean
                     "hasMore": false,
-                    // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
+                    // Type: [[PagedQuery|Queries-PagedQuery]]
                     "query": {
                         // Type: integer:int32
                         "itemsPerPage": 0,
@@ -72,7 +72,7 @@
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -80,8 +80,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

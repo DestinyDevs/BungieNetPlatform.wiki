@@ -7,15 +7,42 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | Dictionary<integer:int64,[[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]> | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | Dictionary&lt;integer:int64,[[DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]&gt; | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:int64,[[Destiny.Entities.Inventory.DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]>
-    "data": {},
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: Dictionary&lt;integer:int64,[[DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]]&gt;
+    "data": {
+        "0": {
+            // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]][]
+            "items": [
+               // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
+                {
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                    "itemHash": 0,
+                    // Type: integer:int64:nullable
+                    "itemInstanceId": 0,
+                    // Type: integer:int32
+                    "quantity": 0,
+                    // Type: [[ItemBindStatus|Destiny-ItemBindStatus]]
+                    "bindStatus": 0,
+                    // Type: [[ItemLocation|Destiny-ItemLocation]]
+                    "location": 0,
+                    // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
+                    "bucketHash": 0,
+                    // Type: [[TransferStatuses|Destiny-TransferStatuses]]
+                    "transferStatus": 0,
+                    // Type: boolean
+                    "lockable": false,
+                    // Type: [[ItemState|Destiny-ItemState]]
+                    "state": 0
+                }
+            ]
+        }
+    },
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

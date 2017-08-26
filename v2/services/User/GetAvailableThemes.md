@@ -22,13 +22,13 @@ None
 GET https://bungie.net/Platform/User/GetAvailableThemes/
 
 ### Response
-Schema: [[List&lt;Config.UserTheme&gt;|List-Config-UserTheme-]]
+Schema: [[UserTheme&gt;|List-Config-UserTheme-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Config.UserTheme|Config-UserTheme]][]
+    // Type: [[UserTheme|Config-UserTheme]][]
     "Response": [
-       // Type: [[Config.UserTheme|Config-UserTheme]]
+       // Type: [[UserTheme|Config-UserTheme]]
         {
             // Type: integer:int32
             "userThemeId": 0,
@@ -38,7 +38,7 @@ PlatformErrorCode: 200
             "userThemeDescription": ""
         }
     ],
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -46,8 +46,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

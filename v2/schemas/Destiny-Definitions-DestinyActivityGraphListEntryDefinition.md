@@ -11,12 +11,12 @@ This contract defines the graph referred to and the gating for when it is releva
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activityGraphHash | integer:uint32 | The hash identifier of the DestinyActivityGraphDefinition that should be shown when opening<br/>the director.
+activityGraphHash | [[DestinyActivityGraphDefinition|Destiny-Definitions-Director-DestinyActivityGraphDefinition]]:integer:uint32 | The hash identifier of the DestinyActivityGraphDefinition that should be shown when opening<br/>the director.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyActivityGraphDefinition|Destiny-Definitions-Director-DestinyActivityGraphDefinition]]:integer:uint32
     "activityGraphHash": 0
 }
 

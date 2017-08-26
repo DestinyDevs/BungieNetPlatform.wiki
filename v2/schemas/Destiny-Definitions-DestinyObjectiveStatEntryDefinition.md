@@ -9,20 +9,20 @@ participating in an objective.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-stat | [[Destiny.Definitions.DestinyItemInvestmentStatDefinition|Destiny-Definitions-DestinyItemInvestmentStatDefinition]] | The stat being modified, and the value used.
-style | [[Destiny.DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]] | Whether it will be applied as long as the objective is active, when it's completed, or until it's completed.
+stat | [[DestinyItemInvestmentStatDefinition|Destiny-Definitions-DestinyItemInvestmentStatDefinition]] | The stat being modified, and the value used.
+style | [[DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]] | Whether it will be applied as long as the objective is active, when it's completed, or until it's completed.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Definitions.DestinyItemInvestmentStatDefinition|Destiny-Definitions-DestinyItemInvestmentStatDefinition]]
+    // Type: [[DestinyItemInvestmentStatDefinition|Destiny-Definitions-DestinyItemInvestmentStatDefinition]]
     "stat": {
-        // Type: integer:uint32
+        // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
         "statTypeHash": 0,
         // Type: integer:int32
         "value": 0
     },
-    // Type: [[Destiny.DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
+    // Type: [[DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
     "style": 0
 }
 

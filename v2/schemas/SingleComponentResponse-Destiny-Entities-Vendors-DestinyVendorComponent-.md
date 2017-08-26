@@ -7,17 +7,17 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Vendors.DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Vendors.DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]]
+    // Type: [[DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]]
     "data": {
-        // Type: integer:uint32
+        // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32
         "vendorHash": 0,
-        // Type: [[User.AckState|User-AckState]]
+        // Type: [[AckState|User-AckState]]
         "ackState": {
             // Type: boolean
             "needsAck": false,
@@ -30,9 +30,9 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
         "enabled": false,
         // Type: boolean
         "canPurchase": false,
-        // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
+        // Type: [[DestinyProgression|Destiny-DestinyProgression]]
         "progression": {
-            // Type: integer:uint32
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
             "progressionHash": 0,
             // Type: integer:int32
             "dailyProgress": 0,
@@ -56,7 +56,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             "nextLevelAt": 0
         }
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

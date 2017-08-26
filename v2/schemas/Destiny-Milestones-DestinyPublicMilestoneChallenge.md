@@ -9,15 +9,15 @@ a fun way to mix-up play and provide extra rewards.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objectiveHash | integer:uint32 | The objective for the Challenge, which should have human-readable data about what<br/>needs to be done to accomplish the objective.  Use this hash to look up the DestinyObjectiveDefinition.
-activityHash | integer:uint32:nullable | IF the Objective is related to a specific Activity, this will be that activity's hash.<br/>Use it to look up the DestinyActivityDefinition for additional data to show.
+objectiveHash | [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32 | The objective for the Challenge, which should have human-readable data about what<br/>needs to be done to accomplish the objective.  Use this hash to look up the DestinyObjectiveDefinition.
+activityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable | IF the Objective is related to a specific Activity, this will be that activity's hash.<br/>Use it to look up the DestinyActivityDefinition for additional data to show.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
     "objectiveHash": 0,
-    // Type: integer:uint32:nullable
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
     "activityHash": 0
 }
 

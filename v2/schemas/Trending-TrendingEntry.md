@@ -11,7 +11,7 @@ Name | Type | Description
 weight | number:double | The weighted score of this trending item.
 isFeatured | boolean | 
 identifier | string | We don't know whether the identifier will be a string, a uint, or a long... so we're going to cast it all to a string.<br/>But either way, we need any trending item created to have a single unique identifier for its type.
-entityType | [[Trending.TrendingEntryType|Trending-TrendingEntryType]] | An enum - unfortunately - dictating all of the possible kinds of trending items that you might get in your result set,<br/>in case you want to do custom rendering or call to get the details of the item.
+entityType | [[TrendingEntryType|Trending-TrendingEntryType]] | An enum - unfortunately - dictating all of the possible kinds of trending items that you might get in your result set,<br/>in case you want to do custom rendering or call to get the details of the item.
 displayName | string | The localized "display name/article title/'primary localized identifier'" of the entity.
 tagline | string | If the entity has a localized tagline/subtitle/motto/whatever, that is found here.
 image | string | 
@@ -31,7 +31,7 @@ featureImage | string | If isFeatured, this image will be populated with whateve
     "isFeatured": false,
     // Type: string
     "identifier": "",
-    // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
+    // Type: [[TrendingEntryType|Trending-TrendingEntryType]]
     "entityType": 0,
     // Type: string
     "displayName": "",

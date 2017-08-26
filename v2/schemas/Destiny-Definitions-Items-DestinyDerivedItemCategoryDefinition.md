@@ -16,16 +16,16 @@ so that you don't have to do that Vendor lookup and aggregation manually.
 Name | Type | Description
 ---- | ---- | -----------
 categoryDescription | string | The localized string for the category title.  This will be something describing<br/>the items you can get as a group, or your likelihood/the quantity you'll get.
-items | [[Destiny.Definitions.Items.DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]][] | This is the list of all of the items for this category and the basic properties we'll<br/>know about them.
+items | [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]][] | This is the list of all of the items for this category and the basic properties we'll<br/>know about them.
 
 ## Example
 ```javascript
 {
     // Type: string
     "categoryDescription": "",
-    // Type: [[Destiny.Definitions.Items.DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]][]
+    // Type: [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]][]
     "items": [
-       // Type: [[Destiny.Definitions.Items.DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]]
+       // Type: [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]]
         {
             // Type: integer:uint32:nullable
             "itemHash": 0,

@@ -16,12 +16,12 @@ allowComments | boolean |
 hasAgeGate | boolean | 
 minimumAge | integer:int32 | 
 ratingImagePath | string | 
-author | [[User.GeneralUser|User-GeneralUser]] | 
+author | [[GeneralUser|User-GeneralUser]] | 
 autoEnglishPropertyFallback | boolean | 
-properties | Dictionary<string,object> | Firehose content is really a collection of metadata and "properties", which are<br/>the potentially-but-not-strictly localizable data that comprises the meat of<br/>whatever content is being shown.<br/><br/>As Cole Porter would have crooned, "Anything Goes" with Firehose properties.<br/>They are most often strings, but they can theoretically be anything.  They are JSON<br/>encoded, and could be JSON structures, simple strings, numbers etc...  The Content Type<br/>of the item (cType) will describe the properties, and thus how they ought to be deserialized.
-representations | [[Content.ContentRepresentation|Content-ContentRepresentation]][] | 
+properties | Dictionary&lt;string,object&gt; | Firehose content is really a collection of metadata and "properties", which are<br/>the potentially-but-not-strictly localizable data that comprises the meat of<br/>whatever content is being shown.<br/><br/>As Cole Porter would have crooned, "Anything Goes" with Firehose properties.<br/>They are most often strings, but they can theoretically be anything.  They are JSON<br/>encoded, and could be JSON structures, simple strings, numbers etc...  The Content Type<br/>of the item (cType) will describe the properties, and thus how they ought to be deserialized.
+representations | [[ContentRepresentation|Content-ContentRepresentation]][] | 
 tags | string[] | 
-commentSummary | [[Content.CommentSummary|Content-CommentSummary]] | 
+commentSummary | [[CommentSummary|Content-CommentSummary]] | 
 
 ## Example
 ```javascript
@@ -44,7 +44,7 @@ commentSummary | [[Content.CommentSummary|Content-CommentSummary]] |
     "minimumAge": 0,
     // Type: string
     "ratingImagePath": "",
-    // Type: [[User.GeneralUser|User-GeneralUser]]
+    // Type: [[GeneralUser|User-GeneralUser]]
     "author": {
         // Type: integer:int64
         "membershipId": 0,
@@ -72,15 +72,15 @@ commentSummary | [[Content.CommentSummary|Content-CommentSummary]] |
         "lastUpdate": "",
         // Type: integer:int64:nullable
         "legacyPortalUID": 0,
-        // Type: [[User.UserToUserContext|User-UserToUserContext]]
+        // Type: [[UserToUserContext|User-UserToUserContext]]
         "context": {
             // Type: boolean
             "isFollowing": false,
-            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+            // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                 "ignoreFlags": 0
             },
             // Type: string:date-time:nullable
@@ -121,11 +121,13 @@ commentSummary | [[Content.CommentSummary|Content-CommentSummary]] |
     },
     // Type: boolean
     "autoEnglishPropertyFallback": false,
-    // Type: Dictionary<string,object>
-    "properties": {},
-    // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]][]
+    // Type: Dictionary&lt;string,object&gt;
+    "properties": {
+        "key": {}
+    },
+    // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
     "representations": [
-       // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]]
+       // Type: [[ContentRepresentation|Content-ContentRepresentation]]
         {
             // Type: string
             "name": "",
@@ -140,7 +142,7 @@ commentSummary | [[Content.CommentSummary|Content-CommentSummary]] |
        // Type: string
         ""
     ],
-    // Type: [[Content.CommentSummary|Content-CommentSummary]]
+    // Type: [[CommentSummary|Content-CommentSummary]]
     "commentSummary": {
         // Type: integer:int64
         "topicId": 0,

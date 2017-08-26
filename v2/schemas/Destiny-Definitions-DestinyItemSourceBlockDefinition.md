@@ -8,21 +8,21 @@ Data about an item's "sources": ways that the item can be obtained.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-sourceHashes | integer:uint32[] | The list of hash identifiers for Reward Sources that hint where the item can be found (DestinyRewardSourceDefinition).
-sources | [[Destiny.Definitions.Sources.DestinyItemSourceDefinition|Destiny-Definitions-Sources-DestinyItemSourceDefinition]][] | A collection of details about the stats that were computed for the ways we found that the item<br/>could be spawned.
+sourceHashes | [[DestinyRewardSourceDefinition|Destiny-Definitions-DestinyRewardSourceDefinition]]:integer:uint32[] | The list of hash identifiers for Reward Sources that hint where the item can be found (DestinyRewardSourceDefinition).
+sources | [[DestinyItemSourceDefinition|Destiny-Definitions-Sources-DestinyItemSourceDefinition]][] | A collection of details about the stats that were computed for the ways we found that the item<br/>could be spawned.
 exclusive | [[BungieMembershipType|BungieMembershipType]] | If we found that this item is exclusive to a specific platform, this will be set to the<br/>BungieMembershipType enumeration that matches that platform.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32[]
+    // Type: [[DestinyRewardSourceDefinition|Destiny-Definitions-DestinyRewardSourceDefinition]]:integer:uint32[]
     "sourceHashes": [
        // Type: integer:uint32
         0
     ],
-    // Type: [[Destiny.Definitions.Sources.DestinyItemSourceDefinition|Destiny-Definitions-Sources-DestinyItemSourceDefinition]][]
+    // Type: [[DestinyItemSourceDefinition|Destiny-Definitions-Sources-DestinyItemSourceDefinition]][]
     "sources": [
-       // Type: [[Destiny.Definitions.Sources.DestinyItemSourceDefinition|Destiny-Definitions-Sources-DestinyItemSourceDefinition]]
+       // Type: [[DestinyItemSourceDefinition|Destiny-Definitions-Sources-DestinyItemSourceDefinition]]
         {
             // Type: integer:int32
             "level": 0,
@@ -34,9 +34,20 @@ exclusive | [[BungieMembershipType|BungieMembershipType]] | If we found that thi
             "minLevelRequired": 0,
             // Type: integer:int32
             "maxLevelRequired": 0,
-            // Type: Dictionary<integer:uint32,[[Destiny.Definitions.DestinyInventoryItemStatDefinition|Destiny-Definitions-DestinyInventoryItemStatDefinition]]>
-            "computedStats": {},
-            // Type: integer:uint32[]
+            // Type: Dictionary&lt;integer:uint32,[[DestinyInventoryItemStatDefinition|Destiny-Definitions-DestinyInventoryItemStatDefinition]]&gt;
+            "computedStats": {
+                "0": {
+                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+                    "statHash": 0,
+                    // Type: integer:int32
+                    "value": 0,
+                    // Type: integer:int32
+                    "minimum": 0,
+                    // Type: integer:int32
+                    "maximum": 0
+                }
+            },
+            // Type: [[DestinyRewardSourceDefinition|Destiny-Definitions-DestinyRewardSourceDefinition]]:integer:uint32[]
             "sourceHashes": [
                // Type: integer:uint32
                 0

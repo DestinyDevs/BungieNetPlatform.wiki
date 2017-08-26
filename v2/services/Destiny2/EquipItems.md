@@ -20,7 +20,7 @@ None
 ## Example
 ### Request
 POST https://bungie.net/Platform/Destiny2/Actions/Items/EquipItems/
-Schema: [[Destiny.Requests.Actions.DestinyItemSetActionRequest|Destiny-Requests-Actions-DestinyItemSetActionRequest]]
+Schema: [[DestinyItemSetActionRequest|Destiny-Requests-Actions-DestinyItemSetActionRequest]]
 ```javascript
 {
     // Type: integer:int64[]
@@ -32,30 +32,30 @@ Schema: [[Destiny.Requests.Actions.DestinyItemSetActionRequest|Destiny-Requests-
     "characterId": 0,
     // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
-    // Type: [[Destiny.Requests.Actions.DestinyItemSetActionRequest|Destiny-Requests-Actions-DestinyItemSetActionRequest]]
+    // Type: [[DestinyItemSetActionRequest|Destiny-Requests-Actions-DestinyItemSetActionRequest]]
 }
 
 ```
 
 ### Response
-Schema: [[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
+Schema: [[DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
+    // Type: [[DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
     "Response": {
-        // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
+        // Type: [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
         "equipResults": [
-           // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
+           // Type: [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
             {
                 // Type: integer:int64
                 "itemInstanceId": 0,
-                // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+                // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
                 "equipStatus": 0
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -63,8 +63,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

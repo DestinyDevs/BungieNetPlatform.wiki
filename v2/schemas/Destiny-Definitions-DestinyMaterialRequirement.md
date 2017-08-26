@@ -15,7 +15,7 @@ in live data response contracts.  I'm not sure yet whether I regret that.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemHash | integer:uint32 | The hash identifier of the material required.  Use it to look up the material's DestinyInventoryItemDefinition.
+itemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash identifier of the material required.  Use it to look up the material's DestinyInventoryItemDefinition.
 deleteOnAction | boolean | If True, the material will be removed from the character's inventory when the action is performed.
 count | integer:int32 | The amount of the material required.
 omitFromRequirements | boolean | If True, this requirement is "silent": don't bother showing it in a material requirements display.<br/>I mean, I'm not your mom: I'm not going to tell you you *can't* show it.  But we won't show it in our UI.
@@ -23,7 +23,7 @@ omitFromRequirements | boolean | If True, this requirement is "silent": don't bo
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "itemHash": 0,
     // Type: boolean
     "deleteOnAction": false,

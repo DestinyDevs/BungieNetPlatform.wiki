@@ -7,19 +7,45 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-weapons | [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][] | List of weapons and their perspective values.
+weapons | [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][] | List of weapons and their perspective values.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][]
+    // Type: [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]][]
     "weapons": [
-       // Type: [[Destiny.HistoricalStats.DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
+       // Type: [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
             "referenceId": 0,
-            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-            "values": {}
+            // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+            "values": {
+                "key": {
+                    // Type: string
+                    "statId": "",
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "basic": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "pga": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "weighted": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    }
+                }
+            }
         }
     ]
 }

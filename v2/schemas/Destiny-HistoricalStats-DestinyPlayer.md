@@ -7,18 +7,18 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-destinyUserInfo | [[User.UserInfoCard|User-UserInfoCard]] | Details about the player as they are known in game (platform display name, Destiny emblem)
+destinyUserInfo | [[UserInfoCard|User-UserInfoCard]] | Details about the player as they are known in game (platform display name, Destiny emblem)
 characterClass | string | Class of the character if applicable and available.
 characterLevel | integer:int32 | Level of the character if available. Zero if it is not available.
 lightLevel | integer:int32 | Light Level of the character if available. Zero if it is not available.
-bungieNetUserInfo | [[User.UserInfoCard|User-UserInfoCard]] | Details about the player as they are known on BungieNet.  This will<br/>be undefined if the player has marked their credential private, or does not have<br/>a BungieNet account.
+bungieNetUserInfo | [[UserInfoCard|User-UserInfoCard]] | Details about the player as they are known on BungieNet.  This will<br/>be undefined if the player has marked their credential private, or does not have<br/>a BungieNet account.
 clanName | string | Current clan name for the player. This value may be null or an empty string if the user does not have a clan.
 clanTag | string | Current clan tag for the player.  This value may be null or an empty string if the user does not have a clan.
 
 ## Example
 ```javascript
 {
-    // Type: [[User.UserInfoCard|User-UserInfoCard]]
+    // Type: [[UserInfoCard|User-UserInfoCard]]
     "destinyUserInfo": {
         // Type: string
         "supplementalDisplayName": "",
@@ -37,7 +37,7 @@ clanTag | string | Current clan tag for the player.  This value may be null or a
     "characterLevel": 0,
     // Type: integer:int32
     "lightLevel": 0,
-    // Type: [[User.UserInfoCard|User-UserInfoCard]]
+    // Type: [[UserInfoCard|User-UserInfoCard]]
     "bungieNetUserInfo": {
         // Type: string
         "supplementalDisplayName": "",

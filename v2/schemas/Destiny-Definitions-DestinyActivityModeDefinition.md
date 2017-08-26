@@ -7,13 +7,13 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
 pgcrImage | string | 
-modeType | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | 
-activityModeCategory | [[Destiny.DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]] | 
+modeType | [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | 
+activityModeCategory | [[DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]] | 
 parentHashes | integer:uint32[] | 
 friendlyName | string | 
-activityModeMappings | Dictionary<integer:uint32,[[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]> | 
+activityModeMappings | Dictionary&lt;integer:uint32,[[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]&gt; | 
 display | boolean | If FALSE, we want to ignore this type when we're showing activity modes in BNet UI.  It will still be returned in case<br/>3rd parties want to use it for any purpose.
 order | integer:int32 | The relative ordering of activity modes.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
@@ -23,7 +23,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -36,9 +36,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     },
     // Type: string
     "pgcrImage": "",
-    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
     "modeType": 0,
-    // Type: [[Destiny.DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]]
+    // Type: [[DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]]
     "activityModeCategory": 0,
     // Type: integer:uint32[]
     "parentHashes": [
@@ -47,8 +47,10 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     ],
     // Type: string
     "friendlyName": "",
-    // Type: Dictionary<integer:uint32,[[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]>
-    "activityModeMappings": {},
+    // Type: Dictionary&lt;integer:uint32,[[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]&gt;
+    "activityModeMappings": {
+        "0": 0
+    },
     // Type: boolean
     "display": false,
     // Type: integer:int32

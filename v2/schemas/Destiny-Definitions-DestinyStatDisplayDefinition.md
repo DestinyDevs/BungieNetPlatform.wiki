@@ -13,23 +13,23 @@ that BNet can get to the in-game display value of the stat)
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-statHash | integer:uint32 | The hash identifier for the stat being transformed into a Display stat.<br/><br/>Use it to look up the DestinyStatDefinition, or key into a DestinyInventoryItemDefinition's<br/>stats property.
+statHash | [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32 | The hash identifier for the stat being transformed into a Display stat.<br/><br/>Use it to look up the DestinyStatDefinition, or key into a DestinyInventoryItemDefinition's<br/>stats property.
 maximumValue | integer:int32 | Regardless of the output of interpolation, this is the maximum possible value<br/>that the stat can be.  It should also be used as the upper bound<br/>for displaying the stat as a progress bar (the minimum always being 0)
 displayAsNumeric | boolean | If this is true, the stat should be displayed as a number.  Otherwise, display it as<br/>a progress bar.  Or, you know, do whatever you want.  There's no displayAsNumeric<br/>police.
-displayInterpolation | [[Interpolation.InterpolationPoint|Interpolation-InterpolationPoint]][] | The interpolation table representing how the Investment Stat is transformed into<br/>a Display Stat.  <br/><br/>See DestinyStatDefinition for a description of the stages of<br/>stat transformation.
+displayInterpolation | [[InterpolationPoint|Interpolation-InterpolationPoint]][] | The interpolation table representing how the Investment Stat is transformed into<br/>a Display Stat.  <br/><br/>See DestinyStatDefinition for a description of the stages of<br/>stat transformation.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
     "statHash": 0,
     // Type: integer:int32
     "maximumValue": 0,
     // Type: boolean
     "displayAsNumeric": false,
-    // Type: [[Interpolation.InterpolationPoint|Interpolation-InterpolationPoint]][]
+    // Type: [[InterpolationPoint|Interpolation-InterpolationPoint]][]
     "displayInterpolation": [
-       // Type: [[Interpolation.InterpolationPoint|Interpolation-InterpolationPoint]]
+       // Type: [[InterpolationPoint|Interpolation-InterpolationPoint]]
         {
             // Type: integer:int32
             "value": 0,

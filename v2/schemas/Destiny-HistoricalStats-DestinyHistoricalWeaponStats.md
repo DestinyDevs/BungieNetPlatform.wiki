@@ -7,16 +7,42 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-referenceId | integer:uint32 | The hash ID of the item definition that describes the weapon.
-values | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]> | Collection of stats for the period.
+referenceId | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash ID of the item definition that describes the weapon.
+values | Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt; | Collection of stats for the period.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "referenceId": 0,
-    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-    "values": {}
+    // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+    "values": {
+        "key": {
+            // Type: string
+            "statId": "",
+            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+            "basic": {
+                // Type: number:double
+                "value": 0,
+                // Type: string
+                "displayValue": ""
+            },
+            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+            "pga": {
+                // Type: number:double
+                "value": 0,
+                // Type: string
+                "displayValue": ""
+            },
+            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+            "weighted": {
+                // Type: number:double
+                "value": 0,
+                // Type: string
+                "displayValue": ""
+            }
+        }
+    }
 }
 
 ```

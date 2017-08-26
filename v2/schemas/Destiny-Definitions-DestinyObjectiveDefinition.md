@@ -22,16 +22,16 @@ the task.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | Ideally, this should tell you what your task is.  I'm not going to lie to you though.  Sometimes<br/>this doesn't have useful information at all.  Which sucks, but there's nothing either of us can do<br/>about it.
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | Ideally, this should tell you what your task is.  I'm not going to lie to you though.  Sometimes<br/>this doesn't have useful information at all.  Which sucks, but there's nothing either of us can do<br/>about it.
 completionValue | integer:int32 | The value that the unlock value defined in unlockValueHash must reach in order for<br/>the objective to be considered Completed.  Used in calculating progress and completion status.
-locationHash | integer:uint32 | OPTIONAL: a hash identifier for the location at which this objective must be accomplished,<br/>if there is a location defined.  Look up the DestinyLocationDefinition for this hash for that<br/>additional location info.
+locationHash | [[DestinyLocationDefinition|Destiny-Definitions-DestinyLocationDefinition]]:integer:uint32 | OPTIONAL: a hash identifier for the location at which this objective must be accomplished,<br/>if there is a location defined.  Look up the DestinyLocationDefinition for this hash for that<br/>additional location info.
 allowNegativeValue | boolean | If true, the value is allowed to go negative.
 allowValueChangeWhenCompleted | boolean | If true, you can effectively "un-complete" this objective if you lose progress after<br/>crossing the completion threshold.  <br/><br/>If False, once you complete the task it will remain<br/>completed forever by locking the value.
 isCountingDownward | boolean | If true, completion means having an unlock value less than or equal to the completionValue.<br/><br/>If False, completion means having an unlock value greater than or equal to the completionValue.
-valueStyle | [[Destiny.DestinyUnlockValueUIStyle|Destiny-DestinyUnlockValueUIStyle]] | The UI style applied to the objective.  It's an enum, take a look at DestinyUnlockValueUIStyle for details<br/>of the possible styles.  Use this info as you wish to customize your UI.
+valueStyle | [[DestinyUnlockValueUIStyle|Destiny-DestinyUnlockValueUIStyle]] | The UI style applied to the objective.  It's an enum, take a look at DestinyUnlockValueUIStyle for details<br/>of the possible styles.  Use this info as you wish to customize your UI.
 progressDescription | string | Text to describe the progress bar.
-perks | [[Destiny.Definitions.DestinyObjectivePerkEntryDefinition|Destiny-Definitions-DestinyObjectivePerkEntryDefinition]] | If this objective enables Perks intrinsically, the conditions for that enabling are defined here.
-stats | [[Destiny.Definitions.DestinyObjectiveStatEntryDefinition|Destiny-Definitions-DestinyObjectiveStatEntryDefinition]] | If this objective enables modifications on a player's stats intrinsically, the conditions are defined here.
+perks | [[DestinyObjectivePerkEntryDefinition|Destiny-Definitions-DestinyObjectivePerkEntryDefinition]] | If this objective enables Perks intrinsically, the conditions for that enabling are defined here.
+stats | [[DestinyObjectiveStatEntryDefinition|Destiny-Definitions-DestinyObjectiveStatEntryDefinition]] | If this objective enables modifications on a player's stats intrinsically, the conditions are defined here.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -39,7 +39,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -52,7 +52,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     },
     // Type: integer:int32
     "completionValue": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyLocationDefinition|Destiny-Definitions-DestinyLocationDefinition]]:integer:uint32
     "locationHash": 0,
     // Type: boolean
     "allowNegativeValue": false,
@@ -60,27 +60,27 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     "allowValueChangeWhenCompleted": false,
     // Type: boolean
     "isCountingDownward": false,
-    // Type: [[Destiny.DestinyUnlockValueUIStyle|Destiny-DestinyUnlockValueUIStyle]]
+    // Type: [[DestinyUnlockValueUIStyle|Destiny-DestinyUnlockValueUIStyle]]
     "valueStyle": 0,
     // Type: string
     "progressDescription": "",
-    // Type: [[Destiny.Definitions.DestinyObjectivePerkEntryDefinition|Destiny-Definitions-DestinyObjectivePerkEntryDefinition]]
+    // Type: [[DestinyObjectivePerkEntryDefinition|Destiny-Definitions-DestinyObjectivePerkEntryDefinition]]
     "perks": {
-        // Type: integer:uint32
+        // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
         "perkHash": 0,
-        // Type: [[Destiny.DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
+        // Type: [[DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
         "style": 0
     },
-    // Type: [[Destiny.Definitions.DestinyObjectiveStatEntryDefinition|Destiny-Definitions-DestinyObjectiveStatEntryDefinition]]
+    // Type: [[DestinyObjectiveStatEntryDefinition|Destiny-Definitions-DestinyObjectiveStatEntryDefinition]]
     "stats": {
-        // Type: [[Destiny.Definitions.DestinyItemInvestmentStatDefinition|Destiny-Definitions-DestinyItemInvestmentStatDefinition]]
+        // Type: [[DestinyItemInvestmentStatDefinition|Destiny-Definitions-DestinyItemInvestmentStatDefinition]]
         "stat": {
-            // Type: integer:uint32
+            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
             "statTypeHash": 0,
             // Type: integer:int32
             "value": 0
         },
-        // Type: [[Destiny.DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
+        // Type: [[DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
         "style": 0
     },
     // Type: integer:uint32

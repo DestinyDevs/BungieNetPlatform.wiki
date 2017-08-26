@@ -12,16 +12,16 @@ progress, but it doesn't make sense to talk about a Crucible Playlist in those t
 Name | Type | Description
 ---- | ---- | -----------
 completed | boolean | If the activity has been "completed", that information will be returned here.
-phases | [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][] | If the Activity has discrete "phases" that we can track, that info will be here.  Otherwise,<br/>this value will be NULL.<br/>Note that this is a list and not a dictionary: the order implies the ascending order of phases<br/>or progression in this activity.
+phases | [[DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][] | If the Activity has discrete "phases" that we can track, that info will be here.  Otherwise,<br/>this value will be NULL.<br/>Note that this is a list and not a dictionary: the order implies the ascending order of phases<br/>or progression in this activity.
 
 ## Example
 ```javascript
 {
     // Type: boolean
     "completed": false,
-    // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
+    // Type: [[DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
     "phases": [
-       // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
+       // Type: [[DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
         {
             // Type: boolean
             "complete": false

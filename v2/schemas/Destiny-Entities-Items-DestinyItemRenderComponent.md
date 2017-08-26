@@ -10,15 +10,17 @@ the custom data needed to render this specific instance of the item.
 Name | Type | Description
 ---- | ---- | -----------
 useCustomDyes | boolean | If you should use custom dyes on this item, it will be indicated here.
-artRegions | Dictionary<integer:int32,integer:int32> | A dictionary for rendering gear components, with:<br/><br/>key = Art Arrangement Region Index<br/><br/>value = The chosen Arrangement Index for the Region, based on the value of a stat on the item used for making the choice.
+artRegions | Dictionary&lt;integer:int32,integer:int32&gt; | A dictionary for rendering gear components, with:<br/><br/>key = Art Arrangement Region Index<br/><br/>value = The chosen Arrangement Index for the Region, based on the value of a stat on the item used for making the choice.
 
 ## Example
 ```javascript
 {
     // Type: boolean
     "useCustomDyes": false,
-    // Type: Dictionary<integer:int32,integer:int32>
-    "artRegions": {}
+    // Type: Dictionary&lt;integer:int32,integer:int32&gt;
+    "artRegions": {
+        "0": 0
+    }
 }
 
 ```

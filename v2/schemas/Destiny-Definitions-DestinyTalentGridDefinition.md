@@ -39,12 +39,12 @@ Name | Type | Description
 ---- | ---- | -----------
 maxGridLevel | integer:int32 | The maximum possible level of the Talent Grid: at this level, any nodes are allowed to be activated.
 gridLevelPerColumn | integer:int32 | The meaning of this has been lost in the sands of time: it still exists as a property, but appears to be<br/>unused in the modern UI of talent grids.  It used to imply that each visual "column" of talent nodes<br/>required identical progression levels in order to be activated.  Returning this value in case it is still<br/>useful to someone?  Perhaps it's just a bit of interesting history.
-progressionHash | integer:uint32 | The hash identifier of the Progression (DestinyProgressionDefinition) that drives whether and when<br/>Talent Nodes can be activated on the Grid.  Items will have instances of this Progression, and will<br/>gain experience that will eventually cause the grid to increase in level.  As the grid's level increases,<br/>it will cross the threshold where nodes can be activated.  See DestinyTalentGridStepDefinition's<br/>activation requirements for more information.
-nodes | [[Destiny.Definitions.DestinyTalentNodeDefinition|Destiny-Definitions-DestinyTalentNodeDefinition]][] | The list of Talent Nodes on the Grid (recall that Nodes themselves are really just locations in<br/>the UI to show whatever their current Step is.  You will only know the current step for a node<br/>by retrieving instanced data through platform calls to the API that return DestinyItemTalentGridComponent).
-exclusiveSets | [[Destiny.Definitions.DestinyTalentNodeExclusiveSetDefinition|Destiny-Definitions-DestinyTalentNodeExclusiveSetDefinition]][] | Talent Nodes can exist in "exclusive sets": these are sets of nodes in which only a single <br/>node in the set can be activated at any given time.  Activating a node in this set will automatically<br/>deactivate the other nodes in the set (referred to as a "Swap").<br/><br/>If a node in the exclusive set has already been activated, the game will not charge you materials<br/>to activate another node in the set, even if you have never activated it before, because you already<br/>paid the cost to activate one node in the set.<br/><br/>Not to be confused with Exclusive Groups.  (how the heck do we NOT get confused by that?  Jeez)<br/>See the groups property for information about that only-tangentially-related concept.
+progressionHash | [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32 | The hash identifier of the Progression (DestinyProgressionDefinition) that drives whether and when<br/>Talent Nodes can be activated on the Grid.  Items will have instances of this Progression, and will<br/>gain experience that will eventually cause the grid to increase in level.  As the grid's level increases,<br/>it will cross the threshold where nodes can be activated.  See DestinyTalentGridStepDefinition's<br/>activation requirements for more information.
+nodes | [[DestinyTalentNodeDefinition|Destiny-Definitions-DestinyTalentNodeDefinition]][] | The list of Talent Nodes on the Grid (recall that Nodes themselves are really just locations in<br/>the UI to show whatever their current Step is.  You will only know the current step for a node<br/>by retrieving instanced data through platform calls to the API that return DestinyItemTalentGridComponent).
+exclusiveSets | [[DestinyTalentNodeExclusiveSetDefinition|Destiny-Definitions-DestinyTalentNodeExclusiveSetDefinition]][] | Talent Nodes can exist in "exclusive sets": these are sets of nodes in which only a single <br/>node in the set can be activated at any given time.  Activating a node in this set will automatically<br/>deactivate the other nodes in the set (referred to as a "Swap").<br/><br/>If a node in the exclusive set has already been activated, the game will not charge you materials<br/>to activate another node in the set, even if you have never activated it before, because you already<br/>paid the cost to activate one node in the set.<br/><br/>Not to be confused with Exclusive Groups.  (how the heck do we NOT get confused by that?  Jeez)<br/>See the groups property for information about that only-tangentially-related concept.
 independentNodeIndexes | integer:int32[] | This is a quick reference to the indexes of nodes that are not part of exclusive sets.  Handy<br/>for knowing which talent nodes can only be activated directly, rather than via swapping.
-groups | Dictionary<integer:uint32,[[Destiny.Definitions.DestinyTalentExclusiveGroup|Destiny-Definitions-DestinyTalentExclusiveGroup]]> | Talent Nodes can have "Exclusive Groups".  These are not to be confused with Exclusive Sets (see exclusiveSets property).<br/><br/>Look at the definition of DestinyTalentExclusiveGroup for more information and how they work.  These groups<br/>are keyed by the "groupHash" from DestinyTalentExclusiveGroup.
-nodeCategories | [[Destiny.Definitions.DestinyTalentNodeCategory|Destiny-Definitions-DestinyTalentNodeCategory]][] | BNet wants to show talent nodes grouped by similar purpose with localized titles.<br/>This is the ordered list of those categories: if you want to show nodes by category, you can<br/>iterate over this list, render the displayProperties for the category as the title, and<br/>then iterate over the talent nodes referenced by the category to show the related nodes.<br/><br/>Note that this is different from Exclusive Groups or Sets, because these categories<br/>also incorporate "Independent" nodes that belong to neither sets nor groups.  These are purely<br/>for visual grouping of nodes rather than functional grouping.
+groups | Dictionary&lt;integer:uint32,[[DestinyTalentExclusiveGroup|Destiny-Definitions-DestinyTalentExclusiveGroup]]&gt; | Talent Nodes can have "Exclusive Groups".  These are not to be confused with Exclusive Sets (see exclusiveSets property).<br/><br/>Look at the definition of DestinyTalentExclusiveGroup for more information and how they work.  These groups<br/>are keyed by the "groupHash" from DestinyTalentExclusiveGroup.
+nodeCategories | [[DestinyTalentNodeCategory|Destiny-Definitions-DestinyTalentNodeCategory]][] | BNet wants to show talent nodes grouped by similar purpose with localized titles.<br/>This is the ordered list of those categories: if you want to show nodes by category, you can<br/>iterate over this list, render the displayProperties for the category as the title, and<br/>then iterate over the talent nodes referenced by the category to show the related nodes.<br/><br/>Note that this is different from Exclusive Groups or Sets, because these categories<br/>also incorporate "Independent" nodes that belong to neither sets nor groups.  These are purely<br/>for visual grouping of nodes rather than functional grouping.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -56,11 +56,11 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     "maxGridLevel": 0,
     // Type: integer:int32
     "gridLevelPerColumn": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
     "progressionHash": 0,
-    // Type: [[Destiny.Definitions.DestinyTalentNodeDefinition|Destiny-Definitions-DestinyTalentNodeDefinition]][]
+    // Type: [[DestinyTalentNodeDefinition|Destiny-Definitions-DestinyTalentNodeDefinition]][]
     "nodes": [
-       // Type: [[Destiny.Definitions.DestinyTalentNodeDefinition|Destiny-Definitions-DestinyTalentNodeDefinition]]
+       // Type: [[DestinyTalentNodeDefinition|Destiny-Definitions-DestinyTalentNodeDefinition]]
         {
             // Type: integer:int32
             "nodeIndex": 0,
@@ -83,11 +83,11 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "lastStepRepeats": false,
             // Type: boolean
             "isRandom": false,
-            // Type: [[Destiny.Definitions.DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]]
+            // Type: [[DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]]
             "randomActivationRequirement": {
                 // Type: integer:int32
                 "gridLevel": 0,
-                // Type: integer:uint32[]
+                // Type: [[DestinyMaterialRequirementSetDefinition|Destiny-Definitions-DestinyMaterialRequirementSetDefinition]]:integer:uint32[]
                 "materialRequirementHashes": [
                    // Type: integer:uint32
                     0
@@ -95,11 +95,11 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             },
             // Type: boolean
             "isRandomRepurchasable": false,
-            // Type: [[Destiny.Definitions.DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]][]
+            // Type: [[DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]][]
             "steps": [
-               // Type: [[Destiny.Definitions.DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]]
+               // Type: [[DestinyNodeStepDefinition|Destiny-Definitions-DestinyNodeStepDefinition]]
                 {
-                    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+                    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
                     "displayProperties": {
                         // Type: string
                         "description": "",
@@ -116,15 +116,15 @@ redacted | boolean | If this is true, then there is an entity with this identifi
                     "nodeStepHash": 0,
                     // Type: string
                     "interactionDescription": "",
-                    // Type: [[Destiny.DamageType|Destiny-DamageType]]
+                    // Type: [[DamageType|Destiny-DamageType]]
                     "damageType": 0,
-                    // Type: integer:uint32:nullable
+                    // Type: [[DestinyDamageTypeDefinition|Destiny-Definitions-DestinyDamageTypeDefinition]]:integer:uint32:nullable
                     "damageTypeHash": 0,
-                    // Type: [[Destiny.Definitions.DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]]
+                    // Type: [[DestinyNodeActivationRequirement|Destiny-Definitions-DestinyNodeActivationRequirement]]
                     "activationRequirement": {
                         // Type: integer:int32
                         "gridLevel": 0,
-                        // Type: integer:uint32[]
+                        // Type: [[DestinyMaterialRequirementSetDefinition|Destiny-Definitions-DestinyMaterialRequirementSetDefinition]]:integer:uint32[]
                         "materialRequirementHashes": [
                            // Type: integer:uint32
                             0
@@ -136,42 +136,42 @@ redacted | boolean | If this is true, then there is an entity with this identifi
                     "nextStepIndex": 0,
                     // Type: boolean
                     "isNextStepRandom": false,
-                    // Type: integer:uint32[]
+                    // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32[]
                     "perkHashes": [
                        // Type: integer:uint32
                         0
                     ],
                     // Type: integer:int32
                     "startProgressionBarAtProgress": 0,
-                    // Type: integer:uint32[]
+                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32[]
                     "statHashes": [
                        // Type: integer:uint32
                         0
                     ],
                     // Type: boolean
                     "affectsQuality": false,
-                    // Type: [[Destiny.Definitions.DestinyTalentNodeStepGroups|Destiny-Definitions-DestinyTalentNodeStepGroups]]
+                    // Type: [[DestinyTalentNodeStepGroups|Destiny-Definitions-DestinyTalentNodeStepGroups]]
                     "stepGroups": {
-                        // Type: [[Destiny.Definitions.DestinyTalentNodeStepWeaponPerformances|Destiny-Definitions-DestinyTalentNodeStepWeaponPerformances]]
+                        // Type: [[DestinyTalentNodeStepWeaponPerformances|Destiny-Definitions-DestinyTalentNodeStepWeaponPerformances]]
                         "weaponPerformance": 0,
-                        // Type: [[Destiny.Definitions.DestinyTalentNodeStepImpactEffects|Destiny-Definitions-DestinyTalentNodeStepImpactEffects]]
+                        // Type: [[DestinyTalentNodeStepImpactEffects|Destiny-Definitions-DestinyTalentNodeStepImpactEffects]]
                         "impactEffects": 0,
-                        // Type: [[Destiny.Definitions.DestinyTalentNodeStepGuardianAttributes|Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes]]
+                        // Type: [[DestinyTalentNodeStepGuardianAttributes|Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes]]
                         "guardianAttributes": 0,
-                        // Type: [[Destiny.Definitions.DestinyTalentNodeStepLightAbilities|Destiny-Definitions-DestinyTalentNodeStepLightAbilities]]
+                        // Type: [[DestinyTalentNodeStepLightAbilities|Destiny-Definitions-DestinyTalentNodeStepLightAbilities]]
                         "lightAbilities": 0,
-                        // Type: [[Destiny.Definitions.DestinyTalentNodeStepDamageTypes|Destiny-Definitions-DestinyTalentNodeStepDamageTypes]]
+                        // Type: [[DestinyTalentNodeStepDamageTypes|Destiny-Definitions-DestinyTalentNodeStepDamageTypes]]
                         "damageTypes": 0
                     },
                     // Type: boolean
                     "affectsLevel": false,
-                    // Type: [[Destiny.Definitions.DestinyNodeSocketReplaceResponse|Destiny-Definitions-DestinyNodeSocketReplaceResponse]][]
+                    // Type: [[DestinyNodeSocketReplaceResponse|Destiny-Definitions-DestinyNodeSocketReplaceResponse]][]
                     "socketReplacements": [
-                       // Type: [[Destiny.Definitions.DestinyNodeSocketReplaceResponse|Destiny-Definitions-DestinyNodeSocketReplaceResponse]]
+                       // Type: [[DestinyNodeSocketReplaceResponse|Destiny-Definitions-DestinyNodeSocketReplaceResponse]]
                         {
-                            // Type: integer:uint32
+                            // Type: [[DestinySocketTypeDefinition|Destiny-Definitions-Sockets-DestinySocketTypeDefinition]]:integer:uint32
                             "socketTypeHash": 0,
-                            // Type: integer:uint32
+                            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                             "plugItemHash": 0
                         }
                     ]
@@ -188,7 +188,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "layoutIdentifier": "",
             // Type: integer:uint32:nullable
             "groupHash": 0,
-            // Type: integer:uint32:nullable
+            // Type: [[DestinyLoreDefinition|Destiny-Definitions-Lore-DestinyLoreDefinition]]:integer:uint32:nullable
             "loreHash": 0,
             // Type: string
             "nodeStyleIdentifier": "",
@@ -196,9 +196,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "ignoreForCompletion": false
         }
     ],
-    // Type: [[Destiny.Definitions.DestinyTalentNodeExclusiveSetDefinition|Destiny-Definitions-DestinyTalentNodeExclusiveSetDefinition]][]
+    // Type: [[DestinyTalentNodeExclusiveSetDefinition|Destiny-Definitions-DestinyTalentNodeExclusiveSetDefinition]][]
     "exclusiveSets": [
-       // Type: [[Destiny.Definitions.DestinyTalentNodeExclusiveSetDefinition|Destiny-Definitions-DestinyTalentNodeExclusiveSetDefinition]]
+       // Type: [[DestinyTalentNodeExclusiveSetDefinition|Destiny-Definitions-DestinyTalentNodeExclusiveSetDefinition]]
         {
             // Type: integer:int32[]
             "nodeIndexes": [
@@ -212,17 +212,39 @@ redacted | boolean | If this is true, then there is an entity with this identifi
        // Type: integer:int32
         0
     ],
-    // Type: Dictionary<integer:uint32,[[Destiny.Definitions.DestinyTalentExclusiveGroup|Destiny-Definitions-DestinyTalentExclusiveGroup]]>
-    "groups": {},
-    // Type: [[Destiny.Definitions.DestinyTalentNodeCategory|Destiny-Definitions-DestinyTalentNodeCategory]][]
+    // Type: Dictionary&lt;integer:uint32,[[DestinyTalentExclusiveGroup|Destiny-Definitions-DestinyTalentExclusiveGroup]]&gt;
+    "groups": {
+        "0": {
+            // Type: integer:uint32
+            "groupHash": 0,
+            // Type: [[DestinyLoreDefinition|Destiny-Definitions-Lore-DestinyLoreDefinition]]:integer:uint32:nullable
+            "loreHash": 0,
+            // Type: integer:uint32[]
+            "nodeHashes": [
+               // Type: integer:uint32
+                0
+            ],
+            // Type: integer:uint32[]
+            "opposingGroupHashes": [
+               // Type: integer:uint32
+                0
+            ],
+            // Type: integer:uint32[]
+            "opposingNodeHashes": [
+               // Type: integer:uint32
+                0
+            ]
+        }
+    },
+    // Type: [[DestinyTalentNodeCategory|Destiny-Definitions-DestinyTalentNodeCategory]][]
     "nodeCategories": [
-       // Type: [[Destiny.Definitions.DestinyTalentNodeCategory|Destiny-Definitions-DestinyTalentNodeCategory]]
+       // Type: [[DestinyTalentNodeCategory|Destiny-Definitions-DestinyTalentNodeCategory]]
         {
             // Type: string
             "identifier": "",
             // Type: boolean
             "isLoreDriven": false,
-            // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+            // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
             "displayProperties": {
                 // Type: string
                 "description": "",

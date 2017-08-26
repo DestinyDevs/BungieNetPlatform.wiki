@@ -7,12 +7,12 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-article | [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]] | 
+article | [[ContentItemPublicContract|Content-ContentItemPublicContract]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]]
+    // Type: [[ContentItemPublicContract|Content-ContentItemPublicContract]]
     "article": {
         // Type: integer:int64
         "contentId": 0,
@@ -32,7 +32,7 @@ article | [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]
         "minimumAge": 0,
         // Type: string
         "ratingImagePath": "",
-        // Type: [[User.GeneralUser|User-GeneralUser]]
+        // Type: [[GeneralUser|User-GeneralUser]]
         "author": {
             // Type: integer:int64
             "membershipId": 0,
@@ -60,15 +60,15 @@ article | [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]
             "lastUpdate": "",
             // Type: integer:int64:nullable
             "legacyPortalUID": 0,
-            // Type: [[User.UserToUserContext|User-UserToUserContext]]
+            // Type: [[UserToUserContext|User-UserToUserContext]]
             "context": {
                 // Type: boolean
                 "isFollowing": false,
-                // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+                // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable
@@ -109,11 +109,13 @@ article | [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]
         },
         // Type: boolean
         "autoEnglishPropertyFallback": false,
-        // Type: Dictionary<string,object>
-        "properties": {},
-        // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]][]
+        // Type: Dictionary&lt;string,object&gt;
+        "properties": {
+            "key": {}
+        },
+        // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
         "representations": [
-           // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]]
+           // Type: [[ContentRepresentation|Content-ContentRepresentation]]
             {
                 // Type: string
                 "name": "",
@@ -128,7 +130,7 @@ article | [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]
            // Type: string
             ""
         ],
-        // Type: [[Content.CommentSummary|Content-CommentSummary]]
+        // Type: [[CommentSummary|Content-CommentSummary]]
         "commentSummary": {
             // Type: integer:int64
             "topicId": 0,

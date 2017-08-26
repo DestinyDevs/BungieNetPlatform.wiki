@@ -21,8 +21,8 @@ Name | Type | Description
 ---- | ---- | -----------
 maximumValue | integer:int32 | The maximum possible value that any stat in this group can be transformed into.<br/><br/>This is used by stats that *don't* have scaledStats entries below, but that<br/>still need to be displayed as a progress bar, in which case this is used<br/>as the upper bound for said progress bar.  (the lower bound is always 0)
 uiPosition | integer:int32 | This apparently indicates the position of the stats in the UI?  I've returned it<br/>in case anyone can use it, but it's not of any use to us on BNet.  Something's being<br/>lost in translation with this value.
-scaledStats | [[Destiny.Definitions.DestinyStatDisplayDefinition|Destiny-Definitions-DestinyStatDisplayDefinition]][] | Any stat that requires scaling to be transformed from an "Investment" stat to a "Display"<br/>stat will have an entry in this list.  For more information on what those types of stats<br/>mean and the transformation process, see DestinyStatDefinition.<br/><br/>In retrospect, I wouldn't mind if this was a dictionary keyed by the stat hash instead.<br/>But I'm going to leave it be because [[After Apple Picking]].
-overrides | Dictionary<integer:uint32,[[Destiny.Definitions.DestinyStatOverrideDefinition|Destiny-Definitions-DestinyStatOverrideDefinition]]> | The game has the ability to override, based on the stat group, what the localized text is<br/>that is displayed for Stats being shown on the item.<br/><br/>Mercifully, no Stat Groups use this feature currently.  If they start using them,<br/>we'll all need to start using them (and those of you who are more prudent than I am<br/>can go ahead and start pre-checking for this.)
+scaledStats | [[DestinyStatDisplayDefinition|Destiny-Definitions-DestinyStatDisplayDefinition]][] | Any stat that requires scaling to be transformed from an "Investment" stat to a "Display"<br/>stat will have an entry in this list.  For more information on what those types of stats<br/>mean and the transformation process, see DestinyStatDefinition.<br/><br/>In retrospect, I wouldn't mind if this was a dictionary keyed by the stat hash instead.<br/>But I'm going to leave it be because [[After Apple Picking]].
+overrides | Dictionary&lt;integer:uint32,[[DestinyStatOverrideDefinition|Destiny-Definitions-DestinyStatOverrideDefinition]]&gt; | The game has the ability to override, based on the stat group, what the localized text is<br/>that is displayed for Stats being shown on the item.<br/><br/>Mercifully, no Stat Groups use this feature currently.  If they start using them,<br/>we'll all need to start using them (and those of you who are more prudent than I am<br/>can go ahead and start pre-checking for this.)
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -34,19 +34,19 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     "maximumValue": 0,
     // Type: integer:int32
     "uiPosition": 0,
-    // Type: [[Destiny.Definitions.DestinyStatDisplayDefinition|Destiny-Definitions-DestinyStatDisplayDefinition]][]
+    // Type: [[DestinyStatDisplayDefinition|Destiny-Definitions-DestinyStatDisplayDefinition]][]
     "scaledStats": [
-       // Type: [[Destiny.Definitions.DestinyStatDisplayDefinition|Destiny-Definitions-DestinyStatDisplayDefinition]]
+       // Type: [[DestinyStatDisplayDefinition|Destiny-Definitions-DestinyStatDisplayDefinition]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
             "statHash": 0,
             // Type: integer:int32
             "maximumValue": 0,
             // Type: boolean
             "displayAsNumeric": false,
-            // Type: [[Interpolation.InterpolationPoint|Interpolation-InterpolationPoint]][]
+            // Type: [[InterpolationPoint|Interpolation-InterpolationPoint]][]
             "displayInterpolation": [
-               // Type: [[Interpolation.InterpolationPoint|Interpolation-InterpolationPoint]]
+               // Type: [[InterpolationPoint|Interpolation-InterpolationPoint]]
                 {
                     // Type: integer:int32
                     "value": 0,
@@ -56,8 +56,24 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             ]
         }
     ],
-    // Type: Dictionary<integer:uint32,[[Destiny.Definitions.DestinyStatOverrideDefinition|Destiny-Definitions-DestinyStatOverrideDefinition]]>
-    "overrides": {},
+    // Type: Dictionary&lt;integer:uint32,[[DestinyStatOverrideDefinition|Destiny-Definitions-DestinyStatOverrideDefinition]]&gt;
+    "overrides": {
+        "0": {
+            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+            "statHash": 0,
+            // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+            "displayProperties": {
+                // Type: string
+                "description": "",
+                // Type: string
+                "name": "",
+                // Type: string
+                "icon": "",
+                // Type: boolean
+                "hasIcon": false
+            }
+        }
+    },
     // Type: integer:uint32
     "hash": 0,
     // Type: integer:int32

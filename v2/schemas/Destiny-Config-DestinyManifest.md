@@ -10,10 +10,10 @@ Name | Type | Description
 ---- | ---- | -----------
 version | string | 
 mobileAssetContentPath | string | 
-mobileGearAssetDataBases | [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][] | 
-mobileWorldContentPaths | Dictionary<string,string> | 
+mobileGearAssetDataBases | [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][] | 
+mobileWorldContentPaths | Dictionary&lt;string,string&gt; | 
 mobileClanBannerDatabasePath | string | 
-mobileGearCDN | Dictionary<string,string> | 
+mobileGearCDN | Dictionary&lt;string,string&gt; | 
 
 ## Example
 ```javascript
@@ -22,9 +22,9 @@ mobileGearCDN | Dictionary<string,string> |
     "version": "",
     // Type: string
     "mobileAssetContentPath": "",
-    // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
+    // Type: [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
     "mobileGearAssetDataBases": [
-       // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
+       // Type: [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
         {
             // Type: integer:int32
             "version": 0,
@@ -32,12 +32,16 @@ mobileGearCDN | Dictionary<string,string> |
             "path": ""
         }
     ],
-    // Type: Dictionary<string,string>
-    "mobileWorldContentPaths": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "mobileWorldContentPaths": {
+        "key": ""
+    },
     // Type: string
     "mobileClanBannerDatabasePath": "",
-    // Type: Dictionary<string,string>
-    "mobileGearCDN": {}
+    // Type: Dictionary&lt;string,string&gt;
+    "mobileGearCDN": {
+        "key": ""
+    }
 }
 
 ```

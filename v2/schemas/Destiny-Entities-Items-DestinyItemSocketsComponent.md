@@ -11,16 +11,16 @@ Sockets are a bit complex: be sure to examine the documentation on the DestinyIn
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-sockets | [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][] | The list of all sockets on the item, and their status information.
+sockets | [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][] | The list of all sockets on the item, and their status information.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
+    // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
     "sockets": [
-       // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
+       // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
         {
-            // Type: integer:uint32:nullable
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32:nullable
             "plugHash": 0,
             // Type: boolean
             "isEnabled": false,
@@ -29,7 +29,7 @@ sockets | [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items
                // Type: integer:int32
                 0
             ],
-            // Type: integer:uint32[]
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
             "reusablePlugHashes": [
                // Type: integer:uint32
                 0

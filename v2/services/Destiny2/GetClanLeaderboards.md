@@ -28,13 +28,17 @@ statid | string | No | ID of stat to return rather than returning all Leaderboar
 GET https://bungie.net/Platform/Destiny2/Stats/Leaderboards/Clans/{groupId}/
 
 ### Response
-Schema: [[Destiny.HistoricalStats.DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]]
+Schema: [[DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<string,Dictionary<string,[[Destiny.HistoricalStats.DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]>>
-    "Response": {},
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: Dictionary&lt;string,Dictionary&lt;string,[[DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]&gt;&gt;
+    "Response": {
+        "key": {
+            "key": null
+        }
+    },
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -42,8 +46,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

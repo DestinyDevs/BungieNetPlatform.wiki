@@ -7,21 +7,21 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
+    // Type: [[DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
     "data": {
-        // Type: [[Destiny.DamageType|Destiny-DamageType]]
+        // Type: [[DamageType|Destiny-DamageType]]
         "damageType": 0,
-        // Type: integer:uint32:nullable
+        // Type: [[DestinyDamageTypeDefinition|Destiny-Definitions-DestinyDamageTypeDefinition]]:integer:uint32:nullable
         "damageTypeHash": 0,
-        // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+        // Type: [[DestinyStat|Destiny-DestinyStat]]
         "primaryStat": {
-            // Type: integer:uint32
+            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
             "statHash": 0,
             // Type: integer:int32
             "value": 0,
@@ -38,15 +38,15 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
         "canEquip": false,
         // Type: integer:int32
         "equipRequiredLevel": 0,
-        // Type: integer:uint32[]
+        // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32[]
         "unlockHashesRequiredToEquip": [
            // Type: integer:uint32
             0
         ],
-        // Type: [[Destiny.EquipFailureReason|Destiny-EquipFailureReason]]
+        // Type: [[EquipFailureReason|Destiny-EquipFailureReason]]
         "cannotEquipReason": 0
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

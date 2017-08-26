@@ -11,12 +11,12 @@ This defines some
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activityModifierHash | integer:uint32 | The hash identifier for the DestinyActivityModifierDefinition referenced by this activity.
+activityModifierHash | [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32 | The hash identifier for the DestinyActivityModifierDefinition referenced by this activity.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32
     "activityModifierHash": 0
 }
 

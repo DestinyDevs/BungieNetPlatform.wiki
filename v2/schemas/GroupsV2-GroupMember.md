@@ -7,23 +7,23 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-memberType | [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]] | 
+memberType | [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]] | 
 isOnline | boolean | 
 groupId | integer:int64 | 
-destinyUserInfo | [[User.UserInfoCard|User-UserInfoCard]] | 
-bungieNetUserInfo | [[User.UserInfoCard|User-UserInfoCard]] | 
+destinyUserInfo | [[UserInfoCard|User-UserInfoCard]] | 
+bungieNetUserInfo | [[UserInfoCard|User-UserInfoCard]] | 
 joinDate | string:date-time | 
 
 ## Example
 ```javascript
 {
-    // Type: [[GroupsV2.RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
     "memberType": 0,
     // Type: boolean
     "isOnline": false,
     // Type: integer:int64
     "groupId": 0,
-    // Type: [[User.UserInfoCard|User-UserInfoCard]]
+    // Type: [[UserInfoCard|User-UserInfoCard]]
     "destinyUserInfo": {
         // Type: string
         "supplementalDisplayName": "",
@@ -36,7 +36,7 @@ joinDate | string:date-time |
         // Type: string
         "displayName": ""
     },
-    // Type: [[User.UserInfoCard|User-UserInfoCard]]
+    // Type: [[UserInfoCard|User-UserInfoCard]]
     "bungieNetUserInfo": {
         // Type: string
         "supplementalDisplayName": "",

@@ -7,40 +7,40 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-questItemHash | integer:uint32 | Quests are defined as Items in content.  As such, this is the hash identifier <br/>of the DestinyInventoryItemDefinition that represents this quest.  It will have pointers to all of the steps<br/>in the quest, and display information for the quest (title, description, icon etc)<br/>Individual steps will be referred to in the Quest item's DestinyInventoryItemDefinition.setData<br/>property, and themselves are Items with their own renderable data.
-activity | [[Destiny.Milestones.DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]] | A milestone need not have an active activity, but if there is one it will be returned here,<br/>along with any variant and additional information.
-challenges | [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][] | For the given quest there could be 0-to-Many challenges: mini quests<br/>that you can perform in the course of doing this quest, that may grant you rewards and benefits.
+questItemHash | [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32 | Quests are defined as Items in content.  As such, this is the hash identifier <br/>of the DestinyInventoryItemDefinition that represents this quest.  It will have pointers to all of the steps<br/>in the quest, and display information for the quest (title, description, icon etc)<br/>Individual steps will be referred to in the Quest item's DestinyInventoryItemDefinition.setData<br/>property, and themselves are Items with their own renderable data.
+activity | [[DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]] | A milestone need not have an active activity, but if there is one it will be returned here,<br/>along with any variant and additional information.
+challenges | [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][] | For the given quest there could be 0-to-Many challenges: mini quests<br/>that you can perform in the course of doing this quest, that may grant you rewards and benefits.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
     "questItemHash": 0,
-    // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
+    // Type: [[DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
     "activity": {
-        // Type: integer:uint32
+        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
         "activityHash": 0,
-        // Type: integer:uint32[]
+        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
         "modifierHashes": [
            // Type: integer:uint32
             0
         ],
-        // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
+        // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
         "variants": [
-           // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
+           // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
             {
                 // Type: integer:uint32
                 "activityHash": 0
             }
         ]
     },
-    // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
+    // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
     "challenges": [
-       // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
+       // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
             "objectiveHash": 0,
-            // Type: integer:uint32:nullable
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
             "activityHash": 0
         }
     ]

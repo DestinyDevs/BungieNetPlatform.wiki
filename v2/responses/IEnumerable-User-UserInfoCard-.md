@@ -7,9 +7,9 @@
 ## Example
 ```javascript
 {
-    // Type: [[User.UserInfoCard|User-UserInfoCard]][]
+    // Type: [[UserInfoCard|User-UserInfoCard]][]
     "Response": [
-       // Type: [[User.UserInfoCard|User-UserInfoCard]]
+       // Type: [[UserInfoCard|User-UserInfoCard]]
         {
             // Type: string
             "supplementalDisplayName": "",
@@ -23,7 +23,7 @@
             "displayName": ""
         }
     ],
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -31,8 +31,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

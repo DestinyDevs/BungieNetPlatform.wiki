@@ -8,30 +8,30 @@
 Name | Type | Description
 ---- | ---- | -----------
 activityHash | integer:uint32 | 
-status | [[Destiny.Activities.DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]] | 
+status | [[DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]] | 
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "activityHash": 0,
-    // Type: [[Destiny.Activities.DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]]
+    // Type: [[DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]]
     "status": {
-        // Type: integer:uint32[]
+        // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32[]
         "challengeObjectiveHashes": [
            // Type: integer:uint32
             0
         ],
-        // Type: integer:uint32[]
+        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
         "modifierHashes": [
            // Type: integer:uint32
             0
         ],
-        // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
+        // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
         "rewardTooltipItems": [
-           // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+           // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
             {
-                // Type: integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                 "itemHash": 0,
                 // Type: integer:int64:nullable
                 "itemInstanceId": 0,

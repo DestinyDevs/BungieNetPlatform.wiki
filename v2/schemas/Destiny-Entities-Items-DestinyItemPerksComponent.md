@@ -13,16 +13,16 @@ Talent Grids, Sockets, and the item itself can apply Perks, which are then summa
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-perks | [[Destiny.Perks.DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][] | The list of perks to display in an item tooltip - and whether or not they have been activated.
+perks | [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][] | The list of perks to display in an item tooltip - and whether or not they have been activated.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Perks.DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][]
+    // Type: [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][]
     "perks": [
-       // Type: [[Destiny.Perks.DestinyPerkReference|Destiny-Perks-DestinyPerkReference]]
+       // Type: [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
             "perkHash": 0,
             // Type: string
             "iconPath": "",

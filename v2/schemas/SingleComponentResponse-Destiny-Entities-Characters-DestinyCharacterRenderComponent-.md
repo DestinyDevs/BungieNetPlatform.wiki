@@ -7,17 +7,17 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Characters.DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Characters.DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]]
+    // Type: [[DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]]
     "data": {
-        // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
+        // Type: [[DyeReference|Destiny-DyeReference]][]
         "customDyes": [
-           // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
+           // Type: [[DyeReference|Destiny-DyeReference]]
             {
                 // Type: integer:uint32
                 "channelHash": 0,
@@ -25,7 +25,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
                 "dyeHash": 0
             }
         ],
-        // Type: [[Destiny.Character.DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]]
+        // Type: [[DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]]
         "customization": {
             // Type: integer:uint32
             "personality": 0,
@@ -58,17 +58,17 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             // Type: integer:int32
             "decalIndex": 0
         },
-        // Type: [[Destiny.Character.DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]]
+        // Type: [[DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]]
         "peerView": {
-            // Type: [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][]
+            // Type: [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][]
             "equipment": [
-               // Type: [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
+               // Type: [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
                 {
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "itemHash": 0,
-                    // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
+                    // Type: [[DyeReference|Destiny-DyeReference]][]
                     "dyes": [
-                       // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
+                       // Type: [[DyeReference|Destiny-DyeReference]]
                         {
                             // Type: integer:uint32
                             "channelHash": 0,
@@ -80,7 +80,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             ]
         }
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

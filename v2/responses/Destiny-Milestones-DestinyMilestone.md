@@ -11,31 +11,31 @@ Consider it a big, wonky to-do list, or Advisors 3.0 for those who remember the 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Milestones.DestinyMilestone|Destiny-Milestones-DestinyMilestone]]
+    // Type: [[DestinyMilestone|Destiny-Milestones-DestinyMilestone]]
     "Response": {
-        // Type: integer:uint32
+        // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
         "milestoneHash": 0,
-        // Type: [[Destiny.Milestones.DestinyMilestoneQuest|Destiny-Milestones-DestinyMilestoneQuest]][]
+        // Type: [[DestinyMilestoneQuest|Destiny-Milestones-DestinyMilestoneQuest]][]
         "availableQuests": [
-           // Type: [[Destiny.Milestones.DestinyMilestoneQuest|Destiny-Milestones-DestinyMilestoneQuest]]
+           // Type: [[DestinyMilestoneQuest|Destiny-Milestones-DestinyMilestoneQuest]]
             {
-                // Type: integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                 "questItemHash": 0,
-                // Type: [[Destiny.Quests.DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]]
+                // Type: [[DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]]
                 "status": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "questHash": 0,
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "stepHash": 0,
-                    // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
+                    // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
                     "stepObjectives": [
-                       // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
+                       // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                         {
-                            // Type: integer:uint32
+                            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
                             "objectiveHash": 0,
-                            // Type: integer:uint32:nullable
+                            // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
                             "destinationHash": 0,
-                            // Type: integer:uint32:nullable
+                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
                             "activityHash": 0,
                             // Type: integer:int32:nullable
                             "progress": 0,
@@ -56,28 +56,28 @@ Consider it a big, wonky to-do list, or Advisors 3.0 for those who remember the 
                     // Type: integer:uint32:nullable
                     "vendorHash": 0
                 },
-                // Type: [[Destiny.Milestones.DestinyMilestoneActivity|Destiny-Milestones-DestinyMilestoneActivity]]
+                // Type: [[DestinyMilestoneActivity|Destiny-Milestones-DestinyMilestoneActivity]]
                 "activity": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                     "activityHash": 0,
-                    // Type: integer:uint32[]
+                    // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
                     "modifierHashes": [
                        // Type: integer:uint32
                         0
                     ],
-                    // Type: [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]][]
+                    // Type: [[DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]][]
                     "variants": [
-                       // Type: [[Destiny.Milestones.DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]]
+                       // Type: [[DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]]
                         {
-                            // Type: integer:uint32
+                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                             "activityHash": 0,
-                            // Type: [[Destiny.Milestones.DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]]
+                            // Type: [[DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]]
                             "completionStatus": {
                                 // Type: boolean
                                 "completed": false,
-                                // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
+                                // Type: [[DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]][]
                                 "phases": [
-                                   // Type: [[Destiny.Milestones.DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
+                                   // Type: [[DestinyMilestoneActivityPhase|Destiny-Milestones-DestinyMilestoneActivityPhase]]
                                     {
                                         // Type: boolean
                                         "complete": false
@@ -87,17 +87,17 @@ Consider it a big, wonky to-do list, or Advisors 3.0 for those who remember the 
                         }
                     ]
                 },
-                // Type: [[Destiny.Challenges.DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]][]
+                // Type: [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]][]
                 "challenges": [
-                   // Type: [[Destiny.Challenges.DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]]
+                   // Type: [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]]
                     {
-                        // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
+                        // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                         "objective": {
-                            // Type: integer:uint32
+                            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
                             "objectiveHash": 0,
-                            // Type: integer:uint32:nullable
+                            // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
                             "destinationHash": 0,
-                            // Type: integer:uint32:nullable
+                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
                             "activityHash": 0,
                             // Type: integer:int32:nullable
                             "progress": 0,
@@ -108,22 +108,24 @@ Consider it a big, wonky to-do list, or Advisors 3.0 for those who remember the 
                 ]
             }
         ],
-        // Type: Dictionary<string,number:float>
-        "values": {},
-        // Type: integer:uint32[]
+        // Type: Dictionary&lt;string,number:float&gt;
+        "values": {
+            "key": 0
+        },
+        // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32[]
         "vendorHashes": [
            // Type: integer:uint32
             0
         ],
-        // Type: [[Destiny.Milestones.DestinyMilestoneRewardCategory|Destiny-Milestones-DestinyMilestoneRewardCategory]][]
+        // Type: [[DestinyMilestoneRewardCategory|Destiny-Milestones-DestinyMilestoneRewardCategory]][]
         "rewards": [
-           // Type: [[Destiny.Milestones.DestinyMilestoneRewardCategory|Destiny-Milestones-DestinyMilestoneRewardCategory]]
+           // Type: [[DestinyMilestoneRewardCategory|Destiny-Milestones-DestinyMilestoneRewardCategory]]
             {
                 // Type: integer:uint32
                 "rewardCategoryHash": 0,
-                // Type: [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]][]
+                // Type: [[DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]][]
                 "entries": [
-                   // Type: [[Destiny.Milestones.DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]]
+                   // Type: [[DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]]
                     {
                         // Type: integer:uint32
                         "rewardEntryHash": 0,
@@ -140,7 +142,7 @@ Consider it a big, wonky to-do list, or Advisors 3.0 for those who remember the 
         // Type: string:date-time:nullable
         "endDate": ""
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -148,8 +150,10 @@ Consider it a big, wonky to-do list, or Advisors 3.0 for those who remember the 
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

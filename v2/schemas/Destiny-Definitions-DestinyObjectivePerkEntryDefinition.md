@@ -11,15 +11,15 @@ in some interesting way.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-perkHash | integer:uint32 | The hash identifier of the DestinySandboxPerkDefinition that will be applied to the character.
-style | [[Destiny.DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]] | An enumeration indicating whether it will be applied as long as the Objective is active, when it's completed,<br/>or until it's completed.
+perkHash | [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32 | The hash identifier of the DestinySandboxPerkDefinition that will be applied to the character.
+style | [[DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]] | An enumeration indicating whether it will be applied as long as the Objective is active, when it's completed,<br/>or until it's completed.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
     "perkHash": 0,
-    // Type: [[Destiny.DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
+    // Type: [[DestinyObjectiveGrantStyle|Destiny-DestinyObjectiveGrantStyle]]
     "style": 0
 }
 

@@ -8,25 +8,25 @@
 Name | Type | Description
 ---- | ---- | -----------
 identifier | string | 
-entityType | [[Trending.TrendingEntryType|Trending-TrendingEntryType]] | 
-news | [[Trending.TrendingEntryNews|Trending-TrendingEntryNews]] | 
-support | [[Trending.TrendingEntrySupportArticle|Trending-TrendingEntrySupportArticle]] | 
-destinyItem | [[Trending.TrendingEntryDestinyItem|Trending-TrendingEntryDestinyItem]] | 
-destinyActivity | [[Trending.TrendingEntryDestinyActivity|Trending-TrendingEntryDestinyActivity]] | 
-destinyRitual | [[Trending.TrendingEntryDestinyRitual|Trending-TrendingEntryDestinyRitual]] | 
-creation | [[Trending.TrendingEntryCommunityCreation|Trending-TrendingEntryCommunityCreation]] | 
-stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] | 
+entityType | [[TrendingEntryType|Trending-TrendingEntryType]] | 
+news | [[TrendingEntryNews|Trending-TrendingEntryNews]] | 
+support | [[TrendingEntrySupportArticle|Trending-TrendingEntrySupportArticle]] | 
+destinyItem | [[TrendingEntryDestinyItem|Trending-TrendingEntryDestinyItem]] | 
+destinyActivity | [[TrendingEntryDestinyActivity|Trending-TrendingEntryDestinyActivity]] | 
+destinyRitual | [[TrendingEntryDestinyRitual|Trending-TrendingEntryDestinyRitual]] | 
+creation | [[TrendingEntryCommunityCreation|Trending-TrendingEntryCommunityCreation]] | 
+stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] | 
 
 ## Example
 ```javascript
 {
     // Type: string
     "identifier": "",
-    // Type: [[Trending.TrendingEntryType|Trending-TrendingEntryType]]
+    // Type: [[TrendingEntryType|Trending-TrendingEntryType]]
     "entityType": 0,
-    // Type: [[Trending.TrendingEntryNews|Trending-TrendingEntryNews]]
+    // Type: [[TrendingEntryNews|Trending-TrendingEntryNews]]
     "news": {
-        // Type: [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]]
+        // Type: [[ContentItemPublicContract|Content-ContentItemPublicContract]]
         "article": {
             // Type: integer:int64
             "contentId": 0,
@@ -46,7 +46,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             "minimumAge": 0,
             // Type: string
             "ratingImagePath": "",
-            // Type: [[User.GeneralUser|User-GeneralUser]]
+            // Type: [[GeneralUser|User-GeneralUser]]
             "author": {
                 // Type: integer:int64
                 "membershipId": 0,
@@ -74,15 +74,15 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
                 "lastUpdate": "",
                 // Type: integer:int64:nullable
                 "legacyPortalUID": 0,
-                // Type: [[User.UserToUserContext|User-UserToUserContext]]
+                // Type: [[UserToUserContext|User-UserToUserContext]]
                 "context": {
                     // Type: boolean
                     "isFollowing": false,
-                    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+                    // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -123,11 +123,13 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             },
             // Type: boolean
             "autoEnglishPropertyFallback": false,
-            // Type: Dictionary<string,object>
-            "properties": {},
-            // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]][]
+            // Type: Dictionary&lt;string,object&gt;
+            "properties": {
+                "key": {}
+            },
+            // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
             "representations": [
-               // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]]
+               // Type: [[ContentRepresentation|Content-ContentRepresentation]]
                 {
                     // Type: string
                     "name": "",
@@ -142,7 +144,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
                // Type: string
                 ""
             ],
-            // Type: [[Content.CommentSummary|Content-CommentSummary]]
+            // Type: [[CommentSummary|Content-CommentSummary]]
             "commentSummary": {
                 // Type: integer:int64
                 "topicId": 0,
@@ -151,9 +153,9 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             }
         }
     },
-    // Type: [[Trending.TrendingEntrySupportArticle|Trending-TrendingEntrySupportArticle]]
+    // Type: [[TrendingEntrySupportArticle|Trending-TrendingEntrySupportArticle]]
     "support": {
-        // Type: [[Content.ContentItemPublicContract|Content-ContentItemPublicContract]]
+        // Type: [[ContentItemPublicContract|Content-ContentItemPublicContract]]
         "article": {
             // Type: integer:int64
             "contentId": 0,
@@ -173,7 +175,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             "minimumAge": 0,
             // Type: string
             "ratingImagePath": "",
-            // Type: [[User.GeneralUser|User-GeneralUser]]
+            // Type: [[GeneralUser|User-GeneralUser]]
             "author": {
                 // Type: integer:int64
                 "membershipId": 0,
@@ -201,15 +203,15 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
                 "lastUpdate": "",
                 // Type: integer:int64:nullable
                 "legacyPortalUID": 0,
-                // Type: [[User.UserToUserContext|User-UserToUserContext]]
+                // Type: [[UserToUserContext|User-UserToUserContext]]
                 "context": {
                     // Type: boolean
                     "isFollowing": false,
-                    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+                    // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -250,11 +252,13 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             },
             // Type: boolean
             "autoEnglishPropertyFallback": false,
-            // Type: Dictionary<string,object>
-            "properties": {},
-            // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]][]
+            // Type: Dictionary&lt;string,object&gt;
+            "properties": {
+                "key": {}
+            },
+            // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
             "representations": [
-               // Type: [[Content.ContentRepresentation|Content-ContentRepresentation]]
+               // Type: [[ContentRepresentation|Content-ContentRepresentation]]
                 {
                     // Type: string
                     "name": "",
@@ -269,7 +273,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
                // Type: string
                 ""
             ],
-            // Type: [[Content.CommentSummary|Content-CommentSummary]]
+            // Type: [[CommentSummary|Content-CommentSummary]]
             "commentSummary": {
                 // Type: integer:int64
                 "topicId": 0,
@@ -278,32 +282,32 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             }
         }
     },
-    // Type: [[Trending.TrendingEntryDestinyItem|Trending-TrendingEntryDestinyItem]]
+    // Type: [[TrendingEntryDestinyItem|Trending-TrendingEntryDestinyItem]]
     "destinyItem": {
         // Type: integer:uint32
         "itemHash": 0
     },
-    // Type: [[Trending.TrendingEntryDestinyActivity|Trending-TrendingEntryDestinyActivity]]
+    // Type: [[TrendingEntryDestinyActivity|Trending-TrendingEntryDestinyActivity]]
     "destinyActivity": {
         // Type: integer:uint32
         "activityHash": 0,
-        // Type: [[Destiny.Activities.DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]]
+        // Type: [[DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]]
         "status": {
-            // Type: integer:uint32[]
+            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32[]
             "challengeObjectiveHashes": [
                // Type: integer:uint32
                 0
             ],
-            // Type: integer:uint32[]
+            // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
             "modifierHashes": [
                // Type: integer:uint32
                 0
             ],
-            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
+            // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
             "rewardTooltipItems": [
-               // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+               // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "itemHash": 0,
                     // Type: integer:int64:nullable
                     "itemInstanceId": 0,
@@ -313,7 +317,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             ]
         }
     },
-    // Type: [[Trending.TrendingEntryDestinyRitual|Trending-TrendingEntryDestinyRitual]]
+    // Type: [[TrendingEntryDestinyRitual|Trending-TrendingEntryDestinyRitual]]
     "destinyRitual": {
         // Type: string
         "image": "",
@@ -327,41 +331,41 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
         "dateStart": "",
         // Type: string:date-time:nullable
         "dateEnd": "",
-        // Type: [[Destiny.Milestones.DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]
+        // Type: [[DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]
         "milestoneDetails": {
-            // Type: integer:uint32
+            // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
             "milestoneHash": 0,
-            // Type: [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][]
+            // Type: [[DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][]
             "availableQuests": [
-               // Type: [[Destiny.Milestones.DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]]
+               // Type: [[DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]]
                 {
-                    // Type: integer:uint32
+                    // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
                     "questItemHash": 0,
-                    // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
+                    // Type: [[DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
                     "activity": {
-                        // Type: integer:uint32
+                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                         "activityHash": 0,
-                        // Type: integer:uint32[]
+                        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
                         "modifierHashes": [
                            // Type: integer:uint32
                             0
                         ],
-                        // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
+                        // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
                         "variants": [
-                           // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
+                           // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
                             {
                                 // Type: integer:uint32
                                 "activityHash": 0
                             }
                         ]
                     },
-                    // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
+                    // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
                     "challenges": [
-                       // Type: [[Destiny.Milestones.DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
+                       // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
                         {
-                            // Type: integer:uint32
+                            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
                             "objectiveHash": 0,
-                            // Type: integer:uint32:nullable
+                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
                             "activityHash": 0
                         }
                     ]
@@ -377,7 +381,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             // Type: string:date-time:nullable
             "endDate": ""
         },
-        // Type: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
+        // Type: [[DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
         "eventContent": {
             // Type: string
             "about": "",
@@ -388,13 +392,13 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
                // Type: string
                 ""
             ],
-            // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
+            // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
             "itemCategories": [
-               // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
+               // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
                 {
                     // Type: string
                     "title": "",
-                    // Type: integer:uint32[]
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
                     "itemHashes": [
                        // Type: integer:uint32
                         0
@@ -403,7 +407,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
             ]
         }
     },
-    // Type: [[Trending.TrendingEntryCommunityCreation|Trending-TrendingEntryCommunityCreation]]
+    // Type: [[TrendingEntryCommunityCreation|Trending-TrendingEntryCommunityCreation]]
     "creation": {
         // Type: string
         "media": "",
@@ -420,7 +424,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
         // Type: integer:int32
         "upvotes": 0
     },
-    // Type: [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]]
+    // Type: [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]]
     "stream": {
         // Type: string
         "image": "",
@@ -428,7 +432,7 @@ stream | [[Trending.TrendingEntryCommunityStream|Trending-TrendingEntryCommunity
         "title": "",
         // Type: string
         "partnershipIdentifier": "",
-        // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+        // Type: [[PartnershipType|Partnerships-PartnershipType]]
         "partnershipType": 0
     }
 }

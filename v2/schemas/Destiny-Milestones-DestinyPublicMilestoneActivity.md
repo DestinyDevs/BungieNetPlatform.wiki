@@ -12,23 +12,23 @@ if we ever meet up in person.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activityHash | integer:uint32 | The hash identifier of the activity that's been chosen to be considered the canonical <br/>"conceptual" activity definition.  This may have many variants, defined herein.
-modifierHashes | integer:uint32[] | The activity may have 0-to-many modifiers: if it does, this will contain the hashes<br/>to the DestinyActivityModifierDefinition that defines the modifier being applied.
-variants | [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][] | Every relevant variation of this conceptual activity, including the conceptual activity itself,<br/>have variants defined here.
+activityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32 | The hash identifier of the activity that's been chosen to be considered the canonical <br/>"conceptual" activity definition.  This may have many variants, defined herein.
+modifierHashes | [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[] | The activity may have 0-to-many modifiers: if it does, this will contain the hashes<br/>to the DestinyActivityModifierDefinition that defines the modifier being applied.
+variants | [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][] | Every relevant variation of this conceptual activity, including the conceptual activity itself,<br/>have variants defined here.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
     "activityHash": 0,
-    // Type: integer:uint32[]
+    // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
     "modifierHashes": [
        // Type: integer:uint32
         0
     ],
-    // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
+    // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
     "variants": [
-       // Type: [[Destiny.Milestones.DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
+       // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
         {
             // Type: integer:uint32
             "activityHash": 0

@@ -13,14 +13,14 @@ Vendor data.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-categories | [[Destiny.Entities.Vendors.DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]][] | The list of categories for items that the vendor sells, in rendering order.
+categories | [[DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]][] | The list of categories for items that the vendor sells, in rendering order.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Vendors.DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]][]
+    // Type: [[DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]][]
     "categories": [
-       // Type: [[Destiny.Entities.Vendors.DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]]
+       // Type: [[DestinyVendorCategory|Destiny-Entities-Vendors-DestinyVendorCategory]]
         {
             // Type: integer:int32
             "categoryIndex": 0,

@@ -10,14 +10,14 @@ will be 1.  If it's not... uh, let me know okay?  Thanks.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemHash | integer:uint32 | The hash identifier for the item in question.  Use it to look up the item's DestinyInventoryItemDefinition.
+itemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash identifier for the item in question.  Use it to look up the item's DestinyInventoryItemDefinition.
 itemInstanceId | integer:int64:nullable | If this quantity is referring to a specific instance of an item, this will have the item's instance ID.<br/>Normally, this will be null.
 quantity | integer:int32 | The amount of the item needed/available depending on the context of where DestinyItemQuantity is being used.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "itemHash": 0,
     // Type: integer:int64:nullable
     "itemInstanceId": 0,

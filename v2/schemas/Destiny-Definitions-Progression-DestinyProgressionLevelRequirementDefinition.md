@@ -16,8 +16,8 @@ be the required level for the item.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-requirementCurve | [[Interpolation.InterpolationPointFloat|Interpolation-InterpolationPointFloat]][] | A curve of level requirements, weighted by the related progressions' level.<br/><br/>Interpolate against this curve with the character's progression level to determine<br/>what the level requirement of the generated item that is using this data will be.
-progressionHash | integer:uint32 | The progression whose level should be used to determine the level requirement.<br/><br/>Look up the DestinyProgressionDefinition with this hash for more information about<br/>the progression in question.
+requirementCurve | [[InterpolationPointFloat|Interpolation-InterpolationPointFloat]][] | A curve of level requirements, weighted by the related progressions' level.<br/><br/>Interpolate against this curve with the character's progression level to determine<br/>what the level requirement of the generated item that is using this data will be.
+progressionHash | [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32 | The progression whose level should be used to determine the level requirement.<br/><br/>Look up the DestinyProgressionDefinition with this hash for more information about<br/>the progression in question.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -25,9 +25,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [[Interpolation.InterpolationPointFloat|Interpolation-InterpolationPointFloat]][]
+    // Type: [[InterpolationPointFloat|Interpolation-InterpolationPointFloat]][]
     "requirementCurve": [
-       // Type: [[Interpolation.InterpolationPointFloat|Interpolation-InterpolationPointFloat]]
+       // Type: [[InterpolationPointFloat|Interpolation-InterpolationPointFloat]]
         {
             // Type: number:float
             "value": 0,
@@ -35,7 +35,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "weight": 0
         }
     ],
-    // Type: integer:uint32
+    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
     "progressionHash": 0,
     // Type: integer:uint32
     "hash": 0,

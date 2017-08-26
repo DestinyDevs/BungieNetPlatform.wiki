@@ -22,13 +22,63 @@ None
 GET https://bungie.net/Platform/Destiny2/Milestones/
 
 ### Response
-Schema: [[Dictionary&lt;uint32,Destiny.Milestones.DestinyPublicMilestone&gt;|Dictionary-uint32-Destiny-Milestones-DestinyPublicMilestone-]]
+Schema: [[DestinyPublicMilestone&gt;|Dictionary-uint32-Destiny-Milestones-DestinyPublicMilestone-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: Dictionary<integer:uint32,[[Destiny.Milestones.DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]>
-    "Response": {},
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: Dictionary&lt;integer:uint32,[[DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]&gt;
+    "Response": {
+        "0": {
+            // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
+            "milestoneHash": 0,
+            // Type: [[DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][]
+            "availableQuests": [
+               // Type: [[DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]]
+                {
+                    // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
+                    "questItemHash": 0,
+                    // Type: [[DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
+                    "activity": {
+                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                        "activityHash": 0,
+                        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
+                        "modifierHashes": [
+                           // Type: integer:uint32
+                            0
+                        ],
+                        // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]][]
+                        "variants": [
+                           // Type: [[DestinyPublicMilestoneActivityVariant|Destiny-Milestones-DestinyPublicMilestoneActivityVariant]]
+                            {
+                                // Type: integer:uint32
+                                "activityHash": 0
+                            }
+                        ]
+                    },
+                    // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]][]
+                    "challenges": [
+                       // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
+                        {
+                            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
+                            "objectiveHash": 0,
+                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
+                            "activityHash": 0
+                        }
+                    ]
+                }
+            ],
+            // Type: integer:uint32[]
+            "vendorHashes": [
+               // Type: integer:uint32
+                0
+            ],
+            // Type: string:date-time:nullable
+            "startDate": "",
+            // Type: string:date-time:nullable
+            "endDate": ""
+        }
+    },
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -36,8 +86,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

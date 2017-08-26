@@ -7,11 +7,11 @@
 ## Example
 ```javascript
 {
-    // Type: [[SearchResult&lt;Community.CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
+    // Type: [[CommunityLiveStatus&gt;|SearchResult-Community-CommunityLiveStatus-]]
     "Response": {
-        // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][]
+        // Type: [[CommunityLiveStatus|Community-CommunityLiveStatus]][]
         "results": [
-           // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
+           // Type: [[CommunityLiveStatus|Community-CommunityLiveStatus]]
             {
                 // Type: string:date-time
                 "dateStatusUpdated": "",
@@ -19,7 +19,7 @@
                 "url": "",
                 // Type: string
                 "partnershipIdentifier": "",
-                // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+                // Type: [[PartnershipType|Partnerships-PartnershipType]]
                 "partnershipType": 0,
                 // Type: string
                 "thumbnail": "",
@@ -29,7 +29,7 @@
                 "thumbnailLarge": "",
                 // Type: integer:int64
                 "destinyCharacterId": 0,
-                // Type: [[User.UserInfoCard|User-UserInfoCard]]
+                // Type: [[UserInfoCard|User-UserInfoCard]]
                 "userInfo": {
                     // Type: string
                     "supplementalDisplayName": "",
@@ -74,7 +74,7 @@
         "totalResults": 0,
         // Type: boolean
         "hasMore": false,
-        // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
+        // Type: [[PagedQuery|Queries-PagedQuery]]
         "query": {
             // Type: integer:int32
             "itemsPerPage": 0,
@@ -88,7 +88,7 @@
         // Type: boolean
         "useTotalResults": false
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -96,8 +96,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

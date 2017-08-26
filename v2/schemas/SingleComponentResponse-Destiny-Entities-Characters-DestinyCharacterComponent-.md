@@ -7,13 +7,13 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Characters.DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]]
+    // Type: [[DestinyCharacterComponent|Destiny-Entities-Characters-DestinyCharacterComponent]]
     "data": {
         // Type: integer:int64
         "membershipId": 0,
@@ -29,29 +29,31 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
         "minutesPlayedTotal": 0,
         // Type: integer:int32
         "light": 0,
-        // Type: Dictionary<integer:uint32,integer:int32>
-        "stats": {},
-        // Type: integer:uint32
+        // Type: Dictionary&lt;integer:uint32,integer:int32&gt;
+        "stats": {
+            "0": 0
+        },
+        // Type: [[DestinyRaceDefinition|Destiny-Definitions-DestinyRaceDefinition]]:integer:uint32
         "raceHash": 0,
-        // Type: integer:uint32
+        // Type: [[DestinyGenderDefinition|Destiny-Definitions-DestinyGenderDefinition]]:integer:uint32
         "genderHash": 0,
-        // Type: integer:uint32
+        // Type: [[DestinyClassDefinition|Destiny-Definitions-DestinyClassDefinition]]:integer:uint32
         "classHash": 0,
-        // Type: [[Destiny.DestinyRace|Destiny-DestinyRace]]
+        // Type: [[DestinyRace|Destiny-DestinyRace]]
         "raceType": 0,
-        // Type: [[Destiny.DestinyClass|Destiny-DestinyClass]]
+        // Type: [[DestinyClass|Destiny-DestinyClass]]
         "classType": 0,
-        // Type: [[Destiny.DestinyGender|Destiny-DestinyGender]]
+        // Type: [[DestinyGender|Destiny-DestinyGender]]
         "genderType": 0,
         // Type: string
         "emblemPath": "",
         // Type: string
         "emblemBackgroundPath": "",
-        // Type: integer:uint32
+        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
         "emblemHash": 0,
-        // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
+        // Type: [[DestinyProgression|Destiny-DestinyProgression]]
         "levelProgression": {
-            // Type: integer:uint32
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
             "progressionHash": 0,
             // Type: integer:int32
             "dailyProgress": 0,
@@ -79,7 +81,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
         // Type: number:float
         "percentToNextLevel": 0
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

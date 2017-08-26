@@ -20,7 +20,7 @@ None
 ## Example
 ### Request
 POST https://bungie.net/Platform/Destiny2/Actions/Items/InsertSocketPlug/
-Schema: [[Destiny.Requests.Actions.DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
+Schema: [[DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
 ```javascript
 {
     // Type: integer:int64
@@ -29,7 +29,8 @@ Schema: [[Destiny.Requests.Actions.DestinyItemActionRequest|Destiny-Requests-Act
     "characterId": 0,
     // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
-    // Type: [[Destiny.Requests.Actions.DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
+    // Type: [[DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
+    // Type: [[DestinyItemActionRequest|Destiny-Requests-Actions-DestinyItemActionRequest]]
 }
 
 ```
@@ -41,7 +42,7 @@ PlatformErrorCode: 200
 {
     // Type: integer:int32
     "Response": 0,
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -49,8 +50,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

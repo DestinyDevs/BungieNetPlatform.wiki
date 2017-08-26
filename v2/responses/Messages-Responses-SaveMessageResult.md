@@ -7,14 +7,14 @@
 ## Example
 ```javascript
 {
-    // Type: [[Messages.Responses.SaveMessageResult|Messages-Responses-SaveMessageResult]]
+    // Type: [[SaveMessageResult|Messages-Responses-SaveMessageResult]]
     "Response": {
         // Type: integer:int64
         "conversationId": 0,
         // Type: integer:int64
         "messageId": 0
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -22,8 +22,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

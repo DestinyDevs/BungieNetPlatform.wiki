@@ -8,12 +8,12 @@ The definition of a known, reusable plug that can be applied to a socket.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-plugItemHash | integer:uint32 | The hash identifier of a DestinyInventoryItemDefinition representing the plug<br/>that can be inserted.
+plugItemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash identifier of a DestinyInventoryItemDefinition representing the plug<br/>that can be inserted.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "plugItemHash": 0
 }
 

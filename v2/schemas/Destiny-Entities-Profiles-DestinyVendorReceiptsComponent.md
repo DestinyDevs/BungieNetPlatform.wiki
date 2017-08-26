@@ -10,20 +10,20 @@ Wouldn't that be fun?
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-receipts | [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][] | The receipts for refundable purchases made at a vendor.
+receipts | [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][] | The receipts for refundable purchases made at a vendor.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][]
+    // Type: [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][]
     "receipts": [
-       // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]]
+       // Type: [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]]
         {
-            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
+            // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
             "currencyPaid": [
-               // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+               // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "itemHash": 0,
                     // Type: integer:int64:nullable
                     "itemInstanceId": 0,
@@ -31,9 +31,9 @@ receipts | [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorR
                     "quantity": 0
                 }
             ],
-            // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+            // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
             "itemReceived": {
-                // Type: integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                 "itemHash": 0,
                 // Type: integer:int64:nullable
                 "itemInstanceId": 0,
@@ -44,7 +44,7 @@ receipts | [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorR
             "licenseUnlockHash": 0,
             // Type: integer:int64
             "purchasedByCharacterId": 0,
-            // Type: [[Destiny.DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
+            // Type: [[DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
             "refundPolicy": 0,
             // Type: integer:int32
             "sequenceNumber": 0,

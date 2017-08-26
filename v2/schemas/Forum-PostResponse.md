@@ -9,9 +9,9 @@ Name | Type | Description
 ---- | ---- | -----------
 lastReplyTimestamp | string:date-time | 
 IsPinned | boolean | 
-urlMediaType | [[Forum.ForumMediaType|Forum-ForumMediaType]] | 
+urlMediaType | [[ForumMediaType|Forum-ForumMediaType]] | 
 thumbnail | string | 
-popularity | [[Forum.ForumPostPopularity|Forum-ForumPostPopularity]] | 
+popularity | [[ForumPostPopularity|Forum-ForumPostPopularity]] | 
 isActive | boolean | 
 isAnnouncement | boolean | 
 userRating | integer:int32 | 
@@ -19,7 +19,7 @@ userHasRated | boolean |
 userHasMutedPost | boolean | 
 latestReplyPostId | integer:int64 | 
 latestReplyAuthorId | integer:int64 | 
-ignoreStatus | [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]] | 
+ignoreStatus | [[IgnoreResponse|Ignores-IgnoreResponse]] | 
 locale | string | 
 
 ## Example
@@ -29,11 +29,11 @@ locale | string |
     "lastReplyTimestamp": "",
     // Type: boolean
     "IsPinned": false,
-    // Type: [[Forum.ForumMediaType|Forum-ForumMediaType]]
+    // Type: [[ForumMediaType|Forum-ForumMediaType]]
     "urlMediaType": 0,
     // Type: string
     "thumbnail": "",
-    // Type: [[Forum.ForumPostPopularity|Forum-ForumPostPopularity]]
+    // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]
     "popularity": 0,
     // Type: boolean
     "isActive": false,
@@ -49,11 +49,11 @@ locale | string |
     "latestReplyPostId": 0,
     // Type: integer:int64
     "latestReplyAuthorId": 0,
-    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+    // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
         "ignoreFlags": 0
     },
     // Type: string

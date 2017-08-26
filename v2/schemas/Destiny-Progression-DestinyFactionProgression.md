@@ -10,8 +10,8 @@ of the faction related to the progression.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-factionHash | integer:uint32 | The hash identifier of the Faction related to this progression.  Use it to look up the DestinyFactionDefinition<br/>for more rendering info.
-progressionHash | integer:uint32 | The hash identifier of the Progression in question.  Use it to look up the DestinyProgressionDefinition in static data.
+factionHash | [[DestinyFactionDefinition|Destiny-Definitions-DestinyFactionDefinition]]:integer:uint32 | The hash identifier of the Faction related to this progression.  Use it to look up the DestinyFactionDefinition<br/>for more rendering info.
+progressionHash | [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32 | The hash identifier of the Progression in question.  Use it to look up the DestinyProgressionDefinition in static data.
 dailyProgress | integer:int32 | The amount of progress earned today for this progression.
 dailyLimit | integer:int32 | If this progression has a daily limit, this is that limit.
 weeklyProgress | integer:int32 | The amount of progress earned toward this progression in the current week.
@@ -26,9 +26,9 @@ nextLevelAt | integer:int32 | The total amount of progression (i.e. "Experience"
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyFactionDefinition|Destiny-Definitions-DestinyFactionDefinition]]:integer:uint32
     "factionHash": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
     "progressionHash": 0,
     // Type: integer:int32
     "dailyProgress": 0,

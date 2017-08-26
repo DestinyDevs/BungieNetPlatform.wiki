@@ -7,15 +7,50 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]> | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | Dictionary&lt;integer:int64,[[DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]&gt; | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: Dictionary<integer:int64,[[Destiny.Entities.Characters.DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]>
-    "data": {},
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: Dictionary&lt;integer:int64,[[DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]&gt;
+    "data": {
+        "0": {
+            // Type: string:date-time
+            "dateActivityStarted": "",
+            // Type: [[DestinyActivity|Destiny-DestinyActivity]][]
+            "availableActivities": [
+               // Type: [[DestinyActivity|Destiny-DestinyActivity]]
+                {
+                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                    "activityHash": 0,
+                    // Type: boolean
+                    "isNew": false,
+                    // Type: boolean
+                    "canLead": false,
+                    // Type: boolean
+                    "canJoin": false,
+                    // Type: boolean
+                    "isCompleted": false,
+                    // Type: boolean
+                    "isVisible": false,
+                    // Type: integer:int32:nullable
+                    "displayLevel": 0,
+                    // Type: integer:int32:nullable
+                    "recommendedLight": 0,
+                    // Type: [[DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
+                    "difficultyTier": 0
+                }
+            ],
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+            "currentActivityHash": 0,
+            // Type: [[DestinyActivityModeDefinition|Destiny-Definitions-DestinyActivityModeDefinition]]:integer:uint32
+            "currentActivityModeHash": 0,
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+            "lastCompletedStoryHash": 0
+        }
+    },
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

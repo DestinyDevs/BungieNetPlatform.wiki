@@ -16,7 +16,7 @@ Name | Schema | Required | Description
 ---- | ------ | -------- | -----------
 membershipId | integer:int64 | Yes | The membershipId related to that type.
 membershipType | [[BungieMembershipType|BungieMembershipType]] | Yes | The type of account for which info will be extracted.
-partnershipType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | Yes | The type of partnership for which info will be extracted.
+partnershipType | [[PartnershipType|Partnerships-PartnershipType]] | Yes | The type of partnership for which info will be extracted.
 
 ### Query String Parameters
 None
@@ -26,11 +26,11 @@ None
 GET https://bungie.net/Platform/CommunityContent/Live/Users/{partnershipType}/{membershipType}/{membershipId}/
 
 ### Response
-Schema: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
+Schema: [[CommunityLiveStatus|Community-CommunityLiveStatus]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
+    // Type: [[CommunityLiveStatus|Community-CommunityLiveStatus]]
     "Response": {
         // Type: string:date-time
         "dateStatusUpdated": "",
@@ -38,7 +38,7 @@ PlatformErrorCode: 200
         "url": "",
         // Type: string
         "partnershipIdentifier": "",
-        // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+        // Type: [[PartnershipType|Partnerships-PartnershipType]]
         "partnershipType": 0,
         // Type: string
         "thumbnail": "",
@@ -48,7 +48,7 @@ PlatformErrorCode: 200
         "thumbnailLarge": "",
         // Type: integer:int64
         "destinyCharacterId": 0,
-        // Type: [[User.UserInfoCard|User-UserInfoCard]]
+        // Type: [[UserInfoCard|User-UserInfoCard]]
         "userInfo": {
             // Type: string
             "supplementalDisplayName": "",
@@ -88,7 +88,7 @@ PlatformErrorCode: 200
         // Type: boolean
         "isSubscribable": false
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -96,8 +96,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

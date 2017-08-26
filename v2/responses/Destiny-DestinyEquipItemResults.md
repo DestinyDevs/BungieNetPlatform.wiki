@@ -8,20 +8,20 @@ The results of a bulk Equipping operation performed through the Destiny API.
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
+    // Type: [[DestinyEquipItemResults|Destiny-DestinyEquipItemResults]]
     "Response": {
-        // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
+        // Type: [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
         "equipResults": [
-           // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
+           // Type: [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
             {
                 // Type: integer:int64
                 "itemInstanceId": 0,
-                // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+                // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
                 "equipStatus": 0
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -29,8 +29,10 @@ The results of a bulk Equipping operation performed through the Destiny API.
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

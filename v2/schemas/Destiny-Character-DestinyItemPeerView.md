@@ -8,17 +8,17 @@ Bare minimum summary information for an item, for the sake of 3D rendering the i
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemHash | integer:uint32 | The hash identifier of the item in question.  Use it to look up the DestinyInventoryItemDefinition of the item<br/>for static rendering data.
-dyes | [[Destiny.DyeReference|Destiny-DyeReference]][] | The list of dyes that have been applied to this item.
+itemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash identifier of the item in question.  Use it to look up the DestinyInventoryItemDefinition of the item<br/>for static rendering data.
+dyes | [[DyeReference|Destiny-DyeReference]][] | The list of dyes that have been applied to this item.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "itemHash": 0,
-    // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
+    // Type: [[DyeReference|Destiny-DyeReference]][]
     "dyes": [
-       // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
+       // Type: [[DyeReference|Destiny-DyeReference]]
         {
             // Type: integer:uint32
             "channelHash": 0,

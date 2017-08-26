@@ -8,13 +8,13 @@
 Name | Type | Description
 ---- | ---- | -----------
 statId | string | Unique programmer friendly ID for this stat
-group | [[Destiny.HistoricalStats.Definitions.DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]] | Statistic group
-periodTypes | [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][] | Time periods the statistic covers
-modes | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | Game modes where this statistic can be reported.
-category | [[Destiny.HistoricalStats.Definitions.DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]] | Category for the stat.
+group | [[DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]] | Statistic group
+periodTypes | [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][] | Time periods the statistic covers
+modes | [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | Game modes where this statistic can be reported.
+category | [[DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]] | Category for the stat.
 statName | string | Display name
 statDescription | string | Description of a stat if applicable.
-unitType | [[Destiny.HistoricalStats.Definitions.UnitType|Destiny-HistoricalStats-Definitions-UnitType]] | Unit, if any, for the statistic
+unitType | [[UnitType|Destiny-HistoricalStats-Definitions-UnitType]] | Unit, if any, for the statistic
 iconImage | string | Optional URI to an icon for the statistic
 mergeMethod | integer:int32:nullable | Optional icon for the statistic
 unitLabel | string | Localized Unit Name for the stat.
@@ -26,25 +26,25 @@ medalTierHash | integer:uint32:nullable | The tier associated with this medal - 
 {
     // Type: string
     "statId": "",
-    // Type: [[Destiny.HistoricalStats.Definitions.DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]]
+    // Type: [[DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]]
     "group": 0,
-    // Type: [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][]
+    // Type: [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][]
     "periodTypes": [
-       // Type: [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]]
+       // Type: [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]]
         0
     ],
-    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][]
+    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][]
     "modes": [
-       // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+       // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
         0
     ],
-    // Type: [[Destiny.HistoricalStats.Definitions.DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]]
+    // Type: [[DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]]
     "category": 0,
     // Type: string
     "statName": "",
     // Type: string
     "statDescription": "",
-    // Type: [[Destiny.HistoricalStats.Definitions.UnitType|Destiny-HistoricalStats-Definitions-UnitType]]
+    // Type: [[UnitType|Destiny-HistoricalStats-Definitions-UnitType]]
     "unitType": 0,
     // Type: string
     "iconImage": "",

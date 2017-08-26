@@ -12,18 +12,18 @@ provide additional variations on play.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objective | [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]] | The progress - including completion status - of the active challenge.
+objective | [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]] | The progress - including completion status - of the active challenge.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
+    // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
     "objective": {
-        // Type: integer:uint32
+        // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
         "objectiveHash": 0,
-        // Type: integer:uint32:nullable
+        // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
         "destinationHash": 0,
-        // Type: integer:uint32:nullable
+        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
         "activityHash": 0,
         // Type: integer:int32:nullable
         "progress": 0,

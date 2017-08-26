@@ -9,47 +9,47 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Responses.DestinyItemResponse|Destiny-Responses-DestinyItemResponse]]
+    // Type: [[DestinyItemResponse|Destiny-Responses-DestinyItemResponse]]
     "Response": {
         // Type: integer:int64:nullable
         "characterId": 0,
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]]
+        // Type: [[DestinyItemComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemComponent-]]
         "item": {
-            // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
+            // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
             "data": {
-                // Type: integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                 "itemHash": 0,
                 // Type: integer:int64:nullable
                 "itemInstanceId": 0,
                 // Type: integer:int32
                 "quantity": 0,
-                // Type: [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]]
+                // Type: [[ItemBindStatus|Destiny-ItemBindStatus]]
                 "bindStatus": 0,
-                // Type: [[Destiny.ItemLocation|Destiny-ItemLocation]]
+                // Type: [[ItemLocation|Destiny-ItemLocation]]
                 "location": 0,
-                // Type: integer:uint32
+                // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
                 "bucketHash": 0,
-                // Type: [[Destiny.TransferStatuses|Destiny-TransferStatuses]]
+                // Type: [[TransferStatuses|Destiny-TransferStatuses]]
                 "transferStatus": 0,
                 // Type: boolean
                 "lockable": false,
-                // Type: [[Destiny.ItemState|Destiny-ItemState]]
+                // Type: [[ItemState|Destiny-ItemState]]
                 "state": 0
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemInstanceComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
+        // Type: [[DestinyItemInstanceComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemInstanceComponent-]]
         "instance": {
-            // Type: [[Destiny.Entities.Items.DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
+            // Type: [[DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
             "data": {
-                // Type: [[Destiny.DamageType|Destiny-DamageType]]
+                // Type: [[DamageType|Destiny-DamageType]]
                 "damageType": 0,
-                // Type: integer:uint32:nullable
+                // Type: [[DestinyDamageTypeDefinition|Destiny-Definitions-DestinyDamageTypeDefinition]]:integer:uint32:nullable
                 "damageTypeHash": 0,
-                // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                // Type: [[DestinyStat|Destiny-DestinyStat]]
                 "primaryStat": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                     "statHash": 0,
                     // Type: integer:int32
                     "value": 0,
@@ -66,30 +66,30 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                 "canEquip": false,
                 // Type: integer:int32
                 "equipRequiredLevel": 0,
-                // Type: integer:uint32[]
+                // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32[]
                 "unlockHashesRequiredToEquip": [
                    // Type: integer:uint32
                     0
                 ],
-                // Type: [[Destiny.EquipFailureReason|Destiny-EquipFailureReason]]
+                // Type: [[EquipFailureReason|Destiny-EquipFailureReason]]
                 "cannotEquipReason": 0
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemObjectivesComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
+        // Type: [[DestinyItemObjectivesComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemObjectivesComponent-]]
         "objectives": {
-            // Type: [[Destiny.Entities.Items.DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]]
+            // Type: [[DestinyItemObjectivesComponent|Destiny-Entities-Items-DestinyItemObjectivesComponent]]
             "data": {
-                // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
+                // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
                 "objectives": [
-                   // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
+                   // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
                     {
-                        // Type: integer:uint32
+                        // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
                         "objectiveHash": 0,
-                        // Type: integer:uint32:nullable
+                        // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
                         "destinationHash": 0,
-                        // Type: integer:uint32:nullable
+                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
                         "activityHash": 0,
                         // Type: integer:int32:nullable
                         "progress": 0,
@@ -98,18 +98,18 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                     }
                 ]
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemPerksComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]]
+        // Type: [[DestinyItemPerksComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemPerksComponent-]]
         "perks": {
-            // Type: [[Destiny.Entities.Items.DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]
+            // Type: [[DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]
             "data": {
-                // Type: [[Destiny.Perks.DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][]
+                // Type: [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][]
                 "perks": [
-                   // Type: [[Destiny.Perks.DestinyPerkReference|Destiny-Perks-DestinyPerkReference]]
+                   // Type: [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]]
                     {
-                        // Type: integer:uint32
+                        // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
                         "perkHash": 0,
                         // Type: string
                         "iconPath": "",
@@ -120,56 +120,67 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                     }
                 ]
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]]
+        // Type: [[DestinyItemRenderComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemRenderComponent-]]
         "renderData": {
-            // Type: [[Destiny.Entities.Items.DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]
+            // Type: [[DestinyItemRenderComponent|Destiny-Entities-Items-DestinyItemRenderComponent]]
             "data": {
                 // Type: boolean
                 "useCustomDyes": false,
-                // Type: Dictionary<integer:int32,integer:int32>
-                "artRegions": {}
+                // Type: Dictionary&lt;integer:int32,integer:int32&gt;
+                "artRegions": {
+                    "0": 0
+                }
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemStatsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]]
+        // Type: [[DestinyItemStatsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemStatsComponent-]]
         "stats": {
-            // Type: [[Destiny.Entities.Items.DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]
+            // Type: [[DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]
             "data": {
-                // Type: Dictionary<integer:uint32,[[Destiny.DestinyStat|Destiny-DestinyStat]]>
-                "stats": {}
+                // Type: Dictionary&lt;[[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32,[[DestinyStat|Destiny-DestinyStat]]&gt;
+                "stats": {
+                    "0": {
+                        // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+                        "statHash": 0,
+                        // Type: integer:int32
+                        "value": 0,
+                        // Type: integer:int32
+                        "maximumValue": 0
+                    }
+                }
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemTalentGridComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
+        // Type: [[DestinyItemTalentGridComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemTalentGridComponent-]]
         "talentGrid": {
-            // Type: [[Destiny.Entities.Items.DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
+            // Type: [[DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
             "data": {
-                // Type: integer:uint32
+                // Type: [[DestinyTalentGridDefinition|Destiny-Definitions-DestinyTalentGridDefinition]]:integer:uint32
                 "talentGridHash": 0,
-                // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]][]
+                // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]][]
                 "nodes": [
-                   // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]]
+                   // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]]
                     {
                         // Type: integer:int32
                         "nodeIndex": 0,
                         // Type: integer:uint32
                         "nodeHash": 0,
-                        // Type: [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
+                        // Type: [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
                         "state": 0,
                         // Type: boolean
                         "isActivated": false,
                         // Type: integer:int32
                         "stepIndex": 0,
-                        // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
+                        // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
                         "materialsToUpgrade": [
-                           // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
+                           // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
                             {
-                                // Type: integer:uint32
+                                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                                 "itemHash": 0,
                                 // Type: boolean
                                 "deleteOnAction": false,
@@ -185,13 +196,13 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                         "progressPercent": 0,
                         // Type: boolean
                         "hidden": false,
-                        // Type: [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
+                        // Type: [[DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
                         "nodeStatsBlock": {
-                            // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+                            // Type: [[DestinyStat|Destiny-DestinyStat]][]
                             "currentStepStats": [
-                               // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                               // Type: [[DestinyStat|Destiny-DestinyStat]]
                                 {
-                                    // Type: integer:uint32
+                                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                                     "statHash": 0,
                                     // Type: integer:int32
                                     "value": 0,
@@ -199,11 +210,11 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                                     "maximumValue": 0
                                 }
                             ],
-                            // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+                            // Type: [[DestinyStat|Destiny-DestinyStat]][]
                             "nextStepStats": [
-                               // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                               // Type: [[DestinyStat|Destiny-DestinyStat]]
                                 {
-                                    // Type: integer:uint32
+                                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                                     "statHash": 0,
                                     // Type: integer:int32
                                     "value": 0,
@@ -216,9 +227,9 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                 ],
                 // Type: boolean
                 "isGridComplete": false,
-                // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
+                // Type: [[DestinyProgression|Destiny-DestinyProgression]]
                 "gridProgression": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
                     "progressionHash": 0,
                     // Type: integer:int32
                     "dailyProgress": 0,
@@ -242,18 +253,18 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                     "nextLevelAt": 0
                 }
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         },
-        // Type: [[SingleComponentResponse&lt;Destiny.Entities.Items.DestinyItemSocketsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
+        // Type: [[DestinyItemSocketsComponent&gt;|SingleComponentResponse-Destiny-Entities-Items-DestinyItemSocketsComponent-]]
         "sockets": {
-            // Type: [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
+            // Type: [[DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
             "data": {
-                // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
+                // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
                 "sockets": [
-                   // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
+                   // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
                     {
-                        // Type: integer:uint32:nullable
+                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32:nullable
                         "plugHash": 0,
                         // Type: boolean
                         "isEnabled": false,
@@ -262,7 +273,7 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                            // Type: integer:int32
                             0
                         ],
-                        // Type: integer:uint32[]
+                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
                         "reusablePlugHashes": [
                            // Type: integer:uint32
                             0
@@ -270,11 +281,11 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
                     }
                 ]
             },
-            // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+            // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
             "privacy": 0
         }
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -282,8 +293,10 @@ for an item that doesn't have an "itemInstanceId": for those, get your informati
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

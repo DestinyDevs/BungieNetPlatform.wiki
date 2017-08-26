@@ -7,20 +7,46 @@
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityResults|Destiny-HistoricalStats-DestinyAggregateActivityResults]]
+    // Type: [[DestinyAggregateActivityResults|Destiny-HistoricalStats-DestinyAggregateActivityResults]]
     "Response": {
-        // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
+        // Type: [[DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
         "activities": [
-           // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
+           // Type: [[DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
             {
-                // Type: integer:uint32
+                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                 "activityHash": 0,
-                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-                "values": {}
+                // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+                "values": {
+                    "key": {
+                        // Type: string
+                        "statId": "",
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "basic": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "pga": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "weighted": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        }
+                    }
+                }
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -28,8 +54,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

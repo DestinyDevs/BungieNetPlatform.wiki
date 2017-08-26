@@ -8,30 +8,30 @@
 Name | Type | Description
 ---- | ---- | -----------
 statId | string | Unique ID for this stat
-basic | [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Basic stat value.
-pga | [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Per game average for the statistic, if applicable
-weighted | [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Weighted value of the stat if a weight greater than 1 has been assigned.
+basic | [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Basic stat value.
+pga | [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Per game average for the statistic, if applicable
+weighted | [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]] | Weighted value of the stat if a weight greater than 1 has been assigned.
 
 ## Example
 ```javascript
 {
     // Type: string
     "statId": "",
-    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
     "basic": {
         // Type: number:double
         "value": 0,
         // Type: string
         "displayValue": ""
     },
-    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
     "pga": {
         // Type: number:double
         "value": 0,
         // Type: string
         "displayValue": ""
     },
-    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
     "weighted": {
         // Type: number:double
         "value": 0,

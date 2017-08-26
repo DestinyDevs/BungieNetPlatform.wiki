@@ -11,13 +11,13 @@ human-readable information in their related DestinyUnlockDefinition.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-unlockHash | integer:uint32 | The hash identifier for the Unlock Flag.  Use to lookup DestinyUnlockDefinition for static data.<br/>Not all unlocks have human readable data - in fact, most don't.  But when they do, it can be very useful to show.<br/>Even if they don't have human readable data, you might be able to infer the meaning of an unlock flag<br/>with a bit of experimentation...
+unlockHash | [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32 | The hash identifier for the Unlock Flag.  Use to lookup DestinyUnlockDefinition for static data.<br/>Not all unlocks have human readable data - in fact, most don't.  But when they do, it can be very useful to show.<br/>Even if they don't have human readable data, you might be able to infer the meaning of an unlock flag<br/>with a bit of experimentation...
 isSet | boolean | Whether the unlock flag is set.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32
     "unlockHash": 0,
     // Type: boolean
     "isSet": false

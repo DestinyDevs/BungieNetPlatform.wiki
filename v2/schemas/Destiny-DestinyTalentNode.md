@@ -25,14 +25,14 @@ Name | Type | Description
 ---- | ---- | -----------
 nodeIndex | integer:int32 | The index of the Talent Node being referred to (an index into DestinyTalentGridDefinition.nodes[]).<br/>CONTENT VERSION DEPENDENT.
 nodeHash | integer:uint32 | The hash of the Talent Node being referred to (in DestinyTalentGridDefinition.nodes).<br/>Deceptively CONTENT VERSION DEPENDENT.  We have no guarantee of the hash's immutability between content versions.
-state | [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]] | An DestinyTalentNodeState enum value indicating the node's state: whether it can be activated or swapped, and why not<br/>if neither can be performed.
+state | [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]] | An DestinyTalentNodeState enum value indicating the node's state: whether it can be activated or swapped, and why not<br/>if neither can be performed.
 isActivated | boolean | If true, the node is activated: it's current step then provides its benefits.
 stepIndex | integer:int32 | The currently relevant Step for the node.  It is this step that has rendering data for the node<br/>and the benefits that are provided if the node is activated.  (the actual rules for benefits provided<br/>are extremely complicated in theory, but with how Talent Grids are being used in Destiny 2 you don't have to worry<br/>about a lot of those old Destiny 1 rules.)  This is an index into:<br/>DestinyTalentGridDefinition.nodes[nodeIndex].steps[stepIndex]
-materialsToUpgrade | [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][] | If the node has material requirements to be activated, this is the list of those requirements.
+materialsToUpgrade | [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][] | If the node has material requirements to be activated, this is the list of those requirements.
 activationGridLevel | integer:int32 | The progression level required on the Talent Grid in order to be able to activate this talent node.<br/>Talent Grids have their own Progression - similar to Character Level, but in this case it is experience<br/>related to the item itself.
 progressPercent | number:float | If you want to show a progress bar or circle for how close this talent node is to being activate-able, this<br/>is the percentage to show.  It follows the node's underlying rules about when the progress bar should first<br/>show up, and when it should be filled.
 hidden | boolean | Whether or not the talent node is actually visible in the game's UI.  Whether you want to show it in your own<br/>UI is up to you!  I'm not gonna tell you who to sock it to.
-nodeStatsBlock | [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]] | This property has some history.  A talent grid can provide stats on both the item it's related to and<br/>the character equipping the item.  This returns data about those stat bonuses.
+nodeStatsBlock | [[DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]] | This property has some history.  A talent grid can provide stats on both the item it's related to and<br/>the character equipping the item.  This returns data about those stat bonuses.
 
 ## Example
 ```javascript
@@ -41,17 +41,17 @@ nodeStatsBlock | [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeS
     "nodeIndex": 0,
     // Type: integer:uint32
     "nodeHash": 0,
-    // Type: [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
+    // Type: [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
     "state": 0,
     // Type: boolean
     "isActivated": false,
     // Type: integer:int32
     "stepIndex": 0,
-    // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
+    // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
     "materialsToUpgrade": [
-       // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
+       // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
             "itemHash": 0,
             // Type: boolean
             "deleteOnAction": false,
@@ -67,13 +67,13 @@ nodeStatsBlock | [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeS
     "progressPercent": 0,
     // Type: boolean
     "hidden": false,
-    // Type: [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
+    // Type: [[DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
     "nodeStatsBlock": {
-        // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+        // Type: [[DestinyStat|Destiny-DestinyStat]][]
         "currentStepStats": [
-           // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+           // Type: [[DestinyStat|Destiny-DestinyStat]]
             {
-                // Type: integer:uint32
+                // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                 "statHash": 0,
                 // Type: integer:int32
                 "value": 0,
@@ -81,11 +81,11 @@ nodeStatsBlock | [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeS
                 "maximumValue": 0
             }
         ],
-        // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+        // Type: [[DestinyStat|Destiny-DestinyStat]][]
         "nextStepStats": [
-           // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+           // Type: [[DestinyStat|Destiny-DestinyStat]]
             {
-                // Type: integer:uint32
+                // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                 "statHash": 0,
                 // Type: integer:int32
                 "value": 0,

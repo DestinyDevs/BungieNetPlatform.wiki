@@ -2,7 +2,7 @@
 
 ## Info
 
-* **Type:** [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][]
+* **Type:** [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][]
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-HistoricalStats-Definitions-PeriodType[].html#schema_Destiny-HistoricalStats-Definitions-PeriodType[]

@@ -11,7 +11,7 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Milestones.DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
+    // Type: [[DestinyMilestoneContent|Destiny-Milestones-DestinyMilestoneContent]]
     "Response": {
         // Type: string
         "about": "",
@@ -22,13 +22,13 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
            // Type: string
             ""
         ],
-        // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
+        // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
         "itemCategories": [
-           // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
+           // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
             {
                 // Type: string
                 "title": "",
-                // Type: integer:uint32[]
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
                 "itemHashes": [
                    // Type: integer:uint32
                     0
@@ -36,7 +36,7 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
             }
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -44,8 +44,10 @@ and for caching purposes.  If you really need this data, hit the Milestone Conte
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

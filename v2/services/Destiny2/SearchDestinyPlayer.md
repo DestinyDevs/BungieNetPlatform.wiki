@@ -25,13 +25,13 @@ None
 GET https://bungie.net/Platform/Destiny2/SearchDestinyPlayer/{membershipType}/{displayName}/
 
 ### Response
-Schema: [[IEnumerable&lt;User.UserInfoCard&gt;|IEnumerable-User-UserInfoCard-]]
+Schema: [[UserInfoCard&gt;|IEnumerable-User-UserInfoCard-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[User.UserInfoCard|User-UserInfoCard]][]
+    // Type: [[UserInfoCard|User-UserInfoCard]][]
     "Response": [
-       // Type: [[User.UserInfoCard|User-UserInfoCard]]
+       // Type: [[UserInfoCard|User-UserInfoCard]]
         {
             // Type: string
             "supplementalDisplayName": "",
@@ -45,7 +45,7 @@ PlatformErrorCode: 200
             "displayName": ""
         }
     ],
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -53,8 +53,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

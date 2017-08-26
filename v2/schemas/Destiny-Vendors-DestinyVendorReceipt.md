@@ -10,11 +10,11 @@ BNet does not provide the ability to refund a purchase *yet*, but you know.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-currencyPaid | [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][] | The amount paid for the item, in terms of items that were consumed in the purchase and their quantity.
-itemReceived | [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]] | The item that was received, and its quantity.
+currencyPaid | [[DestinyItemQuantity|Destiny-DestinyItemQuantity]][] | The amount paid for the item, in terms of items that were consumed in the purchase and their quantity.
+itemReceived | [[DestinyItemQuantity|Destiny-DestinyItemQuantity]] | The item that was received, and its quantity.
 licenseUnlockHash | integer:uint32 | The unlock flag used to determine whether you still have the purchased item.
 purchasedByCharacterId | integer:int64 | The ID of the character who made the purchase.
-refundPolicy | [[Destiny.DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]] | Whether you can get a refund, and what happens in order for the refund to be received.<br/>See the DestinyVendorItemRefundPolicy enum for details.
+refundPolicy | [[DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]] | Whether you can get a refund, and what happens in order for the refund to be received.<br/>See the DestinyVendorItemRefundPolicy enum for details.
 sequenceNumber | integer:int32 | The identifier of this receipt.
 timeToExpiration | integer:int64 | The seconds since epoch at which this receipt is rendered invalid.
 expiresOn | string:date-time | The date at which this receipt is rendered invalid.
@@ -22,11 +22,11 @@ expiresOn | string:date-time | The date at which this receipt is rendered invali
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
+    // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
     "currencyPaid": [
-       // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+       // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
             "itemHash": 0,
             // Type: integer:int64:nullable
             "itemInstanceId": 0,
@@ -34,9 +34,9 @@ expiresOn | string:date-time | The date at which this receipt is rendered invali
             "quantity": 0
         }
     ],
-    // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+    // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
     "itemReceived": {
-        // Type: integer:uint32
+        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
         "itemHash": 0,
         // Type: integer:int64:nullable
         "itemInstanceId": 0,
@@ -47,7 +47,7 @@ expiresOn | string:date-time | The date at which this receipt is rendered invali
     "licenseUnlockHash": 0,
     // Type: integer:int64
     "purchasedByCharacterId": 0,
-    // Type: [[Destiny.DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
+    // Type: [[DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
     "refundPolicy": 0,
     // Type: integer:int32
     "sequenceNumber": 0,

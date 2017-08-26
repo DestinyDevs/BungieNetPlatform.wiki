@@ -28,35 +28,35 @@ out there in the deep end.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-talentGridHash | integer:uint32 | Most items don't have useful talent grids anymore, but Builds in particular still do.<br/><br/>You can use this hash to lookup the DestinyTalentGridDefinition attached to this item,<br/>which will be crucial for understanding the node values on the item.
-nodes | [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]][] | Detailed information about the individual nodes in the talent grid.<br/><br/>A node represents a single visual "pip" in the talent grid or Build detail view,<br/>though each node may have multiple "steps" which indicate the actual bonuses<br/>and visual representation of that node.
+talentGridHash | [[DestinyTalentGridDefinition|Destiny-Definitions-DestinyTalentGridDefinition]]:integer:uint32 | Most items don't have useful talent grids anymore, but Builds in particular still do.<br/><br/>You can use this hash to lookup the DestinyTalentGridDefinition attached to this item,<br/>which will be crucial for understanding the node values on the item.
+nodes | [[DestinyTalentNode|Destiny-DestinyTalentNode]][] | Detailed information about the individual nodes in the talent grid.<br/><br/>A node represents a single visual "pip" in the talent grid or Build detail view,<br/>though each node may have multiple "steps" which indicate the actual bonuses<br/>and visual representation of that node.
 isGridComplete | boolean | Indicates whether the talent grid on this item is completed, and thus whether it should have a gold border around it.<br/><br/>Only will be true if the item actually *has* a talent grid, and only then if it is completed (i.e. every exclusive set<br/>has an activated node, and every non-exclusive set node has been activated)
-gridProgression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | If the item has a progression, it will be detailed here.  A progression<br/>means that the item can gain experience.  Thresholds of experience are what determines<br/>whether and when a talent node can be activated.
+gridProgression | [[DestinyProgression|Destiny-DestinyProgression]] | If the item has a progression, it will be detailed here.  A progression<br/>means that the item can gain experience.  Thresholds of experience are what determines<br/>whether and when a talent node can be activated.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyTalentGridDefinition|Destiny-Definitions-DestinyTalentGridDefinition]]:integer:uint32
     "talentGridHash": 0,
-    // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]][]
+    // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]][]
     "nodes": [
-       // Type: [[Destiny.DestinyTalentNode|Destiny-DestinyTalentNode]]
+       // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]]
         {
             // Type: integer:int32
             "nodeIndex": 0,
             // Type: integer:uint32
             "nodeHash": 0,
-            // Type: [[Destiny.DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
+            // Type: [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
             "state": 0,
             // Type: boolean
             "isActivated": false,
             // Type: integer:int32
             "stepIndex": 0,
-            // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
+            // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
             "materialsToUpgrade": [
-               // Type: [[Destiny.Definitions.DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
+               // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
                 {
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "itemHash": 0,
                     // Type: boolean
                     "deleteOnAction": false,
@@ -72,13 +72,13 @@ gridProgression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | If
             "progressPercent": 0,
             // Type: boolean
             "hidden": false,
-            // Type: [[Destiny.DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
+            // Type: [[DestinyTalentNodeStatBlock|Destiny-DestinyTalentNodeStatBlock]]
             "nodeStatsBlock": {
-                // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+                // Type: [[DestinyStat|Destiny-DestinyStat]][]
                 "currentStepStats": [
-                   // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                   // Type: [[DestinyStat|Destiny-DestinyStat]]
                     {
-                        // Type: integer:uint32
+                        // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                         "statHash": 0,
                         // Type: integer:int32
                         "value": 0,
@@ -86,11 +86,11 @@ gridProgression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | If
                         "maximumValue": 0
                     }
                 ],
-                // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]][]
+                // Type: [[DestinyStat|Destiny-DestinyStat]][]
                 "nextStepStats": [
-                   // Type: [[Destiny.DestinyStat|Destiny-DestinyStat]]
+                   // Type: [[DestinyStat|Destiny-DestinyStat]]
                     {
-                        // Type: integer:uint32
+                        // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
                         "statHash": 0,
                         // Type: integer:int32
                         "value": 0,
@@ -103,9 +103,9 @@ gridProgression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | If
     ],
     // Type: boolean
     "isGridComplete": false,
-    // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
+    // Type: [[DestinyProgression|Destiny-DestinyProgression]]
     "gridProgression": {
-        // Type: integer:uint32
+        // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
         "progressionHash": 0,
         // Type: integer:int32
         "dailyProgress": 0,

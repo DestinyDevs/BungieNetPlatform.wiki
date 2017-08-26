@@ -7,19 +7,45 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activities | [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][] | List of all activities the player has participated in.
+activities | [[DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][] | List of all activities the player has participated in.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
+    // Type: [[DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]][]
     "activities": [
-       // Type: [[Destiny.HistoricalStats.DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
+       // Type: [[DestinyAggregateActivityStats|Destiny-HistoricalStats-DestinyAggregateActivityStats]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
             "activityHash": 0,
-            // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-            "values": {}
+            // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+            "values": {
+                "key": {
+                    // Type: string
+                    "statId": "",
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "basic": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "pga": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "weighted": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    }
+                }
+            }
         }
     ]
 }

@@ -7,15 +7,15 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-destinyMemberships | [[User.UserInfoCard|User-UserInfoCard]][] | this allows you to see destiny memberships that are visible and linked to this account <br/>(regardless of whether or not they have characters on the world server)
-bungieNetUser | [[User.GeneralUser|User-GeneralUser]] | 
+destinyMemberships | [[UserInfoCard|User-UserInfoCard]][] | this allows you to see destiny memberships that are visible and linked to this account <br/>(regardless of whether or not they have characters on the world server)
+bungieNetUser | [[GeneralUser|User-GeneralUser]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[User.UserInfoCard|User-UserInfoCard]][]
+    // Type: [[UserInfoCard|User-UserInfoCard]][]
     "destinyMemberships": [
-       // Type: [[User.UserInfoCard|User-UserInfoCard]]
+       // Type: [[UserInfoCard|User-UserInfoCard]]
         {
             // Type: string
             "supplementalDisplayName": "",
@@ -29,7 +29,7 @@ bungieNetUser | [[User.GeneralUser|User-GeneralUser]] |
             "displayName": ""
         }
     ],
-    // Type: [[User.GeneralUser|User-GeneralUser]]
+    // Type: [[GeneralUser|User-GeneralUser]]
     "bungieNetUser": {
         // Type: integer:int64
         "membershipId": 0,
@@ -57,15 +57,15 @@ bungieNetUser | [[User.GeneralUser|User-GeneralUser]] |
         "lastUpdate": "",
         // Type: integer:int64:nullable
         "legacyPortalUID": 0,
-        // Type: [[User.UserToUserContext|User-UserToUserContext]]
+        // Type: [[UserToUserContext|User-UserToUserContext]]
         "context": {
             // Type: boolean
             "isFollowing": false,
-            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+            // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                 "ignoreFlags": 0
             },
             // Type: string:date-time:nullable

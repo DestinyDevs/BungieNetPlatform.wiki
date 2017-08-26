@@ -8,18 +8,18 @@
 Name | Type | Description
 ---- | ---- | -----------
 tagText | string | 
-ignoreStatus | [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]] | 
+ignoreStatus | [[IgnoreResponse|Ignores-IgnoreResponse]] | 
 
 ## Example
 ```javascript
 {
     // Type: string
     "tagText": "",
-    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+    // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
         "ignoreFlags": 0
     }
 }

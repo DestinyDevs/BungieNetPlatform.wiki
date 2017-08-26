@@ -16,17 +16,17 @@ dateLastPlayed | string:date-time | The last date that the user played Destiny.
 minutesPlayedThisSession | integer:int64 | If the user is currently playing, this is how long they've been playing.
 minutesPlayedTotal | integer:int64 | If this value is 525,600, then they played Destiny for a year.  Or they're a very dedicated Rent fan.<br/>Note that this includes idle time, not just time spent actually in activities shooting things.
 light | integer:int32 | The user's calculated "Light Level".  Light level is an indicator of your power that mostly matters in<br/>the end game, once you've reached the maximum character level: it's a level that's dependent on the average<br/>Attack/Defense power of your items.
-stats | Dictionary<integer:uint32,integer:int32> | Your character's stats, such as Agility, Resilience, etc... *not* historical stats.<br/><br/>You'll have to call a different endpoint for those.
-raceHash | integer:uint32 | Use this hash to look up the character's DestinyRaceDefinition.
-genderHash | integer:uint32 | Use this hash to look up the character's DestinyGenderDefinition.
-classHash | integer:uint32 | Use this hash to look up the character's DestinyClassDefinition.
-raceType | [[Destiny.DestinyRace|Destiny-DestinyRace]] | Mostly for historical purposes at this point, this is an enumeration for the character's race.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
-classType | [[Destiny.DestinyClass|Destiny-DestinyClass]] | Mostly for historical purposes at this point, this is an enumeration for the character's class.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
-genderType | [[Destiny.DestinyGender|Destiny-DestinyGender]] | Mostly for historical purposes at this point, this is an enumeration for the character's Gender.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.  And yeah, it's an enumeration and not a boolean.  Fight me.
+stats | Dictionary&lt;integer:uint32,integer:int32&gt; | Your character's stats, such as Agility, Resilience, etc... *not* historical stats.<br/><br/>You'll have to call a different endpoint for those.
+raceHash | [[DestinyRaceDefinition|Destiny-Definitions-DestinyRaceDefinition]]:integer:uint32 | Use this hash to look up the character's DestinyRaceDefinition.
+genderHash | [[DestinyGenderDefinition|Destiny-Definitions-DestinyGenderDefinition]]:integer:uint32 | Use this hash to look up the character's DestinyGenderDefinition.
+classHash | [[DestinyClassDefinition|Destiny-Definitions-DestinyClassDefinition]]:integer:uint32 | Use this hash to look up the character's DestinyClassDefinition.
+raceType | [[DestinyRace|Destiny-DestinyRace]] | Mostly for historical purposes at this point, this is an enumeration for the character's race.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
+classType | [[DestinyClass|Destiny-DestinyClass]] | Mostly for historical purposes at this point, this is an enumeration for the character's class.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.
+genderType | [[DestinyGender|Destiny-DestinyGender]] | Mostly for historical purposes at this point, this is an enumeration for the character's Gender.<br/><br/>It'll be preferable in the general case to look up the related definition: but for some people this<br/>was too convenient to remove.  And yeah, it's an enumeration and not a boolean.  Fight me.
 emblemPath | string | A shortcut path to the user's currently equipped emblem image.  If you're just showing summary<br/>info for a user, this is more convenient than examining their equipped emblem and looking up the definition.
 emblemBackgroundPath | string | A shortcut path to the user's currently equipped emblem background image.  If you're just showing summary<br/>info for a user, this is more convenient than examining their equipped emblem and looking up the definition.
-emblemHash | integer:uint32 | The hash of the currently equipped emblem for the user.  Can be used to look up the DestinyInventoryItemDefinition.
-levelProgression | [[Destiny.DestinyProgression|Destiny-DestinyProgression]] | The progression that indicates your character's level.  Not their light level, but their<br/>character level: you know, the thing you max out a couple hours in and then ignore for<br/>the sake of light level.
+emblemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash of the currently equipped emblem for the user.  Can be used to look up the DestinyInventoryItemDefinition.
+levelProgression | [[DestinyProgression|Destiny-DestinyProgression]] | The progression that indicates your character's level.  Not their light level, but their<br/>character level: you know, the thing you max out a couple hours in and then ignore for<br/>the sake of light level.
 baseCharacterLevel | integer:int32 | The "base" level of your character, not accounting for any light level.
 percentToNextLevel | number:float | A number between 0 and 100, indicating the whole and fractional % remaining to get to<br/>the next character level.
 
@@ -47,29 +47,31 @@ percentToNextLevel | number:float | A number between 0 and 100, indicating the w
     "minutesPlayedTotal": 0,
     // Type: integer:int32
     "light": 0,
-    // Type: Dictionary<integer:uint32,integer:int32>
-    "stats": {},
-    // Type: integer:uint32
+    // Type: Dictionary&lt;integer:uint32,integer:int32&gt;
+    "stats": {
+        "0": 0
+    },
+    // Type: [[DestinyRaceDefinition|Destiny-Definitions-DestinyRaceDefinition]]:integer:uint32
     "raceHash": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyGenderDefinition|Destiny-Definitions-DestinyGenderDefinition]]:integer:uint32
     "genderHash": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyClassDefinition|Destiny-Definitions-DestinyClassDefinition]]:integer:uint32
     "classHash": 0,
-    // Type: [[Destiny.DestinyRace|Destiny-DestinyRace]]
+    // Type: [[DestinyRace|Destiny-DestinyRace]]
     "raceType": 0,
-    // Type: [[Destiny.DestinyClass|Destiny-DestinyClass]]
+    // Type: [[DestinyClass|Destiny-DestinyClass]]
     "classType": 0,
-    // Type: [[Destiny.DestinyGender|Destiny-DestinyGender]]
+    // Type: [[DestinyGender|Destiny-DestinyGender]]
     "genderType": 0,
     // Type: string
     "emblemPath": "",
     // Type: string
     "emblemBackgroundPath": "",
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "emblemHash": 0,
-    // Type: [[Destiny.DestinyProgression|Destiny-DestinyProgression]]
+    // Type: [[DestinyProgression|Destiny-DestinyProgression]]
     "levelProgression": {
-        // Type: integer:uint32
+        // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
         "progressionHash": 0,
         // Type: integer:int32
         "dailyProgress": 0,

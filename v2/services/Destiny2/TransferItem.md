@@ -20,7 +20,7 @@ None
 ## Example
 ### Request
 POST https://bungie.net/Platform/Destiny2/Actions/Items/TransferItem/
-Schema: [[Destiny.Requests.DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]]
+Schema: [[DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]]
 ```javascript
 {
     // Type: integer:uint32
@@ -35,7 +35,7 @@ Schema: [[Destiny.Requests.DestinyItemTransferRequest|Destiny-Requests-DestinyIt
     "characterId": 0,
     // Type: [[BungieMembershipType|BungieMembershipType]]
     "membershipType": 0,
-    // Type: [[Destiny.Requests.DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]]
+    // Type: [[DestinyItemTransferRequest|Destiny-Requests-DestinyItemTransferRequest]]
 }
 
 ```
@@ -47,7 +47,7 @@ PlatformErrorCode: 200
 {
     // Type: integer:int32
     "Response": 0,
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -55,8 +55,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

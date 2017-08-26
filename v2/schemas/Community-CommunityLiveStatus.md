@@ -10,12 +10,12 @@ Name | Type | Description
 dateStatusUpdated | string:date-time | 
 url | string | 
 partnershipIdentifier | string | 
-partnershipType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | 
+partnershipType | [[PartnershipType|Partnerships-PartnershipType]] | 
 thumbnail | string | 
 thumbnailSmall | string | 
 thumbnailLarge | string | 
 destinyCharacterId | integer:int64 | 
-userInfo | [[User.UserInfoCard|User-UserInfoCard]] | 
+userInfo | [[UserInfoCard|User-UserInfoCard]] | 
 currentActivityHash | integer:uint32 | 
 dateLastPlayed | string:date-time | 
 dateStreamStarted | string:date-time | 
@@ -39,7 +39,7 @@ isSubscribable | boolean |
     "url": "",
     // Type: string
     "partnershipIdentifier": "",
-    // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+    // Type: [[PartnershipType|Partnerships-PartnershipType]]
     "partnershipType": 0,
     // Type: string
     "thumbnail": "",
@@ -49,7 +49,7 @@ isSubscribable | boolean |
     "thumbnailLarge": "",
     // Type: integer:int64
     "destinyCharacterId": 0,
-    // Type: [[User.UserInfoCard|User-UserInfoCard]]
+    // Type: [[UserInfoCard|User-UserInfoCard]]
     "userInfo": {
         // Type: string
         "supplementalDisplayName": "",

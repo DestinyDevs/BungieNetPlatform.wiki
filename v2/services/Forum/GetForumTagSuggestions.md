@@ -24,26 +24,26 @@ partialtag | string | No | The partial tag input to generate suggestions from.
 GET https://bungie.net/Platform/Forum/GetForumTagSuggestions/
 
 ### Response
-Schema: [[List&lt;Tags.Models.Contracts.TagResponse&gt;|List-Tags-Models-Contracts-TagResponse-]]
+Schema: [[TagResponse&gt;|List-Tags-Models-Contracts-TagResponse-]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]][]
+    // Type: [[TagResponse|Tags-Models-Contracts-TagResponse]][]
     "Response": [
-       // Type: [[Tags.Models.Contracts.TagResponse|Tags-Models-Contracts-TagResponse]]
+       // Type: [[TagResponse|Tags-Models-Contracts-TagResponse]]
         {
             // Type: string
             "tagText": "",
-            // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+            // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                 "ignoreFlags": 0
             }
         }
     ],
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -51,8 +51,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

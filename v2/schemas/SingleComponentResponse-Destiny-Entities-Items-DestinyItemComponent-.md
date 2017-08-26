@@ -7,34 +7,34 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
+    // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
     "data": {
-        // Type: integer:uint32
+        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
         "itemHash": 0,
         // Type: integer:int64:nullable
         "itemInstanceId": 0,
         // Type: integer:int32
         "quantity": 0,
-        // Type: [[Destiny.ItemBindStatus|Destiny-ItemBindStatus]]
+        // Type: [[ItemBindStatus|Destiny-ItemBindStatus]]
         "bindStatus": 0,
-        // Type: [[Destiny.ItemLocation|Destiny-ItemLocation]]
+        // Type: [[ItemLocation|Destiny-ItemLocation]]
         "location": 0,
-        // Type: integer:uint32
+        // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
         "bucketHash": 0,
-        // Type: [[Destiny.TransferStatuses|Destiny-TransferStatuses]]
+        // Type: [[TransferStatuses|Destiny-TransferStatuses]]
         "transferStatus": 0,
         // Type: boolean
         "lockable": false,
-        // Type: [[Destiny.ItemState|Destiny-ItemState]]
+        // Type: [[ItemState|Destiny-ItemState]]
         "state": 0
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

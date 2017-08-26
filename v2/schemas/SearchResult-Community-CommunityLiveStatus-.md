@@ -7,19 +7,19 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-results | [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][] | 
+results | [[CommunityLiveStatus|Community-CommunityLiveStatus]][] | 
 totalResults | integer:int32 | 
 hasMore | boolean | 
-query | [[Queries.PagedQuery|Queries-PagedQuery]] | 
+query | [[PagedQuery|Queries-PagedQuery]] | 
 replacementContinuationToken | string | 
 useTotalResults | boolean | If useTotalResults is true, then totalResults represents an accurate count.<br/><br/>If False, it does not, and may be estimated/only the size of the current page.<br/><br/>Either way, you should probably always only trust hasMore.<br/><br/>This is a long-held historical throwback to when we used to do paging with known total results.<br/>Those queries toasted our database, and we were left to hastily alter our endpoints and create backward-<br/>compatible shims, of which useTotalResults is one.
 
 ## Example
 ```javascript
 {
-    // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]][]
+    // Type: [[CommunityLiveStatus|Community-CommunityLiveStatus]][]
     "results": [
-       // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
+       // Type: [[CommunityLiveStatus|Community-CommunityLiveStatus]]
         {
             // Type: string:date-time
             "dateStatusUpdated": "",
@@ -27,7 +27,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "url": "",
             // Type: string
             "partnershipIdentifier": "",
-            // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+            // Type: [[PartnershipType|Partnerships-PartnershipType]]
             "partnershipType": 0,
             // Type: string
             "thumbnail": "",
@@ -37,7 +37,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "thumbnailLarge": "",
             // Type: integer:int64
             "destinyCharacterId": 0,
-            // Type: [[User.UserInfoCard|User-UserInfoCard]]
+            // Type: [[UserInfoCard|User-UserInfoCard]]
             "userInfo": {
                 // Type: string
                 "supplementalDisplayName": "",
@@ -82,7 +82,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
     "totalResults": 0,
     // Type: boolean
     "hasMore": false,
-    // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
+    // Type: [[PagedQuery|Queries-PagedQuery]]
     "query": {
         // Type: integer:int32
         "itemsPerPage": 0,

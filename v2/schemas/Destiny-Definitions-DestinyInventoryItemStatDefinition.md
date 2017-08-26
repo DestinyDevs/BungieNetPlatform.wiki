@@ -12,7 +12,7 @@ be close.  If it's not close, let us know on the Bungie API forums.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-statHash | integer:uint32 | The hash for the DestinyStatDefinition representing this stat.
+statHash | [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32 | The hash for the DestinyStatDefinition representing this stat.
 value | integer:int32 | This value represents the stat value assuming the minimum possible roll<br/>but accounting for any mandatory bonuses that should be applied to the stat on item creation.<br/><br/>In Destiny 1, this was different from the "minimum" value because there were certain conditions<br/>where an item could be theoretically lower level/value than the initial roll.  <br/><br/>In Destiny 2, this is not possible unless Talent Grids begin to be used again for these purposes or some other<br/>system change occurs... thus in practice, value and minimum should be the same in Destiny 2.  Good riddance.
 minimum | integer:int32 | The minimum possible value for this stat that we think the item can roll.
 maximum | integer:int32 | The maximum possible value for this stat that we think the item can roll.
@@ -20,7 +20,7 @@ maximum | integer:int32 | The maximum possible value for this stat that we think
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
     "statHash": 0,
     // Type: integer:int32
     "value": 0,

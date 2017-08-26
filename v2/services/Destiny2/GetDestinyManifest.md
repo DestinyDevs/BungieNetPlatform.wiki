@@ -22,19 +22,19 @@ None
 GET https://bungie.net/Platform/Destiny2/Manifest/
 
 ### Response
-Schema: [[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]]
+Schema: [[DestinyManifest|Destiny-Config-DestinyManifest]]
 PlatformErrorCode: 200
 ```javascript
 {
-    // Type: [[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]]
+    // Type: [[DestinyManifest|Destiny-Config-DestinyManifest]]
     "Response": {
         // Type: string
         "version": "",
         // Type: string
         "mobileAssetContentPath": "",
-        // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
+        // Type: [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
         "mobileGearAssetDataBases": [
-           // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
+           // Type: [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
             {
                 // Type: integer:int32
                 "version": 0,
@@ -42,14 +42,18 @@ PlatformErrorCode: 200
                 "path": ""
             }
         ],
-        // Type: Dictionary<string,string>
-        "mobileWorldContentPaths": {},
+        // Type: Dictionary&lt;string,string&gt;
+        "mobileWorldContentPaths": {
+            "key": ""
+        },
         // Type: string
         "mobileClanBannerDatabasePath": "",
-        // Type: Dictionary<string,string>
-        "mobileGearCDN": {}
+        // Type: Dictionary&lt;string,string&gt;
+        "mobileGearCDN": {
+            "key": ""
+        }
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -57,8 +61,10 @@ PlatformErrorCode: 200
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

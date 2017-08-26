@@ -7,23 +7,23 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Profiles.DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Profiles.DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]]
+    // Type: [[DestinyVendorReceiptsComponent|Destiny-Entities-Profiles-DestinyVendorReceiptsComponent]]
     "data": {
-        // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][]
+        // Type: [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][]
         "receipts": [
-           // Type: [[Destiny.Vendors.DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]]
+           // Type: [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]]
             {
-                // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
+                // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]][]
                 "currencyPaid": [
-                   // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+                   // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                     {
-                        // Type: integer:uint32
+                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                         "itemHash": 0,
                         // Type: integer:int64:nullable
                         "itemInstanceId": 0,
@@ -31,9 +31,9 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
                         "quantity": 0
                     }
                 ],
-                // Type: [[Destiny.DestinyItemQuantity|Destiny-DestinyItemQuantity]]
+                // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 "itemReceived": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                     "itemHash": 0,
                     // Type: integer:int64:nullable
                     "itemInstanceId": 0,
@@ -44,7 +44,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
                 "licenseUnlockHash": 0,
                 // Type: integer:int64
                 "purchasedByCharacterId": 0,
-                // Type: [[Destiny.DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
+                // Type: [[DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
                 "refundPolicy": 0,
                 // Type: integer:int32
                 "sequenceNumber": 0,
@@ -55,7 +55,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             }
         ]
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

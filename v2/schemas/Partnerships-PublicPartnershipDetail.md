@@ -8,7 +8,7 @@ All the partnership info that's fit to expose externally, if we care to do so.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-partnerType | [[Partnerships.PartnershipType|Partnerships-PartnershipType]] | 
+partnerType | [[PartnershipType|Partnerships-PartnershipType]] | 
 identifier | string | 
 name | string | 
 icon | string | 
@@ -16,7 +16,7 @@ icon | string |
 ## Example
 ```javascript
 {
-    // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+    // Type: [[PartnershipType|Partnerships-PartnershipType]]
     "partnerType": 0,
     // Type: string
     "identifier": "",

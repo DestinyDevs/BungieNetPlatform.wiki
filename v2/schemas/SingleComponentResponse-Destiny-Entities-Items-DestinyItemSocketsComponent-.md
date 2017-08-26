@@ -7,19 +7,19 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Items.DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
+    // Type: [[DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]
     "data": {
-        // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
+        // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]][]
         "sockets": [
-           // Type: [[Destiny.Entities.Items.DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
+           // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
             {
-                // Type: integer:uint32:nullable
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32:nullable
                 "plugHash": 0,
                 // Type: boolean
                 "isEnabled": false,
@@ -28,7 +28,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
                    // Type: integer:int32
                     0
                 ],
-                // Type: integer:uint32[]
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
                 "reusablePlugHashes": [
                    // Type: integer:uint32
                     0
@@ -36,7 +36,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             }
         ]
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

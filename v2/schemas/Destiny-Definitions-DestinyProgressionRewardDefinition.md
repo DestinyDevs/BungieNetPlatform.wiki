@@ -14,14 +14,14 @@ at the same time.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-progressionMappingHash | integer:uint32 | The hash identifier of the DestinyProgressionMappingDefinition that contains the progressions<br/>for which experience should be applied.
+progressionMappingHash | [[DestinyProgressionMappingDefinition|Destiny-Definitions-DestinyProgressionMappingDefinition]]:integer:uint32 | The hash identifier of the DestinyProgressionMappingDefinition that contains the progressions<br/>for which experience should be applied.
 amount | integer:int32 | The amount of experience to give to each of the mapped progressions.
 applyThrottles | boolean | If true, the game's internal mechanisms to throttle progression should be applied.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyProgressionMappingDefinition|Destiny-Definitions-DestinyProgressionMappingDefinition]]:integer:uint32
     "progressionMappingHash": 0,
     // Type: integer:int32
     "amount": 0,

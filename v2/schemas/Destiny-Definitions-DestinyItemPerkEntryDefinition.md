@@ -9,14 +9,14 @@ An intrinsic perk on an item, and the requirements for it to be activated.
 Name | Type | Description
 ---- | ---- | -----------
 requirementDisplayString | string | If this perk is not active, this is the string to show for why<br/>it's not providing its benefits.
-perkHash | integer:uint32 | A hash identifier for the DestinySandboxPerkDefinition being provided on the item.
+perkHash | [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32 | A hash identifier for the DestinySandboxPerkDefinition being provided on the item.
 
 ## Example
 ```javascript
 {
     // Type: string
     "requirementDisplayString": "",
-    // Type: integer:uint32
+    // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
     "perkHash": 0
 }
 

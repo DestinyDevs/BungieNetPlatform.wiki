@@ -7,16 +7,42 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activityHash | integer:uint32 | Hash ID that can be looked up in the DestinyActivityTable.
-values | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]> | Collection of stats for the player in this activity.
+activityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32 | Hash ID that can be looked up in the DestinyActivityTable.
+values | Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt; | Collection of stats for the player in this activity.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
     "activityHash": 0,
-    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-    "values": {}
+    // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+    "values": {
+        "key": {
+            // Type: string
+            "statId": "",
+            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+            "basic": {
+                // Type: number:double
+                "value": 0,
+                // Type: string
+                "displayValue": ""
+            },
+            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+            "pga": {
+                // Type: number:double
+                "value": 0,
+                // Type: string
+                "displayValue": ""
+            },
+            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+            "weighted": {
+                // Type: number:double
+                "value": 0,
+                // Type: string
+                "displayValue": ""
+            }
+        }
+    }
 }
 
 ```

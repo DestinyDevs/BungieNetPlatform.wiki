@@ -9,20 +9,20 @@ information about any Objectives and progression tied to this item.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objectives | [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][] | If the item has a hard association with objectives, your progress on them<br/>will be defined here.  <br/><br/>Objectives are our standard way to describe a series of tasks that have to be completed for a reward.
+objectives | [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][] | If the item has a hard association with objectives, your progress on them<br/>will be defined here.  <br/><br/>Objectives are our standard way to describe a series of tasks that have to be completed for a reward.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
+    // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
     "objectives": [
-       // Type: [[Destiny.Quests.DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
+       // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
         {
-            // Type: integer:uint32
+            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
             "objectiveHash": 0,
-            // Type: integer:uint32:nullable
+            // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
             "destinationHash": 0,
-            // Type: integer:uint32:nullable
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
             "activityHash": 0,
             // Type: integer:int32:nullable
             "progress": 0,

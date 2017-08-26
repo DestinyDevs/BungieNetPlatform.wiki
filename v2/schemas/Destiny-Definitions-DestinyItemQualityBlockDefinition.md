@@ -19,7 +19,7 @@ itemLevels | integer:int32[] | The "base" defined level of an item.  This is a l
 qualityLevel | integer:int32 | qualityLevel is used in combination with the item's level to calculate stats like<br/>Attack and Defense.  It plays a role in that calculation, but not nearly as large as<br/>itemLevel does.
 infusionCategoryName | string | The string identifier for this item's "infusability", if any.  <br/><br/>Items that match the same infusionCategoryName are allowed to infuse with each other.
 infusionCategoryHash | integer:uint32 | The hash identifier for the infusion.  It does not map to a Definition entity.
-progressionLevelRequirementHash | integer:uint32 | An item can refer to pre-set level requirements.  They are defined in DestinyProgressionLevelRequirementDefinition,<br/>and you can use this hash to find the appropriate definition.
+progressionLevelRequirementHash | [[DestinyProgressionLevelRequirementDefinition|Destiny-Definitions-Progression-DestinyProgressionLevelRequirementDefinition]]:integer:uint32 | An item can refer to pre-set level requirements.  They are defined in DestinyProgressionLevelRequirementDefinition,<br/>and you can use this hash to find the appropriate definition.
 
 ## Example
 ```javascript
@@ -35,7 +35,7 @@ progressionLevelRequirementHash | integer:uint32 | An item can refer to pre-set 
     "infusionCategoryName": "",
     // Type: integer:uint32
     "infusionCategoryHash": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyProgressionLevelRequirementDefinition|Destiny-Definitions-Progression-DestinyProgressionLevelRequirementDefinition]]:integer:uint32
     "progressionLevelRequirementHash": 0
 }
 

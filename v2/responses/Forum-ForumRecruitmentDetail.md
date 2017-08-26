@@ -7,15 +7,15 @@
 ## Example
 ```javascript
 {
-    // Type: [[Forum.ForumRecruitmentDetail|Forum-ForumRecruitmentDetail]]
+    // Type: [[ForumRecruitmentDetail|Forum-ForumRecruitmentDetail]]
     "Response": {
         // Type: integer:int64
         "topicId": 0,
         // Type: boolean
         "microphoneRequired": false,
-        // Type: [[Forum.ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
+        // Type: [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
         "intensity": 0,
-        // Type: [[Forum.ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
+        // Type: [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
         "tone": 0,
         // Type: boolean
         "approved": false,
@@ -25,9 +25,9 @@
         "playerSlotsTotal": 0,
         // Type: integer:int32
         "playerSlotsRemaining": 0,
-        // Type: [[User.GeneralUser|User-GeneralUser]][]
+        // Type: [[GeneralUser|User-GeneralUser]][]
         "Fireteam": [
-           // Type: [[User.GeneralUser|User-GeneralUser]]
+           // Type: [[GeneralUser|User-GeneralUser]]
             {
                 // Type: integer:int64
                 "membershipId": 0,
@@ -55,15 +55,15 @@
                 "lastUpdate": "",
                 // Type: integer:int64:nullable
                 "legacyPortalUID": 0,
-                // Type: [[User.UserToUserContext|User-UserToUserContext]]
+                // Type: [[UserToUserContext|User-UserToUserContext]]
                 "context": {
                     // Type: boolean
                     "isFollowing": false,
-                    // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+                    // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -109,7 +109,7 @@
             0
         ]
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -117,8 +117,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

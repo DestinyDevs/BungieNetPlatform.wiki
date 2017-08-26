@@ -14,7 +14,7 @@ Name | Type | Description
 about | string | The "About this Milestone" text from the Firehose.
 status | string | The Current Status of the Milestone, as driven by the Firehose.
 tips | string[] | A list of tips, provided by the Firehose.
-itemCategories | [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][] | If DPS has defined items related to this Milestone, they can categorize those items in the Firehose.<br/>That data will then be returned as item categories here.
+itemCategories | [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][] | If DPS has defined items related to this Milestone, they can categorize those items in the Firehose.<br/>That data will then be returned as item categories here.
 
 ## Example
 ```javascript
@@ -28,13 +28,13 @@ itemCategories | [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destin
        // Type: string
         ""
     ],
-    // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
+    // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]][]
     "itemCategories": [
-       // Type: [[Destiny.Milestones.DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
+       // Type: [[DestinyMilestoneContentItemCategory|Destiny-Milestones-DestinyMilestoneContentItemCategory]]
         {
             // Type: string
             "title": "",
-            // Type: integer:uint32[]
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
             "itemHashes": [
                // Type: integer:uint32
                 0

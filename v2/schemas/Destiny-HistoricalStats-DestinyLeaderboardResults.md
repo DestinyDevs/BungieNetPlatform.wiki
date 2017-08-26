@@ -2,7 +2,7 @@
 
 ## Info
 
-* **Type:** Dictionary<string,Dictionary<string,[[Destiny.HistoricalStats.DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]>>
+* **Type:** Dictionary&lt;string,Dictionary&lt;string,[[DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]&gt;&gt;
 
 ## Properties
 Name | Type | Description
@@ -16,7 +16,10 @@ focusCharacterId | integer:int64:nullable | Indicate the character ID of the cha
     // Type: integer:int64:nullable
     "focusMembershipId": 0,
     // Type: integer:int64:nullable
-    "focusCharacterId": 0
+    "focusCharacterId": 0,
+    "key": {
+        "key": null
+    }
 }
 
 ```

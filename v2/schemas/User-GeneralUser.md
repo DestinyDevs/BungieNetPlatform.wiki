@@ -20,7 +20,7 @@ about | string |
 firstAccess | string:date-time:nullable | 
 lastUpdate | string:date-time:nullable | 
 legacyPortalUID | integer:int64:nullable | 
-context | [[User.UserToUserContext|User-UserToUserContext]] | 
+context | [[UserToUserContext|User-UserToUserContext]] | 
 psnDisplayName | string | 
 xboxDisplayName | string | 
 fbDisplayName | string | 
@@ -67,15 +67,15 @@ blizzardDisplayName | string |
     "lastUpdate": "",
     // Type: integer:int64:nullable
     "legacyPortalUID": 0,
-    // Type: [[User.UserToUserContext|User-UserToUserContext]]
+    // Type: [[UserToUserContext|User-UserToUserContext]]
     "context": {
         // Type: boolean
         "isFollowing": false,
-        // Type: [[Ignores.IgnoreResponse|Ignores-IgnoreResponse]]
+        // Type: [[IgnoreResponse|Ignores-IgnoreResponse]]
         "ignoreStatus": {
             // Type: boolean
             "isIgnored": false,
-            // Type: [[Ignores.IgnoreStatus|Ignores-IgnoreStatus]]
+            // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
             "ignoreFlags": 0
         },
         // Type: string:date-time:nullable

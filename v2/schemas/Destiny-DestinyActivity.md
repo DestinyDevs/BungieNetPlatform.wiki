@@ -13,7 +13,7 @@ picture of the Activity.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-activityHash | integer:uint32 | The hash identifier of the Activity.  Use this to look up the DestinyActivityDefinition of the activity.
+activityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32 | The hash identifier of the Activity.  Use this to look up the DestinyActivityDefinition of the activity.
 isNew | boolean | If true, then the activity should have a "new" indicator in the Director UI.
 canLead | boolean | If true, the user is allowed to lead a Fireteam into this activity.
 canJoin | boolean | If true, the user is allowed to join with another Fireteam in this activity.
@@ -21,12 +21,12 @@ isCompleted | boolean | If true, we both have the ability to know that the user 
 isVisible | boolean | If true, the user should be able to see this activity.
 displayLevel | integer:int32:nullable | The difficulty level of the activity, if applicable.
 recommendedLight | integer:int32:nullable | The recommended light level for the activity, if applicable.
-difficultyTier | [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]] | A DestinyActivityDifficultyTier enum value indicating the difficulty of the activity.
+difficultyTier | [[DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]] | A DestinyActivityDifficultyTier enum value indicating the difficulty of the activity.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
     "activityHash": 0,
     // Type: boolean
     "isNew": false,
@@ -42,7 +42,7 @@ difficultyTier | [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivity
     "displayLevel": 0,
     // Type: integer:int32:nullable
     "recommendedLight": 0,
-    // Type: [[Destiny.DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
+    // Type: [[DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
     "difficultyTier": 0
 }
 

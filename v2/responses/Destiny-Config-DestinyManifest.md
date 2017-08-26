@@ -8,15 +8,15 @@ DestinyManifest is the external-facing contract for just the properties needed b
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Config.DestinyManifest|Destiny-Config-DestinyManifest]]
+    // Type: [[DestinyManifest|Destiny-Config-DestinyManifest]]
     "Response": {
         // Type: string
         "version": "",
         // Type: string
         "mobileAssetContentPath": "",
-        // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
+        // Type: [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]][]
         "mobileGearAssetDataBases": [
-           // Type: [[Destiny.Config.GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
+           // Type: [[GearAssetDataBaseDefinition|Destiny-Config-GearAssetDataBaseDefinition]]
             {
                 // Type: integer:int32
                 "version": 0,
@@ -24,14 +24,18 @@ DestinyManifest is the external-facing contract for just the properties needed b
                 "path": ""
             }
         ],
-        // Type: Dictionary<string,string>
-        "mobileWorldContentPaths": {},
+        // Type: Dictionary&lt;string,string&gt;
+        "mobileWorldContentPaths": {
+            "key": ""
+        },
         // Type: string
         "mobileClanBannerDatabasePath": "",
-        // Type: Dictionary<string,string>
-        "mobileGearCDN": {}
+        // Type: Dictionary&lt;string,string&gt;
+        "mobileGearCDN": {
+            "key": ""
+        }
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -39,8 +43,10 @@ DestinyManifest is the external-facing contract for just the properties needed b
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

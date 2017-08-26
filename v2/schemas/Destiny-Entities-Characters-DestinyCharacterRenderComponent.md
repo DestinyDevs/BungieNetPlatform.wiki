@@ -13,16 +13,16 @@ be warned: the rabbit hole goes pretty deep.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-customDyes | [[Destiny.DyeReference|Destiny-DyeReference]][] | Custom dyes, calculated by iterating over the character's equipped items.<br/>Useful for pre-fetching all of the dye data needed from our server.
-customization | [[Destiny.Character.DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]] | This is actually something that Spasm.js *doesn't* do right now, and that we don't return assets for yet.<br/>This is the data about what character customization options you picked.  You can combine this with<br/>DestinyCharacterCustomizationOptionDefinition to show some cool info, and hopefully someday to actually<br/>render a user's face in 3D.  We'll see if we ever end up with time for that.
-peerView | [[Destiny.Character.DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]] | A minimal view of:<br/><br/>- Equipped items<br/><br/>- The rendering-related custom options on those equipped items<br/><br/>Combined, that should be enough to render all of the items on the equipped character.
+customDyes | [[DyeReference|Destiny-DyeReference]][] | Custom dyes, calculated by iterating over the character's equipped items.<br/>Useful for pre-fetching all of the dye data needed from our server.
+customization | [[DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]] | This is actually something that Spasm.js *doesn't* do right now, and that we don't return assets for yet.<br/>This is the data about what character customization options you picked.  You can combine this with<br/>DestinyCharacterCustomizationOptionDefinition to show some cool info, and hopefully someday to actually<br/>render a user's face in 3D.  We'll see if we ever end up with time for that.
+peerView | [[DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]] | A minimal view of:<br/><br/>- Equipped items<br/><br/>- The rendering-related custom options on those equipped items<br/><br/>Combined, that should be enough to render all of the items on the equipped character.
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
+    // Type: [[DyeReference|Destiny-DyeReference]][]
     "customDyes": [
-       // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
+       // Type: [[DyeReference|Destiny-DyeReference]]
         {
             // Type: integer:uint32
             "channelHash": 0,
@@ -30,7 +30,7 @@ peerView | [[Destiny.Character.DestinyCharacterPeerView|Destiny-Character-Destin
             "dyeHash": 0
         }
     ],
-    // Type: [[Destiny.Character.DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]]
+    // Type: [[DestinyCharacterCustomization|Destiny-Character-DestinyCharacterCustomization]]
     "customization": {
         // Type: integer:uint32
         "personality": 0,
@@ -63,17 +63,17 @@ peerView | [[Destiny.Character.DestinyCharacterPeerView|Destiny-Character-Destin
         // Type: integer:int32
         "decalIndex": 0
     },
-    // Type: [[Destiny.Character.DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]]
+    // Type: [[DestinyCharacterPeerView|Destiny-Character-DestinyCharacterPeerView]]
     "peerView": {
-        // Type: [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][]
+        // Type: [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][]
         "equipment": [
-           // Type: [[Destiny.Character.DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
+           // Type: [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
             {
-                // Type: integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
                 "itemHash": 0,
-                // Type: [[Destiny.DyeReference|Destiny-DyeReference]][]
+                // Type: [[DyeReference|Destiny-DyeReference]][]
                 "dyes": [
-                   // Type: [[Destiny.DyeReference|Destiny-DyeReference]]
+                   // Type: [[DyeReference|Destiny-DyeReference]]
                     {
                         // Type: integer:uint32
                         "channelHash": 0,

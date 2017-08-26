@@ -10,7 +10,7 @@ perform an action.
 Name | Type | Description
 ---- | ---- | -----------
 count | integer:int32 | The minimum quantity of the item you have to have.
-itemHash | integer:uint32 | The hash identifier of the item you need to have.  Use it to look up the DestinyInventoryItemDefinition for more info.
+itemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash identifier of the item you need to have.  Use it to look up the DestinyInventoryItemDefinition for more info.
 deleteOnAction | boolean | If true, the item/quantity will be deleted from your inventory when the action is performed.  Otherwise,<br/>you'll retain these required items after the action is complete.
 
 ## Example
@@ -18,7 +18,7 @@ deleteOnAction | boolean | If true, the item/quantity will be deleted from your 
 {
     // Type: integer:int32
     "count": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
     "itemHash": 0,
     // Type: boolean
     "deleteOnAction": false

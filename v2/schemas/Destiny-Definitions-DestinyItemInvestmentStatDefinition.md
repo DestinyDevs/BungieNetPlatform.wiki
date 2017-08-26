@@ -14,13 +14,13 @@ can do something useful or interesting with the pre-processed statistics.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-statTypeHash | integer:uint32 | The hash identifier for the DestinyStatDefinition defining this stat.
+statTypeHash | [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32 | The hash identifier for the DestinyStatDefinition defining this stat.
 value | integer:int32 | The raw "Investment" value for the stat, before transformations are performed<br/>to turn this raw stat into stats that are displayed in the game UI.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
     "statTypeHash": 0,
     // Type: integer:int32
     "value": 0

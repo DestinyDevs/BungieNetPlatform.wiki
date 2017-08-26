@@ -12,16 +12,23 @@ a relationship between a conceptual Activity and its difficulty levels and varia
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-conceptualActivityHash | integer:uint32 | The "Conceptual" activity hash.  Basically, we picked the lowest level activity<br/>and are treating it as the canonical definition of the activity for rendering purposes.<br/><br/>If you care about the specific difficulty modes and variations, use the activities under<br/>"Variants".
-variants | Dictionary<integer:uint32,[[Destiny.Definitions.Milestones.DestinyMilestoneActivityVariantDefinition|Destiny-Definitions-Milestones-DestinyMilestoneActivityVariantDefinition]]> | A milestone-referenced activity can have many variants, such as Tiers or alternative modes of play.<br/><br/>Even if there is only a single variant, the details for these are represented within as a variant definition.<br/><br/>It is assumed that, if this DestinyMilestoneActivityDefinition is active, then all variants should be active.<br/><br/>If a Milestone could ever split the variants' active status conditionally, they should all have their own <br/>DestinyMilestoneActivityDefinition instead!  The potential duplication will be worth it for the obviousness of processing<br/>and use.
+conceptualActivityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32 | The "Conceptual" activity hash.  Basically, we picked the lowest level activity<br/>and are treating it as the canonical definition of the activity for rendering purposes.<br/><br/>If you care about the specific difficulty modes and variations, use the activities under<br/>"Variants".
+variants | Dictionary&lt;[[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32,[[DestinyMilestoneActivityVariantDefinition|Destiny-Definitions-Milestones-DestinyMilestoneActivityVariantDefinition]]&gt; | A milestone-referenced activity can have many variants, such as Tiers or alternative modes of play.<br/><br/>Even if there is only a single variant, the details for these are represented within as a variant definition.<br/><br/>It is assumed that, if this DestinyMilestoneActivityDefinition is active, then all variants should be active.<br/><br/>If a Milestone could ever split the variants' active status conditionally, they should all have their own <br/>DestinyMilestoneActivityDefinition instead!  The potential duplication will be worth it for the obviousness of processing<br/>and use.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
     "conceptualActivityHash": 0,
-    // Type: Dictionary<integer:uint32,[[Destiny.Definitions.Milestones.DestinyMilestoneActivityVariantDefinition|Destiny-Definitions-Milestones-DestinyMilestoneActivityVariantDefinition]]>
-    "variants": {}
+    // Type: Dictionary&lt;[[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32,[[DestinyMilestoneActivityVariantDefinition|Destiny-Definitions-Milestones-DestinyMilestoneActivityVariantDefinition]]&gt;
+    "variants": {
+        "0": {
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+            "activityHash": 0,
+            // Type: integer:int32
+            "order": 0
+        }
+    }
 }
 
 ```

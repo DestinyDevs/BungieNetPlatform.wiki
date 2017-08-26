@@ -9,20 +9,20 @@ Combine with DestinyObjectiveDefinition static data for display purposes.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objectiveHash | integer:uint32 | The unique identifier of the Objective being referred to.  Use to look up the DestinyObjectiveDefinition in static data.
-destinationHash | integer:uint32:nullable | If the Objective has a Destination associated with it, this is the unique identifier of the Destination being referred to.<br/>Use to look up the DestinyDestinationDefinition in static data.<br/>This will give localized data about *where* in the universe the objective should be achieved.
-activityHash | integer:uint32:nullable | If the Objective has an Activity associated with it, this is the unique identifier of the Activity being referred to.<br/>Use to look up the DestinyActivityDefinition in static data.<br/>This will give localized data about *what* you should be playing for the objective to be achieved.
+objectiveHash | [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32 | The unique identifier of the Objective being referred to.  Use to look up the DestinyObjectiveDefinition in static data.
+destinationHash | [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable | If the Objective has a Destination associated with it, this is the unique identifier of the Destination being referred to.<br/>Use to look up the DestinyDestinationDefinition in static data.<br/>This will give localized data about *where* in the universe the objective should be achieved.
+activityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable | If the Objective has an Activity associated with it, this is the unique identifier of the Activity being referred to.<br/>Use to look up the DestinyActivityDefinition in static data.<br/>This will give localized data about *what* you should be playing for the objective to be achieved.
 progress | integer:int32:nullable | If progress has been made, and the progress can be measured numerically, this will be the value of that progress.<br/>You can compare it to the DestinyObjectiveDefinition.completionValue property for current vs. upper bounds,<br/>and use DestinyObjectiveDefinition.valueStyle to determine how this should be rendered.<br/>Note that progress, in Destiny 2, need not be a literal numeric progression.  It could be one of a number of<br/>possible values, even a Timestamp.  Always examine DestinyObjectiveDefinition.valueStyle before rendering<br/>progress.
 complete | boolean | Whether or not the Objective is completed.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
     "objectiveHash": 0,
-    // Type: integer:uint32:nullable
+    // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
     "destinationHash": 0,
-    // Type: integer:uint32:nullable
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
     "activityHash": 0,
     // Type: integer:int32:nullable
     "progress": 0,

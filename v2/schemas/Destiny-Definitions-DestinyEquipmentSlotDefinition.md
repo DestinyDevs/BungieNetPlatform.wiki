@@ -17,9 +17,9 @@ all inventory buckets must have Equipment Slots.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
 equipmentCategoryHash | integer:uint32 | These technically point to "Equipment Category Definitions".  But don't get excited.  There's<br/>nothing of significant value in those definitions, so I didn't bother to expose them.  You can use the<br/>hash here to group equipment slots by common functionality, which serves the same purpose as if we had<br/>the Equipment Category definitions exposed.
-bucketTypeHash | integer:uint32 | The inventory bucket that owns this equipment slot.
+bucketTypeHash | [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32 | The inventory bucket that owns this equipment slot.
 applyCustomArtDyes | boolean | If True, equipped items should have their custom art dyes applied when rendering the item.<br/>Otherwise, custom art dyes on an item should be ignored if the item is equipped in this slot.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
@@ -28,7 +28,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -41,7 +41,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     },
     // Type: integer:uint32
     "equipmentCategoryHash": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
     "bucketTypeHash": 0,
     // Type: boolean
     "applyCustomArtDyes": false,

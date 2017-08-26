@@ -14,14 +14,14 @@ but only one is active for the week.
 Name | Type | Description
 ---- | ---- | -----------
 nodeActivityId | integer:uint32 | An identifier for this node activity.  It is only guaranteed to be unique within the Activity Graph.
-activityHash | integer:uint32 | The activity that will be activated if the user clicks on this node.  Controls all activity-related<br/>information displayed on the node if it is active (the text shown in the tooltip etc)
+activityHash | [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32 | The activity that will be activated if the user clicks on this node.  Controls all activity-related<br/>information displayed on the node if it is active (the text shown in the tooltip etc)
 
 ## Example
 ```javascript
 {
     // Type: integer:uint32
     "nodeActivityId": 0,
-    // Type: integer:uint32
+    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
     "activityHash": 0
 }
 

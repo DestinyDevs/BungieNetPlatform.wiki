@@ -3,6 +3,16 @@ This page will cover automated updates to the Wiki as well as changes to the [Gi
 
 ***
 
+## August 26, 2017
+The one that became official.
+
+The two main pages you will want to look at are [[Components]] and [[Endpoints]]. Example response objects may not be accurate so treat them as a work in progress until it can be determined whether they are being generated properly.
+
+Since there's a bit of a changeover involved with upgrading my scripts to work with the new OpenAPI spec in the official docs, I haven't yet got diff changes working again.
+At the moment, the only endpoints included are the ones available in the official specification. This also means legacy endpoints will be missing until I get round to updating them to the new format.
+
+TODO: Add details on what has changed since the changeover on August 23.
+
 ## June 29, 2017
 The one that prepares for the migration.
 

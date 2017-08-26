@@ -8,12 +8,12 @@ Represents a reference to a Challenge, which for now is just an Objective.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-objectiveHash | integer:uint32 | The hash for the Objective that matches this challenge.  Use it to look up the DestinyObjectiveDefinition.
+objectiveHash | [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32 | The hash for the Objective that matches this challenge.  Use it to look up the DestinyObjectiveDefinition.
 
 ## Example
 ```javascript
 {
-    // Type: integer:uint32
+    // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
     "objectiveHash": 0
 }
 

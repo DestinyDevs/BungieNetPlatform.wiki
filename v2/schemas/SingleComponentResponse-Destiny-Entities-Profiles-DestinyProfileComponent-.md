@@ -7,15 +7,15 @@
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-data | [[Destiny.Entities.Profiles.DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]] | 
-privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+data | [[DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Entities.Profiles.DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]]
+    // Type: [[DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]]
     "data": {
-        // Type: [[User.UserInfoCard|User-UserInfoCard]]
+        // Type: [[UserInfoCard|User-UserInfoCard]]
         "userInfo": {
             // Type: string
             "supplementalDisplayName": "",
@@ -30,7 +30,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
         },
         // Type: string:date-time
         "dateLastPlayed": "",
-        // Type: [[Destiny.DestinyGameVersions|Destiny-DestinyGameVersions]]
+        // Type: [[DestinyGameVersions|Destiny-DestinyGameVersions]]
         "versionsOwned": 0,
         // Type: integer:int64[]
         "characterIds": [
@@ -38,7 +38,7 @@ privacy | [[Components.ComponentPrivacySetting|Components-ComponentPrivacySettin
             0
         ]
     },
-    // Type: [[Components.ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
     "privacy": 0
 }
 

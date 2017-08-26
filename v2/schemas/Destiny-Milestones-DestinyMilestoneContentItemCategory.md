@@ -11,14 +11,14 @@ generated rewards.
 Name | Type | Description
 ---- | ---- | -----------
 title | string | 
-itemHashes | integer:uint32[] | 
+itemHashes | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[] | 
 
 ## Example
 ```javascript
 {
     // Type: string
     "title": "",
-    // Type: integer:uint32[]
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
     "itemHashes": [
        // Type: integer:uint32
         0

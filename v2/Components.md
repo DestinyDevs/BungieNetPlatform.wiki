@@ -342,18 +342,18 @@ Name | Type | Description
 [[Destiny.HistoricalStats.DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyPostGameCarnageReportTeamEntry]] | object | 
 [[Destiny.HistoricalStats.Definitions.DestinyHistoricalStatsDefinition|Destiny-HistoricalStats-Definitions-DestinyHistoricalStatsDefinition]] | object | 
 [[Destiny.HistoricalStats.Definitions.DestinyStatsGroupType|Destiny-HistoricalStats-Definitions-DestinyStatsGroupType]] | integer:int32 | 
-[[Destiny.HistoricalStats.Definitions.PeriodType&#91;&#93;|Destiny-HistoricalStats-Definitions-PeriodType--]] | [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][] | 
-[[Destiny.HistoricalStats.Definitions.DestinyActivityModeType&#91;&#93;|Destiny-HistoricalStats-Definitions-DestinyActivityModeType--]] | [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | 
+[[Destiny.HistoricalStats.Definitions.PeriodType&#91;&#93;|Destiny-HistoricalStats-Definitions-PeriodType--]] | [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][] | 
+[[Destiny.HistoricalStats.Definitions.DestinyActivityModeType&#91;&#93;|Destiny-HistoricalStats-Definitions-DestinyActivityModeType--]] | [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][] | 
 [[Destiny.HistoricalStats.Definitions.DestinyStatsCategoryType|Destiny-HistoricalStats-Definitions-DestinyStatsCategoryType]] | integer:int32 | 
 [[Destiny.HistoricalStats.Definitions.UnitType|Destiny-HistoricalStats-Definitions-UnitType]] | integer:int32 | 
 [[Destiny.HistoricalStats.Definitions.DestinyStatsMergeMethod|Destiny-HistoricalStats-Definitions-DestinyStatsMergeMethod]] | integer:int32 | 
-[[Destiny.HistoricalStats.DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]] | Dictionary<string,Dictionary<string,[[Destiny.HistoricalStats.DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]>> | 
+[[Destiny.HistoricalStats.DestinyLeaderboardResults|Destiny-HistoricalStats-DestinyLeaderboardResults]] | Dictionary&lt;string,Dictionary&lt;string,[[DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]&gt;&gt; | 
 [[Destiny.HistoricalStats.DestinyClanAggregateStat|Destiny-HistoricalStats-DestinyClanAggregateStat]] | object | 
 [[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]] | object | The results of a search for Destiny content.  This will be improved on over time, (truncated)
 [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]] | object | An individual Destiny Entity returned from the entity search.
 [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | object | 
 [[Destiny.HistoricalStats.Definitions.PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]] | integer:int32 | 
-[[Destiny.HistoricalStats.DestinyHistoricalStatsResults|Destiny-HistoricalStats-DestinyHistoricalStatsResults]] | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]> | 
+[[Destiny.HistoricalStats.DestinyHistoricalStatsResults|Destiny-HistoricalStats-DestinyHistoricalStatsResults]] | Dictionary&lt;string,[[DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]&gt; | 
 [[Destiny.HistoricalStats.DestinyHistoricalStatsAccountResult|Destiny-HistoricalStats-DestinyHistoricalStatsAccountResult]] | object | 
 [[Destiny.HistoricalStats.DestinyHistoricalStatsWithMerged|Destiny-HistoricalStats-DestinyHistoricalStatsWithMerged]] | object | 
 [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]] | object | 

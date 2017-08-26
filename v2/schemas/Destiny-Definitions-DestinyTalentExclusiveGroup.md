@@ -11,7 +11,7 @@ within the group, many nodes can be activated.  But the act of activating any no
 Name | Type | Description
 ---- | ---- | -----------
 groupHash | integer:uint32 | The identifier for this exclusive group.  Only guaranteed unique within the talent grid, not globally.
-loreHash | integer:uint32:nullable | If this group has an associated piece of lore to show next to it, this will be the identifier for that DestinyLoreDefinition.
+loreHash | [[DestinyLoreDefinition|Destiny-Definitions-Lore-DestinyLoreDefinition]]:integer:uint32:nullable | If this group has an associated piece of lore to show next to it, this will be the identifier for that DestinyLoreDefinition.
 nodeHashes | integer:uint32[] | A quick reference of the talent nodes that are part of this group, by their Talent Node hashes.<br/>(See DestinyTalentNodeDefinition.nodeHash)
 opposingGroupHashes | integer:uint32[] | A quick reference of Groups whose nodes will be deactivated if any node in this group is activated.
 opposingNodeHashes | integer:uint32[] | A quick reference of Nodes that will be deactivated if any node in this group is activated, by<br/>their Talent Node hashes. (See DestinyTalentNodeDefinition.nodeHash)
@@ -21,7 +21,7 @@ opposingNodeHashes | integer:uint32[] | A quick reference of Nodes that will be 
 {
     // Type: integer:uint32
     "groupHash": 0,
-    // Type: integer:uint32:nullable
+    // Type: [[DestinyLoreDefinition|Destiny-Definitions-Lore-DestinyLoreDefinition]]:integer:uint32:nullable
     "loreHash": 0,
     // Type: integer:uint32[]
     "nodeHashes": [

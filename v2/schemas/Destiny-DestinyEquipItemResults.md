@@ -8,18 +8,18 @@ The results of a bulk Equipping operation performed through the Destiny API.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-equipResults | [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][] | 
+equipResults | [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][] | 
 
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
+    // Type: [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]][]
     "equipResults": [
-       // Type: [[Destiny.DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
+       // Type: [[DestinyEquipItemResult|Destiny-DestinyEquipItemResult]]
         {
             // Type: integer:int64
             "itemInstanceId": 0,
-            // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+            // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
             "equipStatus": 0
         }
     ]

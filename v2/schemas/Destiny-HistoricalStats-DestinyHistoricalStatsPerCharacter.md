@@ -9,8 +9,8 @@ Name | Type | Description
 ---- | ---- | -----------
 characterId | integer:int64 | 
 deleted | boolean | 
-results | Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]> | 
-merged | [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]] | 
+results | Dictionary&lt;string,[[DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]&gt; | 
+merged | [[DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]] | 
 
 ## Example
 ```javascript
@@ -19,62 +19,431 @@ merged | [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-Histor
     "characterId": 0,
     // Type: boolean
     "deleted": false,
-    // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]>
-    "results": {},
-    // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]
+    // Type: Dictionary&lt;string,[[DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]&gt;
+    "results": {
+        "key": {
+            // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+            "allTime": {
+                "key": {
+                    // Type: string
+                    "statId": "",
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "basic": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "pga": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "weighted": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    }
+                }
+            },
+            // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+            "allTimeTier1": {
+                "key": {
+                    // Type: string
+                    "statId": "",
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "basic": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "pga": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "weighted": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    }
+                }
+            },
+            // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+            "allTimeTier2": {
+                "key": {
+                    // Type: string
+                    "statId": "",
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "basic": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "pga": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "weighted": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    }
+                }
+            },
+            // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+            "allTimeTier3": {
+                "key": {
+                    // Type: string
+                    "statId": "",
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "basic": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "pga": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    },
+                    // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                    "weighted": {
+                        // Type: number:double
+                        "value": 0,
+                        // Type: string
+                        "displayValue": ""
+                    }
+                }
+            },
+            // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
+            "daily": [
+               // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
+                {
+                    // Type: string:date-time
+                    "period": "",
+                    // Type: [[DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
+                    "activityDetails": {
+                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                        "referenceId": 0,
+                        // Type: integer:int64
+                        "instanceId": 0,
+                        // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+                        "mode": 0,
+                        // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:integer:uint32
+                        "activityTypeHashOverride": 0,
+                        // Type: boolean
+                        "isPrivate": false
+                    },
+                    // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+                    "values": {
+                        "key": {
+                            // Type: string
+                            "statId": "",
+                            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                            "basic": {
+                                // Type: number:double
+                                "value": 0,
+                                // Type: string
+                                "displayValue": ""
+                            },
+                            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                            "pga": {
+                                // Type: number:double
+                                "value": 0,
+                                // Type: string
+                                "displayValue": ""
+                            },
+                            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                            "weighted": {
+                                // Type: number:double
+                                "value": 0,
+                                // Type: string
+                                "displayValue": ""
+                            }
+                        }
+                    }
+                }
+            ],
+            // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
+            "monthly": [
+               // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
+                {
+                    // Type: string:date-time
+                    "period": "",
+                    // Type: [[DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
+                    "activityDetails": {
+                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                        "referenceId": 0,
+                        // Type: integer:int64
+                        "instanceId": 0,
+                        // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+                        "mode": 0,
+                        // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:integer:uint32
+                        "activityTypeHashOverride": 0,
+                        // Type: boolean
+                        "isPrivate": false
+                    },
+                    // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+                    "values": {
+                        "key": {
+                            // Type: string
+                            "statId": "",
+                            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                            "basic": {
+                                // Type: number:double
+                                "value": 0,
+                                // Type: string
+                                "displayValue": ""
+                            },
+                            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                            "pga": {
+                                // Type: number:double
+                                "value": 0,
+                                // Type: string
+                                "displayValue": ""
+                            },
+                            // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                            "weighted": {
+                                // Type: number:double
+                                "value": 0,
+                                // Type: string
+                                "displayValue": ""
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    // Type: [[DestinyHistoricalStatsByPeriod|Destiny-HistoricalStats-DestinyHistoricalStatsByPeriod]]
     "merged": {
-        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-        "allTime": {},
-        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-        "allTimeTier1": {},
-        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-        "allTimeTier2": {},
-        // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-        "allTimeTier3": {},
-        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
+        // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+        "allTime": {
+            "key": {
+                // Type: string
+                "statId": "",
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "basic": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "pga": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "weighted": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                }
+            }
+        },
+        // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+        "allTimeTier1": {
+            "key": {
+                // Type: string
+                "statId": "",
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "basic": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "pga": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "weighted": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                }
+            }
+        },
+        // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+        "allTimeTier2": {
+            "key": {
+                // Type: string
+                "statId": "",
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "basic": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "pga": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "weighted": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                }
+            }
+        },
+        // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+        "allTimeTier3": {
+            "key": {
+                // Type: string
+                "statId": "",
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "basic": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "pga": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                },
+                // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                "weighted": {
+                    // Type: number:double
+                    "value": 0,
+                    // Type: string
+                    "displayValue": ""
+                }
+            }
+        },
+        // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
         "daily": [
-           // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
+           // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
             {
                 // Type: string:date-time
                 "period": "",
-                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
+                // Type: [[DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                 "activityDetails": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                     "referenceId": 0,
                     // Type: integer:int64
                     "instanceId": 0,
-                    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+                    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                     "mode": 0,
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:integer:uint32
                     "activityTypeHashOverride": 0,
                     // Type: boolean
                     "isPrivate": false
                 },
-                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-                "values": {}
+                // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+                "values": {
+                    "key": {
+                        // Type: string
+                        "statId": "",
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "basic": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "pga": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "weighted": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        }
+                    }
+                }
             }
         ],
-        // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
+        // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]][]
         "monthly": [
-           // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
+           // Type: [[DestinyHistoricalStatsPeriodGroup|Destiny-HistoricalStats-DestinyHistoricalStatsPeriodGroup]]
             {
                 // Type: string:date-time
                 "period": "",
-                // Type: [[Destiny.HistoricalStats.DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
+                // Type: [[DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
                 "activityDetails": {
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
                     "referenceId": 0,
                     // Type: integer:int64
                     "instanceId": 0,
-                    // Type: [[Destiny.HistoricalStats.Definitions.DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+                    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
                     "mode": 0,
-                    // Type: integer:uint32
+                    // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:integer:uint32
                     "activityTypeHashOverride": 0,
                     // Type: boolean
                     "isPrivate": false
                 },
-                // Type: Dictionary<string,[[Destiny.HistoricalStats.DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]>
-                "values": {}
+                // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
+                "values": {
+                    "key": {
+                        // Type: string
+                        "statId": "",
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "basic": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "pga": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        },
+                        // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
+                        "weighted": {
+                            // Type: number:double
+                            "value": 0,
+                            // Type: string
+                            "displayValue": ""
+                        }
+                    }
+                }
             }
         ]
     }

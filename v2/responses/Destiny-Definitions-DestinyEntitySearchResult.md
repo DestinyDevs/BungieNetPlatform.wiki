@@ -9,24 +9,24 @@ I've been doing some experimenting to see what might be useful.
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Definitions.DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
+    // Type: [[DestinyEntitySearchResult|Destiny-Definitions-DestinyEntitySearchResult]]
     "Response": {
         // Type: string[]
         "suggestedWords": [
            // Type: string
             ""
         ],
-        // Type: [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
+        // Type: [[DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
         "results": {
-            // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
+            // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
             "results": [
-               // Type: [[Destiny.Definitions.DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
+               // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
                 {
                     // Type: integer:uint32
                     "hash": 0,
                     // Type: string
                     "entityType": "",
-                    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+                    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
                     "displayProperties": {
                         // Type: string
                         "description": "",
@@ -45,7 +45,7 @@ I've been doing some experimenting to see what might be useful.
             "totalResults": 0,
             // Type: boolean
             "hasMore": false,
-            // Type: [[Queries.PagedQuery|Queries-PagedQuery]]
+            // Type: [[PagedQuery|Queries-PagedQuery]]
             "query": {
                 // Type: integer:int32
                 "itemsPerPage": 0,
@@ -60,7 +60,7 @@ I've been doing some experimenting to see what might be useful.
             "useTotalResults": false
         }
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -68,8 +68,10 @@ I've been doing some experimenting to see what might be useful.
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 

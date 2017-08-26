@@ -10,9 +10,9 @@ of these Species.  Players will choose one for their character.
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
-raceType | [[Destiny.DestinyRace|Destiny-DestinyRace]] | An enumeration defining the existing, known Races/Species for player characters.  This value<br/>will be the enum value matching this definition.
-genderedRaceNames | Dictionary<[[Destiny.DestinyGender|Destiny-DestinyGender]],string> | A localized string referring to the singular form of the Race's name when referred to in gendered form.<br/>Keyed by the DestinyGender.
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+raceType | [[DestinyRace|Destiny-DestinyRace]] | An enumeration defining the existing, known Races/Species for player characters.  This value<br/>will be the enum value matching this definition.
+genderedRaceNames | Dictionary&lt;[[DestinyGender|Destiny-DestinyGender]],string&gt; | A localized string referring to the singular form of the Race's name when referred to in gendered form.<br/>Keyed by the DestinyGender.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
 redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
@@ -20,7 +20,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
 ## Example
 ```javascript
 {
-    // Type: [[Destiny.Definitions.Common.DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
     "displayProperties": {
         // Type: string
         "description": "",
@@ -31,10 +31,12 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [[Destiny.DestinyRace|Destiny-DestinyRace]]
+    // Type: [[DestinyRace|Destiny-DestinyRace]]
     "raceType": 0,
-    // Type: Dictionary<[[Destiny.DestinyGender|Destiny-DestinyGender]],string>
-    "genderedRaceNames": {},
+    // Type: Dictionary&lt;[[DestinyGender|Destiny-DestinyGender]],string&gt;
+    "genderedRaceNames": {
+        "0": ""
+    },
     // Type: integer:uint32
     "hash": 0,
     // Type: integer:int32

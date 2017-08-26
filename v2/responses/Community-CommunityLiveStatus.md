@@ -7,7 +7,7 @@
 ## Example
 ```javascript
 {
-    // Type: [[Community.CommunityLiveStatus|Community-CommunityLiveStatus]]
+    // Type: [[CommunityLiveStatus|Community-CommunityLiveStatus]]
     "Response": {
         // Type: string:date-time
         "dateStatusUpdated": "",
@@ -15,7 +15,7 @@
         "url": "",
         // Type: string
         "partnershipIdentifier": "",
-        // Type: [[Partnerships.PartnershipType|Partnerships-PartnershipType]]
+        // Type: [[PartnershipType|Partnerships-PartnershipType]]
         "partnershipType": 0,
         // Type: string
         "thumbnail": "",
@@ -25,7 +25,7 @@
         "thumbnailLarge": "",
         // Type: integer:int64
         "destinyCharacterId": 0,
-        // Type: [[User.UserInfoCard|User-UserInfoCard]]
+        // Type: [[UserInfoCard|User-UserInfoCard]]
         "userInfo": {
             // Type: string
             "supplementalDisplayName": "",
@@ -65,7 +65,7 @@
         // Type: boolean
         "isSubscribable": false
     },
-    // Type: [[Exceptions.PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
+    // Type: [[PlatformErrorCodes|Exceptions-PlatformErrorCodes]]
     "ErrorCode": 0,
     // Type: integer:int32
     "ThrottleSeconds": 0,
@@ -73,8 +73,10 @@
     "ErrorStatus": "",
     // Type: string
     "Message": "",
-    // Type: Dictionary<string,string>
-    "MessageData": {},
+    // Type: Dictionary&lt;string,string&gt;
+    "MessageData": {
+        "key": ""
+    },
     // Type: object
 }
 
