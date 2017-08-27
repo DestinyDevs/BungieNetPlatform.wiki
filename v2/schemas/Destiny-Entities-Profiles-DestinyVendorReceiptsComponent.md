@@ -1,11 +1,10 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-For now, this isn't used for much: it's a record of the recent refundable purchases
-that the user has made.  In the future, it could be used for providing refunds/buyback via the API.
-Wouldn't that be fun?
+For now, this isn't used for much: it's a record of the recent refundable purchases that the user has made.  In the future, it could be used for providing refunds/buyback via the API. Wouldn't that be fun?
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -23,7 +22,7 @@ receipts | [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][] | The
             "currencyPaid": [
                // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
-                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                     "itemHash": 0,
                     // Type: integer:int64:nullable
                     "itemInstanceId": 0,
@@ -33,7 +32,7 @@ receipts | [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][] | The
             ],
             // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
             "itemReceived": {
-                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                 "itemHash": 0,
                 // Type: integer:int64:nullable
                 "itemInstanceId": 0,
@@ -44,7 +43,7 @@ receipts | [[DestinyVendorReceipt|Destiny-Vendors-DestinyVendorReceipt]][] | The
             "licenseUnlockHash": 0,
             // Type: integer:int64
             "purchasedByCharacterId": 0,
-            // Type: [[DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]
+            // Type: [[DestinyVendorItemRefundPolicy|Destiny-DestinyVendorItemRefundPolicy]]:Enum
             "refundPolicy": 0,
             // Type: integer:int32
             "sequenceNumber": 0,

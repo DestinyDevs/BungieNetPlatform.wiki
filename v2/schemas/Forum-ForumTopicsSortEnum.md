@@ -2,19 +2,21 @@
 
 ## Info
 
-* **Type:** integer:byte
+## Schema
+* **Type:** Enum
+* **Format:** byte
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Default | 0
-LastReplied | 1
-MostReplied | 2
-Popularity | 3
-Controversiality | 4
-Liked | 5
-HighestRated | 6
-MostUpvoted | 7
+Identifier | Value | Description
+---------- | ----- | -----------
+Default | 0 | 
+LastReplied | 1 | 
+MostReplied | 2 | 
+Popularity | 3 | 
+Controversiality | 4 | 
+Liked | 5 | 
+HighestRated | 6 | 
+MostUpvoted | 7 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Forum-ForumTopicsSortEnum.html#schema_Forum-ForumTopicsSortEnum

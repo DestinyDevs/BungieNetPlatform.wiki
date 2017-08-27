@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Dictionary
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | Dictionary&lt;integer:int64,[[DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]&gt; | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -16,10 +17,10 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
     // Type: Dictionary&lt;integer:int64,[[DestinyItemStatsComponent|Destiny-Entities-Items-DestinyItemStatsComponent]]&gt;
     "data": {
         "0": {
-            // Type: Dictionary&lt;[[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32,[[DestinyStat|Destiny-DestinyStat]]&gt;
+            // Type: Dictionary&lt;[[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:ManifestDefinition:integer:uint32,[[DestinyStat|Destiny-DestinyStat]]&gt;
             "stats": {
                 "0": {
-                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+                    // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:ManifestDefinition:integer:uint32
                     "statHash": 0,
                     // Type: integer:int32
                     "value": 0,
@@ -29,7 +30,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             }
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

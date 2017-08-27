@@ -2,17 +2,18 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 largeIcon | string | 
 subtitle | string | 
-requirementsDisplay | [[DestinyVendorRequirementDisplayEntryDefinition|Destiny-Definitions-DestinyVendorRequirementDisplayEntryDefinition]][] | Vendors, in addition to expected display property data, may also show<br/>some "common requirements" as statically defined definition data.  This might be when<br/>a vendor accepts a single type of currency, or when the currency is unique to the vendor<br/>and the designers wanted to show that currency when you interact with the vendor.
+requirementsDisplay | [[DestinyVendorRequirementDisplayEntryDefinition|Destiny-Definitions-DestinyVendorRequirementDisplayEntryDefinition]]:Definition[] | Vendors, in addition to expected display property data, may also show some &quot;common requirements&quot; as statically defined definition data.  This might be when a vendor accepts a single type of currency, or when the currency is unique to the vendor and the designers wanted to show that currency when you interact with the vendor.
 description | string | 
 name | string | 
-icon | string | Note that "icon" is sometimes misleading, and should be interpreted in the context of the entity.<br/>For instance, in Destiny 1 the DestinyRecordBookDefinition's icon was a big picture of a book.<br/><br/>But usually, it will be a small square image that you can use as... well, an icon.
+icon | string | Note that &quot;icon&quot; is sometimes misleading, and should be interpreted in the context of the entity. For instance, in Destiny 1 the DestinyRecordBookDefinition's icon was a big picture of a book.<br/><br/>But usually, it will be a small square image that you can use as... well, an icon.
 hasIcon | boolean | 
 
 ## Example
@@ -22,9 +23,9 @@ hasIcon | boolean |
     "largeIcon": "",
     // Type: string
     "subtitle": "",
-    // Type: [[DestinyVendorRequirementDisplayEntryDefinition|Destiny-Definitions-DestinyVendorRequirementDisplayEntryDefinition]][]
+    // Type: [[DestinyVendorRequirementDisplayEntryDefinition|Destiny-Definitions-DestinyVendorRequirementDisplayEntryDefinition]]:Definition[]
     "requirementsDisplay": [
-       // Type: [[DestinyVendorRequirementDisplayEntryDefinition|Destiny-Definitions-DestinyVendorRequirementDisplayEntryDefinition]]
+       // Type: [[DestinyVendorRequirementDisplayEntryDefinition|Destiny-Definitions-DestinyVendorRequirementDisplayEntryDefinition]]:Definition
         {
             // Type: string
             "icon": "",

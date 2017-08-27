@@ -3,7 +3,8 @@
 ## Info
 Data related to what happens while a plug is being inserted, mostly for UI purposes.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description

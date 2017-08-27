@@ -2,7 +2,18 @@
 
 ## Info
 
-* **Type:** [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]][]
+## Schema
+* **Type:** List
+* **Array Contents:** [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]]:Enum
+
+## Example
+```javascript
+[
+   // Type: [[PeriodType|Destiny-HistoricalStats-Definitions-PeriodType]]:Enum
+    0
+]
+
+```
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-HistoricalStats-Definitions-PeriodType[].html#schema_Destiny-HistoricalStats-Definitions-PeriodType[]

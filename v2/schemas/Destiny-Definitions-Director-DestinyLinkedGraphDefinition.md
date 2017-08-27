@@ -3,16 +3,17 @@
 ## Info
 This describes links between the current graph and others, as well as when that link is relevant.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 description | string | 
 name | string | 
-unlockExpression | [[DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]] | 
+unlockExpression | [[DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]]:Definition | 
 linkedGraphId | integer:uint32 | 
-linkedGraphs | [[DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]][] | 
+linkedGraphs | [[DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]]:Definition[] | 
 overview | string | 
 
 ## Example
@@ -22,16 +23,16 @@ overview | string |
     "description": "",
     // Type: string
     "name": "",
-    // Type: [[DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]]
+    // Type: [[DestinyUnlockExpressionDefinition|Destiny-Definitions-DestinyUnlockExpressionDefinition]]:Definition
     "unlockExpression": {
-        // Type: [[DestinyGatingScope|Destiny-DestinyGatingScope]]
+        // Type: [[DestinyGatingScope|Destiny-DestinyGatingScope]]:Enum
         "scope": 0
     },
     // Type: integer:uint32
     "linkedGraphId": 0,
-    // Type: [[DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]][]
+    // Type: [[DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]]:Definition[]
     "linkedGraphs": [
-       // Type: [[DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]]
+       // Type: [[DestinyLinkedGraphEntryDefinition|Destiny-Definitions-Director-DestinyLinkedGraphEntryDefinition]]:Definition
         {
             // Type: integer:uint32
             "activityGraphHash": 0

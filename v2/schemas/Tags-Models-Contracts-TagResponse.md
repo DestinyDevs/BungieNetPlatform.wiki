@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -19,7 +20,7 @@ ignoreStatus | [[IgnoreResponse|Ignores-IgnoreResponse]] |
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
         "ignoreFlags": 0
     }
 }

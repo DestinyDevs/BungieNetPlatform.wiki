@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Dictionary
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | Dictionary&lt;integer:int32,[[DestinyItemPerksComponent|Destiny-Entities-Items-DestinyItemPerksComponent]]&gt; | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -20,7 +21,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "perks": [
                // Type: [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]]
                 {
-                    // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
+                    // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:ManifestDefinition:integer:uint32
                     "perkHash": 0,
                     // Type: string
                     "iconPath": "",
@@ -32,7 +33,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             ]
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

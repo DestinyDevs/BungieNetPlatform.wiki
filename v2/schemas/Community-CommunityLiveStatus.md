@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -10,7 +11,7 @@ Name | Type | Description
 dateStatusUpdated | string:date-time | 
 url | string | 
 partnershipIdentifier | string | 
-partnershipType | [[PartnershipType|Partnerships-PartnershipType]] | 
+partnershipType | [[PartnershipType|Partnerships-PartnershipType]]:Enum | 
 thumbnail | string | 
 thumbnailSmall | string | 
 thumbnailLarge | string | 
@@ -39,7 +40,7 @@ isSubscribable | boolean |
     "url": "",
     // Type: string
     "partnershipIdentifier": "",
-    // Type: [[PartnershipType|Partnerships-PartnershipType]]
+    // Type: [[PartnershipType|Partnerships-PartnershipType]]:Enum
     "partnershipType": 0,
     // Type: string
     "thumbnail": "",
@@ -55,7 +56,7 @@ isSubscribable | boolean |
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,

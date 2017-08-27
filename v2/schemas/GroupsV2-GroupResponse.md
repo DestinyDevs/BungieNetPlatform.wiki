@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -11,10 +12,10 @@ detail | [[GroupV2|GroupsV2-GroupV2]] |
 founder | [[GroupMember|GroupsV2-GroupMember]] | 
 alliedIds | integer:int64[] | 
 parentGroup | [[GroupV2|GroupsV2-GroupV2]] | 
-allianceStatus | [[GroupAllianceStatus|GroupsV2-GroupAllianceStatus]] | 
+allianceStatus | [[GroupAllianceStatus|GroupsV2-GroupAllianceStatus]]:Enum | 
 groupJoinInviteCount | integer:int32 | 
-currentUserMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembershipType]],[[GroupMember|GroupsV2-GroupMember]]&gt; | This property will be populated if the authenticated user is a member of the group. Note that because of<br/>account linking, a user can sometimes be part of a clan more than once.  As such, this returns the<br/>highest member type available.
-currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembershipType]],[[GroupPotentialMember|GroupsV2-GroupPotentialMember]]&gt; | This property will be populated if the authenticated user is an applicant or has an outstanding invitation to join.<br/>Note that because of account linking, a user can sometimes be part of a clan more than once.
+currentUserMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembershipType]]:Enum,[[GroupMember|GroupsV2-GroupMember]]&gt; | This property will be populated if the authenticated user is a member of the group. Note that because of account linking, a user can sometimes be part of a clan more than once.  As such, this returns the highest member type available.
+currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembershipType]]:Enum,[[GroupPotentialMember|GroupsV2-GroupPotentialMember]]&gt; | This property will be populated if the authenticated user is an applicant or has an outstanding invitation to join. Note that because of account linking, a user can sometimes be part of a clan more than once.
 
 ## Example
 ```javascript
@@ -25,7 +26,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
         "groupId": 0,
         // Type: string
         "name": "",
-        // Type: [[GroupType|GroupsV2-GroupType]]
+        // Type: [[GroupType|GroupsV2-GroupType]]:Enum
         "groupType": 0,
         // Type: integer:int64
         "membershipIdCreated": 0,
@@ -54,17 +55,17 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
         "allowChat": false,
         // Type: boolean
         "isDefaultPostPublic": false,
-        // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
+        // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]:Enum
         "chatSecurity": 0,
         // Type: string
         "locale": "",
         // Type: integer:int32
         "avatarImageIndex": 0,
-        // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]
+        // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]:Enum
         "homepage": 0,
-        // Type: [[MembershipOption|GroupsV2-MembershipOption]]
+        // Type: [[MembershipOption|GroupsV2-MembershipOption]]:Enum
         "membershipOption": 0,
-        // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]
+        // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]:Enum
         "defaultPublicity": 0,
         // Type: string
         "theme": "",
@@ -86,22 +87,22 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             "maximumMembers": 0,
             // Type: integer:int32
             "maximumMembershipsOfGroupType": 0,
-            // Type: [[Capabilities|GroupsV2-Capabilities]]
+            // Type: [[Capabilities|GroupsV2-Capabilities]]:Enum
             "capabilities": 0,
-            // Type: [[BungieMembershipType|BungieMembershipType]][]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum[]
             "membershipTypes": [
-               // Type: [[BungieMembershipType|BungieMembershipType]]
+               // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                 0
             ],
             // Type: boolean
             "invitePermissionOverride": false,
             // Type: boolean
             "updateCulturePermissionOverride": false,
-            // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
+            // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]:Enum
             "hostGuidedGamePermissionOverride": 0,
             // Type: boolean
             "updateBannerPermissionOverride": false,
-            // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+            // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
             "joinLevel": 0
         },
         // Type: [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
@@ -109,7 +110,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
             "d2ClanProgressions": {
                 "0": {
-                    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+                    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
                     "progressionHash": 0,
                     // Type: integer:int32
                     "dailyProgress": 0,
@@ -156,7 +157,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
     },
     // Type: [[GroupMember|GroupsV2-GroupMember]]
     "founder": {
-        // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+        // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
         "memberType": 0,
         // Type: boolean
         "isOnline": false,
@@ -168,7 +169,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [[BungieMembershipType|BungieMembershipType]]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -181,7 +182,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [[BungieMembershipType|BungieMembershipType]]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -202,7 +203,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
         "groupId": 0,
         // Type: string
         "name": "",
-        // Type: [[GroupType|GroupsV2-GroupType]]
+        // Type: [[GroupType|GroupsV2-GroupType]]:Enum
         "groupType": 0,
         // Type: integer:int64
         "membershipIdCreated": 0,
@@ -231,17 +232,17 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
         "allowChat": false,
         // Type: boolean
         "isDefaultPostPublic": false,
-        // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
+        // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]:Enum
         "chatSecurity": 0,
         // Type: string
         "locale": "",
         // Type: integer:int32
         "avatarImageIndex": 0,
-        // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]
+        // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]:Enum
         "homepage": 0,
-        // Type: [[MembershipOption|GroupsV2-MembershipOption]]
+        // Type: [[MembershipOption|GroupsV2-MembershipOption]]:Enum
         "membershipOption": 0,
-        // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]
+        // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]:Enum
         "defaultPublicity": 0,
         // Type: string
         "theme": "",
@@ -263,22 +264,22 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             "maximumMembers": 0,
             // Type: integer:int32
             "maximumMembershipsOfGroupType": 0,
-            // Type: [[Capabilities|GroupsV2-Capabilities]]
+            // Type: [[Capabilities|GroupsV2-Capabilities]]:Enum
             "capabilities": 0,
-            // Type: [[BungieMembershipType|BungieMembershipType]][]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum[]
             "membershipTypes": [
-               // Type: [[BungieMembershipType|BungieMembershipType]]
+               // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                 0
             ],
             // Type: boolean
             "invitePermissionOverride": false,
             // Type: boolean
             "updateCulturePermissionOverride": false,
-            // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
+            // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]:Enum
             "hostGuidedGamePermissionOverride": 0,
             // Type: boolean
             "updateBannerPermissionOverride": false,
-            // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+            // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
             "joinLevel": 0
         },
         // Type: [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
@@ -286,7 +287,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
             "d2ClanProgressions": {
                 "0": {
-                    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+                    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
                     "progressionHash": 0,
                     // Type: integer:int32
                     "dailyProgress": 0,
@@ -331,14 +332,14 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             }
         }
     },
-    // Type: [[GroupAllianceStatus|GroupsV2-GroupAllianceStatus]]
+    // Type: [[GroupAllianceStatus|GroupsV2-GroupAllianceStatus]]:Enum
     "allianceStatus": 0,
     // Type: integer:int32
     "groupJoinInviteCount": 0,
-    // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]],[[GroupMember|GroupsV2-GroupMember]]&gt;
+    // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]]:Enum,[[GroupMember|GroupsV2-GroupMember]]&gt;
     "currentUserMemberMap": {
         "0": {
-            // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+            // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
             "memberType": 0,
             // Type: boolean
             "isOnline": false,
@@ -350,7 +351,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
                 "supplementalDisplayName": "",
                 // Type: string
                 "iconPath": "",
-                // Type: [[BungieMembershipType|BungieMembershipType]]
+                // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                 "membershipType": 0,
                 // Type: integer:int64
                 "membershipId": 0,
@@ -363,7 +364,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
                 "supplementalDisplayName": "",
                 // Type: string
                 "iconPath": "",
-                // Type: [[BungieMembershipType|BungieMembershipType]]
+                // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                 "membershipType": 0,
                 // Type: integer:int64
                 "membershipId": 0,
@@ -374,10 +375,10 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
             "joinDate": ""
         }
     },
-    // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]],[[GroupPotentialMember|GroupsV2-GroupPotentialMember]]&gt;
+    // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]]:Enum,[[GroupPotentialMember|GroupsV2-GroupPotentialMember]]&gt;
     "currentUserPotentialMemberMap": {
         "0": {
-            // Type: [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]
+            // Type: [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]:Enum
             "potentialStatus": 0,
             // Type: integer:int64
             "groupId": 0,
@@ -387,7 +388,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
                 "supplementalDisplayName": "",
                 // Type: string
                 "iconPath": "",
-                // Type: [[BungieMembershipType|BungieMembershipType]]
+                // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                 "membershipType": 0,
                 // Type: integer:int64
                 "membershipId": 0,
@@ -400,7 +401,7 @@ currentUserPotentialMemberMap | Dictionary&lt;[[BungieMembershipType|BungieMembe
                 "supplementalDisplayName": "",
                 // Type: string
                 "iconPath": "",
-                // Type: [[BungieMembershipType|BungieMembershipType]]
+                // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                 "membershipType": 0,
                 // Type: integer:int64
                 "membershipId": 0,

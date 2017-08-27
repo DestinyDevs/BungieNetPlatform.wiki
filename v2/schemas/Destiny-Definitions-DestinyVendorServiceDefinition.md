@@ -3,7 +3,8 @@
 ## Info
 When a vendor provides services, this is the localized name of those services.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description

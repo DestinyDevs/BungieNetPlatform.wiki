@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -16,11 +17,11 @@ weapons | [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoric
     "weapons": [
        // Type: [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
         {
-            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
             "referenceId": 0,
             // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
             "values": {
-                "key": {
+                "{string}": {
                     // Type: string
                     "statId": "",
                     // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]

@@ -2,16 +2,17 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 lastReplyTimestamp | string:date-time | 
 IsPinned | boolean | 
-urlMediaType | [[ForumMediaType|Forum-ForumMediaType]] | 
+urlMediaType | [[ForumMediaType|Forum-ForumMediaType]]:Enum | 
 thumbnail | string | 
-popularity | [[ForumPostPopularity|Forum-ForumPostPopularity]] | 
+popularity | [[ForumPostPopularity|Forum-ForumPostPopularity]]:Enum | 
 isActive | boolean | 
 isAnnouncement | boolean | 
 userRating | integer:int32 | 
@@ -29,11 +30,11 @@ locale | string |
     "lastReplyTimestamp": "",
     // Type: boolean
     "IsPinned": false,
-    // Type: [[ForumMediaType|Forum-ForumMediaType]]
+    // Type: [[ForumMediaType|Forum-ForumMediaType]]:Enum
     "urlMediaType": 0,
     // Type: string
     "thumbnail": "",
-    // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]
+    // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]:Enum
     "popularity": 0,
     // Type: boolean
     "isActive": false,
@@ -53,7 +54,7 @@ locale | string |
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
         "ignoreFlags": 0
     },
     // Type: string

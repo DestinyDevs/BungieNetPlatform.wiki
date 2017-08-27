@@ -1,36 +1,34 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Items like Sacks or Boxes can have items that it shows in-game when you view details
-that represent the items you can obtain if you use or acquire the item.
+Items like Sacks or Boxes can have items that it shows in-game when you view details that represent the items you can obtain if you use or acquire the item.<br/><br/>This defines those categories, and gives some insights into that data's source.
 
-This defines those categories, and gives some insights into that data's source.
-
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-previewVendorHash | [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32 | If the preview data is derived from a fake "Preview" Vendor, this will<br/>be the hash identifier for the DestinyVendorDefinition of that fake vendor.
-previewActionString | string | If the preview has an associated action (like "Open"), this will be the localized<br/>string for that action.
-derivedItemCategories | [[DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]][] | This is a list of the items being previewed, categorized in the same way as they are<br/>in the preview UI.
+previewVendorHash | [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32 | If the preview data is derived from a fake &quot;Preview&quot; Vendor, this will be the hash identifier for the DestinyVendorDefinition of that fake vendor.
+previewActionString | string | If the preview has an associated action (like &quot;Open&quot;), this will be the localized string for that action.
+derivedItemCategories | [[DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]]:Definition[] | This is a list of the items being previewed, categorized in the same way as they are in the preview UI.
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32
+    // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32
     "previewVendorHash": 0,
     // Type: string
     "previewActionString": "",
-    // Type: [[DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]][]
+    // Type: [[DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]]:Definition[]
     "derivedItemCategories": [
-       // Type: [[DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]]
+       // Type: [[DestinyDerivedItemCategoryDefinition|Destiny-Definitions-Items-DestinyDerivedItemCategoryDefinition]]:Definition
         {
             // Type: string
             "categoryDescription": "",
-            // Type: [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]][]
+            // Type: [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]]:Definition[]
             "items": [
-               // Type: [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]]
+               // Type: [[DestinyDerivedItemDefinition|Destiny-Definitions-Items-DestinyDerivedItemDefinition]]:Definition
                 {
                     // Type: integer:uint32:nullable
                     "itemHash": 0,

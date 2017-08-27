@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -10,7 +11,7 @@ Name | Type | Description
 image | string | 
 title | string | 
 partnershipIdentifier | string | 
-partnershipType | [[PartnershipType|Partnerships-PartnershipType]] | 
+partnershipType | [[PartnershipType|Partnerships-PartnershipType]]:Enum | 
 
 ## Example
 ```javascript
@@ -21,7 +22,7 @@ partnershipType | [[PartnershipType|Partnerships-PartnershipType]] |
     "title": "",
     // Type: string
     "partnershipIdentifier": "",
-    // Type: [[PartnershipType|Partnerships-PartnershipType]]
+    // Type: [[PartnershipType|Partnerships-PartnershipType]]:Enum
     "partnershipType": 0
 }
 

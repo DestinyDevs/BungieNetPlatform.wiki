@@ -2,7 +2,18 @@
 
 ## Info
 
-* **Type:** [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]][]
+## Schema
+* **Type:** List
+* **Array Contents:** [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum
+
+## Example
+```javascript
+[
+   // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum
+    0
+]
+
+```
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-HistoricalStats-Definitions-DestinyActivityModeType[].html#schema_Destiny-HistoricalStats-Definitions-DestinyActivityModeType[]

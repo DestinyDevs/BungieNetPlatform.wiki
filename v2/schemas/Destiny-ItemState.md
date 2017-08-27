@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-Locked | 1
-Tracked | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+Locked | 1 | 
+Tracked | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-ItemState.html#schema_Destiny-ItemState

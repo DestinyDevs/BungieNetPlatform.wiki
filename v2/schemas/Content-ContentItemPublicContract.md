@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -18,7 +19,7 @@ minimumAge | integer:int32 |
 ratingImagePath | string | 
 author | [[GeneralUser|User-GeneralUser]] | 
 autoEnglishPropertyFallback | boolean | 
-properties | Dictionary&lt;string,object&gt; | Firehose content is really a collection of metadata and "properties", which are<br/>the potentially-but-not-strictly localizable data that comprises the meat of<br/>whatever content is being shown.<br/><br/>As Cole Porter would have crooned, "Anything Goes" with Firehose properties.<br/>They are most often strings, but they can theoretically be anything.  They are JSON<br/>encoded, and could be JSON structures, simple strings, numbers etc...  The Content Type<br/>of the item (cType) will describe the properties, and thus how they ought to be deserialized.
+properties | Dictionary&lt;string,object&gt; | Firehose content is really a collection of metadata and &quot;properties&quot;, which are the potentially-but-not-strictly localizable data that comprises the meat of whatever content is being shown.<br/><br/>As Cole Porter would have crooned, &quot;Anything Goes&quot; with Firehose properties. They are most often strings, but they can theoretically be anything.  They are JSON encoded, and could be JSON structures, simple strings, numbers etc...  The Content Type of the item (cType) will describe the properties, and thus how they ought to be deserialized.
 representations | [[ContentRepresentation|Content-ContentRepresentation]][] | 
 tags | string[] | 
 commentSummary | [[CommentSummary|Content-CommentSummary]] | 
@@ -80,7 +81,7 @@ commentSummary | [[CommentSummary|Content-CommentSummary]] |
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                 "ignoreFlags": 0
             },
             // Type: string:date-time:nullable
@@ -123,7 +124,7 @@ commentSummary | [[CommentSummary|Content-CommentSummary]] |
     "autoEnglishPropertyFallback": false,
     // Type: Dictionary&lt;string,object&gt;
     "properties": {
-        "key": {}
+        "{string}": {}
     },
     // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
     "representations": [

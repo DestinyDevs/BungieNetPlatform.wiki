@@ -2,26 +2,27 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** List
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | [[DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]] | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
 {
     // Type: [[DestinyItemInstanceComponent|Destiny-Entities-Items-DestinyItemInstanceComponent]]
     "data": {
-        // Type: [[DamageType|Destiny-DamageType]]
+        // Type: [[DamageType|Destiny-DamageType]]:Enum
         "damageType": 0,
-        // Type: [[DestinyDamageTypeDefinition|Destiny-Definitions-DestinyDamageTypeDefinition]]:integer:uint32:nullable
+        // Type: [[DestinyDamageTypeDefinition|Destiny-Definitions-DestinyDamageTypeDefinition]]:ManifestDefinition:integer:uint32:nullable
         "damageTypeHash": 0,
         // Type: [[DestinyStat|Destiny-DestinyStat]]
         "primaryStat": {
-            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:ManifestDefinition:integer:uint32
             "statHash": 0,
             // Type: integer:int32
             "value": 0,
@@ -38,15 +39,15 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
         "canEquip": false,
         // Type: integer:int32
         "equipRequiredLevel": 0,
-        // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32[]
+        // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:ManifestDefinition:integer:uint32[]
         "unlockHashesRequiredToEquip": [
            // Type: integer:uint32
             0
         ],
-        // Type: [[EquipFailureReason|Destiny-EquipFailureReason]]
+        // Type: [[EquipFailureReason|Destiny-EquipFailureReason]]:Enum
         "cannotEquipReason": 0
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

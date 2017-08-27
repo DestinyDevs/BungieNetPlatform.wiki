@@ -1,16 +1,17 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-The most essential summary information about a Profile (in Destiny 1, we called these "Accounts").
+The most essential summary information about a Profile (in Destiny 1, we called these &quot;Accounts&quot;).
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-userInfo | [[UserInfoCard|User-UserInfoCard]] | If you need to render the Profile (their platform name, icon, etc...) somewhere, this property contains<br/>that information.
+userInfo | [[UserInfoCard|User-UserInfoCard]] | If you need to render the Profile (their platform name, icon, etc...) somewhere, this property contains that information.
 dateLastPlayed | string:date-time | The last time the user played with any character on this Profile.
-versionsOwned | [[DestinyGameVersions|Destiny-DestinyGameVersions]] | If you want to know what expansions they own, this will contain that data.
+versionsOwned | [[DestinyGameVersions|Destiny-DestinyGameVersions]]:Enum | If you want to know what expansions they own, this will contain that data.
 characterIds | integer:int64[] | A list of the character IDs, for further querying on your part.
 
 ## Example
@@ -22,7 +23,7 @@ characterIds | integer:int64[] | A list of the character IDs, for further queryi
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,
@@ -31,7 +32,7 @@ characterIds | integer:int64[] | A list of the character IDs, for further queryi
     },
     // Type: string:date-time
     "dateLastPlayed": "",
-    // Type: [[DestinyGameVersions|Destiny-DestinyGameVersions]]
+    // Type: [[DestinyGameVersions|Destiny-DestinyGameVersions]]:Enum
     "versionsOwned": 0,
     // Type: integer:int64[]
     "characterIds": [

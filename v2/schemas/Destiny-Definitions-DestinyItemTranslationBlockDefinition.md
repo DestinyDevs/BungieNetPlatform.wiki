@@ -3,7 +3,8 @@
 ## Info
 This Block defines the rendering data associated with the item, if any.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
@@ -13,7 +14,7 @@ weaponPatternHash | integer:uint32 |
 defaultDyes | [[DyeReference|Destiny-DyeReference]][] | 
 lockedDyes | [[DyeReference|Destiny-DyeReference]][] | 
 customDyes | [[DyeReference|Destiny-DyeReference]][] | 
-arrangements | [[DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]][] | 
+arrangements | [[DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]]:Definition[] | 
 hasGeometry | boolean | 
 
 ## Example
@@ -53,9 +54,9 @@ hasGeometry | boolean |
             "dyeHash": 0
         }
     ],
-    // Type: [[DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]][]
+    // Type: [[DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]]:Definition[]
     "arrangements": [
-       // Type: [[DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]]
+       // Type: [[DestinyGearArtArrangementReference|Destiny-Definitions-DestinyGearArtArrangementReference]]:Definition
         {
             // Type: integer:uint32
             "classHash": 0,

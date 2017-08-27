@@ -2,14 +2,15 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 itemIds | integer:int64[] | 
 characterId | integer:int64 | 
-membershipType | [[BungieMembershipType|BungieMembershipType]] | 
+membershipType | [[BungieMembershipType|BungieMembershipType]]:Enum | 
 
 ## Example
 ```javascript
@@ -21,7 +22,7 @@ membershipType | [[BungieMembershipType|BungieMembershipType]] |
     ],
     // Type: integer:int64
     "characterId": 0,
-    // Type: [[BungieMembershipType|BungieMembershipType]]
+    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
     "membershipType": 0
 }
 

@@ -1,16 +1,15 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Some items are "sacks" - they can be "opened" to produce other items.
-This is information related to its sack status, mostly UI strings.
-Engrams are an example of items that are considered to be "Sacks".
+Some items are &quot;sacks&quot; - they can be &quot;opened&quot; to produce other items. This is information related to its sack status, mostly UI strings. Engrams are an example of items that are considered to be &quot;Sacks&quot;.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-detailAction | string | A description of what will happen when you open the sack.<br/>As far as I can tell, this is blank currently.  Unknown whether it will<br/>eventually be populated with useful info.
+detailAction | string | A description of what will happen when you open the sack. As far as I can tell, this is blank currently.  Unknown whether it will eventually be populated with useful info.
 openAction | string | The localized name of the action being performed when you open the sack.
 selectItemCount | integer:int32 | 
 vendorSackType | string | 

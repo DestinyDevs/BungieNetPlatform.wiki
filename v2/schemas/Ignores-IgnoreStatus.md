@@ -2,18 +2,20 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-NotIgnored | 0
-IgnoredUser | 1
-IgnoredGroup | 2
-IgnoredByGroup | 4
-IgnoredPost | 8
-IgnoredTag | 16
-IgnoredGlobal | 32
+Identifier | Value | Description
+---------- | ----- | -----------
+NotIgnored | 0 | 
+IgnoredUser | 1 | 
+IgnoredGroup | 2 | 
+IgnoredByGroup | 4 | 
+IgnoredPost | 8 | 
+IgnoredTag | 16 | 
+IgnoredGlobal | 32 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Ignores-IgnoreStatus.html#schema_Ignores-IgnoreStatus

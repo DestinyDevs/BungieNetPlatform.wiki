@@ -3,21 +3,23 @@
 ## Info
 The known entity types that you can have returned from Trending.
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-News | 0
-DestinyItem | 1
-DestinyActivity | 2
-DestinyRitual | 3
-SupportArticle | 4
-Creation | 5
-Stream | 6
-Update | 7
-Link | 8
-ForumTag | 9
+Identifier | Value | Description
+---------- | ----- | -----------
+News | 0 | 
+DestinyItem | 1 | 
+DestinyActivity | 2 | 
+DestinyRitual | 3 | 
+SupportArticle | 4 | 
+Creation | 5 | 
+Stream | 6 | 
+Update | 7 | 
+Link | 8 | 
+ForumTag | 9 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Trending-TrendingEntryType.html#schema_Trending-TrendingEntryType

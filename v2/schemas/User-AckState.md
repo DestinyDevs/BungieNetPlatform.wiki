@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 needsAck | boolean | Indicates the related item has not been acknowledged.
-ackId | string | Identifier to use when acknowledging the related item.<br/>[category]:[entityId]:[targetId]
+ackId | string | Identifier to use when acknowledging the related item. [category]:[entityId]:[targetId]
 
 ## Example
 ```javascript

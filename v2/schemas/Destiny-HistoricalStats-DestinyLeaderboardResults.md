@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** Dictionary&lt;string,Dictionary&lt;string,[[DestinyLeaderboard|Destiny-HistoricalStats-DestinyLeaderboard]]&gt;&gt;
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-focusMembershipId | integer:int64:nullable | Indicate the membership ID of the account that is the focal point of<br/>the provided leaderboards.
-focusCharacterId | integer:int64:nullable | Indicate the character ID of the character that is the focal point of<br/>the provided leaderboards. May be null, in which case any character<br/>from the focus membership can appear in the provided leaderboards.
+focusMembershipId | integer:int64:nullable | Indicate the membership ID of the account that is the focal point of the provided leaderboards.
+focusCharacterId | integer:int64:nullable | Indicate the character ID of the character that is the focal point of the provided leaderboards. May be null, in which case any character from the focus membership can appear in the provided leaderboards.
 
 ## Example
 ```javascript
@@ -17,8 +18,8 @@ focusCharacterId | integer:int64:nullable | Indicate the character ID of the cha
     "focusMembershipId": 0,
     // Type: integer:int64:nullable
     "focusCharacterId": 0,
-    "key": {
-        "key": null
+    "{string}": {
+        "{string}": null
     }
 }
 

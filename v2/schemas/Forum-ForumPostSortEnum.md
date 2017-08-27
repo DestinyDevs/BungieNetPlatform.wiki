@@ -2,13 +2,15 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Default | 0
-OldestFirst | 1
+Identifier | Value | Description
+---------- | ----- | -----------
+Default | 0 | 
+OldestFirst | 1 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Forum-ForumPostSortEnum.html#schema_Forum-ForumPostSortEnum

@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Add | 0
-Min | 1
-Max | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+Add | 0 | When collapsing multiple instances of the stat together, add the values.
+Min | 1 | When collapsing multiple instances of the stat together, take the lower value.
+Max | 2 | When collapsing multiple instances of the stat together, take the higher value.
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-HistoricalStats-Definitions-DestinyStatsMergeMethod.html#schema_Destiny-HistoricalStats-Definitions-DestinyStatsMergeMethod

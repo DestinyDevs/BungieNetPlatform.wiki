@@ -2,28 +2,30 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Definition
+* **Mobile Manifest:** ActivityModes
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition | 
 pgcrImage | string | 
-modeType | [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]] | 
-activityModeCategory | [[DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]] | 
+modeType | [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum | 
+activityModeCategory | [[DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]]:Enum | 
 parentHashes | integer:uint32[] | 
 friendlyName | string | 
-activityModeMappings | Dictionary&lt;integer:uint32,[[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]&gt; | 
-display | boolean | If FALSE, we want to ignore this type when we're showing activity modes in BNet UI.  It will still be returned in case<br/>3rd parties want to use it for any purpose.
+activityModeMappings | Dictionary&lt;integer:uint32,[[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum&gt; | 
+display | boolean | If FALSE, we want to ignore this type when we're showing activity modes in BNet UI.  It will still be returned in case 3rd parties want to use it for any purpose.
 order | integer:int32 | The relative ordering of activity modes.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
-redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
+redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is not yet allowed to show it.  Sorry!
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition
     "displayProperties": {
         // Type: string
         "description": "",
@@ -36,9 +38,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     },
     // Type: string
     "pgcrImage": "",
-    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+    // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum
     "modeType": 0,
-    // Type: [[DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]]
+    // Type: [[DestinyActivityModeCategory|Destiny-DestinyActivityModeCategory]]:Enum
     "activityModeCategory": 0,
     // Type: integer:uint32[]
     "parentHashes": [
@@ -47,7 +49,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
     ],
     // Type: string
     "friendlyName": "",
-    // Type: Dictionary&lt;integer:uint32,[[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]&gt;
+    // Type: Dictionary&lt;integer:uint32,[[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum&gt;
     "activityModeMappings": {
         "0": 0
     },

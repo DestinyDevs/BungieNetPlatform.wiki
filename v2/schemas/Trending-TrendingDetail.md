@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 identifier | string | 
-entityType | [[TrendingEntryType|Trending-TrendingEntryType]] | 
+entityType | [[TrendingEntryType|Trending-TrendingEntryType]]:Enum | 
 news | [[TrendingEntryNews|Trending-TrendingEntryNews]] | 
 support | [[TrendingEntrySupportArticle|Trending-TrendingEntrySupportArticle]] | 
 destinyItem | [[TrendingEntryDestinyItem|Trending-TrendingEntryDestinyItem]] | 
@@ -22,7 +23,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
 {
     // Type: string
     "identifier": "",
-    // Type: [[TrendingEntryType|Trending-TrendingEntryType]]
+    // Type: [[TrendingEntryType|Trending-TrendingEntryType]]:Enum
     "entityType": 0,
     // Type: [[TrendingEntryNews|Trending-TrendingEntryNews]]
     "news": {
@@ -82,7 +83,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -125,7 +126,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
             "autoEnglishPropertyFallback": false,
             // Type: Dictionary&lt;string,object&gt;
             "properties": {
-                "key": {}
+                "{string}": {}
             },
             // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
             "representations": [
@@ -211,7 +212,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
                     "ignoreStatus": {
                         // Type: boolean
                         "isIgnored": false,
-                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                         "ignoreFlags": 0
                     },
                     // Type: string:date-time:nullable
@@ -254,7 +255,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
             "autoEnglishPropertyFallback": false,
             // Type: Dictionary&lt;string,object&gt;
             "properties": {
-                "key": {}
+                "{string}": {}
             },
             // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
             "representations": [
@@ -293,12 +294,12 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
         "activityHash": 0,
         // Type: [[DestinyPublicActivityStatus|Destiny-Activities-DestinyPublicActivityStatus]]
         "status": {
-            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32[]
+            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:ManifestDefinition:integer:uint32[]
             "challengeObjectiveHashes": [
                // Type: integer:uint32
                 0
             ],
-            // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
+            // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:ManifestDefinition:integer:uint32[]
             "modifierHashes": [
                // Type: integer:uint32
                 0
@@ -307,7 +308,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
             "rewardTooltipItems": [
                // Type: [[DestinyItemQuantity|Destiny-DestinyItemQuantity]]
                 {
-                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                     "itemHash": 0,
                     // Type: integer:int64:nullable
                     "itemInstanceId": 0,
@@ -333,19 +334,19 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
         "dateEnd": "",
         // Type: [[DestinyPublicMilestone|Destiny-Milestones-DestinyPublicMilestone]]
         "milestoneDetails": {
-            // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
+            // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:ManifestDefinition:integer:uint32
             "milestoneHash": 0,
             // Type: [[DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]][]
             "availableQuests": [
                // Type: [[DestinyPublicMilestoneQuest|Destiny-Milestones-DestinyPublicMilestoneQuest]]
                 {
-                    // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:integer:uint32
+                    // Type: [[DestinyMilestoneDefinition|Destiny-Definitions-Milestones-DestinyMilestoneDefinition]]:ManifestDefinition:integer:uint32
                     "questItemHash": 0,
                     // Type: [[DestinyPublicMilestoneActivity|Destiny-Milestones-DestinyPublicMilestoneActivity]]
                     "activity": {
-                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
                         "activityHash": 0,
-                        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
+                        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:ManifestDefinition:integer:uint32[]
                         "modifierHashes": [
                            // Type: integer:uint32
                             0
@@ -363,9 +364,9 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
                     "challenges": [
                        // Type: [[DestinyPublicMilestoneChallenge|Destiny-Milestones-DestinyPublicMilestoneChallenge]]
                         {
-                            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
+                            // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:ManifestDefinition:integer:uint32
                             "objectiveHash": 0,
-                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
+                            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32:nullable
                             "activityHash": 0
                         }
                     ]
@@ -398,7 +399,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
                 {
                     // Type: string
                     "title": "",
-                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32[]
                     "itemHashes": [
                        // Type: integer:uint32
                         0
@@ -432,7 +433,7 @@ stream | [[TrendingEntryCommunityStream|Trending-TrendingEntryCommunityStream]] 
         "title": "",
         // Type: string
         "partnershipIdentifier": "",
-        // Type: [[PartnershipType|Partnerships-PartnershipType]]
+        // Type: [[PartnershipType|Partnerships-PartnershipType]]:Enum
         "partnershipType": 0
     }
 }

@@ -2,14 +2,15 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 groupId | integer:int64 | 
 name | string | 
-groupType | [[GroupType|GroupsV2-GroupType]] | 
+groupType | [[GroupType|GroupsV2-GroupType]]:Enum | 
 membershipIdCreated | integer:int64 | 
 creationDate | string:date-time | 
 modificationDate | string:date-time | 
@@ -22,12 +23,12 @@ primaryAlliedGroupId | integer:int64 |
 motto | string | 
 allowChat | boolean | 
 isDefaultPostPublic | boolean | 
-chatSecurity | [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]] | 
+chatSecurity | [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]:Enum | 
 locale | string | 
 avatarImageIndex | integer:int32 | 
-homepage | [[GroupHomepage|GroupsV2-GroupHomepage]] | 
-membershipOption | [[MembershipOption|GroupsV2-MembershipOption]] | 
-defaultPublicity | [[GroupPostPublicity|GroupsV2-GroupPostPublicity]] | 
+homepage | [[GroupHomepage|GroupsV2-GroupHomepage]]:Enum | 
+membershipOption | [[MembershipOption|GroupsV2-MembershipOption]]:Enum | 
+defaultPublicity | [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]:Enum | 
 theme | string | 
 bannerPath | string | 
 avatarPath | string | 
@@ -45,7 +46,7 @@ clanInfo | [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]
     "groupId": 0,
     // Type: string
     "name": "",
-    // Type: [[GroupType|GroupsV2-GroupType]]
+    // Type: [[GroupType|GroupsV2-GroupType]]:Enum
     "groupType": 0,
     // Type: integer:int64
     "membershipIdCreated": 0,
@@ -74,17 +75,17 @@ clanInfo | [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]
     "allowChat": false,
     // Type: boolean
     "isDefaultPostPublic": false,
-    // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
+    // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]:Enum
     "chatSecurity": 0,
     // Type: string
     "locale": "",
     // Type: integer:int32
     "avatarImageIndex": 0,
-    // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]
+    // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]:Enum
     "homepage": 0,
-    // Type: [[MembershipOption|GroupsV2-MembershipOption]]
+    // Type: [[MembershipOption|GroupsV2-MembershipOption]]:Enum
     "membershipOption": 0,
-    // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]
+    // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]:Enum
     "defaultPublicity": 0,
     // Type: string
     "theme": "",
@@ -106,22 +107,22 @@ clanInfo | [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]
         "maximumMembers": 0,
         // Type: integer:int32
         "maximumMembershipsOfGroupType": 0,
-        // Type: [[Capabilities|GroupsV2-Capabilities]]
+        // Type: [[Capabilities|GroupsV2-Capabilities]]:Enum
         "capabilities": 0,
-        // Type: [[BungieMembershipType|BungieMembershipType]][]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum[]
         "membershipTypes": [
-           // Type: [[BungieMembershipType|BungieMembershipType]]
+           // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             0
         ],
         // Type: boolean
         "invitePermissionOverride": false,
         // Type: boolean
         "updateCulturePermissionOverride": false,
-        // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
+        // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]:Enum
         "hostGuidedGamePermissionOverride": 0,
         // Type: boolean
         "updateBannerPermissionOverride": false,
-        // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+        // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
         "joinLevel": 0
     },
     // Type: [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
@@ -129,7 +130,7 @@ clanInfo | [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]
         // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
         "d2ClanProgressions": {
             "0": {
-                // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+                // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
                 "progressionHash": 0,
                 // Type: integer:int32
                 "dailyProgress": 0,

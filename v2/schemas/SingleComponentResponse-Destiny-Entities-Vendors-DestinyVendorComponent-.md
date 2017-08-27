@@ -2,20 +2,21 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** List
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | [[DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]] | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
 {
     // Type: [[DestinyVendorComponent|Destiny-Entities-Vendors-DestinyVendorComponent]]
     "data": {
-        // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32
+        // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32
         "vendorHash": 0,
         // Type: [[AckState|User-AckState]]
         "ackState": {
@@ -32,7 +33,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
         "canPurchase": false,
         // Type: [[DestinyProgression|Destiny-DestinyProgression]]
         "progression": {
-            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
             "progressionHash": 0,
             // Type: integer:int32
             "dailyProgress": 0,
@@ -56,7 +57,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "nextLevelAt": 0
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

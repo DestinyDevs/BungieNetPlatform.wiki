@@ -2,13 +2,15 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-General | 0
-Clan | 1
+Identifier | Value | Description
+---------- | ----- | -----------
+General | 0 | 
+Clan | 1 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_GroupsV2-GroupType.html#schema_GroupsV2-GroupType

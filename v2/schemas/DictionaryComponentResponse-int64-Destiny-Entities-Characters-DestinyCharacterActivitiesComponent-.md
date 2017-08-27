@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Dictionary
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | Dictionary&lt;integer:int64,[[DestinyCharacterActivitiesComponent|Destiny-Entities-Characters-DestinyCharacterActivitiesComponent]]&gt; | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -22,7 +23,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "availableActivities": [
                // Type: [[DestinyActivity|Destiny-DestinyActivity]]
                 {
-                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                    // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
                     "activityHash": 0,
                     // Type: boolean
                     "isNew": false,
@@ -38,19 +39,19 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
                     "displayLevel": 0,
                     // Type: integer:int32:nullable
                     "recommendedLight": 0,
-                    // Type: [[DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]
+                    // Type: [[DestinyActivityDifficultyTier|Destiny-DestinyActivityDifficultyTier]]:Enum
                     "difficultyTier": 0
                 }
             ],
-            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
             "currentActivityHash": 0,
-            // Type: [[DestinyActivityModeDefinition|Destiny-Definitions-DestinyActivityModeDefinition]]:integer:uint32
+            // Type: [[DestinyActivityModeDefinition|Destiny-Definitions-DestinyActivityModeDefinition]]:ManifestDefinition:integer:uint32
             "currentActivityModeHash": 0,
-            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
             "lastCompletedStoryHash": 0
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

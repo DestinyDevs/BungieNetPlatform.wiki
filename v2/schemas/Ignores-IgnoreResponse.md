@@ -2,20 +2,21 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 isIgnored | boolean | 
-ignoreFlags | [[IgnoreStatus|Ignores-IgnoreStatus]] | 
+ignoreFlags | [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum | 
 
 ## Example
 ```javascript
 {
     // Type: boolean
     "isIgnored": false,
-    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
     "ignoreFlags": 0
 }
 

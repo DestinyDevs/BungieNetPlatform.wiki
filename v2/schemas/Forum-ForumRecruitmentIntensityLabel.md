@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:byte
+## Schema
+* **Type:** Enum
+* **Format:** byte
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-Casual | 1
-Professional | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+Casual | 1 | 
+Professional | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Forum-ForumRecruitmentIntensityLabel.html#schema_Forum-ForumRecruitmentIntensityLabel

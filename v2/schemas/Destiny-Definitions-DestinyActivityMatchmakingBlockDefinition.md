@@ -3,7 +3,8 @@
 ## Info
 Information about matchmaking and party size for the activity.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description

@@ -1,10 +1,10 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-A minimal view of a character's equipped items, for the purpose of rendering a summary
-screen or showing the character in 3D.
+A minimal view of a character's equipped items, for the purpose of rendering a summary screen or showing the character in 3D.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -18,7 +18,7 @@ equipment | [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]][] |
     "equipment": [
        // Type: [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
         {
-            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+            // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
             "itemHash": 0,
             // Type: [[DyeReference|Destiny-DyeReference]][]
             "dyes": [

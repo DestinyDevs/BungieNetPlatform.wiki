@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** List
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | [[DestinyProfileComponent|Destiny-Entities-Profiles-DestinyProfileComponent]] | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -21,7 +22,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [[BungieMembershipType|BungieMembershipType]]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -30,7 +31,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
         },
         // Type: string:date-time
         "dateLastPlayed": "",
-        // Type: [[DestinyGameVersions|Destiny-DestinyGameVersions]]
+        // Type: [[DestinyGameVersions|Destiny-DestinyGameVersions]]:Enum
         "versionsOwned": 0,
         // Type: integer:int64[]
         "characterIds": [
@@ -38,7 +39,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             0
         ]
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

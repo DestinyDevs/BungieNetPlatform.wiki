@@ -1,23 +1,20 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-If the Milestone or a component has vendors whose inventories could/should be displayed that are relevant to it,
-this will return the vendor in question.  
+If the Milestone or a component has vendors whose inventories could/should be displayed that are relevant to it, this will return the vendor in question.  <br/><br/>It also contains information we need to determine whether that vendor is actually relevant at the moment, given the user's current state.
 
-It also contains information we need to determine whether that vendor
-is actually relevant at the moment, given the user's current state.
-
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-vendorHash | [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32 | The hash of the vendor whose wares should be shown as associated with the Milestone.
+vendorHash | [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32 | The hash of the vendor whose wares should be shown as associated with the Milestone.
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32
+    // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32
     "vendorHash": 0
 }
 

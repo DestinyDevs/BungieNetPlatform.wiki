@@ -2,13 +2,15 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Group | 0
-Admins | 1
+Identifier | Value | Description
+---------- | ----- | -----------
+Group | 0 | 
+Admins | 1 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_GroupsV2-ChatSecuritySetting.html#schema_GroupsV2-ChatSecuritySetting

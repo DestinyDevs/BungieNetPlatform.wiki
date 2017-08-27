@@ -2,21 +2,23 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-Stats | 1
-Shields | 2
-Health | 4
-Revive | 8
-AimUnderFire | 16
-Radar | 32
-Invisibility | 64
-Reputations | 128
-All | 255
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+Stats | 1 | 
+Shields | 2 | 
+Health | 4 | 
+Revive | 8 | 
+AimUnderFire | 16 | 
+Radar | 32 | 
+Invisibility | 64 | 
+Reputations | 128 | 
+All | 255 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes.html#schema_Destiny-Definitions-DestinyTalentNodeStepGuardianAttributes

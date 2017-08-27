@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -19,13 +20,13 @@ teams | [[DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyP
     "period": "",
     // Type: [[DestinyHistoricalStatsActivity|Destiny-HistoricalStats-DestinyHistoricalStatsActivity]]
     "activityDetails": {
-        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
         "referenceId": 0,
         // Type: integer:int64
         "instanceId": 0,
-        // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]
+        // Type: [[DestinyActivityModeType|Destiny-HistoricalStats-Definitions-DestinyActivityModeType]]:Enum
         "mode": 0,
-        // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:integer:uint32
+        // Type: [[DestinyActivityTypeDefinition|Destiny-Definitions-DestinyActivityTypeDefinition]]:ManifestDefinition:integer:uint32
         "activityTypeHashOverride": 0,
         // Type: boolean
         "isPrivate": false
@@ -70,7 +71,7 @@ teams | [[DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyP
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [[BungieMembershipType|BungieMembershipType]]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -89,7 +90,7 @@ teams | [[DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyP
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [[BungieMembershipType|BungieMembershipType]]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -105,7 +106,7 @@ teams | [[DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyP
             "characterId": 0,
             // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
             "values": {
-                "key": {
+                "{string}": {
                     // Type: string
                     "statId": "",
                     // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
@@ -137,11 +138,11 @@ teams | [[DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyP
                 "weapons": [
                    // Type: [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
                     {
-                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                         "referenceId": 0,
                         // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
                         "values": {
-                            "key": {
+                            "{string}": {
                                 // Type: string
                                 "statId": "",
                                 // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
@@ -171,7 +172,7 @@ teams | [[DestinyPostGameCarnageReportTeamEntry|Destiny-HistoricalStats-DestinyP
                 ],
                 // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
                 "values": {
-                    "key": {
+                    "{string}": {
                         // Type: string
                         "statId": "",
                         // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]

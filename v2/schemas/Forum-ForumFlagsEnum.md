@@ -2,20 +2,22 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-BungieStaffPost | 1
-ForumNinjaPost | 2
-ForumMentorPost | 4
-TopicBungieStaffPosted | 8
-TopicBungieVolunteerPosted | 16
-QuestionAnsweredByBungie | 32
-QuestionAnsweredByNinja | 64
-CommunityContent | 128
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+BungieStaffPost | 1 | 
+ForumNinjaPost | 2 | 
+ForumMentorPost | 4 | 
+TopicBungieStaffPosted | 8 | 
+TopicBungieVolunteerPosted | 16 | 
+QuestionAnsweredByBungie | 32 | 
+QuestionAnsweredByNinja | 64 | 
+CommunityContent | 128 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Forum-ForumFlagsEnum.html#schema_Forum-ForumFlagsEnum

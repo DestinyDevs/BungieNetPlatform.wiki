@@ -3,7 +3,8 @@
 ## Info
 The same as GroupV2ClanInfo, but includes any investment data.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -18,7 +19,7 @@ clanBannerData | [[ClanBanner|GroupsV2-ClanBanner]] |
     // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
     "d2ClanProgressions": {
         "0": {
-            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
             "progressionHash": 0,
             // Type: integer:int32
             "dailyProgress": 0,

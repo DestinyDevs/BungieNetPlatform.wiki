@@ -2,7 +2,18 @@
 
 ## Info
 
-* **Type:** [[BungieMembershipType|BungieMembershipType]][]
+## Schema
+* **Type:** List
+* **Array Contents:** [[BungieMembershipType|BungieMembershipType]]:Enum
+
+## Example
+```javascript
+[
+   // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
+    0
+]
+
+```
 
 ## References
 1. https://bungie-net.github.io/multi/schema_BungieMembershipType[].html#schema_BungieMembershipType[]

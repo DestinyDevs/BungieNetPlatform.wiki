@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -20,7 +21,7 @@ globalIgnoreEndDate | string:date-time:nullable |
     "ignoreStatus": {
         // Type: boolean
         "isIgnored": false,
-        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+        // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
         "ignoreFlags": 0
     },
     // Type: string:date-time:nullable

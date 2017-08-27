@@ -1,13 +1,10 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Represents the status and other related information for a challenge that is - or was - available
-to a player.  
+Represents the status and other related information for a challenge that is - or was - available to a player.  <br/><br/>A challenge is a bonus objective, generally tacked onto Quests or Activities, that provide additional variations on play.
 
-A challenge is a bonus objective, generally tacked onto Quests or Activities, that
-provide additional variations on play.
-
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -19,11 +16,11 @@ objective | [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
 {
     // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
     "objective": {
-        // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
+        // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:ManifestDefinition:integer:uint32
         "objectiveHash": 0,
-        // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
+        // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:ManifestDefinition:integer:uint32:nullable
         "destinationHash": 0,
-        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
+        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32:nullable
         "activityHash": 0,
         // Type: integer:int32:nullable
         "progress": 0,

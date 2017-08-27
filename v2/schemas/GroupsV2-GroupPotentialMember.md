@@ -2,12 +2,13 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-potentialStatus | [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]] | 
+potentialStatus | [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]:Enum | 
 groupId | integer:int64 | 
 destinyUserInfo | [[UserInfoCard|User-UserInfoCard]] | 
 bungieNetUserInfo | [[UserInfoCard|User-UserInfoCard]] | 
@@ -16,7 +17,7 @@ joinDate | string:date-time |
 ## Example
 ```javascript
 {
-    // Type: [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]
+    // Type: [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]:Enum
     "potentialStatus": 0,
     // Type: integer:int64
     "groupId": 0,
@@ -26,7 +27,7 @@ joinDate | string:date-time |
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,
@@ -39,7 +40,7 @@ joinDate | string:date-time |
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,

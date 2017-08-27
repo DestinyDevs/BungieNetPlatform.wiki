@@ -1,15 +1,15 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Represents a category of "summary" rewards that can be earned for the Milestone regardless of
-specific quest rewards that can be earned.
+Represents a category of &quot;summary&quot; rewards that can be earned for the Milestone regardless of specific quest rewards that can be earned.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-rewardCategoryHash | integer:uint32 | Look up the relevant DestinyMilestoneDefinition, and then use rewardCategoryHash to look up the<br/>category info in DestinyMilestoneDefinition.rewards.
+rewardCategoryHash | integer:uint32 | Look up the relevant DestinyMilestoneDefinition, and then use rewardCategoryHash to look up the category info in DestinyMilestoneDefinition.rewards.
 entries | [[DestinyMilestoneRewardEntry|Destiny-Milestones-DestinyMilestoneRewardEntry]][] | The individual reward entries for this category, and their status.
 
 ## Example

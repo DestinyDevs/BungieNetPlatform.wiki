@@ -1,39 +1,39 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-If a Milestone has one or more Quests, this will contain the live information for the character's status with
-one of those quests.
+If a Milestone has one or more Quests, this will contain the live information for the character's status with one of those quests.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-questItemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | Quests are defined as Items in content.  As such, this is the hash identifier <br/>of the DestinyInventoryItemDefinition that represents this quest.  It will have pointers to all of the steps<br/>in the quest, and display information for the quest (title, description, icon etc)<br/>Individual steps will be referred to in the Quest item's DestinyInventoryItemDefinition.setData<br/>property, and themselves are Items with their own renderable data.
+questItemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32 | Quests are defined as Items in content.  As such, this is the hash identifier of the DestinyInventoryItemDefinition that represents this quest.  It will have pointers to all of the steps in the quest, and display information for the quest (title, description, icon etc) Individual steps will be referred to in the Quest item's DestinyInventoryItemDefinition.setData property, and themselves are Items with their own renderable data.
 status | [[DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]] | The current status of the quest for the character making the request.
-activity | [[DestinyMilestoneActivity|Destiny-Milestones-DestinyMilestoneActivity]] | *IF* the Milestone has an active Activity that can give you greater details<br/>about what you need to do, it will be returned here.<br/>Remember to associate this with the DestinyMilestoneDefinition's activities<br/>to get details about the activity, including what specific quest it is related to if you<br/>have multiple quests to choose from.
-challenges | [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]][] | The activities referred to by this quest can have many associated challenges.<br/>They are all contained here, with activityHashes so that you can associate them with<br/>the specific activity variants in which they can be found.<br/>In retrospect, I probably should have put these under the specific Activity Variants,<br/>but it's too late to change it now.<br/>Theoretically, a quest without Activities can still have Challenges, which is why<br/>this is on a higher level than activity/variants, but it probably should have been<br/>in both places.  That may come as a later revision.
+activity | [[DestinyMilestoneActivity|Destiny-Milestones-DestinyMilestoneActivity]] | *IF* the Milestone has an active Activity that can give you greater details about what you need to do, it will be returned here. Remember to associate this with the DestinyMilestoneDefinition's activities to get details about the activity, including what specific quest it is related to if you have multiple quests to choose from.
+challenges | [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]][] | The activities referred to by this quest can have many associated challenges. They are all contained here, with activityHashes so that you can associate them with the specific activity variants in which they can be found. In retrospect, I probably should have put these under the specific Activity Variants, but it's too late to change it now. Theoretically, a quest without Activities can still have Challenges, which is why this is on a higher level than activity/variants, but it probably should have been in both places.  That may come as a later revision.
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
     "questItemHash": 0,
     // Type: [[DestinyQuestStatus|Destiny-Quests-DestinyQuestStatus]]
     "status": {
-        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
         "questHash": 0,
-        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
         "stepHash": 0,
         // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]][]
         "stepObjectives": [
            // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
             {
-                // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
+                // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:ManifestDefinition:integer:uint32
                 "objectiveHash": 0,
-                // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
+                // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:ManifestDefinition:integer:uint32:nullable
                 "destinationHash": 0,
-                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
+                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32:nullable
                 "activityHash": 0,
                 // Type: integer:int32:nullable
                 "progress": 0,
@@ -56,9 +56,9 @@ challenges | [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]
     },
     // Type: [[DestinyMilestoneActivity|Destiny-Milestones-DestinyMilestoneActivity]]
     "activity": {
-        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+        // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
         "activityHash": 0,
-        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:integer:uint32[]
+        // Type: [[DestinyActivityModifierDefinition|Destiny-Definitions-ActivityModifiers-DestinyActivityModifierDefinition]]:ManifestDefinition:integer:uint32[]
         "modifierHashes": [
            // Type: integer:uint32
             0
@@ -67,7 +67,7 @@ challenges | [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]
         "variants": [
            // Type: [[DestinyMilestoneActivityVariant|Destiny-Milestones-DestinyMilestoneActivityVariant]]
             {
-                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
                 "activityHash": 0,
                 // Type: [[DestinyMilestoneActivityCompletionStatus|Destiny-Milestones-DestinyMilestoneActivityCompletionStatus]]
                 "completionStatus": {
@@ -91,11 +91,11 @@ challenges | [[DestinyChallengeStatus|Destiny-Challenges-DestinyChallengeStatus]
         {
             // Type: [[DestinyObjectiveProgress|Destiny-Quests-DestinyObjectiveProgress]]
             "objective": {
-                // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:integer:uint32
+                // Type: [[DestinyObjectiveDefinition|Destiny-Definitions-DestinyObjectiveDefinition]]:ManifestDefinition:integer:uint32
                 "objectiveHash": 0,
-                // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32:nullable
+                // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:ManifestDefinition:integer:uint32:nullable
                 "destinationHash": 0,
-                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32:nullable
+                // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32:nullable
                 "activityHash": 0,
                 // Type: integer:int32:nullable
                 "progress": 0,

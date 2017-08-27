@@ -2,20 +2,21 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** List
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | [[DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]] | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
 {
     // Type: [[DestinyItemTalentGridComponent|Destiny-Entities-Items-DestinyItemTalentGridComponent]]
     "data": {
-        // Type: [[DestinyTalentGridDefinition|Destiny-Definitions-DestinyTalentGridDefinition]]:integer:uint32
+        // Type: [[DestinyTalentGridDefinition|Destiny-Definitions-DestinyTalentGridDefinition]]:ManifestDefinition:integer:uint32
         "talentGridHash": 0,
         // Type: [[DestinyTalentNode|Destiny-DestinyTalentNode]][]
         "nodes": [
@@ -25,17 +26,17 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
                 "nodeIndex": 0,
                 // Type: integer:uint32
                 "nodeHash": 0,
-                // Type: [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]
+                // Type: [[DestinyTalentNodeState|Destiny-DestinyTalentNodeState]]:Enum
                 "state": 0,
                 // Type: boolean
                 "isActivated": false,
                 // Type: integer:int32
                 "stepIndex": 0,
-                // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]][]
+                // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]:Definition[]
                 "materialsToUpgrade": [
-                   // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]
+                   // Type: [[DestinyMaterialRequirement|Destiny-Definitions-DestinyMaterialRequirement]]:Definition
                     {
-                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                        // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                         "itemHash": 0,
                         // Type: boolean
                         "deleteOnAction": false,
@@ -57,7 +58,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
                     "currentStepStats": [
                        // Type: [[DestinyStat|Destiny-DestinyStat]]
                         {
-                            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+                            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:ManifestDefinition:integer:uint32
                             "statHash": 0,
                             // Type: integer:int32
                             "value": 0,
@@ -69,7 +70,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
                     "nextStepStats": [
                        // Type: [[DestinyStat|Destiny-DestinyStat]]
                         {
-                            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:integer:uint32
+                            // Type: [[DestinyStatDefinition|Destiny-Definitions-DestinyStatDefinition]]:ManifestDefinition:integer:uint32
                             "statHash": 0,
                             // Type: integer:int32
                             "value": 0,
@@ -84,7 +85,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
         "isGridComplete": false,
         // Type: [[DestinyProgression|Destiny-DestinyProgression]]
         "gridProgression": {
-            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
             "progressionHash": 0,
             // Type: integer:int32
             "dailyProgress": 0,
@@ -108,7 +109,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "nextLevelAt": 0
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

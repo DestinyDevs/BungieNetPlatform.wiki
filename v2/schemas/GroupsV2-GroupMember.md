@@ -2,12 +2,13 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-memberType | [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]] | 
+memberType | [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum | 
 isOnline | boolean | 
 groupId | integer:int64 | 
 destinyUserInfo | [[UserInfoCard|User-UserInfoCard]] | 
@@ -17,7 +18,7 @@ joinDate | string:date-time |
 ## Example
 ```javascript
 {
-    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
     "memberType": 0,
     // Type: boolean
     "isOnline": false,
@@ -29,7 +30,7 @@ joinDate | string:date-time |
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,
@@ -42,7 +43,7 @@ joinDate | string:date-time |
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,

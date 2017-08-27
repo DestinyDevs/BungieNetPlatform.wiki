@@ -1,16 +1,17 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Representing external partners to which BNet users can link accounts, but that
-are not Account System credentials: partnerships that BNet uses exclusively for data.
+Representing external partners to which BNet users can link accounts, but that are not Account System credentials: partnerships that BNet uses exclusively for data.
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-Twitch | 1
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+Twitch | 1 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Partnerships-PartnershipType.html#schema_Partnerships-PartnershipType

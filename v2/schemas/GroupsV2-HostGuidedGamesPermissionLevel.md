@@ -3,14 +3,16 @@
 ## Info
 Used for setting the guided game permission level override (admins and founders can always host guided games).
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-Beginner | 1
-Member | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+Beginner | 1 | 
+Member | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_GroupsV2-HostGuidedGamesPermissionLevel.html#schema_GroupsV2-HostGuidedGamesPermissionLevel

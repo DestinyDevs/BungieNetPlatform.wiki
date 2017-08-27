@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -18,7 +19,7 @@ categories | [[TrendingCategory|Trending-TrendingCategory]][] |
         {
             // Type: string
             "categoryName": "",
-            // Type: [[TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
+            // Type: [[SearchResult&lt;Trending.TrendingEntry&gt;|SearchResult-Trending-TrendingEntry-]]
             "entries": {
                 // Type: [[TrendingEntry|Trending-TrendingEntry]][]
                 "results": [
@@ -30,7 +31,7 @@ categories | [[TrendingCategory|Trending-TrendingCategory]][] |
                         "isFeatured": false,
                         // Type: string
                         "identifier": "",
-                        // Type: [[TrendingEntryType|Trending-TrendingEntryType]]
+                        // Type: [[TrendingEntryType|Trending-TrendingEntryType]]:Enum
                         "entityType": 0,
                         // Type: string
                         "displayName": "",

@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Public | 0
-Alliance | 1
-Private | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+Public | 0 | 
+Alliance | 1 | 
+Private | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_GroupsV2-GroupPostPublicity.html#schema_GroupsV2-GroupPostPublicity

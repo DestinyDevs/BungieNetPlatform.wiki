@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** List
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | [[DestinyCharacterRenderComponent|Destiny-Entities-Characters-DestinyCharacterRenderComponent]] | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -64,7 +65,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "equipment": [
                // Type: [[DestinyItemPeerView|Destiny-Character-DestinyItemPeerView]]
                 {
-                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                     "itemHash": 0,
                     // Type: [[DyeReference|Destiny-DyeReference]][]
                     "dyes": [
@@ -80,7 +81,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             ]
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

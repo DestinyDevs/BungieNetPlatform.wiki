@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Dictionary
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | Dictionary&lt;integer:int32,[[DestinyItemSocketsComponent|Destiny-Entities-Items-DestinyItemSocketsComponent]]&gt; | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -20,7 +21,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             "sockets": [
                // Type: [[DestinyItemSocketState|Destiny-Entities-Items-DestinyItemSocketState]]
                 {
-                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32:nullable
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32:nullable
                     "plugHash": 0,
                     // Type: boolean
                     "isEnabled": false,
@@ -29,7 +30,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
                        // Type: integer:int32
                         0
                     ],
-                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32[]
+                    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32[]
                     "reusablePlugHashes": [
                        // Type: integer:uint32
                         0
@@ -38,7 +39,7 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
             ]
         }
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

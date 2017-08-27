@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Male | 0
-Female | 1
-Unknown | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+Male | 0 | 
+Female | 1 | 
+Unknown | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-DestinyGender.html#schema_Destiny-DestinyGender

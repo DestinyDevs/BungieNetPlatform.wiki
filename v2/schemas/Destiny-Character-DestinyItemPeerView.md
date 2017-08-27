@@ -3,18 +3,19 @@
 ## Info
 Bare minimum summary information for an item, for the sake of 3D rendering the item.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-itemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32 | The hash identifier of the item in question.  Use it to look up the DestinyInventoryItemDefinition of the item<br/>for static rendering data.
+itemHash | [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32 | The hash identifier of the item in question.  Use it to look up the DestinyInventoryItemDefinition of the item for static rendering data.
 dyes | [[DyeReference|Destiny-DyeReference]][] | The list of dyes that have been applied to this item.
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+    // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
     "itemHash": 0,
     // Type: [[DyeReference|Destiny-DyeReference]][]
     "dyes": [

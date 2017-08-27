@@ -3,14 +3,16 @@
 ## Info
 Activity Modes are grouped into a few possible broad categories.
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-PvE | 1
-PvP | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | Activities that are neither PVP nor PVE, such as social activities.
+PvE | 1 | PvE activities, where you shoot aliens in the face.
+PvP | 2 | PvP activities, where you teabag other humans in the face.
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-DestinyActivityModeCategory.html#schema_Destiny-DestinyActivityModeCategory

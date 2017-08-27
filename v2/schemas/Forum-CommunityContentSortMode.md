@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:byte
+## Schema
+* **Type:** Enum
+* **Format:** byte
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Trending | 0
-Latest | 1
-HighestRated | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+Trending | 0 | 
+Latest | 1 | 
+HighestRated | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Forum-CommunityContentSortMode.html#schema_Forum-CommunityContentSortMode

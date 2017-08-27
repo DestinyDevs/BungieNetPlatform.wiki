@@ -1,35 +1,31 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-A "Location" is a sort of shortcut for referring to a specific
-combination of Activity, Destination, Place, and even Bubble or NavPoint within
-a space.
+A &quot;Location&quot; is a sort of shortcut for referring to a specific combination of Activity, Destination, Place, and even Bubble or NavPoint within a space.<br/><br/>Most of this data isn't intrinsically useful to us, but Objectives refer to locations, and through that we can at least infer the Activity, Destination, and Place being referred to by the Objective.
 
-Most of this data isn't intrinsically useful to us, but Objectives refer to
-locations, and through that we can at least infer the Activity, Destination, and Place
-being referred to by the Objective.
-
-* **Type:** object
+## Schema
+* **Type:** Definition
+* **Mobile Manifest:** Locations
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-vendorHash | [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32 | If the location has a Vendor on it, this is the hash identifier for that Vendor.<br/>Look them up with DestinyVendorDefinition.
-locationReleases | [[DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]][] | A Location may refer to different specific spots in the world based on the world's current state.<br/>This is a list of those potential spots, and the data we can use at runtime to determine<br/>which one of the spots is the currently valid one.
+vendorHash | [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32 | If the location has a Vendor on it, this is the hash identifier for that Vendor. Look them up with DestinyVendorDefinition.
+locationReleases | [[DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]]:Definition[] | A Location may refer to different specific spots in the world based on the world's current state. This is a list of those potential spots, and the data we can use at runtime to determine which one of the spots is the currently valid one.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
-redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
+redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is not yet allowed to show it.  Sorry!
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:integer:uint32
+    // Type: [[DestinyVendorDefinition|Destiny-Definitions-DestinyVendorDefinition]]:ManifestDefinition:integer:uint32
     "vendorHash": 0,
-    // Type: [[DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]][]
+    // Type: [[DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]]:Definition[]
     "locationReleases": [
-       // Type: [[DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]]
+       // Type: [[DestinyLocationReleaseDefinition|Destiny-Definitions-DestinyLocationReleaseDefinition]]:Definition
         {
-            // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+            // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition
             "displayProperties": {
                 // Type: string
                 "description": "",
@@ -42,9 +38,9 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             },
             // Type: integer:uint32
             "spawnPoint": 0,
-            // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:integer:uint32
+            // Type: [[DestinyDestinationDefinition|Destiny-Definitions-DestinyDestinationDefinition]]:ManifestDefinition:integer:uint32
             "destinationHash": 0,
-            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:integer:uint32
+            // Type: [[DestinyActivityDefinition|Destiny-Definitions-DestinyActivityDefinition]]:ManifestDefinition:integer:uint32
             "activityHash": 0,
             // Type: integer:uint32
             "activityGraphHash": 0,
@@ -56,7 +52,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
             "activityPathBundle": 0,
             // Type: integer:uint32
             "activityPathDestination": 0,
-            // Type: [[DestinyActivityNavPointType|Destiny-DestinyActivityNavPointType]]
+            // Type: [[DestinyActivityNavPointType|Destiny-DestinyActivityNavPointType]]:Enum
             "navPointType": 0,
             // Type: integer:int32[]
             "worldPosition": [

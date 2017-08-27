@@ -2,13 +2,14 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** List
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 data | [[DestinyInventoryComponent|Destiny-Entities-Inventory-DestinyInventoryComponent]] | 
-privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] | 
+privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum | 
 
 ## Example
 ```javascript
@@ -19,28 +20,28 @@ privacy | [[ComponentPrivacySetting|Components-ComponentPrivacySetting]] |
         "items": [
            // Type: [[DestinyItemComponent|Destiny-Entities-Items-DestinyItemComponent]]
             {
-                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                 "itemHash": 0,
                 // Type: integer:int64:nullable
                 "itemInstanceId": 0,
                 // Type: integer:int32
                 "quantity": 0,
-                // Type: [[ItemBindStatus|Destiny-ItemBindStatus]]
+                // Type: [[ItemBindStatus|Destiny-ItemBindStatus]]:Enum
                 "bindStatus": 0,
-                // Type: [[ItemLocation|Destiny-ItemLocation]]
+                // Type: [[ItemLocation|Destiny-ItemLocation]]:Enum
                 "location": 0,
-                // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
+                // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:ManifestDefinition:integer:uint32
                 "bucketHash": 0,
-                // Type: [[TransferStatuses|Destiny-TransferStatuses]]
+                // Type: [[TransferStatuses|Destiny-TransferStatuses]]:Enum
                 "transferStatus": 0,
                 // Type: boolean
                 "lockable": false,
-                // Type: [[ItemState|Destiny-ItemState]]
+                // Type: [[ItemState|Destiny-ItemState]]:Enum
                 "state": 0
             }
         ]
     },
-    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]
+    // Type: [[ComponentPrivacySetting|Components-ComponentPrivacySetting]]:Enum
     "privacy": 0
 }
 

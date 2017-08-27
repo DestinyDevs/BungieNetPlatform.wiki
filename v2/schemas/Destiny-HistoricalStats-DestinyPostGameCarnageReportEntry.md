@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -53,7 +54,7 @@ extended | [[DestinyPostGameCarnageReportExtendedData|Destiny-HistoricalStats-De
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [[BungieMembershipType|BungieMembershipType]]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -72,7 +73,7 @@ extended | [[DestinyPostGameCarnageReportExtendedData|Destiny-HistoricalStats-De
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [[BungieMembershipType|BungieMembershipType]]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -88,7 +89,7 @@ extended | [[DestinyPostGameCarnageReportExtendedData|Destiny-HistoricalStats-De
     "characterId": 0,
     // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
     "values": {
-        "key": {
+        "{string}": {
             // Type: string
             "statId": "",
             // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
@@ -120,11 +121,11 @@ extended | [[DestinyPostGameCarnageReportExtendedData|Destiny-HistoricalStats-De
         "weapons": [
            // Type: [[DestinyHistoricalWeaponStats|Destiny-HistoricalStats-DestinyHistoricalWeaponStats]]
             {
-                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:integer:uint32
+                // Type: [[DestinyInventoryItemDefinition|Destiny-Definitions-DestinyInventoryItemDefinition]]:ManifestDefinition:integer:uint32
                 "referenceId": 0,
                 // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
                 "values": {
-                    "key": {
+                    "{string}": {
                         // Type: string
                         "statId": "",
                         // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]
@@ -154,7 +155,7 @@ extended | [[DestinyPostGameCarnageReportExtendedData|Destiny-HistoricalStats-De
         ],
         // Type: Dictionary&lt;string,[[DestinyHistoricalStatsValue|Destiny-HistoricalStats-DestinyHistoricalStatsValue]]&gt;
         "values": {
-            "key": {
+            "{string}": {
                 // Type: string
                 "statId": "",
                 // Type: [[DestinyHistoricalStatsValuePair|Destiny-HistoricalStats-DestinyHistoricalStatsValuePair]]

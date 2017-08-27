@@ -3,12 +3,13 @@
 ## Info
 All the partnership info that's fit to expose externally, if we care to do so.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-partnerType | [[PartnershipType|Partnerships-PartnershipType]] | 
+partnerType | [[PartnershipType|Partnerships-PartnershipType]]:Enum | 
 identifier | string | 
 name | string | 
 icon | string | 
@@ -16,7 +17,7 @@ icon | string |
 ## Example
 ```javascript
 {
-    // Type: [[PartnershipType|Partnerships-PartnershipType]]
+    // Type: [[PartnershipType|Partnerships-PartnershipType]]:Enum
     "partnerType": 0,
     // Type: string
     "identifier": "",

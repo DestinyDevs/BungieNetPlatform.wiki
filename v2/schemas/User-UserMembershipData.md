@@ -2,12 +2,13 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-destinyMemberships | [[UserInfoCard|User-UserInfoCard]][] | this allows you to see destiny memberships that are visible and linked to this account <br/>(regardless of whether or not they have characters on the world server)
+destinyMemberships | [[UserInfoCard|User-UserInfoCard]][] | this allows you to see destiny memberships that are visible and linked to this account (regardless of whether or not they have characters on the world server)
 bungieNetUser | [[GeneralUser|User-GeneralUser]] | 
 
 ## Example
@@ -21,7 +22,7 @@ bungieNetUser | [[GeneralUser|User-GeneralUser]] |
             "supplementalDisplayName": "",
             // Type: string
             "iconPath": "",
-            // Type: [[BungieMembershipType|BungieMembershipType]]
+            // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
             "membershipType": 0,
             // Type: integer:int64
             "membershipId": 0,
@@ -65,7 +66,7 @@ bungieNetUser | [[GeneralUser|User-GeneralUser]] |
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                 "ignoreFlags": 0
             },
             // Type: string:date-time:nullable

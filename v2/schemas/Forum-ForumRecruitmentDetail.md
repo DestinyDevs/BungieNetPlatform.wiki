@@ -2,15 +2,16 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 topicId | integer:int64 | 
 microphoneRequired | boolean | 
-intensity | [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]] | 
-tone | [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]] | 
+intensity | [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]:Enum | 
+tone | [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]:Enum | 
 approved | boolean | 
 conversationId | integer:int64:nullable | 
 playerSlotsTotal | integer:int32 | 
@@ -25,9 +26,9 @@ kickedPlayerIds | integer:int64[] |
     "topicId": 0,
     // Type: boolean
     "microphoneRequired": false,
-    // Type: [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
+    // Type: [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]:Enum
     "intensity": 0,
-    // Type: [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
+    // Type: [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]:Enum
     "tone": 0,
     // Type: boolean
     "approved": false,
@@ -75,7 +76,7 @@ kickedPlayerIds | integer:int64[] |
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable

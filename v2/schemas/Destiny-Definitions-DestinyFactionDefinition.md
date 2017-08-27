@@ -1,29 +1,25 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-These definitions represent Factions in the game.  Factions have ended up unilaterally being
-related to Vendors that represent them, but that need not necessarily be the case.
+These definitions represent Factions in the game.  Factions have ended up unilaterally being related to Vendors that represent them, but that need not necessarily be the case.<br/><br/>A Faction is really just an entity that has a related progression for which a character can gain experience.  In Destiny 1, Dead Orbit was an example of a Faction: there happens to be a Vendor that represents Dead Orbit (and indeed, DestinyVendorDefinition.factionHash defines to this relationship), but Dead Orbit could theoretically exist without the Vendor that provides rewards.
 
-A Faction is really just an entity that has a related progression for which a character can gain
-experience.  In Destiny 1, Dead Orbit was an example of a Faction: there happens to be a Vendor that represents
-Dead Orbit (and indeed, DestinyVendorDefinition.factionHash defines to this relationship), but
-Dead Orbit could theoretically exist without the Vendor that provides rewards.
-
-* **Type:** object
+## Schema
+* **Type:** Definition
+* **Mobile Manifest:** Factions
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
-progressionHash | [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32 | The hash identifier for the DestinyProgressionDefinition that indicates the character's relationship<br/>with this faction in terms of experience and levels.
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition | 
+progressionHash | [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32 | The hash identifier for the DestinyProgressionDefinition that indicates the character's relationship with this faction in terms of experience and levels.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
-redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
+redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is not yet allowed to show it.  Sorry!
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition
     "displayProperties": {
         // Type: string
         "description": "",
@@ -34,7 +30,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+    // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
     "progressionHash": 0,
     // Type: integer:uint32
     "hash": 0,

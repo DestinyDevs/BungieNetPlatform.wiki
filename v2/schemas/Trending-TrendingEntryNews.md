@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -68,7 +69,7 @@ article | [[ContentItemPublicContract|Content-ContentItemPublicContract]] |
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable
@@ -111,7 +112,7 @@ article | [[ContentItemPublicContract|Content-ContentItemPublicContract]] |
         "autoEnglishPropertyFallback": false,
         // Type: Dictionary&lt;string,object&gt;
         "properties": {
-            "key": {}
+            "{string}": {}
         },
         // Type: [[ContentRepresentation|Content-ContentRepresentation]][]
         "representations": [

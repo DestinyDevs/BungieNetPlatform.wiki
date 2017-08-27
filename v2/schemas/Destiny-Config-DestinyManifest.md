@@ -3,7 +3,8 @@
 ## Info
 DestinyManifest is the external-facing contract for just the properties needed by those calling the Destiny Platform.
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -34,13 +35,13 @@ mobileGearCDN | Dictionary&lt;string,string&gt; |
     ],
     // Type: Dictionary&lt;string,string&gt;
     "mobileWorldContentPaths": {
-        "key": ""
+        "{string}": ""
     },
     // Type: string
     "mobileClanBannerDatabasePath": "",
     // Type: Dictionary&lt;string,string&gt;
     "mobileGearCDN": {
-        "key": ""
+        "{string}": ""
     }
 }
 

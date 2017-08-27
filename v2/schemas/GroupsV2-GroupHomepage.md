@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Wall | 0
-Forum | 1
-AllianceForum | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+Wall | 0 | 
+Forum | 1 | 
+AllianceForum | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_GroupsV2-GroupHomepage.html#schema_GroupsV2-GroupHomepage

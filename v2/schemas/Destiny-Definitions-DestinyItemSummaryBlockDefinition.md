@@ -3,12 +3,13 @@
 ## Info
 This appears to be information used when rendering rewards.  We don't currently use it on BNet.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-sortPriority | integer:int32 | Apparently when rendering an item in a reward, this should be used as a sort priority.<br/>We're not doing it presently.
+sortPriority | integer:int32 | Apparently when rendering an item in a reward, this should be used as a sort priority. We're not doing it presently.
 
 ## Example
 ```javascript

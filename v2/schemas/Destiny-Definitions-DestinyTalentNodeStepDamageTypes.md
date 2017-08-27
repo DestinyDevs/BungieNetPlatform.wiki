@@ -2,17 +2,19 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-Kinetic | 1
-Arc | 2
-Solar | 4
-Void | 8
-All | 15
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+Kinetic | 1 | 
+Arc | 2 | 
+Solar | 4 | 
+Void | 8 | 
+All | 15 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-Definitions-DestinyTalentNodeStepDamageTypes.html#schema_Destiny-Definitions-DestinyTalentNodeStepDamageTypes

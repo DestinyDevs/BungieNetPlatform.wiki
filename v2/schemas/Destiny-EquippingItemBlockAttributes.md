@@ -2,13 +2,15 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-None | 0
-EquipOnAcquire | 1
+Identifier | Value | Description
+---------- | ----- | -----------
+None | 0 | 
+EquipOnAcquire | 1 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-EquippingItemBlockAttributes.html#schema_Destiny-EquippingItemBlockAttributes

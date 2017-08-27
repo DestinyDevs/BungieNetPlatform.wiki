@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -19,7 +20,7 @@ totalResults | integer:int32 |
 hasMore | boolean | 
 query | [[PagedQuery|Queries-PagedQuery]] | 
 replacementContinuationToken | string | 
-useTotalResults | boolean | If useTotalResults is true, then totalResults represents an accurate count.<br/><br/>If False, it does not, and may be estimated/only the size of the current page.<br/><br/>Either way, you should probably always only trust hasMore.<br/><br/>This is a long-held historical throwback to when we used to do paging with known total results.<br/>Those queries toasted our database, and we were left to hastily alter our endpoints and create backward-<br/>compatible shims, of which useTotalResults is one.
+useTotalResults | boolean | If useTotalResults is true, then totalResults represents an accurate count.<br/><br/>If False, it does not, and may be estimated/only the size of the current page.<br/><br/>Either way, you should probably always only trust hasMore.<br/><br/>This is a long-held historical throwback to when we used to do paging with known total results. Those queries toasted our database, and we were left to hastily alter our endpoints and create backward- compatible shims, of which useTotalResults is one.
 
 ## Example
 ```javascript
@@ -32,11 +33,11 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "lastReplyTimestamp": "",
             // Type: boolean
             "IsPinned": false,
-            // Type: [[ForumMediaType|Forum-ForumMediaType]]
+            // Type: [[ForumMediaType|Forum-ForumMediaType]]:Enum
             "urlMediaType": 0,
             // Type: string
             "thumbnail": "",
-            // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]
+            // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]:Enum
             "popularity": 0,
             // Type: boolean
             "isActive": false,
@@ -56,7 +57,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                 "ignoreFlags": 0
             },
             // Type: string
@@ -101,7 +102,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                 "ignoreStatus": {
                     // Type: boolean
                     "isIgnored": false,
-                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                    // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                     "ignoreFlags": 0
                 },
                 // Type: string:date-time:nullable
@@ -151,7 +152,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                 "groupId": 0,
                 // Type: string
                 "name": "",
-                // Type: [[GroupType|GroupsV2-GroupType]]
+                // Type: [[GroupType|GroupsV2-GroupType]]:Enum
                 "groupType": 0,
                 // Type: integer:int64
                 "membershipIdCreated": 0,
@@ -180,17 +181,17 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                 "allowChat": false,
                 // Type: boolean
                 "isDefaultPostPublic": false,
-                // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
+                // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]:Enum
                 "chatSecurity": 0,
                 // Type: string
                 "locale": "",
                 // Type: integer:int32
                 "avatarImageIndex": 0,
-                // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]
+                // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]:Enum
                 "homepage": 0,
-                // Type: [[MembershipOption|GroupsV2-MembershipOption]]
+                // Type: [[MembershipOption|GroupsV2-MembershipOption]]:Enum
                 "membershipOption": 0,
-                // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]
+                // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]:Enum
                 "defaultPublicity": 0,
                 // Type: string
                 "theme": "",
@@ -212,22 +213,22 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     "maximumMembers": 0,
                     // Type: integer:int32
                     "maximumMembershipsOfGroupType": 0,
-                    // Type: [[Capabilities|GroupsV2-Capabilities]]
+                    // Type: [[Capabilities|GroupsV2-Capabilities]]:Enum
                     "capabilities": 0,
-                    // Type: [[BungieMembershipType|BungieMembershipType]][]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum[]
                     "membershipTypes": [
-                       // Type: [[BungieMembershipType|BungieMembershipType]]
+                       // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                         0
                     ],
                     // Type: boolean
                     "invitePermissionOverride": false,
                     // Type: boolean
                     "updateCulturePermissionOverride": false,
-                    // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
+                    // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]:Enum
                     "hostGuidedGamePermissionOverride": 0,
                     // Type: boolean
                     "updateBannerPermissionOverride": false,
-                    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+                    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
                     "joinLevel": 0
                 },
                 // Type: [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
@@ -235,7 +236,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
                     "d2ClanProgressions": {
                         "0": {
-                            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+                            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
                             "progressionHash": 0,
                             // Type: integer:int32
                             "dailyProgress": 0,
@@ -282,7 +283,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             },
             // Type: [[GroupMember|GroupsV2-GroupMember]]
             "founder": {
-                // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+                // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
                 "memberType": 0,
                 // Type: boolean
                 "isOnline": false,
@@ -294,7 +295,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [[BungieMembershipType|BungieMembershipType]]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -307,7 +308,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     "supplementalDisplayName": "",
                     // Type: string
                     "iconPath": "",
-                    // Type: [[BungieMembershipType|BungieMembershipType]]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                     "membershipType": 0,
                     // Type: integer:int64
                     "membershipId": 0,
@@ -328,7 +329,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                 "groupId": 0,
                 // Type: string
                 "name": "",
-                // Type: [[GroupType|GroupsV2-GroupType]]
+                // Type: [[GroupType|GroupsV2-GroupType]]:Enum
                 "groupType": 0,
                 // Type: integer:int64
                 "membershipIdCreated": 0,
@@ -357,17 +358,17 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                 "allowChat": false,
                 // Type: boolean
                 "isDefaultPostPublic": false,
-                // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]
+                // Type: [[ChatSecuritySetting|GroupsV2-ChatSecuritySetting]]:Enum
                 "chatSecurity": 0,
                 // Type: string
                 "locale": "",
                 // Type: integer:int32
                 "avatarImageIndex": 0,
-                // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]
+                // Type: [[GroupHomepage|GroupsV2-GroupHomepage]]:Enum
                 "homepage": 0,
-                // Type: [[MembershipOption|GroupsV2-MembershipOption]]
+                // Type: [[MembershipOption|GroupsV2-MembershipOption]]:Enum
                 "membershipOption": 0,
-                // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]
+                // Type: [[GroupPostPublicity|GroupsV2-GroupPostPublicity]]:Enum
                 "defaultPublicity": 0,
                 // Type: string
                 "theme": "",
@@ -389,22 +390,22 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     "maximumMembers": 0,
                     // Type: integer:int32
                     "maximumMembershipsOfGroupType": 0,
-                    // Type: [[Capabilities|GroupsV2-Capabilities]]
+                    // Type: [[Capabilities|GroupsV2-Capabilities]]:Enum
                     "capabilities": 0,
-                    // Type: [[BungieMembershipType|BungieMembershipType]][]
+                    // Type: [[BungieMembershipType|BungieMembershipType]]:Enum[]
                     "membershipTypes": [
-                       // Type: [[BungieMembershipType|BungieMembershipType]]
+                       // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                         0
                     ],
                     // Type: boolean
                     "invitePermissionOverride": false,
                     // Type: boolean
                     "updateCulturePermissionOverride": false,
-                    // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]
+                    // Type: [[HostGuidedGamesPermissionLevel|GroupsV2-HostGuidedGamesPermissionLevel]]:Enum
                     "hostGuidedGamePermissionOverride": 0,
                     // Type: boolean
                     "updateBannerPermissionOverride": false,
-                    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+                    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
                     "joinLevel": 0
                 },
                 // Type: [[GroupV2ClanInfoAndInvestment|GroupsV2-GroupV2ClanInfoAndInvestment]]
@@ -412,7 +413,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     // Type: Dictionary&lt;integer:uint32,[[DestinyProgression|Destiny-DestinyProgression]]&gt;
                     "d2ClanProgressions": {
                         "0": {
-                            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:integer:uint32
+                            // Type: [[DestinyProgressionDefinition|Destiny-Definitions-DestinyProgressionDefinition]]:ManifestDefinition:integer:uint32
                             "progressionHash": 0,
                             // Type: integer:int32
                             "dailyProgress": 0,
@@ -457,14 +458,14 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     }
                 }
             },
-            // Type: [[GroupAllianceStatus|GroupsV2-GroupAllianceStatus]]
+            // Type: [[GroupAllianceStatus|GroupsV2-GroupAllianceStatus]]:Enum
             "allianceStatus": 0,
             // Type: integer:int32
             "groupJoinInviteCount": 0,
-            // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]],[[GroupMember|GroupsV2-GroupMember]]&gt;
+            // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]]:Enum,[[GroupMember|GroupsV2-GroupMember]]&gt;
             "currentUserMemberMap": {
                 "0": {
-                    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]
+                    // Type: [[RuntimeGroupMemberType|GroupsV2-RuntimeGroupMemberType]]:Enum
                     "memberType": 0,
                     // Type: boolean
                     "isOnline": false,
@@ -476,7 +477,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                         "supplementalDisplayName": "",
                         // Type: string
                         "iconPath": "",
-                        // Type: [[BungieMembershipType|BungieMembershipType]]
+                        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                         "membershipType": 0,
                         // Type: integer:int64
                         "membershipId": 0,
@@ -489,7 +490,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                         "supplementalDisplayName": "",
                         // Type: string
                         "iconPath": "",
-                        // Type: [[BungieMembershipType|BungieMembershipType]]
+                        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                         "membershipType": 0,
                         // Type: integer:int64
                         "membershipId": 0,
@@ -500,10 +501,10 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                     "joinDate": ""
                 }
             },
-            // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]],[[GroupPotentialMember|GroupsV2-GroupPotentialMember]]&gt;
+            // Type: Dictionary&lt;[[BungieMembershipType|BungieMembershipType]]:Enum,[[GroupPotentialMember|GroupsV2-GroupPotentialMember]]&gt;
             "currentUserPotentialMemberMap": {
                 "0": {
-                    // Type: [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]
+                    // Type: [[GroupPotentialMemberStatus|GroupsV2-GroupPotentialMemberStatus]]:Enum
                     "potentialStatus": 0,
                     // Type: integer:int64
                     "groupId": 0,
@@ -513,7 +514,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                         "supplementalDisplayName": "",
                         // Type: string
                         "iconPath": "",
-                        // Type: [[BungieMembershipType|BungieMembershipType]]
+                        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                         "membershipType": 0,
                         // Type: integer:int64
                         "membershipId": 0,
@@ -526,7 +527,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                         "supplementalDisplayName": "",
                         // Type: string
                         "iconPath": "",
-                        // Type: [[BungieMembershipType|BungieMembershipType]]
+                        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
                         "membershipType": 0,
                         // Type: integer:int64
                         "membershipId": 0,
@@ -549,7 +550,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                 "ignoreFlags": 0
             }
         }
@@ -588,9 +589,9 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "topicId": 0,
             // Type: boolean
             "microphoneRequired": false,
-            // Type: [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]
+            // Type: [[ForumRecruitmentIntensityLabel|Forum-ForumRecruitmentIntensityLabel]]:Enum
             "intensity": 0,
-            // Type: [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]
+            // Type: [[ForumRecruitmentToneLabel|Forum-ForumRecruitmentToneLabel]]:Enum
             "tone": 0,
             // Type: boolean
             "approved": false,
@@ -638,7 +639,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
                         "ignoreStatus": {
                             // Type: boolean
                             "isIgnored": false,
-                            // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                            // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                             "ignoreFlags": 0
                         },
                         // Type: string:date-time:nullable
@@ -695,11 +696,11 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "lastReplyTimestamp": "",
             // Type: boolean
             "IsPinned": false,
-            // Type: [[ForumMediaType|Forum-ForumMediaType]]
+            // Type: [[ForumMediaType|Forum-ForumMediaType]]:Enum
             "urlMediaType": 0,
             // Type: string
             "thumbnail": "",
-            // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]
+            // Type: [[ForumPostPopularity|Forum-ForumPostPopularity]]:Enum
             "popularity": 0,
             // Type: boolean
             "isActive": false,
@@ -719,7 +720,7 @@ useTotalResults | boolean | If useTotalResults is true, then totalResults repres
             "ignoreStatus": {
                 // Type: boolean
                 "isIgnored": false,
-                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+                // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
                 "ignoreFlags": 0
             },
             // Type: string

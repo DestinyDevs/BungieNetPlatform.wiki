@@ -1,23 +1,21 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Indicates the status of an "Unlock Flag" on a Character or Profile.
+Indicates the status of an &quot;Unlock Flag&quot; on a Character or Profile.<br/><br/>These are individual bits of state that can be either set or not set, and sometimes provide interesting human-readable information in their related DestinyUnlockDefinition.
 
-These are individual bits of state that can be either set or not set, and sometimes provide interesting
-human-readable information in their related DestinyUnlockDefinition.
-
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-unlockHash | [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32 | The hash identifier for the Unlock Flag.  Use to lookup DestinyUnlockDefinition for static data.<br/>Not all unlocks have human readable data - in fact, most don't.  But when they do, it can be very useful to show.<br/>Even if they don't have human readable data, you might be able to infer the meaning of an unlock flag<br/>with a bit of experimentation...
+unlockHash | [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:ManifestDefinition:integer:uint32 | The hash identifier for the Unlock Flag.  Use to lookup DestinyUnlockDefinition for static data. Not all unlocks have human readable data - in fact, most don't.  But when they do, it can be very useful to show. Even if they don't have human readable data, you might be able to infer the meaning of an unlock flag with a bit of experimentation...
 isSet | boolean | Whether the unlock flag is set.
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:integer:uint32
+    // Type: [[DestinyUnlockDefinition|Destiny-Definitions-DestinyUnlockDefinition]]:ManifestDefinition:integer:uint32
     "unlockHash": 0,
     // Type: boolean
     "isSet": false

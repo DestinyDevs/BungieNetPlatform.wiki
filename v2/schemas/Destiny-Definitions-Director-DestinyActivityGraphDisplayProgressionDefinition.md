@@ -3,7 +3,8 @@
 ## Info
 When a Graph needs to show active Progressions, this defines those objectives as well as an identifier.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description

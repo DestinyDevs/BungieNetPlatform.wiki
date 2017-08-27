@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -11,7 +12,7 @@ destinyUserInfo | [[UserInfoCard|User-UserInfoCard]] | Details about the player 
 characterClass | string | Class of the character if applicable and available.
 characterLevel | integer:int32 | Level of the character if available. Zero if it is not available.
 lightLevel | integer:int32 | Light Level of the character if available. Zero if it is not available.
-bungieNetUserInfo | [[UserInfoCard|User-UserInfoCard]] | Details about the player as they are known on BungieNet.  This will<br/>be undefined if the player has marked their credential private, or does not have<br/>a BungieNet account.
+bungieNetUserInfo | [[UserInfoCard|User-UserInfoCard]] | Details about the player as they are known on BungieNet.  This will be undefined if the player has marked their credential private, or does not have a BungieNet account.
 clanName | string | Current clan name for the player. This value may be null or an empty string if the user does not have a clan.
 clanTag | string | Current clan tag for the player.  This value may be null or an empty string if the user does not have a clan.
 
@@ -24,7 +25,7 @@ clanTag | string | Current clan tag for the player.  This value may be null or a
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,
@@ -43,7 +44,7 @@ clanTag | string | Current clan tag for the player.  This value may be null or a
         "supplementalDisplayName": "",
         // Type: string
         "iconPath": "",
-        // Type: [[BungieMembershipType|BungieMembershipType]]
+        // Type: [[BungieMembershipType|BungieMembershipType]]:Enum
         "membershipType": 0,
         // Type: integer:int64
         "membershipId": 0,

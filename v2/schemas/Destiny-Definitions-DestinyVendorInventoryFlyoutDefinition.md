@@ -1,26 +1,26 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-The definition for an "inventory flyout": a UI screen where we show you
-part of an otherwise hidden vendor inventory: like the Vault inventory buckets.
+The definition for an &quot;inventory flyout&quot;: a UI screen where we show you part of an otherwise hidden vendor inventory: like the Vault inventory buckets.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
 lockedDescription | string | If the flyout is locked, this is the reason why.
-displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | The title and other common properties of the flyout.
-buckets | [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]][] | A list of inventory buckets and other metadata to show on the screen.
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition | The title and other common properties of the flyout.
+buckets | [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]]:Definition[] | A list of inventory buckets and other metadata to show on the screen.
 flyoutId | integer:uint32 | An identifier for the flyout, in case anything else needs to refer to them.
-suppressNewness | boolean | If this is true, don't show any of the glistening "this is a new item" UI elements, like we show on the inventory items<br/>themselves in in-game UI.
+suppressNewness | boolean | If this is true, don't show any of the glistening &quot;this is a new item&quot; UI elements, like we show on the inventory items themselves in in-game UI.
 
 ## Example
 ```javascript
 {
     // Type: string
     "lockedDescription": "",
-    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition
     "displayProperties": {
         // Type: string
         "description": "",
@@ -31,15 +31,15 @@ suppressNewness | boolean | If this is true, don't show any of the glistening "t
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]][]
+    // Type: [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]]:Definition[]
     "buckets": [
-       // Type: [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]]
+       // Type: [[DestinyVendorInventoryFlyoutBucketDefinition|Destiny-Definitions-DestinyVendorInventoryFlyoutBucketDefinition]]:Definition
         {
             // Type: boolean
             "collapsible": false,
-            // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:integer:uint32
+            // Type: [[DestinyInventoryBucketDefinition|Destiny-Definitions-DestinyInventoryBucketDefinition]]:ManifestDefinition:integer:uint32
             "inventoryBucketHash": 0,
-            // Type: [[DestinyItemSortType|Destiny-DestinyItemSortType]]
+            // Type: [[DestinyItemSortType|Destiny-DestinyItemSortType]]:Enum
             "sortItemsBy": 0
         }
     ],

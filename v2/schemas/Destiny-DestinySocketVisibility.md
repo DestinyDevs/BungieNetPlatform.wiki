@@ -2,14 +2,16 @@
 
 ## Info
 
-* **Type:** integer:int32
+## Schema
+* **Type:** Enum
+* **Format:** int32
 
 ## Enum Values
-Identifier | Value
----------- | -----
-Visible | 0
-Hidden | 1
-HiddenWhenEmpty | 2
+Identifier | Value | Description
+---------- | ----- | -----------
+Visible | 0 | 
+Hidden | 1 | 
+HiddenWhenEmpty | 2 | 
 
 ## References
 1. https://bungie-net.github.io/multi/schema_Destiny-DestinySocketVisibility.html#schema_Destiny-DestinySocketVisibility

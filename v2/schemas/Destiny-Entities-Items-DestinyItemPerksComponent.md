@@ -1,14 +1,10 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Instanced items can have perks: benefits that the item bestows.
+Instanced items can have perks: benefits that the item bestows.<br/><br/>These are related to DestinySandboxPerkDefinition, and sometimes - but not always - have human readable info. When they do, they are the icons and text that you see in an item's tooltip.<br/><br/>Talent Grids, Sockets, and the item itself can apply Perks, which are then summarized here for your convenience.
 
-These are related to DestinySandboxPerkDefinition, and sometimes - but not always - have human readable info.
-When they do, they are the icons and text that you see in an item's tooltip.
-
-Talent Grids, Sockets, and the item itself can apply Perks, which are then summarized here for your convenience.
-
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -22,7 +18,7 @@ perks | [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]][] | The list
     "perks": [
        // Type: [[DestinyPerkReference|Destiny-Perks-DestinyPerkReference]]
         {
-            // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:integer:uint32
+            // Type: [[DestinySandboxPerkDefinition|Destiny-Definitions-DestinySandboxPerkDefinition]]:ManifestDefinition:integer:uint32
             "perkHash": 0,
             // Type: string
             "iconPath": "",

@@ -2,7 +2,8 @@
 
 ## Info
 
-* **Type:** object
+## Schema
+* **Type:** Class
 
 ## Properties
 Name | Type | Description
@@ -75,7 +76,7 @@ blizzardDisplayName | string |
         "ignoreStatus": {
             // Type: boolean
             "isIgnored": false,
-            // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]
+            // Type: [[IgnoreStatus|Ignores-IgnoreStatus]]:Enum
             "ignoreFlags": 0
         },
         // Type: string:date-time:nullable

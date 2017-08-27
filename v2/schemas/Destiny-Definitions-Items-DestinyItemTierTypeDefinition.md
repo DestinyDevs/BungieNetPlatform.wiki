@@ -1,26 +1,25 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-Defines the tier type of an item.  Mostly this provides human readable properties for types
-like Common, Rare, etc...
+Defines the tier type of an item.  Mostly this provides human readable properties for types like Common, Rare, etc...<br/><br/>It also provides some base data for infusion that could be useful.
 
-It also provides some base data for infusion that could be useful.
-
-* **Type:** object
+## Schema
+* **Type:** Definition
+* **Mobile Manifest:** ItemTierTypes
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]] | 
-infusionProcess | [[DestinyItemTierTypeInfusionBlock|Destiny-Definitions-Items-DestinyItemTierTypeInfusionBlock]] | If this tier defines infusion properties, they will be contained here.
+displayProperties | [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition | 
+infusionProcess | [[DestinyItemTierTypeInfusionBlock|Destiny-Definitions-Items-DestinyItemTierTypeInfusionBlock]]:Definition | If this tier defines infusion properties, they will be contained here.
 hash | integer:uint32 | The unique identifier for this entity.  Guaranteed to be unique for the type of entity, but not globally.<br/><br/>When entities refer to each other in Destiny content, it is this hash that they are referring to.
 index | integer:int32 | The index of the entity as it was found in the investment tables.
-redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is<br/>not yet allowed to show it.  Sorry!
+redacted | boolean | If this is true, then there is an entity with this identifier/type combination, but BNet is not yet allowed to show it.  Sorry!
 
 ## Example
 ```javascript
 {
-    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+    // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition
     "displayProperties": {
         // Type: string
         "description": "",
@@ -31,7 +30,7 @@ redacted | boolean | If this is true, then there is an entity with this identifi
         // Type: boolean
         "hasIcon": false
     },
-    // Type: [[DestinyItemTierTypeInfusionBlock|Destiny-Definitions-Items-DestinyItemTierTypeInfusionBlock]]
+    // Type: [[DestinyItemTierTypeInfusionBlock|Destiny-Definitions-Items-DestinyItemTierTypeInfusionBlock]]:Definition
     "infusionProcess": {
         // Type: number:float
         "baseQualityTransferRatio": 0,

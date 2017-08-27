@@ -1,16 +1,16 @@
 <span class="wiki-builder">This page was generated with Wiki Builder. Do not change the format!</span>
 
 ## Info
-The results of a search for Destiny content.  This will be improved on over time,
-I've been doing some experimenting to see what might be useful.
+The results of a search for Destiny content.  This will be improved on over time, I've been doing some experimenting to see what might be useful.
 
-* **Type:** object
+## Schema
+* **Type:** Definition
 
 ## Properties
 Name | Type | Description
 ---- | ---- | -----------
-suggestedWords | string[] | A list of suggested words that might make for better search results,<br/>based on the text searched for.
-results | [[DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | The items found that are matches/near matches for the searched-for term,<br/>sorted by something vaguely resembling "relevance".  Hopefully this will<br/>get better in the future.
+suggestedWords | string[] | A list of suggested words that might make for better search results, based on the text searched for.
+results | [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]] | The items found that are matches/near matches for the searched-for term, sorted by something vaguely resembling &quot;relevance&quot;.  Hopefully this will get better in the future.
 
 ## Example
 ```javascript
@@ -20,17 +20,17 @@ results | [[DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-D
        // Type: string
         ""
     ],
-    // Type: [[DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
+    // Type: [[SearchResult&lt;Destiny.Definitions.DestinyEntitySearchResultItem&gt;|SearchResult-Destiny-Definitions-DestinyEntitySearchResultItem-]]
     "results": {
-        // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]][]
+        // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]:Definition[]
         "results": [
-           // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]
+           // Type: [[DestinyEntitySearchResultItem|Destiny-Definitions-DestinyEntitySearchResultItem]]:Definition
             {
                 // Type: integer:uint32
                 "hash": 0,
                 // Type: string
                 "entityType": "",
-                // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]
+                // Type: [[DestinyDisplayPropertiesDefinition|Destiny-Definitions-Common-DestinyDisplayPropertiesDefinition]]:Definition
                 "displayProperties": {
                     // Type: string
                     "description": "",

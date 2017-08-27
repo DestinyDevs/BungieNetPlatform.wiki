@@ -12,22 +12,24 @@ For requests that require Authentication, you will need to have your users authe
 
 * **Type:** oauth2
 
-### <a name="oauth2-authorizationCode"></a>
-* **Authorization URL:** https://www.bungie.net/en/OAuth/Authorize
-* **Token URL:** https://www.bungie.net/Platform/App/OAuth/token/
-* **Refresh URL:** https://www.bungie.net/Platform/App/OAuth/token/
-* **Scopes:**
-Name | Description
+### <a name="oauth2-authorizationCode"></a>authorizationCode
+> * **Authorization URL:** https://www.bungie.net/en/OAuth/Authorize
+> * **Token URL:** https://www.bungie.net/Platform/App/OAuth/token/
+> * **Refresh URL:** https://www.bungie.net/Platform/App/OAuth/token/
+> * **Scopes:**
+
+> Name | Description
 ---- | -----------
-ReadBasicUserProfile | Read basic user profile information such as the user's handle, avatar icon, etc.
-ReadGroups | Read Group/Clan Forums, Wall, and Members for groups and clans that the user has joined.
-WriteGroups | Write Group/Clan Forums, Wall, and Members for groups and clans that the user has joined.
-AdminGroups | Administer Group/Clan Forums, Wall, and Members for groups and clans that the user is a founder or an administrator.
-BnetWrite | Create new groups, clans, and forum posts.
-MoveEquipDestinyItems | Move or equip Destiny items
-ReadDestinyInventoryAndVault | Read Destiny Inventory and Vault contents.
-ReadUserData | Read user data such as who they are web notifications, clan/group memberships, recent activity, muted users.
-EditUserData | Edit user data such as preferred language, status, motto, avatar selection and theme.
-ReadDestinyVendorsAndAdvisors | Access vendor and advisor data specific to a user.
-ReadAndApplyTokens | Read offer history and claim and apply tokens for the user.
+> ReadBasicUserProfile | Read basic user profile information such as the user's handle, avatar icon, etc.
+> ReadGroups | Read Group/Clan Forums, Wall, and Members for groups and clans that the user has joined.
+> WriteGroups | Write Group/Clan Forums, Wall, and Members for groups and clans that the user has joined.
+> AdminGroups | Administer Group/Clan Forums, Wall, and Members for groups and clans that the user is a founder or an administrator.
+> BnetWrite | Create new groups, clans, and forum posts.
+> MoveEquipDestinyItems | Move or equip Destiny items
+> ReadDestinyInventoryAndVault | Read Destiny Inventory and Vault contents.
+> ReadUserData | Read user data such as who they are web notifications, clan/group memberships, recent activity, muted users.
+> EditUserData | Edit user data such as preferred language, status, motto, avatar selection and theme.
+> ReadDestinyVendorsAndAdvisors | Access vendor and advisor data specific to a user.
+> ReadAndApplyTokens | Read offer history and claim and apply tokens for the user.
+
 
